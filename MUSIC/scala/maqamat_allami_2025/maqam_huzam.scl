@@ -1,0 +1,21 @@
+! maqam_huzam.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām huzām (مقام هُزام)
+! Family: huzām | Tonic: segāh
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām huzām (segāh) - Allami 2025 - DiArMaqAr
+ 9
+!
+ 141.181906
+ 345.091908
+ 458.656157
+ 549.001910
+ 662.694934
+ 731.405622
+ 843.136907
+ 1047.046909
+ 2/1

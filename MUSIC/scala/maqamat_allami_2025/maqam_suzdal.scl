@@ -1,0 +1,19 @@
+! maqam_suzdal.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām sūzdal (مقام سوزدَل)
+! Family: sūzdal | Tonic: ʿushayrān
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām sūzdal (ʿushayrān) - Allami 2025 - DiArMaqAr
+ 7
+!
+ 113.693024
+ 405.866283
+ 498.044999
+ 680.448711
+ 792.179997
+ 1109.654247
+ 2/1

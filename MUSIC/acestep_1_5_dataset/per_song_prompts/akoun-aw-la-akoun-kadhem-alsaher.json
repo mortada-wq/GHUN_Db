@@ -1,0 +1,31 @@
+{
+  "caption": "1990s Iraqi Orchestral Pop / Qasa'id (Poetic Ballad) in Maqam Nahawand with microtonal Arabic intonation. Driven by a wahda saghira percussion groove at 78 BPM. Grand Piano (plays the primary arpeggiated intro and accompaniment), full Arabized String Orchestra. Sung by a powerful baritone/tenor blend, heavily resonant chest voice, impeccable diction in iraqi poetic Iraqi Arabic with shajan ornamentation, conveying shajan (profound longing/melancholy), haneen (deep yearning).",
+  "bpm": 78,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 240,
+  "title_ar": "أكون أو لا أكون",
+  "artist_ar": "كاظم الساهر",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1990s Iraqi Orchestral Pop / Qasa'id (Poetic Ballad) in Maqam Nahawand with microtonal Arabic intonation. Driven by a wahda saghira percussion groove at 78 BPM. Grand Piano (plays the primary arpeggiated intro and accompaniment), full Arabized String Orchestra. Sung by a powerful baritone/tenor blend, heavily resonant chest voice, impeccable diction in iraqi poetic Iraqi Arabic with shajan ornamentation, conveying shajan (profound longing/melancholy), haneen (deep yearning).",
+      "lyrics": "[Intro - Solo Grand Piano playing lush, classical-inspired minor arpeggios, Half-whisper, breathy chest]\nوِينْ أَكُونْ\nإِنْ مَا كُنْتْ بِحُضْنِكْ إِنْتِ وِينْ أَكُونْ\nبِينْ إِيدِكْ عَلَى صَدْرِكْ وَلَا شَعْرِكْ وَالعُيُونْ\n\n[Pre-Chorus - Voice moves from breathy to full chest]\nوِينْ أَكُونْ\nإِنْ مَا كُنْتْ بِحُضْنِكْ إِنْتِ وِينْ أَكُونْ\nلِلسَّبْتْ .. لِلسَّبْتْ أَرِيدِكْ\n\n[Chorus - Strings playing sweeping, dramatic legato lines, Full Tarab]\nأَنَا مُو بَسْ مُوتْ أَحِبِّكْ\nأَنَا الأَخِيرْ نَفَسْ بِيَّا.. أَبْقَى أَحِبِّكْ وَبْجُنُونْ\nوِينْ أَكُونْ\n\n[Verse 2 - Strings play staccato/pizzicato responses between vocal lines, Firm, rhythmic]\nاِخْذِي قَلْبِي فِدَى عُمْرِكْ\nقِلَادَة خَلِّيهْ عَلَى صَدْرِكْ\nسِوَارَة أَوْ خَاتَمْ بِإِصْبَعِكْ\nوِينْ مَا تُحِبِّي يَكُونْ\n\n[Bridge]\nأَنَا طِفْلِكْ .. أَنَا رَجُلِكْ\nأَنَا بَعْضِكْ .. أَنَا كُلِّكْ\nغِيرْ حُبِّكْ .. غِيرْ حُضْنِكْ\nمَا إِلِي بِهَالدُّنْيَا دَارْ\n\n[Verse - Entire orchestra playing at fortissimo, Maximum operatic Tarab belt in the high register]\nأَنَا بِالحُبْ أَكُونْ .. أَوْ لَا أَكُونْ",
+      "vocal_language": "ar",
+      "bpm": 78,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

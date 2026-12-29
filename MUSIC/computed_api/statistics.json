@@ -1,0 +1,2126 @@
+{
+  "dataFingerprint": "99e7c04cc3c62b58bfed88556c5aa7874e14210b5e5a5272257668bf8590fe46",
+  "generatedAt": "2026-11-20T15:32:36.980Z",
+  "archive": {
+    "tuningSystems": 29,
+    "tuningSystemStartingNotes": 49,
+    "maqamat": 145,
+    "ajnas": 44,
+    "suyur": 193,
+    "sources": 19,
+    "patterns": 7
+  },
+  "count": 49,
+  "data": [
+    {
+      "tuningSystem": {
+        "id": "ronzevalle_1904",
+        "idName": "ronzevalle_1904",
+        "displayName": "Ronzevalle (1904) Modernist Arabic Tuning",
+        "year": "1904"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 3440,
+        "octaveRenderings": 118
+      },
+      "maqamat": {
+        "possible": 105,
+        "total": 145,
+        "transpositions": 7383,
+        "octaveRenderings": 212,
+        "suyur": 129
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 10694,
+          "ajnas": 4284
+        },
+        "fromTranspositions": {
+          "maqamat": 623814,
+          "ajnas": 290262
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 19392,
+          "ajnas": 8484
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/ronzevalle_1904/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/ronzevalle_1904/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "ronzevalle_1904",
+        "idName": "ronzevalle_1904",
+        "displayName": "Ronzevalle (1904) Modernist Arabic Tuning",
+        "year": "1904"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 3444,
+        "octaveRenderings": 113
+      },
+      "maqamat": {
+        "possible": 81,
+        "total": 145,
+        "transpositions": 5769,
+        "octaveRenderings": 168,
+        "suyur": 99
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 6217,
+          "ajnas": 3234
+        },
+        "fromTranspositions": {
+          "maqamat": 358615,
+          "ajnas": 227738
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 11782,
+          "ajnas": 6846
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/ronzevalle_1904/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/ronzevalle_1904/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alkindi_874",
+        "idName": "alkindi_874",
+        "displayName": "al-Kindī (874) 12-Tone",
+        "year": "874"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 18,
+        "total": 44,
+        "transpositions": 198,
+        "octaveRenderings": 50
+      },
+      "maqamat": {
+        "possible": 18,
+        "total": 145,
+        "transpositions": 113,
+        "octaveRenderings": 37,
+        "suyur": 12
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 195,
+          "ajnas": 229
+        },
+        "fromTranspositions": {
+          "maqamat": 1062,
+          "ajnas": 1392
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 388,
+          "ajnas": 458
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alkindi_874/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alkindi_874/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alkindi_874",
+        "idName": "alkindi_874",
+        "displayName": "al-Kindī (874) 12-Tone",
+        "year": "874"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 18,
+        "total": 44,
+        "transpositions": 266,
+        "octaveRenderings": 48
+      },
+      "maqamat": {
+        "possible": 18,
+        "total": 145,
+        "transpositions": 144,
+        "octaveRenderings": 39,
+        "suyur": 12
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 155,
+          "ajnas": 236
+        },
+        "fromTranspositions": {
+          "maqamat": 791,
+          "ajnas": 1341
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 338,
+          "ajnas": 529
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alkindi_874/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alkindi_874/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alkindi_874",
+        "idName": "alkindi_874",
+        "displayName": "al-Kindī (874) 12-Tone",
+        "year": "874"
+      },
+      "startingNote": {
+        "idName": "rast",
+        "displayName": "rāst"
+      },
+      "ajnas": {
+        "possible": 18,
+        "total": 44,
+        "transpositions": 259,
+        "octaveRenderings": 47
+      },
+      "maqamat": {
+        "possible": 18,
+        "total": 145,
+        "transpositions": 153,
+        "octaveRenderings": 42,
+        "suyur": 15
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 233,
+          "ajnas": 241
+        },
+        "fromTranspositions": {
+          "maqamat": 1394,
+          "ajnas": 1698
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 442,
+          "ajnas": 456
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alkindi_874/rast/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alkindi_874/rast/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "angloeuropean_1700",
+        "idName": "angloeuropean_1700",
+        "displayName": "Anglo-European (1700) 12-EDO",
+        "year": "1700"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 18,
+        "total": 44,
+        "transpositions": 702,
+        "octaveRenderings": 50
+      },
+      "maqamat": {
+        "possible": 18,
+        "total": 145,
+        "transpositions": 616,
+        "octaveRenderings": 37,
+        "suyur": 17
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 371,
+          "ajnas": 378
+        },
+        "fromTranspositions": {
+          "maqamat": 12585,
+          "ajnas": 15570
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 702,
+          "ajnas": 756
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/angloeuropean_1700/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/angloeuropean_1700/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "angloeuropean_1700",
+        "idName": "angloeuropean_1700",
+        "displayName": "Anglo-European (1700) 12-EDO",
+        "year": "1700"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 18,
+        "total": 44,
+        "transpositions": 704,
+        "octaveRenderings": 48
+      },
+      "maqamat": {
+        "possible": 18,
+        "total": 145,
+        "transpositions": 614,
+        "octaveRenderings": 39,
+        "suyur": 17
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 371,
+          "ajnas": 378
+        },
+        "fromTranspositions": {
+          "maqamat": 13386,
+          "ajnas": 15974
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 797,
+          "ajnas": 864
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/angloeuropean_1700/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/angloeuropean_1700/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "aldik_1926a",
+        "idName": "aldik_1926a",
+        "displayName": "al-Dīk (1926a) The Persian or Arabic Scale",
+        "year": "1926a"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 3440,
+        "octaveRenderings": 118
+      },
+      "maqamat": {
+        "possible": 105,
+        "total": 145,
+        "transpositions": 7383,
+        "octaveRenderings": 212,
+        "suyur": 129
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 10694,
+          "ajnas": 4284
+        },
+        "fromTranspositions": {
+          "maqamat": 623814,
+          "ajnas": 290262
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 19392,
+          "ajnas": 8484
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/aldik_1926a/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/aldik_1926a/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "aldik_1926a",
+        "idName": "aldik_1926a",
+        "displayName": "al-Dīk (1926a) The Persian or Arabic Scale",
+        "year": "1926a"
+      },
+      "startingNote": {
+        "idName": "dugah",
+        "displayName": "dūgāh"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 3459,
+        "octaveRenderings": 99
+      },
+      "maqamat": {
+        "possible": 105,
+        "total": 145,
+        "transpositions": 7367,
+        "octaveRenderings": 228,
+        "suyur": 129
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 10695,
+          "ajnas": 4284
+        },
+        "fromTranspositions": {
+          "maqamat": 650967,
+          "ajnas": 268950
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 16922,
+          "ajnas": 6862
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/aldik_1926a/dugah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/aldik_1926a/dugah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "aldik_1926b",
+        "idName": "aldik_1926b",
+        "displayName": "al-Dīk (1926b) Old Arabic Scale",
+        "year": "1926b"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 39,
+        "total": 44,
+        "transpositions": 2093,
+        "octaveRenderings": 105
+      },
+      "maqamat": {
+        "possible": 69,
+        "total": 145,
+        "transpositions": 3075,
+        "octaveRenderings": 144,
+        "suyur": 64
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 3848,
+          "ajnas": 2366
+        },
+        "fromTranspositions": {
+          "maqamat": 178455,
+          "ajnas": 125180
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 7507,
+          "ajnas": 5078
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/aldik_1926b/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/aldik_1926b/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "cairocongresstuningcommittee_1932a",
+        "idName": "cairocongresstuningcommittee_1932a",
+        "displayName": "Cairo Congress Tuning Committee (1932a) Ancient Intervals",
+        "year": "1932a"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 161,
+        "octaveRenderings": 113
+      },
+      "maqamat": {
+        "possible": 81,
+        "total": 145,
+        "transpositions": 29,
+        "octaveRenderings": 168,
+        "suyur": 27
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 463,
+          "ajnas": 562
+        },
+        "fromTranspositions": {
+          "maqamat": 109,
+          "ajnas": 206
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 933,
+          "ajnas": 1181
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/cairocongresstuningcommittee_1932a/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/cairocongresstuningcommittee_1932a/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "cairocongresstuningcommittee_1932b",
+        "idName": "cairocongresstuningcommittee_1932b",
+        "displayName": "Cairo Congress Tuning Committee (1932b) Arab Intervals according to al-Dīk",
+        "year": "1932b"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 178,
+        "octaveRenderings": 113
+      },
+      "maqamat": {
+        "possible": 81,
+        "total": 145,
+        "transpositions": 29,
+        "octaveRenderings": 168,
+        "suyur": 27
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 463,
+          "ajnas": 562
+        },
+        "fromTranspositions": {
+          "maqamat": 109,
+          "ajnas": 206
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 933,
+          "ajnas": 1181
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/cairocongresstuningcommittee_1932b/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/cairocongresstuningcommittee_1932b/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alladhiqi_1495",
+        "idName": "alladhiqi_1495",
+        "displayName": "al-Lādhiqī (1495) 17-Tone",
+        "year": "1495"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 36,
+        "total": 44,
+        "transpositions": 841,
+        "octaveRenderings": 102
+      },
+      "maqamat": {
+        "possible": 66,
+        "total": 145,
+        "transpositions": 927,
+        "octaveRenderings": 135,
+        "suyur": 67
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 2473,
+          "ajnas": 1264
+        },
+        "fromTranspositions": {
+          "maqamat": 22165,
+          "ajnas": 16005
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 4814,
+          "ajnas": 2508
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alladhiqi_1495/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alladhiqi_1495/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alladhiqi_1495",
+        "idName": "alladhiqi_1495",
+        "displayName": "al-Lādhiqī (1495) 17-Tone",
+        "year": "1495"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 39,
+        "total": 44,
+        "transpositions": 1005,
+        "octaveRenderings": 105
+      },
+      "maqamat": {
+        "possible": 69,
+        "total": 145,
+        "transpositions": 1122,
+        "octaveRenderings": 144,
+        "suyur": 73
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 2388,
+          "ajnas": 1446
+        },
+        "fromTranspositions": {
+          "maqamat": 34383,
+          "ajnas": 28197
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 4859,
+          "ajnas": 3089
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alladhiqi_1495/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alladhiqi_1495/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alfarabi_950i",
+        "idName": "alfarabi_950i",
+        "displayName": "al-Fārābī (950i) Second Oud Tuning 22-Tone",
+        "year": "950i"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 36,
+        "total": 44,
+        "transpositions": 441,
+        "octaveRenderings": 102
+      },
+      "maqamat": {
+        "possible": 66,
+        "total": 145,
+        "transpositions": 499,
+        "octaveRenderings": 135,
+        "suyur": 62
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 2084,
+          "ajnas": 1019
+        },
+        "fromTranspositions": {
+          "maqamat": 13260,
+          "ajnas": 7775
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 4105,
+          "ajnas": 2020
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alfarabi_950i/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alfarabi_950i/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alfarabi_950i",
+        "idName": "alfarabi_950i",
+        "displayName": "al-Fārābī (950i) Second Oud Tuning 22-Tone",
+        "year": "950i"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 41,
+        "total": 44,
+        "transpositions": 581,
+        "octaveRenderings": 109
+      },
+      "maqamat": {
+        "possible": 116,
+        "total": 145,
+        "transpositions": 735,
+        "octaveRenderings": 240,
+        "suyur": 121
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 4806,
+          "ajnas": 2236
+        },
+        "fromTranspositions": {
+          "maqamat": 21409,
+          "ajnas": 14713
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 9129,
+          "ajnas": 4685
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alfarabi_950i/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alfarabi_950i/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "allami_2022",
+        "idName": "allami_2022",
+        "displayName": "Allami (2022) al-Kindi with al-Farabi's 22/27",
+        "year": "2022"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 953,
+        "octaveRenderings": 118
+      },
+      "maqamat": {
+        "possible": 81,
+        "total": 145,
+        "transpositions": 1043,
+        "octaveRenderings": 165,
+        "suyur": 69
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 2704,
+          "ajnas": 1250
+        },
+        "fromTranspositions": {
+          "maqamat": 21604,
+          "ajnas": 11647
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 5293,
+          "ajnas": 2482
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/allami_2022/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/allami_2022/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "allami_2022",
+        "idName": "allami_2022",
+        "displayName": "Allami (2022) al-Kindi with al-Farabi's 22/27",
+        "year": "2022"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 1090,
+        "octaveRenderings": 113
+      },
+      "maqamat": {
+        "possible": 81,
+        "total": 145,
+        "transpositions": 1122,
+        "octaveRenderings": 168,
+        "suyur": 80
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 3244,
+          "ajnas": 1461
+        },
+        "fromTranspositions": {
+          "maqamat": 31425,
+          "ajnas": 17813
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 6611,
+          "ajnas": 3081
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/allami_2022/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/allami_2022/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "angloeuropean_1800",
+        "idName": "angloeuropean_1800",
+        "displayName": "Anglo-European (1800) 24-EDO",
+        "year": "1800"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 3439,
+        "octaveRenderings": 118
+      },
+      "maqamat": {
+        "possible": 81,
+        "total": 145,
+        "transpositions": 5772,
+        "octaveRenderings": 165,
+        "suyur": 99
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 6224,
+          "ajnas": 3234
+        },
+        "fromTranspositions": {
+          "maqamat": 384655,
+          "ajnas": 227976
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 11738,
+          "ajnas": 6426
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/angloeuropean_1800/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/angloeuropean_1800/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "angloeuropean_1800",
+        "idName": "angloeuropean_1800",
+        "displayName": "Anglo-European (1800) 24-EDO",
+        "year": "1800"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 3444,
+        "octaveRenderings": 113
+      },
+      "maqamat": {
+        "possible": 81,
+        "total": 145,
+        "transpositions": 5769,
+        "octaveRenderings": 168,
+        "suyur": 99
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 6217,
+          "ajnas": 3234
+        },
+        "fromTranspositions": {
+          "maqamat": 358615,
+          "ajnas": 227738
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 11782,
+          "ajnas": 6846
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/angloeuropean_1800/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/angloeuropean_1800/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alfarabi_950g",
+        "idName": "alfarabi_950g",
+        "displayName": "al-Fārābī (950g) First Oud Tuning (Full First Octave) 27-Tone",
+        "year": "950g"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 38,
+        "total": 44,
+        "transpositions": 309,
+        "octaveRenderings": 108
+      },
+      "maqamat": {
+        "possible": 101,
+        "total": 145,
+        "transpositions": 339,
+        "octaveRenderings": 206,
+        "suyur": 98
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 3589,
+          "ajnas": 1714
+        },
+        "fromTranspositions": {
+          "maqamat": 10618,
+          "ajnas": 5812
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 6959,
+          "ajnas": 3407
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alfarabi_950g/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alfarabi_950g/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alfarabi_950g",
+        "idName": "alfarabi_950g",
+        "displayName": "al-Fārābī (950g) First Oud Tuning (Full First Octave) 27-Tone",
+        "year": "950g"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 39,
+        "total": 44,
+        "transpositions": 295,
+        "octaveRenderings": 105
+      },
+      "maqamat": {
+        "possible": 72,
+        "total": 145,
+        "transpositions": 160,
+        "octaveRenderings": 150,
+        "suyur": 55
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 746,
+          "ajnas": 830
+        },
+        "fromTranspositions": {
+          "maqamat": 1221,
+          "ajnas": 1532
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 1544,
+          "ajnas": 1754
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alfarabi_950g/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alfarabi_950g/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "ibnsina_1037",
+        "idName": "ibnsina_1037",
+        "displayName": "Ibn Sīnā  (1037) 7-Fret Oud",
+        "year": "1037"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 36,
+        "total": 44,
+        "transpositions": 450,
+        "octaveRenderings": 21
+      },
+      "maqamat": {
+        "possible": 32,
+        "total": 145,
+        "transpositions": 284,
+        "octaveRenderings": 11,
+        "suyur": 25
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 341,
+          "ajnas": 410
+        },
+        "fromTranspositions": {
+          "maqamat": 2405,
+          "ajnas": 3033
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 67,
+          "ajnas": 84
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/ibnsina_1037/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/ibnsina_1037/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "ibnsina_1037",
+        "idName": "ibnsina_1037",
+        "displayName": "Ibn Sīnā  (1037) 7-Fret Oud",
+        "year": "1037"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 36,
+        "total": 44,
+        "transpositions": 477,
+        "octaveRenderings": 26
+      },
+      "maqamat": {
+        "possible": 35,
+        "total": 145,
+        "transpositions": 387,
+        "octaveRenderings": 23,
+        "suyur": 18
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 410,
+          "ajnas": 363
+        },
+        "fromTranspositions": {
+          "maqamat": 4605,
+          "ajnas": 4637
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 326,
+          "ajnas": 238
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/ibnsina_1037/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/ibnsina_1037/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "ibnsina_1037b",
+        "idName": "ibnsina_1037b",
+        "displayName": "Ibn Sīnā  (1037b) 7-Fret Oud (Zīr tuned to binṣir of mathnā)",
+        "year": "1037b"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 35,
+        "total": 44,
+        "transpositions": 406,
+        "octaveRenderings": 46
+      },
+      "maqamat": {
+        "possible": 30,
+        "total": 145,
+        "transpositions": 244,
+        "octaveRenderings": 15,
+        "suyur": 16
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 144,
+          "ajnas": 377
+        },
+        "fromTranspositions": {
+          "maqamat": 1468,
+          "ajnas": 2353
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 128,
+          "ajnas": 163
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/ibnsina_1037b/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/ibnsina_1037b/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "ibnsina_1037b",
+        "idName": "ibnsina_1037b",
+        "displayName": "Ibn Sīnā  (1037b) 7-Fret Oud (Zīr tuned to binṣir of mathnā)",
+        "year": "1037b"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 37,
+        "total": 44,
+        "transpositions": 453,
+        "octaveRenderings": 63
+      },
+      "maqamat": {
+        "possible": 54,
+        "total": 145,
+        "transpositions": 402,
+        "octaveRenderings": 68,
+        "suyur": 46
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 686,
+          "ajnas": 723
+        },
+        "fromTranspositions": {
+          "maqamat": 6689,
+          "ajnas": 6156
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 1378,
+          "ajnas": 834
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/ibnsina_1037b/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/ibnsina_1037b/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "almawsili_850",
+        "idName": "almawsili_850",
+        "displayName": "al-Mawṣilī (850) 5-fret oud",
+        "year": "850"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 12,
+        "total": 44,
+        "transpositions": 49,
+        "octaveRenderings": 34
+      },
+      "maqamat": {
+        "possible": 3,
+        "total": 145,
+        "transpositions": 6,
+        "octaveRenderings": 6,
+        "suyur": 1
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 5,
+          "ajnas": 11
+        },
+        "fromTranspositions": {
+          "maqamat": 8,
+          "ajnas": 24
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 10,
+          "ajnas": 22
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/almawsili_850/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/almawsili_850/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "almawsili_850",
+        "idName": "almawsili_850",
+        "displayName": "al-Mawṣilī (850) 5-fret oud",
+        "year": "850"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 15,
+        "total": 44,
+        "transpositions": 129,
+        "octaveRenderings": 40
+      },
+      "maqamat": {
+        "possible": 10,
+        "total": 145,
+        "transpositions": 55,
+        "octaveRenderings": 22,
+        "suyur": 9
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 56,
+          "ajnas": 70
+        },
+        "fromTranspositions": {
+          "maqamat": 257,
+          "ajnas": 390
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 126,
+          "ajnas": 160
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/almawsili_850/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/almawsili_850/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "cairocongresstuningcommittee_1929",
+        "idName": "cairocongresstuningcommittee_1929",
+        "displayName": "Cairo Congress Tuning Committee (1929) Egyptian Tuning",
+        "year": "1929"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 43,
+        "total": 44,
+        "transpositions": 416,
+        "octaveRenderings": 114
+      },
+      "maqamat": {
+        "possible": 142,
+        "total": 145,
+        "transpositions": 161,
+        "octaveRenderings": 293,
+        "suyur": 65
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 1647,
+          "ajnas": 1861
+        },
+        "fromTranspositions": {
+          "maqamat": 1223,
+          "ajnas": 1711
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 3247,
+          "ajnas": 3871
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/cairocongresstuningcommittee_1929/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/cairocongresstuningcommittee_1929/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "cairocongresstuningcommittee_1929",
+        "idName": "cairocongresstuningcommittee_1929",
+        "displayName": "Cairo Congress Tuning Committee (1929) Egyptian Tuning",
+        "year": "1929"
+      },
+      "startingNote": {
+        "idName": "rast",
+        "displayName": "rāst"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 509,
+        "octaveRenderings": 106
+      },
+      "maqamat": {
+        "possible": 81,
+        "total": 145,
+        "transpositions": 252,
+        "octaveRenderings": 180,
+        "suyur": 50
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 571,
+          "ajnas": 835
+        },
+        "fromTranspositions": {
+          "maqamat": 194,
+          "ajnas": 338
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 1047,
+          "ajnas": 1527
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/cairocongresstuningcommittee_1929/rast/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/cairocongresstuningcommittee_1929/rast/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alkhulaiandragheb_1904",
+        "idName": "alkhulaiandragheb_1904",
+        "displayName": "al-Khulaʿī and Rāgheb (1904) ",
+        "year": "1904"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 21,
+        "octaveRenderings": 113
+      },
+      "maqamat": {
+        "possible": 81,
+        "total": 145,
+        "transpositions": 3,
+        "octaveRenderings": 168,
+        "suyur": 23
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 384,
+          "ajnas": 209
+        },
+        "fromTranspositions": {
+          "maqamat": 22,
+          "ajnas": 9
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 785,
+          "ajnas": 443
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alkhulaiandragheb_1904/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alkhulaiandragheb_1904/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "ibnmunajjim_912",
+        "idName": "ibnmunajjim_912",
+        "displayName": "Ibn Munajjim (912) 10-Tone",
+        "year": "912"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 10,
+        "total": 44,
+        "transpositions": 74,
+        "octaveRenderings": 29
+      },
+      "maqamat": {
+        "possible": 7,
+        "total": 145,
+        "transpositions": 28,
+        "octaveRenderings": 15,
+        "suyur": 8
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 26,
+          "ajnas": 32
+        },
+        "fromTranspositions": {
+          "maqamat": 68,
+          "ajnas": 96
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 52,
+          "ajnas": 64
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/ibnmunajjim_912/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/ibnmunajjim_912/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "ibnmunajjim_912",
+        "idName": "ibnmunajjim_912",
+        "displayName": "Ibn Munajjim (912) 10-Tone",
+        "year": "912"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 12,
+        "total": 44,
+        "transpositions": 118,
+        "octaveRenderings": 32
+      },
+      "maqamat": {
+        "possible": 7,
+        "total": 145,
+        "transpositions": 48,
+        "octaveRenderings": 14,
+        "suyur": 5
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 18,
+          "ajnas": 46
+        },
+        "fromTranspositions": {
+          "maqamat": 107,
+          "ajnas": 297
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 40,
+          "ajnas": 92
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/ibnmunajjim_912/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/ibnmunajjim_912/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alurmawi_1294a",
+        "idName": "alurmawi_1294a",
+        "displayName": "al-Urmawī (1294a) First Oud Tuning 17-Tone",
+        "year": "1294a"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 20,
+        "total": 44,
+        "transpositions": 560,
+        "octaveRenderings": 56
+      },
+      "maqamat": {
+        "possible": 34,
+        "total": 145,
+        "transpositions": 523,
+        "octaveRenderings": 69,
+        "suyur": 37
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 896,
+          "ajnas": 592
+        },
+        "fromTranspositions": {
+          "maqamat": 9185,
+          "ajnas": 7927
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 1679,
+          "ajnas": 1184
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alurmawi_1294a/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alurmawi_1294a/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alurmawi_1294a",
+        "idName": "alurmawi_1294a",
+        "displayName": "al-Urmawī (1294a) First Oud Tuning 17-Tone",
+        "year": "1294a"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 28,
+        "total": 44,
+        "transpositions": 775,
+        "octaveRenderings": 72
+      },
+      "maqamat": {
+        "possible": 40,
+        "total": 145,
+        "transpositions": 689,
+        "octaveRenderings": 84,
+        "suyur": 37
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 957,
+          "ajnas": 849
+        },
+        "fromTranspositions": {
+          "maqamat": 13942,
+          "ajnas": 15294
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 1964,
+          "ajnas": 1861
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alurmawi_1294a/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alurmawi_1294a/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alurmawi_1294b",
+        "idName": "alurmawi_1294b",
+        "displayName": "al-Urmawi (1294b) Second Oud Tuning 17-Tone",
+        "year": "1294b"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 36,
+        "total": 44,
+        "transpositions": 307,
+        "octaveRenderings": 102
+      },
+      "maqamat": {
+        "possible": 66,
+        "total": 145,
+        "transpositions": 298,
+        "octaveRenderings": 135,
+        "suyur": 59
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 1797,
+          "ajnas": 1125
+        },
+        "fromTranspositions": {
+          "maqamat": 6586,
+          "ajnas": 4718
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 3551,
+          "ajnas": 2230
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alurmawi_1294b/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alurmawi_1294b/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alurmawi_1294b",
+        "idName": "alurmawi_1294b",
+        "displayName": "al-Urmawi (1294b) Second Oud Tuning 17-Tone",
+        "year": "1294b"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 28,
+        "total": 44,
+        "transpositions": 304,
+        "octaveRenderings": 72
+      },
+      "maqamat": {
+        "possible": 40,
+        "total": 145,
+        "transpositions": 201,
+        "octaveRenderings": 84,
+        "suyur": 22
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 412,
+          "ajnas": 499
+        },
+        "fromTranspositions": {
+          "maqamat": 1473,
+          "ajnas": 2027
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 864,
+          "ajnas": 1084
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alurmawi_1294b/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alurmawi_1294b/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "meshshaqa_1899",
+        "idName": "meshshaqa_1899",
+        "displayName": "Meshshāqa (1899) Arabic Octave According to the Modernists",
+        "year": "1899"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 42,
+        "total": 44,
+        "transpositions": 3444,
+        "octaveRenderings": 113
+      },
+      "maqamat": {
+        "possible": 81,
+        "total": 145,
+        "transpositions": 5769,
+        "octaveRenderings": 168,
+        "suyur": 99
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 6217,
+          "ajnas": 3234
+        },
+        "fromTranspositions": {
+          "maqamat": 358615,
+          "ajnas": 227738
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 11782,
+          "ajnas": 6846
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/meshshaqa_1899/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/meshshaqa_1899/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alfarabi_950h",
+        "idName": "alfarabi_950h",
+        "displayName": "al-Fārābī (950h) First Oud Tuning (First and Second Octaves) 35-Tone",
+        "year": "950h"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 36,
+        "total": 44,
+        "transpositions": 310,
+        "octaveRenderings": 102
+      },
+      "maqamat": {
+        "possible": 66,
+        "total": 145,
+        "transpositions": 295,
+        "octaveRenderings": 135,
+        "suyur": 59
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 1797,
+          "ajnas": 1125
+        },
+        "fromTranspositions": {
+          "maqamat": 6469,
+          "ajnas": 4637
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 3551,
+          "ajnas": 2230
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alfarabi_950h/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alfarabi_950h/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "mukhtarandmusharrafa_1944",
+        "idName": "mukhtarandmusharrafa_1944",
+        "displayName": "Mukhtār and Musharrafa (1944) Egyptian Tuning 22-Tone",
+        "year": "1944"
+      },
+      "startingNote": {
+        "idName": "rast",
+        "displayName": "rāst"
+      },
+      "ajnas": {
+        "possible": 41,
+        "total": 44,
+        "transpositions": 59,
+        "octaveRenderings": 103
+      },
+      "maqamat": {
+        "possible": 101,
+        "total": 145,
+        "transpositions": 25,
+        "octaveRenderings": 225,
+        "suyur": 26
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 673,
+          "ajnas": 371
+        },
+        "fromTranspositions": {
+          "maqamat": 15,
+          "ajnas": 27
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 1254,
+          "ajnas": 694
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/mukhtarandmusharrafa_1944/rast/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/mukhtarandmusharrafa_1944/rast/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alsabbagh_1950",
+        "idName": "alsabbagh_1950",
+        "displayName": "al-Ṣabbāgh (1950) Contemporary Arabic 19-Tone",
+        "year": "1950"
+      },
+      "startingNote": {
+        "idName": "ushayran",
+        "displayName": "ʿushayrān"
+      },
+      "ajnas": {
+        "possible": 18,
+        "total": 44,
+        "transpositions": 150,
+        "octaveRenderings": 50
+      },
+      "maqamat": {
+        "possible": 18,
+        "total": 145,
+        "transpositions": 23,
+        "octaveRenderings": 37,
+        "suyur": 4
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 82,
+          "ajnas": 151
+        },
+        "fromTranspositions": {
+          "maqamat": 36,
+          "ajnas": 174
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 163,
+          "ajnas": 302
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alsabbagh_1950/ushayran/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alsabbagh_1950/ushayran/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alsabbagh_1950",
+        "idName": "alsabbagh_1950",
+        "displayName": "al-Ṣabbāgh (1950) Contemporary Arabic 19-Tone",
+        "year": "1950"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 27,
+        "total": 44,
+        "transpositions": 241,
+        "octaveRenderings": 74
+      },
+      "maqamat": {
+        "possible": 28,
+        "total": 145,
+        "transpositions": 114,
+        "octaveRenderings": 59,
+        "suyur": 9
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 282,
+          "ajnas": 316
+        },
+        "fromTranspositions": {
+          "maqamat": 703,
+          "ajnas": 914
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 601,
+          "ajnas": 686
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alsabbagh_1950/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alsabbagh_1950/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alsabbagh_1950",
+        "idName": "alsabbagh_1950",
+        "displayName": "al-Ṣabbāgh (1950) Contemporary Arabic 19-Tone",
+        "year": "1950"
+      },
+      "startingNote": {
+        "idName": "rast",
+        "displayName": "rāst"
+      },
+      "ajnas": {
+        "possible": 39,
+        "total": 44,
+        "transpositions": 295,
+        "octaveRenderings": 98
+      },
+      "maqamat": {
+        "possible": 93,
+        "total": 145,
+        "transpositions": 159,
+        "octaveRenderings": 205,
+        "suyur": 70
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 1865,
+          "ajnas": 1023
+        },
+        "fromTranspositions": {
+          "maqamat": 2439,
+          "ajnas": 1860
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 3446,
+          "ajnas": 1902
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alsabbagh_1950/rast/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alsabbagh_1950/rast/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "allaythi_1965",
+        "idName": "allaythi_1965",
+        "displayName": "al-Laythī (1965) 20-Tone",
+        "year": "1965"
+      },
+      "startingNote": {
+        "idName": "rast",
+        "displayName": "rāst"
+      },
+      "ajnas": {
+        "possible": 39,
+        "total": 44,
+        "transpositions": 479,
+        "octaveRenderings": 98
+      },
+      "maqamat": {
+        "possible": 69,
+        "total": 145,
+        "transpositions": 411,
+        "octaveRenderings": 152,
+        "suyur": 59
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 1850,
+          "ajnas": 1114
+        },
+        "fromTranspositions": {
+          "maqamat": 9105,
+          "ajnas": 7443
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 3354,
+          "ajnas": 2038
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/allaythi_1965/rast/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/allaythi_1965/rast/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alsabbagh_1954",
+        "idName": "alsabbagh_1954",
+        "displayName": "al-Ṣabbāgh (1954) Contemporary Arabic Tuning 24-Tone",
+        "year": "1954"
+      },
+      "startingNote": {
+        "idName": "rast",
+        "displayName": "rāst"
+      },
+      "ajnas": {
+        "possible": 43,
+        "total": 44,
+        "transpositions": 911,
+        "octaveRenderings": 110
+      },
+      "maqamat": {
+        "possible": 142,
+        "total": 145,
+        "transpositions": 1065,
+        "octaveRenderings": 305,
+        "suyur": 152
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 7068,
+          "ajnas": 2889
+        },
+        "fromTranspositions": {
+          "maqamat": 38560,
+          "ajnas": 19340
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 13192,
+          "ajnas": 5402
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alsabbagh_1954/rast/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alsabbagh_1954/rast/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "allami_2025",
+        "idName": "allami_2025",
+        "displayName": "Allami (2025) al-Ṣabbāgh with al-Shawwā's 28-Tones",
+        "year": "2025"
+      },
+      "startingNote": {
+        "idName": "rast",
+        "displayName": "rāst"
+      },
+      "ajnas": {
+        "possible": 43,
+        "total": 44,
+        "transpositions": 1010,
+        "octaveRenderings": 110
+      },
+      "maqamat": {
+        "possible": 145,
+        "total": 145,
+        "transpositions": 1206,
+        "octaveRenderings": 311,
+        "suyur": 153
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 7068,
+          "ajnas": 2889
+        },
+        "fromTranspositions": {
+          "maqamat": 38334,
+          "ajnas": 19883
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 13192,
+          "ajnas": 5402
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/allami_2025/rast/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/allami_2025/rast/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alfarabi_950j",
+        "idName": "alfarabi_950j",
+        "displayName": "al-Fārābī (950j) al-Ṭanbūr al-Baghdādi/al-Mīzānī (pre-Islamic)",
+        "year": "950j"
+      },
+      "startingNote": {
+        "idName": "yegah",
+        "displayName": "yegāh"
+      },
+      "ajnas": {
+        "possible": 28,
+        "total": 44,
+        "transpositions": 6,
+        "octaveRenderings": 77
+      },
+      "maqamat": {
+        "possible": 25,
+        "total": 145,
+        "transpositions": 0,
+        "octaveRenderings": 53,
+        "suyur": 4
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 67,
+          "ajnas": 75
+        },
+        "fromTranspositions": {
+          "maqamat": 0,
+          "ajnas": 0
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 144,
+          "ajnas": 164
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alfarabi_950j/yegah/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alfarabi_950j/yegah/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "alfarabi_950j",
+        "idName": "alfarabi_950j",
+        "displayName": "al-Fārābī (950j) al-Ṭanbūr al-Baghdādi/al-Mīzānī (pre-Islamic)",
+        "year": "950j"
+      },
+      "startingNote": {
+        "idName": "rast",
+        "displayName": "rāst"
+      },
+      "ajnas": {
+        "possible": 38,
+        "total": 44,
+        "transpositions": 17,
+        "octaveRenderings": 94
+      },
+      "maqamat": {
+        "possible": 63,
+        "total": 145,
+        "transpositions": 0,
+        "octaveRenderings": 137,
+        "suyur": 21
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 260,
+          "ajnas": 176
+        },
+        "fromTranspositions": {
+          "maqamat": 0,
+          "ajnas": 0
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 474,
+          "ajnas": 322
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/alfarabi_950j/rast/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/alfarabi_950j/rast/ajnas"
+      }
+    },
+    {
+      "tuningSystem": {
+        "id": "mokhtarandmosharrafa_1937",
+        "idName": "mokhtarandmosharrafa_1937",
+        "displayName": "Mokhtar and Mosharrafa (1937) Modes in Modern Egyptian Music",
+        "year": "1937"
+      },
+      "startingNote": {
+        "idName": "rast",
+        "displayName": "rāst"
+      },
+      "ajnas": {
+        "possible": 30,
+        "total": 44,
+        "transpositions": 4,
+        "octaveRenderings": 77
+      },
+      "maqamat": {
+        "possible": 95,
+        "total": 145,
+        "transpositions": 0,
+        "octaveRenderings": 197,
+        "suyur": 31
+      },
+      "modulations": {
+        "fromBaseForms": {
+          "maqamat": 547,
+          "ajnas": 179
+        },
+        "fromTranspositions": {
+          "maqamat": 0,
+          "ajnas": 0
+        },
+        "fromOctaveRenderings": {
+          "maqamat": 1011,
+          "ajnas": 333
+        }
+      },
+      "links": {
+        "maqamat": "https://diarmaqar.net/api/tuning-systems/mokhtarandmosharrafa_1937/rast/maqamat",
+        "ajnas": "https://diarmaqar.net/api/tuning-systems/mokhtarandmosharrafa_1937/rast/ajnas"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://diarmaqar.net/api/statistics"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "audio_path": "260.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Husayni in Taqsim form with Muharrer rhythm featuring Qanun. Mood: Refined, Compact, Clear, Direct. Authentic microtonal Arabic quarter-tone intonation. Husayni - Qanun - Short Edit - Taqsim. Carefully edited 20-second Qanun excerpt in Maqam Husayni optimized for training clarity. Arabic mode: maqām ḥusaynī (مقام حُسَيني), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins bayyāt al-ḥusaynī on ḥusaynī (V). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "husayni, bayati-branch, qanun, edited, compact, fragment, iraqi-music, maqam, edited-solo-fragment, iraq-classical-maqam-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-husayni, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ḥusaynī",
+  "duration": 21.010667,
+  "maqam": "Husayni",
+  "diarmaqar_ids": [
+    "maqam_husayni"
+  ]
+}

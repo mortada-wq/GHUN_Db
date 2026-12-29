@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi rural folk vocal performance in Iraqi Nayil, Suwayhli & Tawr Hajaj (النايل والسويحلي وطور الحجاج) with microtonal Iraqi dialect phrasing, accompanied by rababa, joza, nay flute, Iraqi oud, and traditional folk percussion.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 43,
+  "family": "atwar_rifi",
+  "class_id": "nayil_suwayhli_hajaj",
+  "tawr_or_maqam_en": "Iraqi Nayil, Suwayhli & Tawr Hajaj",
+  "tawr_or_maqam_ar": "النايل والسويحلي وطور الحجاج",
+  "poetic_form": "abudhiyya",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "youtube_url": "https://www.youtube.com/watch?v=6pFnZvdIbq8",
+  "youtube_title": "اجمل عتابا وسويحلي عراقي حزين 😢😢😢",
+  "slice_window": "35s-73s"
+}

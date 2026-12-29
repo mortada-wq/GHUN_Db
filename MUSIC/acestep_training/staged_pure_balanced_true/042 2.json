@@ -1,0 +1,14 @@
+{
+  "audio_path": "042.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Hijaz Nahawand in Chalghi form with Jurjina rhythm featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Naqqarat. Mood: Classical, Varied character, Refined, Compact. Authentic microtonal Arabic quarter-tone intonation. Baghdadi Chalghi Miniature — a second condensed classical Iraqi ensemble piece. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām ḥijāz (مقام حِجاز) -> maqām nahāwand (مقام نَهاوَند). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "baghdad, chalghi, mini, 2, classical, condensed, ensemble, comparative, oud, santur, joza, baghdad-chalghi-mini-format-2, baghdad-classical-tradition, iqa-jurjina, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-hijaz, maqam-nahawand, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "Modulating: maqām bayyāt -> maqām ḥijāz -> maqām nahāwand",
+  "duration": 30.0,
+  "maqam": "Bayati Hijaz Nahawand",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_hijaz",
+    "maqam_nahawand"
+  ]
+}

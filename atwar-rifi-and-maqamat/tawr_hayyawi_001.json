@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi Rifi vocal performance in Tawr Hayyawi (طور الحياوي) with microtonal Middle-Tigris and Southern Iraqi intonation. Features acoustic Iraqi oud, violin, nay flute, and hand percussion accompanying a passionate Iraqi Rifi vocal delivering Abudhiyya with traditional tahrir.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 43,
+  "family": "atwar_rifi",
+  "class_id": "tawr_hayyawi",
+  "tawr_or_maqam_en": "Tawr Hayyawi",
+  "tawr_or_maqam_ar": "طور الحياوي",
+  "poetic_form": "qasida_tahrir",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "youtube_url": "https://www.youtube.com/watch?v=I1e2UXMjSt4",
+  "youtube_title": "طور الحياوي",
+  "slice_window": "35s-73s"
+}

@@ -1,0 +1,36 @@
+{
+  "maqam": "Saba",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Saba is the maqam of grief and profound sadness in Iraqi music. On the Ney at slow tempo, the long sustained tones and raw breath noise create the deepest, most spiritually mournful expression of Saba — grief at its most spacious and profound.",
+  "iqa": "Mursal (free) — very slow",
+  "iqa_description": "Free lamentation at slow tempo (60 BPM). The Ney's sparse, mournful phrases with long silences between create maximum grief and spiritual weight.",
+  "instruments": [
+    "Ney (end-blown flute)"
+  ],
+  "style": "Solo Iraqi maqam lamentation",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Mournful",
+    "Sparse",
+    "Grief-stricken",
+    "Spiritual"
+  ],
+  "tempo_feel": "Very slow — 60 BPM, free",
+  "recording_notes": "Ney solo lamentation in Maqam Saba. Very slow at 60 BPM. Free taqsim. Deeply mournful, sparse with silences.",
+  "caption": "Saba Lament: Ney Solo (Slow). Ney solo lamentation in Maqam Saba at 60 BPM — deeply mournful, sparse, with long silences. Part of a three-tempo Saba series (Ney slow / Joza mid / Santur fast).",
+  "tags": [
+    "saba",
+    "ney",
+    "lamentation",
+    "slow",
+    "mournful",
+    "grief",
+    "sparse",
+    "bayati-branch",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Saba maqam lamentation at slow tempo, Ney mournful tone, maximum grief, sparse Iraqi taqsim.",
+  "clip_name": "Saba Lament_ Ney Solo (Slow)"
+}

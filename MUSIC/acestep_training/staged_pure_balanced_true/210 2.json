@@ -1,0 +1,12 @@
+{
+  "audio_path": "210.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Saba in Taqsim form with Muharrer rhythm featuring Ney, Joza. Mood: Desert vastness, Devastating solitude, Heat and grief, Merciless, Ancient pain. Authentic microtonal Arabic quarter-tone intonation. Maqam Saba set against the emotional landscape of the southern Iraqi desert. The physical vastness, heat, and merciless emptiness of Badiyat al-Janub mirror and amplify Saba's devastating emotional content — the most desolate combination in Iraqi music. Arabic mode: maqām ṣabā (مقام صَبا), family ṣabā, tonic dūgāh. Primary jins: jins ṣabā on dūgāh (I). Ghammaz: ḥusaynī (V). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "tags": "saba, desert, southern-iraq, vastness, solitude, devastating, ancient, ney, joza, landscape, desert-saba-southern-iraqi-landscape, southern-iraqi-desert-badiyat-al-janub, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-saba, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ṣabā",
+  "duration": 30.0,
+  "maqam": "Saba",
+  "diarmaqar_ids": [
+    "maqam_saba"
+  ]
+}

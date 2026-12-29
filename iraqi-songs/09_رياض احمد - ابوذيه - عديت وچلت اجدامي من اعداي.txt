@@ -1,0 +1,12 @@
+Song: رياض احمد - ابوذيه - عديت وچلت اجدامي من اعداي
+Performer: Riyad Ahmed
+Expected Song / Genre: Abu Dhi - Adayt wa Jalt Ajdami (ابوذيه)
+Duration: 773.0s
+Style: Ghun / Iraqi Folk / Tarab (Timed-mapped, filtered non-singing/spoken dialogue)
+--------------------------------------------------
+
+[02:08.833] المطرب الفنان رياض احمد -
+[04:17.666] عديت وچلت اجدامي من اعداي
+[06:26.500] عليل ولادوه يشافي من اعداي
+[08:35.333] الف عين اكرمت لجلك من اعداي
+[10:44.166] اباريهم وهم عدوان اليه .

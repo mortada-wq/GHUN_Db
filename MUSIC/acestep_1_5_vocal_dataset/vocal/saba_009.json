@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi Iraqi Tarab & Reefi vocal recording in Maqam Saba with microtonal Arabic intonation. Features traditional Iraqi acoustic ensemble (oud, qanun, santur, bowed joza, nay, darbuka, and riq) supporting an emotive Iraqi vocal rich in tahrir ornamentation and shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 33,
+  "maqam": "Saba",
+  "maqam_bucket": "saba",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "رعد الناصري - عشرتي وياك (Official Topic Audio).mp3",
+  "slice_window_sec": [
+    76.75,
+    109.5
+  ],
+  "notes": "Raad Al-Nasiri (metadata title hint says Ishrati Wayak, actual sung excerpt is 'Shaddayt Sh'addayt / Habibi B-Ya Bakht Wayyay' in Saba). Exact words sung in clip; omitted I'rab, tanwin, and word-final sukun."
+}

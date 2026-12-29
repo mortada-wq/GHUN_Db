@@ -1,0 +1,4041 @@
+{
+  "tuningSystem": {
+    "id": "ibnmunajjim_912",
+    "idName": "ibnmunajjim_912",
+    "displayName": "Ibn Munajjim (912) 10-Tone",
+    "version": "2026-08-05T13:39:08.855Z",
+    "year": "912",
+    "numberOfPitchClassesSingleOctave": 10,
+    "displayNameAr": "إبن منجّم (912) 10-نغمات"
+  },
+  "startingNotes": {
+    "idNames": [
+      "ushayran",
+      "yegah"
+    ],
+    "displayNames": [
+      "ʿushayrān",
+      "yegāh"
+    ],
+    "displayNamesAr": [
+      "عُشَيران",
+      "يكاه"
+    ]
+  },
+  "selectedStartingNote": {
+    "idName": "ushayran",
+    "displayName": "ʿushayrān",
+    "displayNameAr": "عُشَيران"
+  },
+  "stats": {
+    "totalAjnasForStartingNote": 10,
+    "totalAjnasInLibrary": 44,
+    "uniqueTonicCount": 5,
+    "referenceFrequency": 110
+  },
+  "data": [
+    {
+      "jins": {
+        "id": "5",
+        "idName": "jins_ajam_ushayran",
+        "displayName": "jins ʿajam ʿushayrān",
+        "version": "2026-07-20T13:01:34.466Z",
+        "isBaseForm": true,
+        "formType": "base",
+        "displayNameAr": "جنس عَجَم عُشَيران"
+      },
+      "tonic": {
+        "idName": "ajam_ushayran",
+        "displayName": "ʿajam ʿushayrān",
+        "displayNameAr": "عَجَم عُشَيران"
+      },
+      "stats": {
+        "numberOfPitchClasses": 4
+      },
+      "links": {
+        "detail": "https://diarmaqar.net/api/ajnas/jins_ajam_ushayran"
+      },
+      "jinsDegrees": [
+        {
+          "noteName": "ajam_ushayran",
+          "englishName": "Bb2",
+          "solfege": "Sib2"
+        },
+        {
+          "noteName": "rast",
+          "englishName": "C3",
+          "solfege": "Do3"
+        },
+        {
+          "noteName": "dugah",
+          "englishName": "D3",
+          "solfege": "Re3"
+        },
+        {
+          "noteName": "kurdi",
+          "englishName": "Eb3",
+          "solfege": "Mib3"
+        }
+      ],
+      "transpositions": [
+        {
+          "idName": "jins_ajam_ushayran_al_qarar_rast",
+          "displayName": "jins ʿajam ʿushayrān al-qarār rāst",
+          "displayNameAr": "جنس عَجَم عُشَيران القَرار راست",
+          "tonic": {
+            "idName": "qarar_rast",
+            "displayName": "qarār rāst",
+            "displayNameAr": "قَرار راست"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_buselik_ushshaq",
+              "englishName": "E2",
+              "solfege": "Mi2"
+            },
+            {
+              "noteName": "qarar_chahargah",
+              "englishName": "F2",
+              "solfege": "Fa2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_qarar_dugah",
+          "displayName": "jins ʿajam ʿushayrān al-qarār dūgāh",
+          "displayNameAr": "جنس عَجَم عُشَيران القَرار دوكاه",
+          "tonic": {
+            "idName": "qarar_dugah",
+            "displayName": "qarār dūgāh",
+            "displayNameAr": "قَرار دوكاه"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_buselik_ushshaq",
+              "englishName": "E2",
+              "solfege": "Mi2"
+            },
+            {
+              "noteName": "qarar_hijaz",
+              "englishName": "F#2",
+              "solfege": "Fa#2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_qarar_chahargah",
+          "displayName": "jins ʿajam ʿushayrān al-qarār chahārgāh",
+          "displayNameAr": "جنس عَجَم عُشَيران القَرار جَهاركاه",
+          "tonic": {
+            "idName": "qarar_chahargah",
+            "displayName": "qarār chahārgāh",
+            "displayNameAr": "قَرار جَهاركاه"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_chahargah",
+              "englishName": "F2",
+              "solfege": "Fa2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            },
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            },
+            {
+              "noteName": "ajam_ushayran",
+              "englishName": "Bb2",
+              "solfege": "Sib2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_yegah",
+          "displayName": "jins ʿajam ʿushayrān al-yegāh",
+          "displayNameAr": "جنس عَجَم عُشَيران اليكاه",
+          "tonic": {
+            "idName": "yegah",
+            "displayName": "yegāh",
+            "displayNameAr": "يكاه"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            },
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            },
+            {
+              "noteName": "kawasht",
+              "englishName": "B2",
+              "solfege": "Si2"
+            },
+            {
+              "noteName": "rast",
+              "englishName": "C3",
+              "solfege": "Do3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_rast",
+          "displayName": "jins ʿajam ʿushayrān al-rāst",
+          "displayNameAr": "جنس عَجَم عُشَيران الراست",
+          "tonic": {
+            "idName": "rast",
+            "displayName": "rāst",
+            "displayNameAr": "راست"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "rast",
+              "englishName": "C3",
+              "solfege": "Do3"
+            },
+            {
+              "noteName": "dugah",
+              "englishName": "D3",
+              "solfege": "Re3"
+            },
+            {
+              "noteName": "buselik_ushshaq",
+              "englishName": "E3",
+              "solfege": "Mi3"
+            },
+            {
+              "noteName": "chahargah",
+              "englishName": "F3",
+              "solfege": "Fa3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_dugah",
+          "displayName": "jins ʿajam ʿushayrān al-dūgāh",
+          "displayNameAr": "جنس عَجَم عُشَيران الدوكاه",
+          "tonic": {
+            "idName": "dugah",
+            "displayName": "dūgāh",
+            "displayNameAr": "دوكاه"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "dugah",
+              "englishName": "D3",
+              "solfege": "Re3"
+            },
+            {
+              "noteName": "buselik_ushshaq",
+              "englishName": "E3",
+              "solfege": "Mi3"
+            },
+            {
+              "noteName": "hijaz",
+              "englishName": "F#3",
+              "solfege": "Fa#3"
+            },
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_chahargah",
+          "displayName": "jins ʿajam ʿushayrān al-chahārgāh",
+          "displayNameAr": "جنس عَجَم عُشَيران الجَهاركاه",
+          "tonic": {
+            "idName": "chahargah",
+            "displayName": "chahārgāh",
+            "displayNameAr": "جَهاركاه"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "chahargah",
+              "englishName": "F3",
+              "solfege": "Fa3"
+            },
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            },
+            {
+              "noteName": "husayni",
+              "englishName": "A3",
+              "solfege": "La3"
+            },
+            {
+              "noteName": "ajam",
+              "englishName": "Bb3",
+              "solfege": "Sib3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_nawa",
+          "displayName": "jins ʿajam ʿushayrān al-nawā",
+          "displayNameAr": "جنس عَجَم عُشَيران النوى",
+          "tonic": {
+            "idName": "nawa",
+            "displayName": "nawā",
+            "displayNameAr": "نوى"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            },
+            {
+              "noteName": "husayni",
+              "englishName": "A3",
+              "solfege": "La3"
+            },
+            {
+              "noteName": "mahur",
+              "englishName": "B3",
+              "solfege": "Si3"
+            },
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_kurdan",
+          "displayName": "jins ʿajam ʿushayrān al-kurdān",
+          "displayNameAr": "جنس عَجَم عُشَيران الكُردان",
+          "tonic": {
+            "idName": "kurdan",
+            "displayName": "kurdān",
+            "displayNameAr": "كُردان"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "jawab_buselik",
+              "englishName": "E4",
+              "solfege": "Mi4"
+            },
+            {
+              "noteName": "mahuran",
+              "englishName": "F4",
+              "solfege": "Fa4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_muhayyar",
+          "displayName": "jins ʿajam ʿushayrān al-muḥayyar",
+          "displayNameAr": "جنس عَجَم عُشَيران المُحَيَّر",
+          "tonic": {
+            "idName": "muhayyar",
+            "displayName": "muḥayyar",
+            "displayNameAr": "مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "jawab_buselik",
+              "englishName": "E4",
+              "solfege": "Mi4"
+            },
+            {
+              "noteName": "jawab_hijaz",
+              "englishName": "F#4",
+              "solfege": "Fa#4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_mahuran",
+          "displayName": "jins ʿajam ʿushayrān al-māhūrān",
+          "displayNameAr": "جنس عَجَم عُشَيران الماهوران",
+          "tonic": {
+            "idName": "mahuran",
+            "displayName": "māhūrān",
+            "displayNameAr": "ماهوران"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "mahuran",
+              "englishName": "F4",
+              "solfege": "Fa4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            },
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            },
+            {
+              "noteName": "jawab_ajam",
+              "englishName": "Bb4",
+              "solfege": "Sib4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_saham_ramal_tuti",
+          "displayName": "jins ʿajam ʿushayrān al-saham/ramal tūtī",
+          "displayNameAr": "جنس عَجَم عُشَيران السَهَم/رَمَل توتي",
+          "tonic": {
+            "idName": "saham_ramal_tuti",
+            "displayName": "saham/ramal tūtī",
+            "displayNameAr": "سَهَم/رَمَل توتي"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            },
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            },
+            {
+              "noteName": "jawab_mahur",
+              "englishName": "B4",
+              "solfege": "Si4"
+            },
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_jawab_kurdan",
+          "displayName": "jins ʿajam ʿushayrān al-jawāb kurdān",
+          "displayNameAr": "جنس عَجَم عُشَيران الجواب كُردان",
+          "tonic": {
+            "idName": "jawab_kurdan",
+            "displayName": "jawāb kurdān",
+            "displayNameAr": "جَواب كُردان"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_jawab_buselik",
+              "englishName": "E5",
+              "solfege": "Mi5"
+            },
+            {
+              "noteName": "jawab_mahuran",
+              "englishName": "F5",
+              "solfege": "Fa5"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_jawab_muhayyar",
+          "displayName": "jins ʿajam ʿushayrān al-jawāb muḥayyar",
+          "displayNameAr": "جنس عَجَم عُشَيران الجواب مُحَيَّر",
+          "tonic": {
+            "idName": "jawab_muhayyar",
+            "displayName": "jawāb muḥayyar",
+            "displayNameAr": "جَواب مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_jawab_buselik",
+              "englishName": "E5",
+              "solfege": "Mi5"
+            },
+            {
+              "noteName": "jawab_jawab_hijaz",
+              "englishName": "F#5",
+              "solfege": "Fa#5"
+            },
+            {
+              "noteName": "jawab_saham_ramal_tuti",
+              "englishName": "G5",
+              "solfege": "Sol5"
+            }
+          ]
+        }
+      ],
+      "octaveRenderings": [
+        {
+          "idName": "jins_ajam_ushayran_al_qarar_ajam_ushayran",
+          "displayName": "jins ʿajam ʿushayrān al-qarār ʿajam ʿushayrān",
+          "displayNameAr": "جنس عَجَم عُشَيران القَرار عَجَم عُشَيران",
+          "tonic": {
+            "idName": "qarar_ajam_ushayran",
+            "displayName": "qarār ʿajam ʿushayrān",
+            "displayNameAr": "قَرار عَجَم عُشَيران"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_ajam_ushayran",
+              "englishName": "Bb1",
+              "solfege": "Sib1"
+            },
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_kurdi",
+              "englishName": "Eb2",
+              "solfege": "Mib2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_ajam",
+          "displayName": "jins ʿajam ʿushayrān al-ʿajam",
+          "displayNameAr": "جنس عَجَم عُشَيران العَجَم",
+          "tonic": {
+            "idName": "ajam",
+            "displayName": "ʿajam",
+            "displayNameAr": "عَجَم"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "ajam",
+              "englishName": "Bb3",
+              "solfege": "Sib3"
+            },
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "sunbuleh_zawal",
+              "englishName": "Eb4",
+              "solfege": "Mib4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_ajam_ushayran_al_jawab_ajam",
+          "displayName": "jins ʿajam ʿushayrān al-jawāb ʿajam",
+          "displayNameAr": "جنس عَجَم عُشَيران الجواب عَجَم",
+          "tonic": {
+            "idName": "jawab_ajam",
+            "displayName": "jawāb ʿajam",
+            "displayNameAr": "جَواب عَجَم"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_ajam",
+              "englishName": "Bb4",
+              "solfege": "Sib4"
+            },
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_sunbuleh_zawal",
+              "englishName": "Eb5",
+              "solfege": "Mib5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jins": {
+        "id": "49",
+        "idName": "jins_awj_ara_alhilu",
+        "displayName": "jins awj ʾārāʾ (al-Ḥilū)",
+        "version": "2026-07-20T08:58:58.252Z",
+        "isBaseForm": true,
+        "formType": "base",
+        "displayNameAr": "جنس أوج آراء (الحِلو)"
+      },
+      "tonic": {
+        "idName": "kawasht",
+        "displayName": "kawasht",
+        "displayNameAr": "كَوَشت"
+      },
+      "stats": {
+        "numberOfPitchClasses": 4
+      },
+      "links": {
+        "detail": "https://diarmaqar.net/api/ajnas/jins_awj_ara_alhilu"
+      },
+      "jinsDegrees": [
+        {
+          "noteName": "kawasht",
+          "englishName": "B2",
+          "solfege": "Si2"
+        },
+        {
+          "noteName": "rast",
+          "englishName": "C3",
+          "solfege": "Do3"
+        },
+        {
+          "noteName": "kurdi",
+          "englishName": "D#3",
+          "solfege": "Re#3"
+        },
+        {
+          "noteName": "buselik_ushshaq",
+          "englishName": "E3",
+          "solfege": "Mi3"
+        }
+      ],
+      "transpositions": [
+        {
+          "idName": "jins_awj_ara_alhilu_al_qarar_hijaz",
+          "displayName": "jins awj ʾārāʾ (al-Ḥilū) al-qarār ḥijāz",
+          "displayNameAr": "جنس أوج آراء (الحِلو) القَرار حِجاز",
+          "tonic": {
+            "idName": "qarar_hijaz",
+            "displayName": "qarār ḥijāz",
+            "displayNameAr": "قَرار حِجاز"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_hijaz",
+              "englishName": "F#2",
+              "solfege": "Fa#2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            },
+            {
+              "noteName": "ajam_ushayran",
+              "englishName": "A#2",
+              "solfege": "La#2"
+            },
+            {
+              "noteName": "kawasht",
+              "englishName": "B2",
+              "solfege": "Si2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_awj_ara_alhilu_al_hijaz",
+          "displayName": "jins awj ʾārāʾ (al-Ḥilū) al-ḥijāz",
+          "displayNameAr": "جنس أوج آراء (الحِلو) الحِجاز",
+          "tonic": {
+            "idName": "hijaz",
+            "displayName": "ḥijāz",
+            "displayNameAr": "حِجاز"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "hijaz",
+              "englishName": "F#3",
+              "solfege": "Fa#3"
+            },
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            },
+            {
+              "noteName": "ajam",
+              "englishName": "A#3",
+              "solfege": "La#3"
+            },
+            {
+              "noteName": "mahur",
+              "englishName": "B3",
+              "solfege": "Si3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_awj_ara_alhilu_al_jawab_hijaz",
+          "displayName": "jins awj ʾārāʾ (al-Ḥilū) al-jawāb ḥijāz",
+          "displayNameAr": "جنس أوج آراء (الحِلو) الجواب حِجاز",
+          "tonic": {
+            "idName": "jawab_hijaz",
+            "displayName": "jawāb ḥijāz",
+            "displayNameAr": "جَواب حِجاز"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_hijaz",
+              "englishName": "F#4",
+              "solfege": "Fa#4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            },
+            {
+              "noteName": "jawab_ajam",
+              "englishName": "A#4",
+              "solfege": "La#4"
+            },
+            {
+              "noteName": "jawab_mahur",
+              "englishName": "B4",
+              "solfege": "Si4"
+            }
+          ]
+        }
+      ],
+      "octaveRenderings": [
+        {
+          "idName": "jins_awj_ara_alhilu_al_qarar_kawasht",
+          "displayName": "jins awj ʾārāʾ (al-Ḥilū) al-qarār kawasht",
+          "displayNameAr": "جنس أوج آراء (الحِلو) القَرار كَوَشت",
+          "tonic": {
+            "idName": "qarar_kawasht",
+            "displayName": "qarār kawasht",
+            "displayNameAr": "قَرار كَوَشت"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_kawasht",
+              "englishName": "B1",
+              "solfege": "Si1"
+            },
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_kurdi",
+              "englishName": "D#2",
+              "solfege": "Re#2"
+            },
+            {
+              "noteName": "qarar_buselik_ushshaq",
+              "englishName": "E2",
+              "solfege": "Mi2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_awj_ara_alhilu_al_mahur",
+          "displayName": "jins awj ʾārāʾ (al-Ḥilū) al-māhūr",
+          "displayNameAr": "جنس أوج آراء (الحِلو) الماهور",
+          "tonic": {
+            "idName": "mahur",
+            "displayName": "māhūr",
+            "displayNameAr": "ماهور"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "mahur",
+              "englishName": "B3",
+              "solfege": "Si3"
+            },
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "sunbuleh_zawal",
+              "englishName": "D#4",
+              "solfege": "Re#4"
+            },
+            {
+              "noteName": "jawab_buselik",
+              "englishName": "E4",
+              "solfege": "Mi4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_awj_ara_alhilu_al_jawab_mahur",
+          "displayName": "jins awj ʾārāʾ (al-Ḥilū) al-jawāb māhūr",
+          "displayNameAr": "جنس أوج آراء (الحِلو) الجواب ماهور",
+          "tonic": {
+            "idName": "jawab_mahur",
+            "displayName": "jawāb māhūr",
+            "displayNameAr": "جَواب ماهور"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_mahur",
+              "englishName": "B4",
+              "solfege": "Si4"
+            },
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_sunbuleh_zawal",
+              "englishName": "D#5",
+              "solfege": "Re#5"
+            },
+            {
+              "noteName": "jawab_jawab_buselik",
+              "englishName": "E5",
+              "solfege": "Mi5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jins": {
+        "id": "6",
+        "idName": "jins_nahawand",
+        "displayName": "jins nahāwand",
+        "version": "2026-07-20T07:13:07.360Z",
+        "isBaseForm": true,
+        "formType": "base",
+        "displayNameAr": "جنس نَهاوَند"
+      },
+      "tonic": {
+        "idName": "rast",
+        "displayName": "rāst",
+        "displayNameAr": "راست"
+      },
+      "stats": {
+        "numberOfPitchClasses": 4
+      },
+      "links": {
+        "detail": "https://diarmaqar.net/api/ajnas/jins_nahawand"
+      },
+      "jinsDegrees": [
+        {
+          "noteName": "rast",
+          "englishName": "C3",
+          "solfege": "Do3"
+        },
+        {
+          "noteName": "dugah",
+          "englishName": "D3",
+          "solfege": "Re3"
+        },
+        {
+          "noteName": "kurdi",
+          "englishName": "Eb3",
+          "solfege": "Mib3"
+        },
+        {
+          "noteName": "chahargah",
+          "englishName": "F3",
+          "solfege": "Fa3"
+        }
+      ],
+      "transpositions": [
+        {
+          "idName": "jins_nahawand_al_qarar_ushayran",
+          "displayName": "jins nahāwand al-qarār ʿushayrān",
+          "displayNameAr": "جنس نَهاوَند القَرار عُشَيران",
+          "tonic": {
+            "idName": "qarar_ushayran",
+            "displayName": "qarār ʿushayrān",
+            "displayNameAr": "قَرار عُشَيران"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_ushayran",
+              "englishName": "A1",
+              "solfege": "La1"
+            },
+            {
+              "noteName": "qarar_kawasht",
+              "englishName": "B1",
+              "solfege": "Si1"
+            },
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_qarar_dugah",
+          "displayName": "jins nahāwand al-qarār dūgāh",
+          "displayNameAr": "جنس نَهاوَند القَرار دوكاه",
+          "tonic": {
+            "idName": "qarar_dugah",
+            "displayName": "qarār dūgāh",
+            "displayNameAr": "قَرار دوكاه"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_buselik_ushshaq",
+              "englishName": "E2",
+              "solfege": "Mi2"
+            },
+            {
+              "noteName": "qarar_chahargah",
+              "englishName": "F2",
+              "solfege": "Fa2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_qarar_buselik_ushshaq",
+          "displayName": "jins nahāwand al-qarār būselīk/ʿushshāq",
+          "displayNameAr": "جنس نَهاوَند القَرار بوسِليك/عُشّاق",
+          "tonic": {
+            "idName": "qarar_buselik_ushshaq",
+            "displayName": "qarār būselīk/ʿushshāq",
+            "displayNameAr": "قَرار بوسِليك/عُشّاق"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_buselik_ushshaq",
+              "englishName": "E2",
+              "solfege": "Mi2"
+            },
+            {
+              "noteName": "qarar_hijaz",
+              "englishName": "F#2",
+              "solfege": "Fa#2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            },
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_yegah",
+          "displayName": "jins nahāwand al-yegāh",
+          "displayNameAr": "جنس نَهاوَند اليكاه",
+          "tonic": {
+            "idName": "yegah",
+            "displayName": "yegāh",
+            "displayNameAr": "يكاه"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            },
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            },
+            {
+              "noteName": "ajam_ushayran",
+              "englishName": "Bb2",
+              "solfege": "Sib2"
+            },
+            {
+              "noteName": "rast",
+              "englishName": "C3",
+              "solfege": "Do3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_ushayran",
+          "displayName": "jins nahāwand al-ʿushayrān",
+          "displayNameAr": "جنس نَهاوَند العُشَيران",
+          "tonic": {
+            "idName": "ushayran",
+            "displayName": "ʿushayrān",
+            "displayNameAr": "عُشَيران"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            },
+            {
+              "noteName": "kawasht",
+              "englishName": "B2",
+              "solfege": "Si2"
+            },
+            {
+              "noteName": "rast",
+              "englishName": "C3",
+              "solfege": "Do3"
+            },
+            {
+              "noteName": "dugah",
+              "englishName": "D3",
+              "solfege": "Re3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_dugah",
+          "displayName": "jins nahāwand al-dūgāh",
+          "displayNameAr": "جنس نَهاوَند الدوكاه",
+          "tonic": {
+            "idName": "dugah",
+            "displayName": "dūgāh",
+            "displayNameAr": "دوكاه"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "dugah",
+              "englishName": "D3",
+              "solfege": "Re3"
+            },
+            {
+              "noteName": "buselik_ushshaq",
+              "englishName": "E3",
+              "solfege": "Mi3"
+            },
+            {
+              "noteName": "chahargah",
+              "englishName": "F3",
+              "solfege": "Fa3"
+            },
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_buselik_ushshaq",
+          "displayName": "jins nahāwand al-būselīk/ʿushshāq",
+          "displayNameAr": "جنس نَهاوَند البوسِليك/عُشّاق",
+          "tonic": {
+            "idName": "buselik_ushshaq",
+            "displayName": "būselīk/ʿushshāq",
+            "displayNameAr": "بوسِليك/عُشّاق"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "buselik_ushshaq",
+              "englishName": "E3",
+              "solfege": "Mi3"
+            },
+            {
+              "noteName": "hijaz",
+              "englishName": "F#3",
+              "solfege": "Fa#3"
+            },
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            },
+            {
+              "noteName": "husayni",
+              "englishName": "A3",
+              "solfege": "La3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_nawa",
+          "displayName": "jins nahāwand al-nawā",
+          "displayNameAr": "جنس نَهاوَند النوى",
+          "tonic": {
+            "idName": "nawa",
+            "displayName": "nawā",
+            "displayNameAr": "نوى"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            },
+            {
+              "noteName": "husayni",
+              "englishName": "A3",
+              "solfege": "La3"
+            },
+            {
+              "noteName": "ajam",
+              "englishName": "Bb3",
+              "solfege": "Sib3"
+            },
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_husayni",
+          "displayName": "jins nahāwand al-ḥusaynī",
+          "displayNameAr": "جنس نَهاوَند الحُسَيني",
+          "tonic": {
+            "idName": "husayni",
+            "displayName": "ḥusaynī",
+            "displayNameAr": "حُسَيني"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "husayni",
+              "englishName": "A3",
+              "solfege": "La3"
+            },
+            {
+              "noteName": "mahur",
+              "englishName": "B3",
+              "solfege": "Si3"
+            },
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_muhayyar",
+          "displayName": "jins nahāwand al-muḥayyar",
+          "displayNameAr": "جنس نَهاوَند المُحَيَّر",
+          "tonic": {
+            "idName": "muhayyar",
+            "displayName": "muḥayyar",
+            "displayNameAr": "مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "jawab_buselik",
+              "englishName": "E4",
+              "solfege": "Mi4"
+            },
+            {
+              "noteName": "mahuran",
+              "englishName": "F4",
+              "solfege": "Fa4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_jawab_buselik",
+          "displayName": "jins nahāwand al-jawāb būselīk",
+          "displayNameAr": "جنس نَهاوَند الجواب بوسِليك",
+          "tonic": {
+            "idName": "jawab_buselik",
+            "displayName": "jawāb būselīk",
+            "displayNameAr": "جَواب بوسِليك"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_buselik",
+              "englishName": "E4",
+              "solfege": "Mi4"
+            },
+            {
+              "noteName": "jawab_hijaz",
+              "englishName": "F#4",
+              "solfege": "Fa#4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            },
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_saham_ramal_tuti",
+          "displayName": "jins nahāwand al-saham/ramal tūtī",
+          "displayNameAr": "جنس نَهاوَند السَهَم/رَمَل توتي",
+          "tonic": {
+            "idName": "saham_ramal_tuti",
+            "displayName": "saham/ramal tūtī",
+            "displayNameAr": "سَهَم/رَمَل توتي"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            },
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            },
+            {
+              "noteName": "jawab_ajam",
+              "englishName": "Bb4",
+              "solfege": "Sib4"
+            },
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_jawab_husayni",
+          "displayName": "jins nahāwand al-jawāb ḥusaynī",
+          "displayNameAr": "جنس نَهاوَند الجواب حُسَيني",
+          "tonic": {
+            "idName": "jawab_husayni",
+            "displayName": "jawāb ḥusaynī",
+            "displayNameAr": "جَواب حُسَيني"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            },
+            {
+              "noteName": "jawab_mahur",
+              "englishName": "B4",
+              "solfege": "Si4"
+            },
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_jawab_muhayyar",
+          "displayName": "jins nahāwand al-jawāb muḥayyar",
+          "displayNameAr": "جنس نَهاوَند الجواب مُحَيَّر",
+          "tonic": {
+            "idName": "jawab_muhayyar",
+            "displayName": "jawāb muḥayyar",
+            "displayNameAr": "جَواب مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_jawab_buselik",
+              "englishName": "E5",
+              "solfege": "Mi5"
+            },
+            {
+              "noteName": "jawab_mahuran",
+              "englishName": "F5",
+              "solfege": "Fa5"
+            },
+            {
+              "noteName": "jawab_saham_ramal_tuti",
+              "englishName": "G5",
+              "solfege": "Sol5"
+            }
+          ]
+        }
+      ],
+      "octaveRenderings": [
+        {
+          "idName": "jins_nahawand_al_qarar_rast",
+          "displayName": "jins nahāwand al-qarār rāst",
+          "displayNameAr": "جنس نَهاوَند القَرار راست",
+          "tonic": {
+            "idName": "qarar_rast",
+            "displayName": "qarār rāst",
+            "displayNameAr": "قَرار راست"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_kurdi",
+              "englishName": "Eb2",
+              "solfege": "Mib2"
+            },
+            {
+              "noteName": "qarar_chahargah",
+              "englishName": "F2",
+              "solfege": "Fa2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_kurdan",
+          "displayName": "jins nahāwand al-kurdān",
+          "displayNameAr": "جنس نَهاوَند الكُردان",
+          "tonic": {
+            "idName": "kurdan",
+            "displayName": "kurdān",
+            "displayNameAr": "كُردان"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "sunbuleh_zawal",
+              "englishName": "Eb4",
+              "solfege": "Mib4"
+            },
+            {
+              "noteName": "mahuran",
+              "englishName": "F4",
+              "solfege": "Fa4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nahawand_al_jawab_kurdan",
+          "displayName": "jins nahāwand al-jawāb kurdān",
+          "displayNameAr": "جنس نَهاوَند الجواب كُردان",
+          "tonic": {
+            "idName": "jawab_kurdan",
+            "displayName": "jawāb kurdān",
+            "displayNameAr": "جَواب كُردان"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_sunbuleh_zawal",
+              "englishName": "Eb5",
+              "solfege": "Mib5"
+            },
+            {
+              "noteName": "jawab_mahuran",
+              "englishName": "F5",
+              "solfege": "Fa5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jins": {
+        "id": "33",
+        "idName": "jins_nawa_athar",
+        "displayName": "jins nawā athar",
+        "version": "2026-07-20T08:56:45.582Z",
+        "isBaseForm": true,
+        "formType": "base",
+        "displayNameAr": "جنس نوى أثَر"
+      },
+      "tonic": {
+        "idName": "rast",
+        "displayName": "rāst",
+        "displayNameAr": "راست"
+      },
+      "stats": {
+        "numberOfPitchClasses": 4
+      },
+      "links": {
+        "detail": "https://diarmaqar.net/api/ajnas/jins_nawa_athar"
+      },
+      "jinsDegrees": [
+        {
+          "noteName": "rast",
+          "englishName": "C3",
+          "solfege": "Do3"
+        },
+        {
+          "noteName": "dugah",
+          "englishName": "D3",
+          "solfege": "Re3"
+        },
+        {
+          "noteName": "kurdi",
+          "englishName": "Eb3",
+          "solfege": "Mib3"
+        },
+        {
+          "noteName": "hijaz",
+          "englishName": "F#3",
+          "solfege": "Fa#3"
+        }
+      ],
+      "transpositions": [],
+      "octaveRenderings": [
+        {
+          "idName": "jins_nawa_athar_al_qarar_rast",
+          "displayName": "jins nawā athar al-qarār rāst",
+          "displayNameAr": "جنس نوى أثَر القَرار راست",
+          "tonic": {
+            "idName": "qarar_rast",
+            "displayName": "qarār rāst",
+            "displayNameAr": "قَرار راست"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_kurdi",
+              "englishName": "Eb2",
+              "solfege": "Mib2"
+            },
+            {
+              "noteName": "qarar_hijaz",
+              "englishName": "F#2",
+              "solfege": "Fa#2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nawa_athar_al_kurdan",
+          "displayName": "jins nawā athar al-kurdān",
+          "displayNameAr": "جنس نوى أثَر الكُردان",
+          "tonic": {
+            "idName": "kurdan",
+            "displayName": "kurdān",
+            "displayNameAr": "كُردان"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "sunbuleh_zawal",
+              "englishName": "Eb4",
+              "solfege": "Mib4"
+            },
+            {
+              "noteName": "jawab_hijaz",
+              "englishName": "F#4",
+              "solfege": "Fa#4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nawa_athar_al_jawab_kurdan",
+          "displayName": "jins nawā athar al-jawāb kurdān",
+          "displayNameAr": "جنس نوى أثَر الجواب كُردان",
+          "tonic": {
+            "idName": "jawab_kurdan",
+            "displayName": "jawāb kurdān",
+            "displayNameAr": "جَواب كُردان"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_sunbuleh_zawal",
+              "englishName": "Eb5",
+              "solfege": "Mib5"
+            },
+            {
+              "noteName": "jawab_jawab_hijaz",
+              "englishName": "F#5",
+              "solfege": "Fa#5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jins": {
+        "id": "50",
+        "idName": "jins_nikriz",
+        "displayName": "jins nikrīz",
+        "version": "2026-07-26T08:52:18.967Z",
+        "isBaseForm": true,
+        "formType": "base",
+        "displayNameAr": "جنس نِكريز"
+      },
+      "tonic": {
+        "idName": "rast",
+        "displayName": "rāst",
+        "displayNameAr": "راست"
+      },
+      "stats": {
+        "numberOfPitchClasses": 5
+      },
+      "links": {
+        "detail": "https://diarmaqar.net/api/ajnas/jins_nikriz"
+      },
+      "jinsDegrees": [
+        {
+          "noteName": "rast",
+          "englishName": "C3",
+          "solfege": "Do3"
+        },
+        {
+          "noteName": "dugah",
+          "englishName": "D3",
+          "solfege": "Re3"
+        },
+        {
+          "noteName": "kurdi",
+          "englishName": "Eb3",
+          "solfege": "Mib3"
+        },
+        {
+          "noteName": "hijaz",
+          "englishName": "F#3",
+          "solfege": "Fa#3"
+        },
+        {
+          "noteName": "nawa",
+          "englishName": "G3",
+          "solfege": "Sol3"
+        }
+      ],
+      "transpositions": [],
+      "octaveRenderings": [
+        {
+          "idName": "jins_nikriz_al_qarar_rast",
+          "displayName": "jins nikrīz al-qarār rāst",
+          "displayNameAr": "جنس نِكريز القَرار راست",
+          "tonic": {
+            "idName": "qarar_rast",
+            "displayName": "qarār rāst",
+            "displayNameAr": "قَرار راست"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_kurdi",
+              "englishName": "Eb2",
+              "solfege": "Mib2"
+            },
+            {
+              "noteName": "qarar_hijaz",
+              "englishName": "F#2",
+              "solfege": "Fa#2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nikriz_al_kurdan",
+          "displayName": "jins nikrīz al-kurdān",
+          "displayNameAr": "جنس نِكريز الكُردان",
+          "tonic": {
+            "idName": "kurdan",
+            "displayName": "kurdān",
+            "displayNameAr": "كُردان"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "sunbuleh_zawal",
+              "englishName": "Eb4",
+              "solfege": "Mib4"
+            },
+            {
+              "noteName": "jawab_hijaz",
+              "englishName": "F#4",
+              "solfege": "Fa#4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_nikriz_al_jawab_kurdan",
+          "displayName": "jins nikrīz al-jawāb kurdān",
+          "displayNameAr": "جنس نِكريز الجواب كُردان",
+          "tonic": {
+            "idName": "jawab_kurdan",
+            "displayName": "jawāb kurdān",
+            "displayNameAr": "جَواب كُردان"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_sunbuleh_zawal",
+              "englishName": "Eb5",
+              "solfege": "Mib5"
+            },
+            {
+              "noteName": "jawab_jawab_hijaz",
+              "englishName": "F#5",
+              "solfege": "Fa#5"
+            },
+            {
+              "noteName": "jawab_saham_ramal_tuti",
+              "englishName": "G5",
+              "solfege": "Sol5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jins": {
+        "id": "22",
+        "idName": "jins_buselik_alhilu",
+        "displayName": "jins būselīk (al-Ḥilū)",
+        "version": "2026-07-26T13:39:15.732Z",
+        "isBaseForm": true,
+        "formType": "base",
+        "displayNameAr": "جنس بوسِليك (الحِلو)"
+      },
+      "tonic": {
+        "idName": "dugah",
+        "displayName": "dūgāh",
+        "displayNameAr": "دوكاه"
+      },
+      "stats": {
+        "numberOfPitchClasses": 4
+      },
+      "links": {
+        "detail": "https://diarmaqar.net/api/ajnas/jins_buselik_alhilu"
+      },
+      "jinsDegrees": [
+        {
+          "noteName": "dugah",
+          "englishName": "D3",
+          "solfege": "Re3"
+        },
+        {
+          "noteName": "buselik_ushshaq",
+          "englishName": "E3",
+          "solfege": "Mi3"
+        },
+        {
+          "noteName": "chahargah",
+          "englishName": "F3",
+          "solfege": "Fa3"
+        },
+        {
+          "noteName": "nawa",
+          "englishName": "G3",
+          "solfege": "Sol3"
+        }
+      ],
+      "transpositions": [
+        {
+          "idName": "jins_buselik_alhilu_al_qarar_ushayran",
+          "displayName": "jins būselīk (al-Ḥilū) al-qarār ʿushayrān",
+          "displayNameAr": "جنس بوسِليك (الحِلو) القَرار عُشَيران",
+          "tonic": {
+            "idName": "qarar_ushayran",
+            "displayName": "qarār ʿushayrān",
+            "displayNameAr": "قَرار عُشَيران"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_ushayran",
+              "englishName": "A1",
+              "solfege": "La1"
+            },
+            {
+              "noteName": "qarar_kawasht",
+              "englishName": "B1",
+              "solfege": "Si1"
+            },
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_qarar_rast",
+          "displayName": "jins būselīk (al-Ḥilū) al-qarār rāst",
+          "displayNameAr": "جنس بوسِليك (الحِلو) القَرار راست",
+          "tonic": {
+            "idName": "qarar_rast",
+            "displayName": "qarār rāst",
+            "displayNameAr": "قَرار راست"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_kurdi",
+              "englishName": "Eb2",
+              "solfege": "Mib2"
+            },
+            {
+              "noteName": "qarar_chahargah",
+              "englishName": "F2",
+              "solfege": "Fa2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_qarar_buselik_ushshaq",
+          "displayName": "jins būselīk (al-Ḥilū) al-qarār būselīk/ʿushshāq",
+          "displayNameAr": "جنس بوسِليك (الحِلو) القَرار بوسِليك/عُشّاق",
+          "tonic": {
+            "idName": "qarar_buselik_ushshaq",
+            "displayName": "qarār būselīk/ʿushshāq",
+            "displayNameAr": "قَرار بوسِليك/عُشّاق"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_buselik_ushshaq",
+              "englishName": "E2",
+              "solfege": "Mi2"
+            },
+            {
+              "noteName": "qarar_hijaz",
+              "englishName": "F#2",
+              "solfege": "Fa#2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            },
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_yegah",
+          "displayName": "jins būselīk (al-Ḥilū) al-yegāh",
+          "displayNameAr": "جنس بوسِليك (الحِلو) اليكاه",
+          "tonic": {
+            "idName": "yegah",
+            "displayName": "yegāh",
+            "displayNameAr": "يكاه"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            },
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            },
+            {
+              "noteName": "ajam_ushayran",
+              "englishName": "Bb2",
+              "solfege": "Sib2"
+            },
+            {
+              "noteName": "rast",
+              "englishName": "C3",
+              "solfege": "Do3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_ushayran",
+          "displayName": "jins būselīk (al-Ḥilū) al-ʿushayrān",
+          "displayNameAr": "جنس بوسِليك (الحِلو) العُشَيران",
+          "tonic": {
+            "idName": "ushayran",
+            "displayName": "ʿushayrān",
+            "displayNameAr": "عُشَيران"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            },
+            {
+              "noteName": "kawasht",
+              "englishName": "B2",
+              "solfege": "Si2"
+            },
+            {
+              "noteName": "rast",
+              "englishName": "C3",
+              "solfege": "Do3"
+            },
+            {
+              "noteName": "dugah",
+              "englishName": "D3",
+              "solfege": "Re3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_rast",
+          "displayName": "jins būselīk (al-Ḥilū) al-rāst",
+          "displayNameAr": "جنس بوسِليك (الحِلو) الراست",
+          "tonic": {
+            "idName": "rast",
+            "displayName": "rāst",
+            "displayNameAr": "راست"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "rast",
+              "englishName": "C3",
+              "solfege": "Do3"
+            },
+            {
+              "noteName": "dugah",
+              "englishName": "D3",
+              "solfege": "Re3"
+            },
+            {
+              "noteName": "kurdi",
+              "englishName": "Eb3",
+              "solfege": "Mib3"
+            },
+            {
+              "noteName": "chahargah",
+              "englishName": "F3",
+              "solfege": "Fa3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_buselik_ushshaq",
+          "displayName": "jins būselīk (al-Ḥilū) al-būselīk/ʿushshāq",
+          "displayNameAr": "جنس بوسِليك (الحِلو) البوسِليك/عُشّاق",
+          "tonic": {
+            "idName": "buselik_ushshaq",
+            "displayName": "būselīk/ʿushshāq",
+            "displayNameAr": "بوسِليك/عُشّاق"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "buselik_ushshaq",
+              "englishName": "E3",
+              "solfege": "Mi3"
+            },
+            {
+              "noteName": "hijaz",
+              "englishName": "F#3",
+              "solfege": "Fa#3"
+            },
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            },
+            {
+              "noteName": "husayni",
+              "englishName": "A3",
+              "solfege": "La3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_nawa",
+          "displayName": "jins būselīk (al-Ḥilū) al-nawā",
+          "displayNameAr": "جنس بوسِليك (الحِلو) النوى",
+          "tonic": {
+            "idName": "nawa",
+            "displayName": "nawā",
+            "displayNameAr": "نوى"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            },
+            {
+              "noteName": "husayni",
+              "englishName": "A3",
+              "solfege": "La3"
+            },
+            {
+              "noteName": "ajam",
+              "englishName": "Bb3",
+              "solfege": "Sib3"
+            },
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_husayni",
+          "displayName": "jins būselīk (al-Ḥilū) al-ḥusaynī",
+          "displayNameAr": "جنس بوسِليك (الحِلو) الحُسَيني",
+          "tonic": {
+            "idName": "husayni",
+            "displayName": "ḥusaynī",
+            "displayNameAr": "حُسَيني"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "husayni",
+              "englishName": "A3",
+              "solfege": "La3"
+            },
+            {
+              "noteName": "mahur",
+              "englishName": "B3",
+              "solfege": "Si3"
+            },
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_kurdan",
+          "displayName": "jins būselīk (al-Ḥilū) al-kurdān",
+          "displayNameAr": "جنس بوسِليك (الحِلو) الكُردان",
+          "tonic": {
+            "idName": "kurdan",
+            "displayName": "kurdān",
+            "displayNameAr": "كُردان"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "sunbuleh_zawal",
+              "englishName": "Eb4",
+              "solfege": "Mib4"
+            },
+            {
+              "noteName": "mahuran",
+              "englishName": "F4",
+              "solfege": "Fa4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_jawab_buselik",
+          "displayName": "jins būselīk (al-Ḥilū) al-jawāb būselīk",
+          "displayNameAr": "جنس بوسِليك (الحِلو) الجواب بوسِليك",
+          "tonic": {
+            "idName": "jawab_buselik",
+            "displayName": "jawāb būselīk",
+            "displayNameAr": "جَواب بوسِليك"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_buselik",
+              "englishName": "E4",
+              "solfege": "Mi4"
+            },
+            {
+              "noteName": "jawab_hijaz",
+              "englishName": "F#4",
+              "solfege": "Fa#4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            },
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_saham_ramal_tuti",
+          "displayName": "jins būselīk (al-Ḥilū) al-saham/ramal tūtī",
+          "displayNameAr": "جنس بوسِليك (الحِلو) السَهَم/رَمَل توتي",
+          "tonic": {
+            "idName": "saham_ramal_tuti",
+            "displayName": "saham/ramal tūtī",
+            "displayNameAr": "سَهَم/رَمَل توتي"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            },
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            },
+            {
+              "noteName": "jawab_ajam",
+              "englishName": "Bb4",
+              "solfege": "Sib4"
+            },
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_jawab_husayni",
+          "displayName": "jins būselīk (al-Ḥilū) al-jawāb ḥusaynī",
+          "displayNameAr": "جنس بوسِليك (الحِلو) الجواب حُسَيني",
+          "tonic": {
+            "idName": "jawab_husayni",
+            "displayName": "jawāb ḥusaynī",
+            "displayNameAr": "جَواب حُسَيني"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            },
+            {
+              "noteName": "jawab_mahur",
+              "englishName": "B4",
+              "solfege": "Si4"
+            },
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_jawab_kurdan",
+          "displayName": "jins būselīk (al-Ḥilū) al-jawāb kurdān",
+          "displayNameAr": "جنس بوسِليك (الحِلو) الجواب كُردان",
+          "tonic": {
+            "idName": "jawab_kurdan",
+            "displayName": "jawāb kurdān",
+            "displayNameAr": "جَواب كُردان"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_sunbuleh_zawal",
+              "englishName": "Eb5",
+              "solfege": "Mib5"
+            },
+            {
+              "noteName": "jawab_mahuran",
+              "englishName": "F5",
+              "solfege": "Fa5"
+            }
+          ]
+        }
+      ],
+      "octaveRenderings": [
+        {
+          "idName": "jins_buselik_alhilu_al_qarar_dugah",
+          "displayName": "jins būselīk (al-Ḥilū) al-qarār dūgāh",
+          "displayNameAr": "جنس بوسِليك (الحِلو) القَرار دوكاه",
+          "tonic": {
+            "idName": "qarar_dugah",
+            "displayName": "qarār dūgāh",
+            "displayNameAr": "قَرار دوكاه"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_buselik_ushshaq",
+              "englishName": "E2",
+              "solfege": "Mi2"
+            },
+            {
+              "noteName": "qarar_chahargah",
+              "englishName": "F2",
+              "solfege": "Fa2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_muhayyar",
+          "displayName": "jins būselīk (al-Ḥilū) al-muḥayyar",
+          "displayNameAr": "جنس بوسِليك (الحِلو) المُحَيَّر",
+          "tonic": {
+            "idName": "muhayyar",
+            "displayName": "muḥayyar",
+            "displayNameAr": "مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "jawab_buselik",
+              "englishName": "E4",
+              "solfege": "Mi4"
+            },
+            {
+              "noteName": "mahuran",
+              "englishName": "F4",
+              "solfege": "Fa4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_buselik_alhilu_al_jawab_muhayyar",
+          "displayName": "jins būselīk (al-Ḥilū) al-jawāb muḥayyar",
+          "displayNameAr": "جنس بوسِليك (الحِلو) الجواب مُحَيَّر",
+          "tonic": {
+            "idName": "jawab_muhayyar",
+            "displayName": "jawāb muḥayyar",
+            "displayNameAr": "جَواب مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_jawab_buselik",
+              "englishName": "E5",
+              "solfege": "Mi5"
+            },
+            {
+              "noteName": "jawab_mahuran",
+              "englishName": "F5",
+              "solfege": "Fa5"
+            },
+            {
+              "noteName": "jawab_saham_ramal_tuti",
+              "englishName": "G5",
+              "solfege": "Sol5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jins": {
+        "id": "12",
+        "idName": "jins_hijaz",
+        "displayName": "jins ḥijāz",
+        "version": "2026-07-26T13:39:15.732Z",
+        "isBaseForm": true,
+        "formType": "base",
+        "displayNameAr": "جنس حِجاز"
+      },
+      "tonic": {
+        "idName": "dugah",
+        "displayName": "dūgāh",
+        "displayNameAr": "دوكاه"
+      },
+      "stats": {
+        "numberOfPitchClasses": 4
+      },
+      "links": {
+        "detail": "https://diarmaqar.net/api/ajnas/jins_hijaz"
+      },
+      "jinsDegrees": [
+        {
+          "noteName": "dugah",
+          "englishName": "D3",
+          "solfege": "Re3"
+        },
+        {
+          "noteName": "kurdi",
+          "englishName": "Eb3",
+          "solfege": "Mib3"
+        },
+        {
+          "noteName": "hijaz",
+          "englishName": "F#3",
+          "solfege": "Fa#3"
+        },
+        {
+          "noteName": "nawa",
+          "englishName": "G3",
+          "solfege": "Sol3"
+        }
+      ],
+      "transpositions": [],
+      "octaveRenderings": [
+        {
+          "idName": "jins_hijaz_al_qarar_dugah",
+          "displayName": "jins ḥijāz al-qarār dūgāh",
+          "displayNameAr": "جنس حِجاز القَرار دوكاه",
+          "tonic": {
+            "idName": "qarar_dugah",
+            "displayName": "qarār dūgāh",
+            "displayNameAr": "قَرار دوكاه"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_kurdi",
+              "englishName": "Eb2",
+              "solfege": "Mib2"
+            },
+            {
+              "noteName": "qarar_hijaz",
+              "englishName": "F#2",
+              "solfege": "Fa#2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_hijaz_al_muhayyar",
+          "displayName": "jins ḥijāz al-muḥayyar",
+          "displayNameAr": "جنس حِجاز المُحَيَّر",
+          "tonic": {
+            "idName": "muhayyar",
+            "displayName": "muḥayyar",
+            "displayNameAr": "مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "sunbuleh_zawal",
+              "englishName": "Eb4",
+              "solfege": "Mib4"
+            },
+            {
+              "noteName": "jawab_hijaz",
+              "englishName": "F#4",
+              "solfege": "Fa#4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_hijaz_al_jawab_muhayyar",
+          "displayName": "jins ḥijāz al-jawāb muḥayyar",
+          "displayNameAr": "جنس حِجاز الجواب مُحَيَّر",
+          "tonic": {
+            "idName": "jawab_muhayyar",
+            "displayName": "jawāb muḥayyar",
+            "displayNameAr": "جَواب مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_sunbuleh_zawal",
+              "englishName": "Eb5",
+              "solfege": "Mib5"
+            },
+            {
+              "noteName": "jawab_jawab_hijaz",
+              "englishName": "F#5",
+              "solfege": "Fa#5"
+            },
+            {
+              "noteName": "jawab_saham_ramal_tuti",
+              "englishName": "G5",
+              "solfege": "Sol5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jins": {
+        "id": "7",
+        "idName": "jins_kurd",
+        "displayName": "jins kurd",
+        "version": "2026-07-26T13:39:15.732Z",
+        "isBaseForm": true,
+        "formType": "base",
+        "displayNameAr": "جنس كُرد"
+      },
+      "tonic": {
+        "idName": "dugah",
+        "displayName": "dūgāh",
+        "displayNameAr": "دوكاه"
+      },
+      "stats": {
+        "numberOfPitchClasses": 4
+      },
+      "links": {
+        "detail": "https://diarmaqar.net/api/ajnas/jins_kurd"
+      },
+      "jinsDegrees": [
+        {
+          "noteName": "dugah",
+          "englishName": "D3",
+          "solfege": "Re3"
+        },
+        {
+          "noteName": "kurdi",
+          "englishName": "Eb3",
+          "solfege": "Mib3"
+        },
+        {
+          "noteName": "chahargah",
+          "englishName": "F3",
+          "solfege": "Fa3"
+        },
+        {
+          "noteName": "nawa",
+          "englishName": "G3",
+          "solfege": "Sol3"
+        }
+      ],
+      "transpositions": [
+        {
+          "idName": "jins_kurd_al_qarar_ushayran",
+          "displayName": "jins kurd al-qarār ʿushayrān",
+          "displayNameAr": "جنس كُرد القَرار عُشَيران",
+          "tonic": {
+            "idName": "qarar_ushayran",
+            "displayName": "qarār ʿushayrān",
+            "displayNameAr": "قَرار عُشَيران"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_ushayran",
+              "englishName": "A1",
+              "solfege": "La1"
+            },
+            {
+              "noteName": "qarar_ajam_ushayran",
+              "englishName": "Bb1",
+              "solfege": "Sib1"
+            },
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_qarar_kawasht",
+          "displayName": "jins kurd al-qarār kawasht",
+          "displayNameAr": "جنس كُرد القَرار كَوَشت",
+          "tonic": {
+            "idName": "qarar_kawasht",
+            "displayName": "qarār kawasht",
+            "displayNameAr": "قَرار كَوَشت"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_kawasht",
+              "englishName": "B1",
+              "solfege": "Si1"
+            },
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_buselik_ushshaq",
+              "englishName": "E2",
+              "solfege": "Mi2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_qarar_buselik_ushshaq",
+          "displayName": "jins kurd al-qarār būselīk/ʿushshāq",
+          "displayNameAr": "جنس كُرد القَرار بوسِليك/عُشّاق",
+          "tonic": {
+            "idName": "qarar_buselik_ushshaq",
+            "displayName": "qarār būselīk/ʿushshāq",
+            "displayNameAr": "قَرار بوسِليك/عُشّاق"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_buselik_ushshaq",
+              "englishName": "E2",
+              "solfege": "Mi2"
+            },
+            {
+              "noteName": "qarar_chahargah",
+              "englishName": "F2",
+              "solfege": "Fa2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            },
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_qarar_hijaz",
+          "displayName": "jins kurd al-qarār ḥijāz",
+          "displayNameAr": "جنس كُرد القَرار حِجاز",
+          "tonic": {
+            "idName": "qarar_hijaz",
+            "displayName": "qarār ḥijāz",
+            "displayNameAr": "قَرار حِجاز"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_hijaz",
+              "englishName": "F#2",
+              "solfege": "Fa#2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            },
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            },
+            {
+              "noteName": "kawasht",
+              "englishName": "B2",
+              "solfege": "Si2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_ushayran",
+          "displayName": "jins kurd al-ʿushayrān",
+          "displayNameAr": "جنس كُرد العُشَيران",
+          "tonic": {
+            "idName": "ushayran",
+            "displayName": "ʿushayrān",
+            "displayNameAr": "عُشَيران"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            },
+            {
+              "noteName": "ajam_ushayran",
+              "englishName": "Bb2",
+              "solfege": "Sib2"
+            },
+            {
+              "noteName": "rast",
+              "englishName": "C3",
+              "solfege": "Do3"
+            },
+            {
+              "noteName": "dugah",
+              "englishName": "D3",
+              "solfege": "Re3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_kawasht",
+          "displayName": "jins kurd al-kawasht",
+          "displayNameAr": "جنس كُرد الكوَشت",
+          "tonic": {
+            "idName": "kawasht",
+            "displayName": "kawasht",
+            "displayNameAr": "كَوَشت"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "kawasht",
+              "englishName": "B2",
+              "solfege": "Si2"
+            },
+            {
+              "noteName": "rast",
+              "englishName": "C3",
+              "solfege": "Do3"
+            },
+            {
+              "noteName": "dugah",
+              "englishName": "D3",
+              "solfege": "Re3"
+            },
+            {
+              "noteName": "buselik_ushshaq",
+              "englishName": "E3",
+              "solfege": "Mi3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_buselik_ushshaq",
+          "displayName": "jins kurd al-būselīk/ʿushshāq",
+          "displayNameAr": "جنس كُرد البوسِليك/عُشّاق",
+          "tonic": {
+            "idName": "buselik_ushshaq",
+            "displayName": "būselīk/ʿushshāq",
+            "displayNameAr": "بوسِليك/عُشّاق"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "buselik_ushshaq",
+              "englishName": "E3",
+              "solfege": "Mi3"
+            },
+            {
+              "noteName": "chahargah",
+              "englishName": "F3",
+              "solfege": "Fa3"
+            },
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            },
+            {
+              "noteName": "husayni",
+              "englishName": "A3",
+              "solfege": "La3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_hijaz",
+          "displayName": "jins kurd al-ḥijāz",
+          "displayNameAr": "جنس كُرد الحِجاز",
+          "tonic": {
+            "idName": "hijaz",
+            "displayName": "ḥijāz",
+            "displayNameAr": "حِجاز"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "hijaz",
+              "englishName": "F#3",
+              "solfege": "Fa#3"
+            },
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            },
+            {
+              "noteName": "husayni",
+              "englishName": "A3",
+              "solfege": "La3"
+            },
+            {
+              "noteName": "mahur",
+              "englishName": "B3",
+              "solfege": "Si3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_husayni",
+          "displayName": "jins kurd al-ḥusaynī",
+          "displayNameAr": "جنس كُرد الحُسَيني",
+          "tonic": {
+            "idName": "husayni",
+            "displayName": "ḥusaynī",
+            "displayNameAr": "حُسَيني"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "husayni",
+              "englishName": "A3",
+              "solfege": "La3"
+            },
+            {
+              "noteName": "ajam",
+              "englishName": "Bb3",
+              "solfege": "Sib3"
+            },
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_mahur",
+          "displayName": "jins kurd al-māhūr",
+          "displayNameAr": "جنس كُرد الماهور",
+          "tonic": {
+            "idName": "mahur",
+            "displayName": "māhūr",
+            "displayNameAr": "ماهور"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "mahur",
+              "englishName": "B3",
+              "solfege": "Si3"
+            },
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "jawab_buselik",
+              "englishName": "E4",
+              "solfege": "Mi4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_jawab_buselik",
+          "displayName": "jins kurd al-jawāb būselīk",
+          "displayNameAr": "جنس كُرد الجواب بوسِليك",
+          "tonic": {
+            "idName": "jawab_buselik",
+            "displayName": "jawāb būselīk",
+            "displayNameAr": "جَواب بوسِليك"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_buselik",
+              "englishName": "E4",
+              "solfege": "Mi4"
+            },
+            {
+              "noteName": "mahuran",
+              "englishName": "F4",
+              "solfege": "Fa4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            },
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_jawab_hijaz",
+          "displayName": "jins kurd al-jawāb ḥijāz",
+          "displayNameAr": "جنس كُرد الجواب حِجاز",
+          "tonic": {
+            "idName": "jawab_hijaz",
+            "displayName": "jawāb ḥijāz",
+            "displayNameAr": "جَواب حِجاز"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_hijaz",
+              "englishName": "F#4",
+              "solfege": "Fa#4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            },
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            },
+            {
+              "noteName": "jawab_mahur",
+              "englishName": "B4",
+              "solfege": "Si4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_jawab_husayni",
+          "displayName": "jins kurd al-jawāb ḥusaynī",
+          "displayNameAr": "جنس كُرد الجواب حُسَيني",
+          "tonic": {
+            "idName": "jawab_husayni",
+            "displayName": "jawāb ḥusaynī",
+            "displayNameAr": "جَواب حُسَيني"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            },
+            {
+              "noteName": "jawab_ajam",
+              "englishName": "Bb4",
+              "solfege": "Sib4"
+            },
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_jawab_mahur",
+          "displayName": "jins kurd al-jawāb māhūr",
+          "displayNameAr": "جنس كُرد الجواب ماهور",
+          "tonic": {
+            "idName": "jawab_mahur",
+            "displayName": "jawāb māhūr",
+            "displayNameAr": "جَواب ماهور"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_mahur",
+              "englishName": "B4",
+              "solfege": "Si4"
+            },
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_jawab_buselik",
+              "englishName": "E5",
+              "solfege": "Mi5"
+            }
+          ]
+        }
+      ],
+      "octaveRenderings": [
+        {
+          "idName": "jins_kurd_al_qarar_dugah",
+          "displayName": "jins kurd al-qarār dūgāh",
+          "displayNameAr": "جنس كُرد القَرار دوكاه",
+          "tonic": {
+            "idName": "qarar_dugah",
+            "displayName": "qarār dūgāh",
+            "displayNameAr": "قَرار دوكاه"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_kurdi",
+              "englishName": "Eb2",
+              "solfege": "Mib2"
+            },
+            {
+              "noteName": "qarar_chahargah",
+              "englishName": "F2",
+              "solfege": "Fa2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_muhayyar",
+          "displayName": "jins kurd al-muḥayyar",
+          "displayNameAr": "جنس كُرد المُحَيَّر",
+          "tonic": {
+            "idName": "muhayyar",
+            "displayName": "muḥayyar",
+            "displayNameAr": "مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "sunbuleh_zawal",
+              "englishName": "Eb4",
+              "solfege": "Mib4"
+            },
+            {
+              "noteName": "mahuran",
+              "englishName": "F4",
+              "solfege": "Fa4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_kurd_al_jawab_muhayyar",
+          "displayName": "jins kurd al-jawāb muḥayyar",
+          "displayNameAr": "جنس كُرد الجواب مُحَيَّر",
+          "tonic": {
+            "idName": "jawab_muhayyar",
+            "displayName": "jawāb muḥayyar",
+            "displayNameAr": "جَواب مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_sunbuleh_zawal",
+              "englishName": "Eb5",
+              "solfege": "Mib5"
+            },
+            {
+              "noteName": "jawab_mahuran",
+              "englishName": "F5",
+              "solfege": "Fa5"
+            },
+            {
+              "noteName": "jawab_saham_ramal_tuti",
+              "englishName": "G5",
+              "solfege": "Sol5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jins": {
+        "id": "9",
+        "idName": "jins_saba_zamzam",
+        "displayName": "jins ṣabā zamzam",
+        "version": "2026-08-04T18:17:46.026Z",
+        "isBaseForm": true,
+        "formType": "base",
+        "displayNameAr": "جنس صَبا زَمزَم"
+      },
+      "tonic": {
+        "idName": "dugah",
+        "displayName": "dūgāh",
+        "displayNameAr": "دوكاه"
+      },
+      "stats": {
+        "numberOfPitchClasses": 4
+      },
+      "links": {
+        "detail": "https://diarmaqar.net/api/ajnas/jins_saba_zamzam"
+      },
+      "jinsDegrees": [
+        {
+          "noteName": "dugah",
+          "englishName": "D3",
+          "solfege": "Re3"
+        },
+        {
+          "noteName": "kurdi",
+          "englishName": "Eb3",
+          "solfege": "Mib3"
+        },
+        {
+          "noteName": "chahargah",
+          "englishName": "F3",
+          "solfege": "Fa3"
+        },
+        {
+          "noteName": "hijaz",
+          "englishName": "Gb3",
+          "solfege": "Solb3"
+        }
+      ],
+      "transpositions": [],
+      "octaveRenderings": [
+        {
+          "idName": "jins_saba_zamzam_al_qarar_dugah",
+          "displayName": "jins ṣabā zamzam al-qarār dūgāh",
+          "displayNameAr": "جنس صَبا زَمزَم القَرار دوكاه",
+          "tonic": {
+            "idName": "qarar_dugah",
+            "displayName": "qarār dūgāh",
+            "displayNameAr": "قَرار دوكاه"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_kurdi",
+              "englishName": "Eb2",
+              "solfege": "Mib2"
+            },
+            {
+              "noteName": "qarar_chahargah",
+              "englishName": "F2",
+              "solfege": "Fa2"
+            },
+            {
+              "noteName": "qarar_hijaz",
+              "englishName": "Gb2",
+              "solfege": "Solb2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_saba_zamzam_al_muhayyar",
+          "displayName": "jins ṣabā zamzam al-muḥayyar",
+          "displayNameAr": "جنس صَبا زَمزَم المُحَيَّر",
+          "tonic": {
+            "idName": "muhayyar",
+            "displayName": "muḥayyar",
+            "displayNameAr": "مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "sunbuleh_zawal",
+              "englishName": "Eb4",
+              "solfege": "Mib4"
+            },
+            {
+              "noteName": "mahuran",
+              "englishName": "F4",
+              "solfege": "Fa4"
+            },
+            {
+              "noteName": "jawab_hijaz",
+              "englishName": "Gb4",
+              "solfege": "Solb4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_saba_zamzam_al_jawab_muhayyar",
+          "displayName": "jins ṣabā zamzam al-jawāb muḥayyar",
+          "displayNameAr": "جنس صَبا زَمزَم الجواب مُحَيَّر",
+          "tonic": {
+            "idName": "jawab_muhayyar",
+            "displayName": "jawāb muḥayyar",
+            "displayNameAr": "جَواب مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_sunbuleh_zawal",
+              "englishName": "Eb5",
+              "solfege": "Mib5"
+            },
+            {
+              "noteName": "jawab_mahuran",
+              "englishName": "F5",
+              "solfege": "Fa5"
+            },
+            {
+              "noteName": "jawab_jawab_hijaz",
+              "englishName": "Gb5",
+              "solfege": "Solb5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "jins": {
+        "id": "31",
+        "idName": "jins_chahargah",
+        "displayName": "jins chahārgāh",
+        "version": "2026-08-04T18:24:07.102Z",
+        "isBaseForm": true,
+        "formType": "base",
+        "displayNameAr": "جنس جَهاركاه"
+      },
+      "tonic": {
+        "idName": "chahargah",
+        "displayName": "chahārgāh",
+        "displayNameAr": "جَهاركاه"
+      },
+      "stats": {
+        "numberOfPitchClasses": 4
+      },
+      "links": {
+        "detail": "https://diarmaqar.net/api/ajnas/jins_chahargah"
+      },
+      "jinsDegrees": [
+        {
+          "noteName": "chahargah",
+          "englishName": "F3",
+          "solfege": "Fa3"
+        },
+        {
+          "noteName": "nawa",
+          "englishName": "G3",
+          "solfege": "Sol3"
+        },
+        {
+          "noteName": "husayni",
+          "englishName": "A3",
+          "solfege": "La3"
+        },
+        {
+          "noteName": "ajam",
+          "englishName": "Bb3",
+          "solfege": "Sib3"
+        }
+      ],
+      "transpositions": [
+        {
+          "idName": "jins_chahargah_al_qarar_ajam_ushayran",
+          "displayName": "jins chahārgāh al-qarār ʿajam ʿushayrān",
+          "displayNameAr": "جنس جَهاركاه القَرار عَجَم عُشَيران",
+          "tonic": {
+            "idName": "qarar_ajam_ushayran",
+            "displayName": "qarār ʿajam ʿushayrān",
+            "displayNameAr": "قَرار عَجَم عُشَيران"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_ajam_ushayran",
+              "englishName": "Bb1",
+              "solfege": "Sib1"
+            },
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_kurdi",
+              "englishName": "Eb2",
+              "solfege": "Mib2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_qarar_rast",
+          "displayName": "jins chahārgāh al-qarār rāst",
+          "displayNameAr": "جنس جَهاركاه القَرار راست",
+          "tonic": {
+            "idName": "qarar_rast",
+            "displayName": "qarār rāst",
+            "displayNameAr": "قَرار راست"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_rast",
+              "englishName": "C2",
+              "solfege": "Do2"
+            },
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_buselik_ushshaq",
+              "englishName": "E2",
+              "solfege": "Mi2"
+            },
+            {
+              "noteName": "qarar_chahargah",
+              "englishName": "F2",
+              "solfege": "Fa2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_qarar_dugah",
+          "displayName": "jins chahārgāh al-qarār dūgāh",
+          "displayNameAr": "جنس جَهاركاه القَرار دوكاه",
+          "tonic": {
+            "idName": "qarar_dugah",
+            "displayName": "qarār dūgāh",
+            "displayNameAr": "قَرار دوكاه"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_dugah",
+              "englishName": "D2",
+              "solfege": "Re2"
+            },
+            {
+              "noteName": "qarar_buselik_ushshaq",
+              "englishName": "E2",
+              "solfege": "Mi2"
+            },
+            {
+              "noteName": "qarar_hijaz",
+              "englishName": "F#2",
+              "solfege": "Fa#2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_yegah",
+          "displayName": "jins chahārgāh al-yegāh",
+          "displayNameAr": "جنس جَهاركاه اليكاه",
+          "tonic": {
+            "idName": "yegah",
+            "displayName": "yegāh",
+            "displayNameAr": "يكاه"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            },
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            },
+            {
+              "noteName": "kawasht",
+              "englishName": "B2",
+              "solfege": "Si2"
+            },
+            {
+              "noteName": "rast",
+              "englishName": "C3",
+              "solfege": "Do3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_ajam_ushayran",
+          "displayName": "jins chahārgāh al-ʿajam ʿushayrān",
+          "displayNameAr": "جنس جَهاركاه العَجَم عُشَيران",
+          "tonic": {
+            "idName": "ajam_ushayran",
+            "displayName": "ʿajam ʿushayrān",
+            "displayNameAr": "عَجَم عُشَيران"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "ajam_ushayran",
+              "englishName": "Bb2",
+              "solfege": "Sib2"
+            },
+            {
+              "noteName": "rast",
+              "englishName": "C3",
+              "solfege": "Do3"
+            },
+            {
+              "noteName": "dugah",
+              "englishName": "D3",
+              "solfege": "Re3"
+            },
+            {
+              "noteName": "kurdi",
+              "englishName": "Eb3",
+              "solfege": "Mib3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_rast",
+          "displayName": "jins chahārgāh al-rāst",
+          "displayNameAr": "جنس جَهاركاه الراست",
+          "tonic": {
+            "idName": "rast",
+            "displayName": "rāst",
+            "displayNameAr": "راست"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "rast",
+              "englishName": "C3",
+              "solfege": "Do3"
+            },
+            {
+              "noteName": "dugah",
+              "englishName": "D3",
+              "solfege": "Re3"
+            },
+            {
+              "noteName": "buselik_ushshaq",
+              "englishName": "E3",
+              "solfege": "Mi3"
+            },
+            {
+              "noteName": "chahargah",
+              "englishName": "F3",
+              "solfege": "Fa3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_dugah",
+          "displayName": "jins chahārgāh al-dūgāh",
+          "displayNameAr": "جنس جَهاركاه الدوكاه",
+          "tonic": {
+            "idName": "dugah",
+            "displayName": "dūgāh",
+            "displayNameAr": "دوكاه"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "dugah",
+              "englishName": "D3",
+              "solfege": "Re3"
+            },
+            {
+              "noteName": "buselik_ushshaq",
+              "englishName": "E3",
+              "solfege": "Mi3"
+            },
+            {
+              "noteName": "hijaz",
+              "englishName": "F#3",
+              "solfege": "Fa#3"
+            },
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_nawa",
+          "displayName": "jins chahārgāh al-nawā",
+          "displayNameAr": "جنس جَهاركاه النوى",
+          "tonic": {
+            "idName": "nawa",
+            "displayName": "nawā",
+            "displayNameAr": "نوى"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "nawa",
+              "englishName": "G3",
+              "solfege": "Sol3"
+            },
+            {
+              "noteName": "husayni",
+              "englishName": "A3",
+              "solfege": "La3"
+            },
+            {
+              "noteName": "mahur",
+              "englishName": "B3",
+              "solfege": "Si3"
+            },
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_ajam",
+          "displayName": "jins chahārgāh al-ʿajam",
+          "displayNameAr": "جنس جَهاركاه العَجَم",
+          "tonic": {
+            "idName": "ajam",
+            "displayName": "ʿajam",
+            "displayNameAr": "عَجَم"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "ajam",
+              "englishName": "Bb3",
+              "solfege": "Sib3"
+            },
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "sunbuleh_zawal",
+              "englishName": "Eb4",
+              "solfege": "Mib4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_kurdan",
+          "displayName": "jins chahārgāh al-kurdān",
+          "displayNameAr": "جنس جَهاركاه الكُردان",
+          "tonic": {
+            "idName": "kurdan",
+            "displayName": "kurdān",
+            "displayNameAr": "كُردان"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "kurdan",
+              "englishName": "C4",
+              "solfege": "Do4"
+            },
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "jawab_buselik",
+              "englishName": "E4",
+              "solfege": "Mi4"
+            },
+            {
+              "noteName": "mahuran",
+              "englishName": "F4",
+              "solfege": "Fa4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_muhayyar",
+          "displayName": "jins chahārgāh al-muḥayyar",
+          "displayNameAr": "جنس جَهاركاه المُحَيَّر",
+          "tonic": {
+            "idName": "muhayyar",
+            "displayName": "muḥayyar",
+            "displayNameAr": "مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "muhayyar",
+              "englishName": "D4",
+              "solfege": "Re4"
+            },
+            {
+              "noteName": "jawab_buselik",
+              "englishName": "E4",
+              "solfege": "Mi4"
+            },
+            {
+              "noteName": "jawab_hijaz",
+              "englishName": "F#4",
+              "solfege": "Fa#4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_saham_ramal_tuti",
+          "displayName": "jins chahārgāh al-saham/ramal tūtī",
+          "displayNameAr": "جنس جَهاركاه السَهَم/رَمَل توتي",
+          "tonic": {
+            "idName": "saham_ramal_tuti",
+            "displayName": "saham/ramal tūtī",
+            "displayNameAr": "سَهَم/رَمَل توتي"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            },
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            },
+            {
+              "noteName": "jawab_mahur",
+              "englishName": "B4",
+              "solfege": "Si4"
+            },
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_jawab_ajam",
+          "displayName": "jins chahārgāh al-jawāb ʿajam",
+          "displayNameAr": "جنس جَهاركاه الجواب عَجَم",
+          "tonic": {
+            "idName": "jawab_ajam",
+            "displayName": "jawāb ʿajam",
+            "displayNameAr": "جَواب عَجَم"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_ajam",
+              "englishName": "Bb4",
+              "solfege": "Sib4"
+            },
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_sunbuleh_zawal",
+              "englishName": "Eb5",
+              "solfege": "Mib5"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_jawab_kurdan",
+          "displayName": "jins chahārgāh al-jawāb kurdān",
+          "displayNameAr": "جنس جَهاركاه الجواب كُردان",
+          "tonic": {
+            "idName": "jawab_kurdan",
+            "displayName": "jawāb kurdān",
+            "displayNameAr": "جَواب كُردان"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_kurdan",
+              "englishName": "C5",
+              "solfege": "Do5"
+            },
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_jawab_buselik",
+              "englishName": "E5",
+              "solfege": "Mi5"
+            },
+            {
+              "noteName": "jawab_mahuran",
+              "englishName": "F5",
+              "solfege": "Fa5"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_jawab_muhayyar",
+          "displayName": "jins chahārgāh al-jawāb muḥayyar",
+          "displayNameAr": "جنس جَهاركاه الجواب مُحَيَّر",
+          "tonic": {
+            "idName": "jawab_muhayyar",
+            "displayName": "jawāb muḥayyar",
+            "displayNameAr": "جَواب مُحَيَّر"
+          },
+          "isBaseForm": false,
+          "formType": "transposition",
+          "jinsDegrees": [
+            {
+              "noteName": "jawab_muhayyar",
+              "englishName": "D5",
+              "solfege": "Re5"
+            },
+            {
+              "noteName": "jawab_jawab_buselik",
+              "englishName": "E5",
+              "solfege": "Mi5"
+            },
+            {
+              "noteName": "jawab_jawab_hijaz",
+              "englishName": "F#5",
+              "solfege": "Fa#5"
+            },
+            {
+              "noteName": "jawab_saham_ramal_tuti",
+              "englishName": "G5",
+              "solfege": "Sol5"
+            }
+          ]
+        }
+      ],
+      "octaveRenderings": [
+        {
+          "idName": "jins_chahargah_al_qarar_chahargah",
+          "displayName": "jins chahārgāh al-qarār chahārgāh",
+          "displayNameAr": "جنس جَهاركاه القَرار جَهاركاه",
+          "tonic": {
+            "idName": "qarar_chahargah",
+            "displayName": "qarār chahārgāh",
+            "displayNameAr": "قَرار جَهاركاه"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "qarar_chahargah",
+              "englishName": "F2",
+              "solfege": "Fa2"
+            },
+            {
+              "noteName": "yegah",
+              "englishName": "G2",
+              "solfege": "Sol2"
+            },
+            {
+              "noteName": "ushayran",
+              "englishName": "A2",
+              "solfege": "La2"
+            },
+            {
+              "noteName": "ajam_ushayran",
+              "englishName": "Bb2",
+              "solfege": "Sib2"
+            }
+          ]
+        },
+        {
+          "idName": "jins_chahargah_al_mahuran",
+          "displayName": "jins chahārgāh al-māhūrān",
+          "displayNameAr": "جنس جَهاركاه الماهوران",
+          "tonic": {
+            "idName": "mahuran",
+            "displayName": "māhūrān",
+            "displayNameAr": "ماهوران"
+          },
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "jinsDegrees": [
+            {
+              "noteName": "mahuran",
+              "englishName": "F4",
+              "solfege": "Fa4"
+            },
+            {
+              "noteName": "saham_ramal_tuti",
+              "englishName": "G4",
+              "solfege": "Sol4"
+            },
+            {
+              "noteName": "jawab_husayni",
+              "englishName": "A4",
+              "solfege": "La4"
+            },
+            {
+              "noteName": "jawab_ajam",
+              "englishName": "Bb4",
+              "solfege": "Sib4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "links": {
+    "self": "https://diarmaqar.net/api/tuning-systems/ibnmunajjim_912/ushayran/ajnas",
+    "tuningSystem": "https://diarmaqar.net/api/tuning-systems/ibnmunajjim_912",
+    "collection": "https://diarmaqar.net/api/ajnas"
+  }
+}

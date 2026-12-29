@@ -1,0 +1,38 @@
+{
+  "maqam": "Saba",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Saba is the maqam of grief and profound sadness in Iraqi music. Its descending intervals and deep microtonal inflections make it the most emotionally heavy maqam, associated with lamentation and loss. Played on the Joza (Iraqi spike fiddle), Saba takes on a raw, nasal, deeply personal character unique to classical Iraqi bowed-string performance.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered improvisation — the performer shapes the melody without rhythmic constraint, following the emotional arc of the maqam.",
+  "instruments": [
+    "Joza (Iraqi spike fiddle)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Haunting",
+    "Meditative",
+    "Sorrowful",
+    "Grief-stricken",
+    "Lamenting"
+  ],
+  "tempo_feel": "Slow, meditative",
+  "recording_notes": "Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption": "Authentic Iraqi Saba - Haunting Joza Solo. A Saba maqam performance featuring Joza. Character: haunting, meditative. Recorded in solo iraqi maqam improvisation (taqsim) style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "saba",
+    "grief",
+    "sorrowful",
+    "lamentation",
+    "joza",
+    "taqsim",
+    "improvisation",
+    "authentic",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: saba maqam training, joza timbre recognition, solo iraqi maqam improvisation (taqsim), free-rhythm melodic patterns.",
+  "clip_name": "Saba - Joza - Haunting - Taqsim"
+}

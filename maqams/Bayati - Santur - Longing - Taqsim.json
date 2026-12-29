@@ -1,0 +1,37 @@
+{
+  "maqam": "Bayati",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Bayati is built on a lowered second degree that gives it its characteristic longing and emotional depth. It is the most widely performed maqam in Iraq and across the Arab world. On the Santur (hammered dulcimer), Bayati resonates with bright, metallic microtones that ring across the classical Iraqi Chalghi tradition.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered improvisation — the performer shapes the melody without rhythmic constraint, following the emotional arc of the maqam.",
+  "instruments": [
+    "Santur (hammered dulcimer)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Longing",
+    "Emotional",
+    "Melancholic",
+    "Soulful"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption": "Authentic Iraqi Bayati - Santur Solo. A Bayati maqam performance featuring Santur. Character: longing, emotional. Recorded in solo iraqi maqam improvisation (taqsim) style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "bayati",
+    "longing",
+    "emotional",
+    "classical",
+    "santur",
+    "taqsim",
+    "improvisation",
+    "authentic",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: bayati maqam training, santur timbre recognition, solo iraqi maqam improvisation (taqsim), free-rhythm melodic patterns.",
+  "clip_name": "Bayati - Santur - Longing - Taqsim"
+}

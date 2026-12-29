@@ -1,0 +1,44 @@
+{
+  "maqam": "Georgina series — Bayati / Rast",
+  "maqam_family": "Classical Chalghi",
+  "maqam_description": "The Baghdad Chalghi is the classical urban ensemble of Iraq, featuring Oud, Santur, Joza, Naqqarat, and Riq. The 'Georgina' series appears to be a curated set of Chalghi recordings. This piece uses a 10/8 rhythmic cycle — a complex, syncopated Iraqi time signature uncommon in Arab music outside Iraq.",
+  "iqa": "10/8 (Iraqi compound meter)",
+  "iqa_description": "A sophisticated 10/8 compound time signature, rarely found outside Iraqi Chalghi and Maqam tradition. Consists of asymmetric groupings (3+3+2+2 or 3+2+3+2), creating a distinctive, swaying, intellectually complex groove.",
+  "instruments": [
+    "Oud (lute)",
+    "Santur (hammered dulcimer)",
+    "Joza (Iraqi spike fiddle)",
+    "Naqqarat (kettledrums)",
+    "Riq (tambourine)"
+  ],
+  "style": "Baghdad Chalghi — classical urban ensemble",
+  "region": "Baghdad — classical urban tradition",
+  "mood": [
+    "Sophisticated",
+    "Intellectual",
+    "Elegant",
+    "Traditional"
+  ],
+  "tempo_feel": "Flowing, complex, syncopated",
+  "recording_notes": "Georgina series — Baghdad Chalghi ensemble in 10/8.",
+  "caption": "A Baghdad Chalghi ensemble performance in the rare 10/8 time signature, part of the Georgina curated series. Features the full classical Iraqi ensemble: Oud, Santur, Joza, and Naqqarat. Represents the sophisticated urban musical heritage of classical Baghdad.",
+  "tags": [
+    "baghdad",
+    "chalghi",
+    "georgina",
+    "10-8",
+    "compound-meter",
+    "classical",
+    "ensemble",
+    "oud",
+    "santur",
+    "joza",
+    "naqqarat",
+    "riq",
+    "urban",
+    "traditional"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Baghdad Chalghi ensemble timbre, 10/8 compound rhythm, classical Iraqi urban music.",
+  "clip_name": "Georgina series blend - Takht Ensemble - Sophisticated - Chalghi"
+}

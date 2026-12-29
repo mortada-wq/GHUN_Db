@@ -1,0 +1,2258 @@
+{
+  "schema_version": "iraqi_song_lyrics_alignment_v1",
+  "status": "transcribed_tashkeel_complete",
+  "source_media_file": "mali-shughul-amal-khdair.mp3",
+  "track": {
+    "golden_id": "GL-001",
+    "order": "001",
+    "title_english": "Mali Shughul",
+    "singer_english": "Amal Khdair",
+    "title_arabic": "مالي شغل",
+    "singer_arabic": "أمل خضير",
+    "gender": "female",
+    "era": "1970s",
+    "year_approx": 1974,
+    "ensemble": "radio_orchestra",
+    "texture": "solo_female",
+    "language": "Arabic",
+    "dialect": "Iraqi Arabic",
+    "dialect_subregion": "baghdadi",
+    "fusha_excluded": true,
+    "repertoire_notes": "",
+    "drive_status": "on_drive_ready_clean",
+    "local_audio_path": "/Users/mortadagzar/Documents/allsahib/chun/MUSIC/iraqi_authentic_songs/mali-shughul-amal-khdair.mp3",
+    "audio_fingerprint": {
+      "sample_rate": 48000,
+      "bit_rate": 192000,
+      "duration_sec": 359.28,
+      "channels": 2,
+      "codec": "mp3"
+    },
+    "script_policy": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text.",
+    "copyright_note": "Fill only from an authorized transcription/source or your own transcription from the recording."
+  },
+  "global_musical_metadata": {
+    "bpm": 122,
+    "rhythm": "Wahda",
+    "maqam_or_key": "Bayati",
+    "poetic_meter": "",
+    "ticks_per_beat": 480,
+    "time_signature": "4/4"
+  },
+  "sections": [
+    {
+      "section_id": "intro_001",
+      "tag": "[Intro]",
+      "start": "00:00.000",
+      "end": "00:28.000",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "madhhab_001",
+      "tag": "[المذهب]",
+      "start": "00:28.000",
+      "end": "00:54.500",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_001",
+          "start": "00:28.000",
+          "end": "00:34.600",
+          "lyrics_arabic": "مَالِي شُغُل بِالسُّوگ مَرَّيْت أَشُوفَك",
+          "dialect_normalized_arabic": "مالي شغل بالسوگ مريت أشوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَالِي",
+              "start": "00:28.000",
+              "end": "00:29.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُغُل",
+              "start": "00:29.200",
+              "end": "00:30.100",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالسُّوگ",
+              "start": "00:30.100",
+              "end": "00:31.900",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّيْت",
+              "start": "00:31.900",
+              "end": "00:33.100",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشُوفَك",
+              "start": "00:33.100",
+              "end": "00:34.600",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_002",
+          "start": "00:34.600",
+          "end": "00:41.200",
+          "lyrics_arabic": "مَالِي شُغُل بِالسُّوگ مَرَّيْت أَشُوفَك",
+          "dialect_normalized_arabic": "مالي شغل بالسوگ مريت أشوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَالِي",
+              "start": "00:34.600",
+              "end": "00:35.800",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُغُل",
+              "start": "00:35.800",
+              "end": "00:36.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالسُّوگ",
+              "start": "00:36.700",
+              "end": "00:38.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّيْت",
+              "start": "00:38.500",
+              "end": "00:39.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشُوفَك",
+              "start": "00:39.700",
+              "end": "00:41.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_003",
+          "start": "00:41.200",
+          "end": "00:47.800",
+          "lyrics_arabic": "عَطْشَانَة حَفْنَة سْنِين وَأَرْوَى عَلَى شُوفَك",
+          "dialect_normalized_arabic": "عطشانة حفنة سنين وأروى على شوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَطْشَانَة",
+              "start": "00:41.200",
+              "end": "00:42.723",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حَفْنَة",
+              "start": "00:42.723",
+              "end": "00:43.738",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْنِين",
+              "start": "00:43.738",
+              "end": "00:44.754",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَأَرْوَى",
+              "start": "00:44.754",
+              "end": "00:46.023",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "00:46.023",
+              "end": "00:46.785",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوفَك",
+              "start": "00:46.785",
+              "end": "00:47.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_004",
+          "start": "00:47.800",
+          "end": "00:54.500",
+          "lyrics_arabic": "عَطْشَانَة حَفْنَة سْنِين وَأَرْوَى عَلَى شُوفَك",
+          "dialect_normalized_arabic": "عطشانة حفنة سنين وأروى على شوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَطْشَانَة",
+              "start": "00:47.800",
+              "end": "00:49.346",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حَفْنَة",
+              "start": "00:49.346",
+              "end": "00:50.377",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْنِين",
+              "start": "00:50.377",
+              "end": "00:51.408",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَأَرْوَى",
+              "start": "00:51.408",
+              "end": "00:52.696",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "00:52.696",
+              "end": "00:53.469",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوفَك",
+              "start": "00:53.469",
+              "end": "00:54.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "chorus_001",
+      "tag": "[Chorus]",
+      "start": "00:54.800",
+      "end": "01:21.500",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_005",
+          "start": "00:54.800",
+          "end": "01:01.400",
+          "lyrics_arabic": "مَالِي شُغُل بِالسُّوگ مَرَّيْت أَشُوفَك",
+          "dialect_normalized_arabic": "مالي شغل بالسوگ مريت أشوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَالِي",
+              "start": "00:54.800",
+              "end": "00:56.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُغُل",
+              "start": "00:56.000",
+              "end": "00:56.900",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالسُّوگ",
+              "start": "00:56.900",
+              "end": "00:58.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّيْت",
+              "start": "00:58.700",
+              "end": "00:59.900",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشُوفَك",
+              "start": "00:59.900",
+              "end": "01:01.400",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_006",
+          "start": "01:01.400",
+          "end": "01:08.000",
+          "lyrics_arabic": "مَالِي شُغُل بِالسُّوگ مَرَّيْت أَشُوفَك",
+          "dialect_normalized_arabic": "مالي شغل بالسوگ مريت أشوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَالِي",
+              "start": "01:01.400",
+              "end": "01:02.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُغُل",
+              "start": "01:02.600",
+              "end": "01:03.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالسُّوگ",
+              "start": "01:03.500",
+              "end": "01:05.300",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّيْت",
+              "start": "01:05.300",
+              "end": "01:06.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشُوفَك",
+              "start": "01:06.500",
+              "end": "01:08.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_007",
+          "start": "01:08.000",
+          "end": "01:14.700",
+          "lyrics_arabic": "عَطْشَانَة حَفْنَة سْنِين وَأَرْوَى عَلَى شُوفَك",
+          "dialect_normalized_arabic": "عطشانة حفنة سنين وأروى على شوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَطْشَانَة",
+              "start": "01:08.000",
+              "end": "01:09.546",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حَفْنَة",
+              "start": "01:09.546",
+              "end": "01:10.577",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْنِين",
+              "start": "01:10.577",
+              "end": "01:11.608",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَأَرْوَى",
+              "start": "01:11.608",
+              "end": "01:12.896",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "01:12.896",
+              "end": "01:13.669",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوفَك",
+              "start": "01:13.669",
+              "end": "01:14.700",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_008",
+          "start": "01:14.700",
+          "end": "01:21.500",
+          "lyrics_arabic": "عَطْشَانَة حَفْنَة سْنِين وَأَرْوَى عَلَى شُوفَك",
+          "dialect_normalized_arabic": "عطشانة حفنة سنين وأروى على شوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَطْشَانَة",
+              "start": "01:14.700",
+              "end": "01:16.269",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حَفْنَة",
+              "start": "01:16.269",
+              "end": "01:17.315",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْنِين",
+              "start": "01:17.315",
+              "end": "01:18.362",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَأَرْوَى",
+              "start": "01:18.362",
+              "end": "01:19.669",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "01:19.669",
+              "end": "01:20.454",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوفَك",
+              "start": "01:20.454",
+              "end": "01:21.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_001",
+      "tag": "[Instrumental]",
+      "start": "01:21.500",
+      "end": "01:49.000",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "couplet_001",
+      "tag": "[الكوبليه]",
+      "start": "01:49.000",
+      "end": "02:15.500",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_009",
+          "start": "01:49.000",
+          "end": "01:55.700",
+          "lyrics_arabic": "كُون الْگَلْب بِيه بَاب يِنْطَر وَرَاوِيه",
+          "dialect_normalized_arabic": "كون الگلب بيه باب ينطر وراويه",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "كُون",
+              "start": "01:49.000",
+              "end": "01:49.838",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْگَلْب",
+              "start": "01:49.838",
+              "end": "01:51.233",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيه",
+              "start": "01:51.233",
+              "end": "01:52.071",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَاب",
+              "start": "01:52.071",
+              "end": "01:52.908",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِنْطَر",
+              "start": "01:52.908",
+              "end": "01:54.025",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَرَاوِيه",
+              "start": "01:54.025",
+              "end": "01:55.700",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_010",
+          "start": "01:55.700",
+          "end": "02:02.300",
+          "lyrics_arabic": "كُون الْگَلْب بِيه بَاب يِنْطَر وَرَاوِيه",
+          "dialect_normalized_arabic": "كون الگلب بيه باب ينطر وراويه",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "كُون",
+              "start": "01:55.700",
+              "end": "01:56.525",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْگَلْب",
+              "start": "01:56.525",
+              "end": "01:57.900",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيه",
+              "start": "01:57.900",
+              "end": "01:58.725",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَاب",
+              "start": "01:58.725",
+              "end": "01:59.550",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِنْطَر",
+              "start": "01:59.550",
+              "end": "02:00.650",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَرَاوِيه",
+              "start": "02:00.650",
+              "end": "02:02.300",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_011",
+          "start": "02:02.300",
+          "end": "02:09.000",
+          "lyrics_arabic": "چَا گِتْلِي عَفْيَة عَلَيْك دَم وَلَحَم بِيه",
+          "dialect_normalized_arabic": "چا گتلي عفية عليك دم ولحم بيه",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "چَا",
+              "start": "02:02.300",
+              "end": "02:02.883",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "گِتْلِي",
+              "start": "02:02.883",
+              "end": "02:04.048",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَفْيَة",
+              "start": "02:04.048",
+              "end": "02:05.213",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَيْك",
+              "start": "02:05.213",
+              "end": "02:06.378",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "دَم",
+              "start": "02:06.378",
+              "end": "02:06.961",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَلَحَم",
+              "start": "02:06.961",
+              "end": "02:08.126",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيه",
+              "start": "02:08.126",
+              "end": "02:09.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_012",
+          "start": "02:09.000",
+          "end": "02:15.500",
+          "lyrics_arabic": "چَا گِتْلِي عَفْيَة عَلَيْك دَم وَلَحَم بِيه",
+          "dialect_normalized_arabic": "چا گتلي عفية عليك دم ولحم بيه",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "چَا",
+              "start": "02:09.000",
+              "end": "02:09.565",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "گِتْلِي",
+              "start": "02:09.565",
+              "end": "02:10.696",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَفْيَة",
+              "start": "02:10.696",
+              "end": "02:11.826",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَيْك",
+              "start": "02:11.826",
+              "end": "02:12.957",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "دَم",
+              "start": "02:12.957",
+              "end": "02:13.522",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَلَحَم",
+              "start": "02:13.522",
+              "end": "02:14.652",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيه",
+              "start": "02:14.652",
+              "end": "02:15.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "chorus_002",
+      "tag": "[Chorus]",
+      "start": "02:15.800",
+      "end": "02:42.500",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_013",
+          "start": "02:15.800",
+          "end": "02:22.400",
+          "lyrics_arabic": "مَالِي شُغُل بِالسُّوگ مَرَّيْت أَشُوفَك",
+          "dialect_normalized_arabic": "مالي شغل بالسوگ مريت أشوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَالِي",
+              "start": "02:15.800",
+              "end": "02:17.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُغُل",
+              "start": "02:17.000",
+              "end": "02:17.900",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالسُّوگ",
+              "start": "02:17.900",
+              "end": "02:19.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّيْت",
+              "start": "02:19.700",
+              "end": "02:20.900",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشُوفَك",
+              "start": "02:20.900",
+              "end": "02:22.400",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_014",
+          "start": "02:22.400",
+          "end": "02:29.000",
+          "lyrics_arabic": "مَالِي شُغُل بِالسُّوگ مَرَّيْت أَشُوفَك",
+          "dialect_normalized_arabic": "مالي شغل بالسوگ مريت أشوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَالِي",
+              "start": "02:22.400",
+              "end": "02:23.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُغُل",
+              "start": "02:23.600",
+              "end": "02:24.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالسُّوگ",
+              "start": "02:24.500",
+              "end": "02:26.300",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّيْت",
+              "start": "02:26.300",
+              "end": "02:27.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشُوفَك",
+              "start": "02:27.500",
+              "end": "02:29.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_015",
+          "start": "02:29.000",
+          "end": "02:35.700",
+          "lyrics_arabic": "عَطْشَانَة حَفْنَة سْنِين وَأَرْوَى عَلَى شُوفَك",
+          "dialect_normalized_arabic": "عطشانة حفنة سنين وأروى على شوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَطْشَانَة",
+              "start": "02:29.000",
+              "end": "02:30.546",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حَفْنَة",
+              "start": "02:30.546",
+              "end": "02:31.577",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْنِين",
+              "start": "02:31.577",
+              "end": "02:32.608",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَأَرْوَى",
+              "start": "02:32.608",
+              "end": "02:33.896",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "02:33.896",
+              "end": "02:34.669",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوفَك",
+              "start": "02:34.669",
+              "end": "02:35.700",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_016",
+          "start": "02:35.700",
+          "end": "02:42.500",
+          "lyrics_arabic": "عَطْشَانَة حَفْنَة سْنِين وَأَرْوَى عَلَى شُوفَك",
+          "dialect_normalized_arabic": "عطشانة حفنة سنين وأروى على شوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَطْشَانَة",
+              "start": "02:35.700",
+              "end": "02:37.269",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حَفْنَة",
+              "start": "02:37.269",
+              "end": "02:38.315",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْنِين",
+              "start": "02:38.315",
+              "end": "02:39.362",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَأَرْوَى",
+              "start": "02:39.362",
+              "end": "02:40.669",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "02:40.669",
+              "end": "02:41.454",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوفَك",
+              "start": "02:41.454",
+              "end": "02:42.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_002",
+      "tag": "[Instrumental]",
+      "start": "02:42.500",
+      "end": "03:10.000",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "couplet_002",
+      "tag": "[الكوبليه]",
+      "start": "03:10.000",
+      "end": "03:36.800",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_017",
+          "start": "03:10.000",
+          "end": "03:16.700",
+          "lyrics_arabic": "أَرِيد أَشْلَع الدَّلَّال لَهْوَاي أَوَدِّيه",
+          "dialect_normalized_arabic": "أريد أشلع الدلال لهواي أوديه",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "أَرِيد",
+              "start": "03:10.000",
+              "end": "03:11.117",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشْلَع",
+              "start": "03:11.117",
+              "end": "03:12.233",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدَّلَّال",
+              "start": "03:12.233",
+              "end": "03:13.908",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَهْوَاي",
+              "start": "03:13.908",
+              "end": "03:15.304",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَوَدِّيه",
+              "start": "03:15.304",
+              "end": "03:16.700",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_018",
+          "start": "03:16.700",
+          "end": "03:23.300",
+          "lyrics_arabic": "أَرِيد أَشْلَع الدَّلَّال لَهْوَاي أَوَدِّيه",
+          "dialect_normalized_arabic": "أريد أشلع الدلال لهواي أوديه",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "أَرِيد",
+              "start": "03:16.700",
+              "end": "03:17.800",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشْلَع",
+              "start": "03:17.800",
+              "end": "03:18.900",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدَّلَّال",
+              "start": "03:18.900",
+              "end": "03:20.550",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَهْوَاي",
+              "start": "03:20.550",
+              "end": "03:21.925",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَوَدِّيه",
+              "start": "03:21.925",
+              "end": "03:23.300",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_019",
+          "start": "03:23.300",
+          "end": "03:30.000",
+          "lyrics_arabic": "وَبِعَيْنَه خَلَّه يِشُوف هَجْرَه شْعِمَل بِيه",
+          "dialect_normalized_arabic": "وبعينه خله يشوف هجره شعمل بيه",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وَبِعَيْنَه",
+              "start": "03:23.300",
+              "end": "03:24.975",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "خَلَّه",
+              "start": "03:24.975",
+              "end": "03:25.813",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِشُوف",
+              "start": "03:25.813",
+              "end": "03:26.929",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "هَجْرَه",
+              "start": "03:26.929",
+              "end": "03:28.046",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْعِمَل",
+              "start": "03:28.046",
+              "end": "03:29.163",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيه",
+              "start": "03:29.163",
+              "end": "03:30.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_020",
+          "start": "03:30.000",
+          "end": "03:36.800",
+          "lyrics_arabic": "وَبِعَيْنَه خَلَّه يِشُوف هَجْرَه شْعِمَل بِيه",
+          "dialect_normalized_arabic": "وبعينه خله يشوف هجره شعمل بيه",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وَبِعَيْنَه",
+              "start": "03:30.000",
+              "end": "03:31.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "خَلَّه",
+              "start": "03:31.700",
+              "end": "03:32.550",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِشُوف",
+              "start": "03:32.550",
+              "end": "03:33.683",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "هَجْرَه",
+              "start": "03:33.683",
+              "end": "03:34.817",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْعِمَل",
+              "start": "03:34.817",
+              "end": "03:35.950",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيه",
+              "start": "03:35.950",
+              "end": "03:36.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "chorus_003",
+      "tag": "[Chorus]",
+      "start": "03:37.000",
+      "end": "04:04.000",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_021",
+          "start": "03:37.000",
+          "end": "03:43.700",
+          "lyrics_arabic": "مَالِي شُغُل بِالسُّوگ مَرَّيْت أَشُوفَك",
+          "dialect_normalized_arabic": "مالي شغل بالسوگ مريت أشوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَالِي",
+              "start": "03:37.000",
+              "end": "03:38.218",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُغُل",
+              "start": "03:38.218",
+              "end": "03:39.132",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالسُّوگ",
+              "start": "03:39.132",
+              "end": "03:40.959",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّيْت",
+              "start": "03:40.959",
+              "end": "03:42.177",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشُوفَك",
+              "start": "03:42.177",
+              "end": "03:43.700",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_022",
+          "start": "03:43.700",
+          "end": "03:50.400",
+          "lyrics_arabic": "مَالِي شُغُل بِالسُّوگ مَرَّيْت أَشُوفَك",
+          "dialect_normalized_arabic": "مالي شغل بالسوگ مريت أشوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَالِي",
+              "start": "03:43.700",
+              "end": "03:44.918",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُغُل",
+              "start": "03:44.918",
+              "end": "03:45.832",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالسُّوگ",
+              "start": "03:45.832",
+              "end": "03:47.659",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّيْت",
+              "start": "03:47.659",
+              "end": "03:48.877",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشُوفَك",
+              "start": "03:48.877",
+              "end": "03:50.400",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_023",
+          "start": "03:50.400",
+          "end": "03:57.200",
+          "lyrics_arabic": "عَطْشَانَة حَفْنَة سْنِين وَأَرْوَى عَلَى شُوفَك",
+          "dialect_normalized_arabic": "عطشانة حفنة سنين وأروى على شوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَطْشَانَة",
+              "start": "03:50.400",
+              "end": "03:51.969",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حَفْنَة",
+              "start": "03:51.969",
+              "end": "03:53.015",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْنِين",
+              "start": "03:53.015",
+              "end": "03:54.062",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَأَرْوَى",
+              "start": "03:54.062",
+              "end": "03:55.369",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "03:55.369",
+              "end": "03:56.154",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوفَك",
+              "start": "03:56.154",
+              "end": "03:57.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_024",
+          "start": "03:57.200",
+          "end": "04:04.000",
+          "lyrics_arabic": "عَطْشَانَة حَفْنَة سْنِين وَأَرْوَى عَلَى شُوفَك",
+          "dialect_normalized_arabic": "عطشانة حفنة سنين وأروى على شوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَطْشَانَة",
+              "start": "03:57.200",
+              "end": "03:58.769",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حَفْنَة",
+              "start": "03:58.769",
+              "end": "03:59.815",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْنِين",
+              "start": "03:59.815",
+              "end": "04:00.862",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَأَرْوَى",
+              "start": "04:00.862",
+              "end": "04:02.169",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "04:02.169",
+              "end": "04:02.954",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوفَك",
+              "start": "04:02.954",
+              "end": "04:04.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_003",
+      "tag": "[Instrumental]",
+      "start": "04:04.000",
+      "end": "04:31.500",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "couplet_003",
+      "tag": "[الكوبليه]",
+      "start": "04:31.500",
+      "end": "04:58.500",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_025",
+          "start": "04:31.500",
+          "end": "04:38.200",
+          "lyrics_arabic": "نَخْل السَّمَاوَة يِگُول طَرَّتْنِي سَمْرَة",
+          "dialect_normalized_arabic": "نخل السماوة يگول طرتني سمرة",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نَخْل",
+              "start": "04:31.500",
+              "end": "04:32.374",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "السَّمَاوَة",
+              "start": "04:32.374",
+              "end": "04:34.413",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِگُول",
+              "start": "04:34.413",
+              "end": "04:35.578",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "طَرَّتْنِي",
+              "start": "04:35.578",
+              "end": "04:37.035",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سَمْرَة",
+              "start": "04:37.035",
+              "end": "04:38.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_026",
+          "start": "04:38.200",
+          "end": "04:45.000",
+          "lyrics_arabic": "نَخْل السَّمَاوَة يِگُول طَرَّتْنِي سَمْرَة",
+          "dialect_normalized_arabic": "نخل السماوة يگول طرتني سمرة",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نَخْل",
+              "start": "04:38.200",
+              "end": "04:39.087",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "السَّمَاوَة",
+              "start": "04:39.087",
+              "end": "04:41.157",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِگُول",
+              "start": "04:41.157",
+              "end": "04:42.339",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "طَرَّتْنِي",
+              "start": "04:42.339",
+              "end": "04:43.817",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سَمْرَة",
+              "start": "04:43.817",
+              "end": "04:45.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_027",
+          "start": "04:45.000",
+          "end": "04:51.800",
+          "lyrics_arabic": "سَعَف وَكَرَب ظَلَّيْت مَا بِيَّه ثَمْرَة",
+          "dialect_normalized_arabic": "سعف وكرب ظليت ما بيه ثمرة",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "سَعَف",
+              "start": "04:45.000",
+              "end": "04:46.020",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَكَرَب",
+              "start": "04:46.020",
+              "end": "04:47.380",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ظَلَّيْت",
+              "start": "04:47.380",
+              "end": "04:48.740",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَا",
+              "start": "04:48.740",
+              "end": "04:49.420",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيَّه",
+              "start": "04:49.420",
+              "end": "04:50.440",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ثَمْرَة",
+              "start": "04:50.440",
+              "end": "04:51.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_028",
+          "start": "04:51.800",
+          "end": "04:58.500",
+          "lyrics_arabic": "سَعَف وَكَرَب ظَلَّيْت مَا بِيَّه ثَمْرَة",
+          "dialect_normalized_arabic": "سعف وكرب ظليت ما بيه ثمرة",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "سَعَف",
+              "start": "04:51.800",
+              "end": "04:52.805",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَكَرَب",
+              "start": "04:52.805",
+              "end": "04:54.145",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ظَلَّيْت",
+              "start": "04:54.145",
+              "end": "04:55.485",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَا",
+              "start": "04:55.485",
+              "end": "04:56.155",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيَّه",
+              "start": "04:56.155",
+              "end": "04:57.160",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ثَمْرَة",
+              "start": "04:57.160",
+              "end": "04:58.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "chorus_004",
+      "tag": "[Chorus]",
+      "start": "04:58.800",
+      "end": "05:26.000",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_029",
+          "start": "04:58.800",
+          "end": "05:05.600",
+          "lyrics_arabic": "مَالِي شُغُل بِالسُّوگ مَرَّيْت أَشُوفَك",
+          "dialect_normalized_arabic": "مالي شغل بالسوگ مريت أشوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَالِي",
+              "start": "04:58.800",
+              "end": "05:00.036",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُغُل",
+              "start": "05:00.036",
+              "end": "05:00.964",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالسُّوگ",
+              "start": "05:00.964",
+              "end": "05:02.818",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّيْت",
+              "start": "05:02.818",
+              "end": "05:04.055",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشُوفَك",
+              "start": "05:04.055",
+              "end": "05:05.600",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_030",
+          "start": "05:05.600",
+          "end": "05:12.400",
+          "lyrics_arabic": "مَالِي شُغُل بِالسُّوگ مَرَّيْت أَشُوفَك",
+          "dialect_normalized_arabic": "مالي شغل بالسوگ مريت أشوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَالِي",
+              "start": "05:05.600",
+              "end": "05:06.836",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُغُل",
+              "start": "05:06.836",
+              "end": "05:07.764",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالسُّوگ",
+              "start": "05:07.764",
+              "end": "05:09.618",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّيْت",
+              "start": "05:09.618",
+              "end": "05:10.855",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشُوفَك",
+              "start": "05:10.855",
+              "end": "05:12.400",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_031",
+          "start": "05:12.400",
+          "end": "05:19.200",
+          "lyrics_arabic": "عَطْشَانَة حَفْنَة سْنِين وَأَرْوَى عَلَى شُوفَك",
+          "dialect_normalized_arabic": "عطشانة حفنة سنين وأروى على شوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَطْشَانَة",
+              "start": "05:12.400",
+              "end": "05:13.969",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حَفْنَة",
+              "start": "05:13.969",
+              "end": "05:15.015",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْنِين",
+              "start": "05:15.015",
+              "end": "05:16.062",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَأَرْوَى",
+              "start": "05:16.062",
+              "end": "05:17.369",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "05:17.369",
+              "end": "05:18.154",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوفَك",
+              "start": "05:18.154",
+              "end": "05:19.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_032",
+          "start": "05:19.200",
+          "end": "05:26.000",
+          "lyrics_arabic": "عَطْشَانَة حَفْنَة سْنِين وَأَرْوَى عَلَى شُوفَك",
+          "dialect_normalized_arabic": "عطشانة حفنة سنين وأروى على شوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَطْشَانَة",
+              "start": "05:19.200",
+              "end": "05:20.769",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حَفْنَة",
+              "start": "05:20.769",
+              "end": "05:21.815",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْنِين",
+              "start": "05:21.815",
+              "end": "05:22.862",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَأَرْوَى",
+              "start": "05:22.862",
+              "end": "05:24.169",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "05:24.169",
+              "end": "05:24.954",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوفَك",
+              "start": "05:24.954",
+              "end": "05:26.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "madhhab_002",
+      "tag": "[المذهب]",
+      "start": "05:26.500",
+      "end": "05:53.500",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_033",
+          "start": "05:26.500",
+          "end": "05:33.200",
+          "lyrics_arabic": "مَالِي شُغُل بِالسُّوگ مَرَّيْت أَشُوفَك",
+          "dialect_normalized_arabic": "مالي شغل بالسوگ مريت أشوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَالِي",
+              "start": "05:26.500",
+              "end": "05:27.718",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُغُل",
+              "start": "05:27.718",
+              "end": "05:28.632",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالسُّوگ",
+              "start": "05:28.632",
+              "end": "05:30.459",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّيْت",
+              "start": "05:30.459",
+              "end": "05:31.677",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشُوفَك",
+              "start": "05:31.677",
+              "end": "05:33.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_034",
+          "start": "05:33.200",
+          "end": "05:40.000",
+          "lyrics_arabic": "مَالِي شُغُل بِالسُّوگ مَرَّيْت أَشُوفَك",
+          "dialect_normalized_arabic": "مالي شغل بالسوگ مريت أشوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَالِي",
+              "start": "05:33.200",
+              "end": "05:34.436",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُغُل",
+              "start": "05:34.436",
+              "end": "05:35.364",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالسُّوگ",
+              "start": "05:35.364",
+              "end": "05:37.218",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّيْت",
+              "start": "05:37.218",
+              "end": "05:38.455",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَشُوفَك",
+              "start": "05:38.455",
+              "end": "05:40.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_035",
+          "start": "05:40.000",
+          "end": "05:46.700",
+          "lyrics_arabic": "عَطْشَانَة حَفْنَة سْنِين وَأَرْوَى عَلَى شُوفَك",
+          "dialect_normalized_arabic": "عطشانة حفنة سنين وأروى على شوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَطْشَانَة",
+              "start": "05:40.000",
+              "end": "05:41.546",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حَفْنَة",
+              "start": "05:41.546",
+              "end": "05:42.577",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْنِين",
+              "start": "05:42.577",
+              "end": "05:43.608",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَأَرْوَى",
+              "start": "05:43.608",
+              "end": "05:44.896",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "05:44.896",
+              "end": "05:45.669",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوفَك",
+              "start": "05:45.669",
+              "end": "05:46.700",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_036",
+          "start": "05:46.700",
+          "end": "05:53.500",
+          "lyrics_arabic": "عَطْشَانَة حَفْنَة سْنِين وَأَرْوَى عَلَى شُوفَك",
+          "dialect_normalized_arabic": "عطشانة حفنة سنين وأروى على شوفك",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَطْشَانَة",
+              "start": "05:46.700",
+              "end": "05:48.269",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حَفْنَة",
+              "start": "05:48.269",
+              "end": "05:49.315",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْنِين",
+              "start": "05:49.315",
+              "end": "05:50.362",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَأَرْوَى",
+              "start": "05:50.362",
+              "end": "05:51.669",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "05:51.669",
+              "end": "05:52.454",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوفَك",
+              "start": "05:52.454",
+              "end": "05:53.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "outro_001",
+      "tag": "[Outro]",
+      "start": "05:53.500",
+      "end": "05:59.280",
+      "metadata": {
+        "bpm": 122,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    }
+  ],
+  "notes": {
+    "step_1_structural_prosodic_segmentation": "Break the track into explicit sections such as [Intro], [Mawal], [المذهب], [الكوبليه], [Chorus], and [Instrumental]. Add bpm, rhythm, maqam/key, and poetic meter for each section.",
+    "step_2_time_aligned_formatting": "Replace placeholder times with exact MM:SS.ms start/end timestamps at section, line, and word level.",
+    "step_3_phonetic_dialect_normalization": "Keep lyric text in Arabic script. Use Iraqi dialect mappings such as گ or چ only when they match the sung pronunciation.",
+    "step_4_vocal_performance_directives": "Annotate non-lyrical vocal traits such as [Mawal], [Tahrir], [Ad-lib], breath, vocal texture, and energy shifts.",
+    "step_5_grid_validation_daw_export": "After timing is complete, export markers_with_lines.mid or a CSV cue sheet synced to bpm/ticks_per_beat and validate in a DAW."
+  },
+  "daw_export": {
+    "markers_csv_file": "mali-shughul-amal-khdair.mp3.markers.csv",
+    "markers_midi_file": "mali-shughul-amal-khdair.mp3.markers_with_lines.mid",
+    "validation_status": "not_started"
+  },
+  "vocab_version": "1.0",
+  "audio_audit": {
+    "audited_at_utc": "2026-12-21T08:17:10.566359+00:00",
+    "audio_listened": true,
+    "audio_matches_title_and_artist": true,
+    "actual_song_detected": "",
+    "previous_lyrics_verdict": "wrong_song",
+    "audit_notes": "Audio is genuinely 'مالي شغل بالسوق' performed by Amal Khdair (female solo + mixed chorus) with three Iraqi darimi verses ('كون الگلب بيه باب', 'أريد أشلع الدلال', 'نخل السماوة يگول'). The previous JSON contained completely wrong lyrics from a different song ('تعال تعال تعال يا حبيبي / صدگ يجي لنا العيد').",
+    "tashkeel_standard": "iraqi_ammiyya_case_c",
+    "validator_status": "PASS",
+    "harakat_coverage_pct": 97.7,
+    "critical_errors": [],
+    "warnings": [],
+    "tashkeel_status": "pending_human_approval"
+  }
+}

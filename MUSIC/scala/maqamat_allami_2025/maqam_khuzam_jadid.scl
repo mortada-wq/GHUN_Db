@@ -1,0 +1,22 @@
+! maqam_khuzam_jadid.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām khuzām jadīd (مقام خُزام جَديد)
+! Family: ʿirāq | Tonic: ʿirāq
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām khuzām jadīd (ʿirāq) - Allami 2025 - DiArMaqAr
+ 10
+!
+ 29.502766
+ 141.234051
+ 345.144053
+ 498.097144
+ 639.279050
+ 843.189052
+ 956.753301
+ 1047.099054
+ 1160.792078
+ 2/1

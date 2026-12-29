@@ -1,0 +1,37 @@
+{
+  "maqam": "Dasht",
+  "maqam_family": "Nahawand branch",
+  "maqam_description": "The clarinet playing Maqam Dasht in the Nasiriyah tradition. The Western clarinet was adopted into Iraqi folk music in the mid-20th century, prized for its ability to bend pitches and play microtones when used by skilled Iraqi musicians. In Dasht, the clarinet creates a unique sound — pastoral yet with the instrument's characteristic woody, reedy tone.",
+  "iqa": "Slow folk rhythm / taqsim",
+  "iqa_description": "Dasht's pastoral character suits free or slow-metered clarinet improvisation.",
+  "instruments": [
+    "Clarinet (Western instrument, Iraqi folk adaptation) — solo or lead"
+  ],
+  "style": "Nasiriyah Clarinet — Dasht folk style",
+  "region": "Nasiriyah — southern Iraq",
+  "mood": [
+    "Pastoral",
+    "Wistful",
+    "Woody",
+    "Bittersweet",
+    "Rural-meets-modern"
+  ],
+  "tempo_feel": "Slow to moderate, pastoral",
+  "recording_notes": "Clarinet performing Maqam Dasht in Nasiriyah folk style.",
+  "caption": "A Nasiriyah clarinet performance in Maqam Dasht — the Western clarinet adopted into Iraqi folk music to play the pastoral, wistful Dasht maqam. The instrument's woody, reedy tone combined with Dasht's wide-open character creates a uniquely bittersweet southern Iraqi sound.",
+  "tags": [
+    "nasiriyah",
+    "clarinet",
+    "dasht",
+    "pastoral",
+    "southern-iraq",
+    "wistful",
+    "folk",
+    "western-instrument",
+    "adapted",
+    "nahawand-branch"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: clarinet timbre in maqam context, Dasht pastoral training, Western instrument in Iraqi folk tradition.",
+  "clip_name": "Dasht - Clarinet - Pastoral - Folk"
+}

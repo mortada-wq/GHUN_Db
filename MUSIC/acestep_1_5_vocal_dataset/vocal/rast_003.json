@@ -1,0 +1,21 @@
+{
+  "caption": "Traditional Baghdadi Classical Iraqi Maqam vocal performance in Maqam Rast with authentic Iraqi microtonal intonation. Accompanied by acoustic Chalghi Baghdadi ensemble (maqam, maqam rast, santur, joza and dumbug, moderate tempo, reflective, expressive). Expressive Iraqi Maqam vocal delivering ornate tahrir melisma and emotional shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 36,
+  "maqam": "Rast",
+  "maqam_bucket": "rast",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "track_011_clip_01.wav",
+  "slice_window_sec": [
+    80.25,
+    116.25
+  ],
+  "notes": "Iraqi heritage song 'Al-Majarasha' (المجرشة) by Mulla Abboud al-Karkhi. Preserved native Iraqi letter گ in وتنگضي. Final line begins at 0:29 and clips at end of slice."
+}

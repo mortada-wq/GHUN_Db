@@ -1,0 +1,573 @@
+{
+  "schema_version": "iraqi_song_lyrics_alignment_v1",
+  "status": "lyrics_populated_needs_time_alignment",
+  "source_media_file": "sabatni-al-hilwa-al-baniya-qahtan-alattar.mp3",
+  "track": {
+    "golden_id": "GL-032",
+    "order": "032",
+    "title_english": "Sabatni Al-Hilwa Al-Baniya",
+    "singer_english": "Qahtan Al-Attar",
+    "title_arabic": "سبتني الحلوة البنية",
+    "singer_arabic": "قحطان العطار",
+    "gender": "male",
+    "era": "1970s",
+    "year_approx": 1974,
+    "ensemble": "tarab_orchestra",
+    "texture": "solo_male",
+    "language": "Arabic",
+    "dialect": "Iraqi Arabic",
+    "dialect_subregion": "baghdadi",
+    "fusha_excluded": true,
+    "repertoire_notes": "",
+    "drive_status": "on_drive_ready_clean",
+    "local_audio_path": "/Users/mortadagzar/Documents/allsahib/chun/MUSIC/iraqi_authentic_songs/sabatni-al-hilwa-al-baniya-qahtan-alattar.mp3",
+    "audio_fingerprint": {
+      "sample_rate": 48000,
+      "bit_rate": 192000,
+      "duration_sec": 240.71,
+      "channels": 2,
+      "codec": "mp3"
+    },
+    "script_policy": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text.",
+    "copyright_note": "Fill only from an authorized transcription/source or your own transcription from the recording."
+  },
+  "global_musical_metadata": {
+    "bpm": 115,
+    "rhythm": "Baladi",
+    "maqam_or_key": "Bayati",
+    "poetic_meter": "",
+    "ticks_per_beat": 480,
+    "time_signature": "4/4"
+  },
+  "sections": [
+    {
+      "section_id": "intro_001",
+      "tag": "[المقدمة]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Intro",
+        "bpm": 115,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "madhab_001",
+      "tag": "[المذهب]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Chorus",
+        "bpm": 115,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Tahrir]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_001",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "سَبَتْنِي الْحِلْوَة لِبْنَيَّة",
+          "dialect_normalized_arabic": "سبتني الحلوة لبنية",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "سَبَتْنِي",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْحِلْوَة",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لِبْنَيَّة",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_002",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "وَلا خَلَّتْ عَقِلْ بِيَّة",
+          "dialect_normalized_arabic": "ولا خلت عقل بية",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وَلا",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "خَلَّتْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَقِلْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيَّة",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_003",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "حِنِّي يَا حِنِّي عَلَيَّ",
+          "dialect_normalized_arabic": "حني يا حني علي",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "حِنِّي",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حِنِّي",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَيَّ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_004",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "وَرَحْمِ الْعَاشِقِ شْوَيَّة",
+          "dialect_normalized_arabic": "ورحم العاشق شوية",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وَرَحْمِ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْعَاشِقِ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْوَيَّة",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_005",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "الْقِدَّاحْ وَالْقِدَّاحْ يُذْبَلْ مِنْ تُرِيدِ تْجِيسَهْ",
+          "dialect_normalized_arabic": "القداح والقداح يذبل من تريد تجيسه",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "الْقِدَّاحْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَالْقِدَّاحْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يُذْبَلْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مِنْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تُرِيدِ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تْجِيسَهْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_006",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "يَا بَوْسَةِ الْعَرِّيسْ بَأَوَّلْ زَفِّتَهْ لَعَرُوسَهْ",
+          "dialect_normalized_arabic": "يا بوسة العريس بأول زفته لعروسه",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يَا",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَوْسَةِ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْعَرِّيسْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَأَوَّلْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "زَفِّتَهْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَعَرُوسَهْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_007",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "شِفْتَهْ بِالْغَنَمْ يُوحِي",
+          "dialect_normalized_arabic": "شفته بالغنم يوحي",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "شِفْتَهْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالْغَنَمْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يُوحِي",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_008",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "أَخَذْ عَقْلِي وَسَلَبْ رُوحِي",
+          "dialect_normalized_arabic": "أخذ عقلي وسلب روحي",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "أَخَذْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَقْلِي",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَسَلَبْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "رُوحِي",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_009",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "يَا نَسْمِةْ هَوَى رُوحِي",
+          "dialect_normalized_arabic": "يا نسمة هوى روحي",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يَا",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "نَسْمِةْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "هَوَى",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "رُوحِي",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_010",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "عَلَيَّ وْلَيَّةْ نِكْفِيَّة",
+          "dialect_normalized_arabic": "علي ولية نكفية",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَلَيَّ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وْلَيَّةْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "نِكْفِيَّة",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "kupli_001",
+      "tag": "[الكوبليه]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Verse",
+        "bpm": 115,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Tahrir]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "instrumental_001",
+      "tag": "[الآلات]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Instrumental",
+        "bpm": 115,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "outro_001",
+      "tag": "[الخاتمة]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Outro",
+        "bpm": 115,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    }
+  ],
+  "notes": {
+    "step_1_structural_prosodic_segmentation": "Break the track into explicit sections such as [Intro], [Mawal], [المذهب], [الكوبليه], [Chorus], and [Instrumental]. Add bpm, rhythm, maqam/key, and poetic meter for each section.",
+    "step_2_time_aligned_formatting": "Replace placeholder times with exact MM:SS.ms start/end timestamps at section, line, and word level.",
+    "step_3_phonetic_dialect_normalization": "Keep lyric text in Arabic script. Use Iraqi dialect mappings such as گ or چ only when they match the sung pronunciation.",
+    "step_4_vocal_performance_directives": "Annotate non-lyrical vocal traits such as [Mawal], [Tahrir], [Ad-lib], breath, vocal texture, and energy shifts.",
+    "step_5_grid_validation_daw_export": "After timing is complete, export markers_with_lines.mid or a CSV cue sheet synced to bpm/ticks_per_beat and validate in a DAW."
+  },
+  "daw_export": {
+    "markers_csv_file": "sabatni-al-hilwa-al-baniya-qahtan-alattar.mp3.markers.csv",
+    "markers_midi_file": "sabatni-al-hilwa-al-baniya-qahtan-alattar.mp3.markers_with_lines.mid",
+    "validation_status": "not_started"
+  },
+  "vocab_version": "1.0"
+}

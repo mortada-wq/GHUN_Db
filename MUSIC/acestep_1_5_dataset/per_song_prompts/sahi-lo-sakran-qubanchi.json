@@ -1,0 +1,31 @@
+{
+  "caption": "1950s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda w nuss percussion groove at 105 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a commanding Iraqi Maqam master tenor vocal with traditional Baghdadi tahrir in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 105,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 258,
+  "title_ar": "صاحي لو سكران",
+  "artist_ar": "محمد القبانجي",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1950s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda w nuss percussion groove at 105 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a commanding Iraqi Maqam master tenor vocal with traditional Baghdadi tahrir in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Intro]\n\n[Chorus - Joza shadows the vocal line almost exactly (heterophony), Deliver with]\nيا ذِبْنِي عَلِيهُمْ يا ذِبْنِي عَلِيهُمْ\nبِاللّه يا مَجْرَى الماي حَيْران عَلِيهُمْ\nلِيشْ صاحِي لَوْ سَكْران\nعَلِيمَنْ آه عَلِيمَنْ آه عَلِيمَنْ\n\n[Chorus - Assertive Tarab]\nيا كِلْهُمْ نِدِّهُمْ يا كِلْهُمْ نِدِّهُمْ\nسَمْ أَوْحَش العُذّال حَيْران عَلِيهُمْ\nلِيشْ صاحِي لَوْ سَكْران\nعَلِيمَنْ آه عَلِيمَنْ آه عَلِيمَنْ\n\n[Chorus]\nيا لِيلِي آه ما نام يا لِيلِي آه ما نام\nيِشْهَد عَلَي حْشاي حَيْران عَلِيهُمْ\nلِيشْ صاحِي لَوْ سَكْران\nعَلِيمَنْ آه عَلِيمَنْ آه عَلِيمَنْ\n\n[Chorus - Maximum chest]\nيا ذِبْنِي غَرامَهْ يا ذِبْنِي لِيشْ غَرامَهْ\nمَجْبَر أَقُوم أَنْعاد سَكْران عَلِيهُمْ\nلِيشْ صاحِي لَوْ نَدْمان\nعَلِيمَنْ آه عَلِيمَنْ آه عَلِيمَنْ\n\n[Chorus]\nيا كُلْ ما أَرِيدَكْ آه يا كُلْ ما أَرِيدَكْ\nتِبْخَل عَلَي لِيش زَعْلان عَلِيمَنْ آه\nصاحِي لَوْ سَكْران عَلِيمَنْ آه عَلِيمَنْ آه عَلِيمَنْ\n\n[Outro]\nيا مَهَدْ آه يِفِيدَكْ يا مَهَدْ آه يِفِيدَكْ\nبَسْ كِلِّي بِي يِهْواكْ زَعْلان عَلِيمَنْ\nصاحِي لَوْ سَكْران عَلِيمَنْ آه عَلِيمَنْ آه عَلِيمَنْ",
+      "vocal_language": "ar",
+      "bpm": 105,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "audio_path": "261.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Husayni in Classical form with Samai Thaqil rhythm featuring Qanun, Riqq. Mood: Majestic, Stately, Ceremonial, Profound. Authentic microtonal Arabic quarter-tone intonation. Husayni - Qanun - Majestic - Classical. Solo Qanun in Maqam Husayni unfolding over the majestic 10-beat Sama'i Thaqil rhythm with subtle Riqq accompaniment. Arabic mode: maqām ḥusaynī (مقام حُسَيني), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins bayyāt al-ḥusaynī on ḥusaynī (V). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "husayni, bayati-branch, qanun, samai-thaqil, majestic, classical, iraqi-music, maqam, classical-metered-solo-with-percussion, iraq-classical-maqam-tradition, iqa-samai-thaqil, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-husayni, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ḥusaynī",
+  "duration": 30.0,
+  "maqam": "Husayni",
+  "diarmaqar_ids": [
+    "maqam_husayni"
+  ]
+}

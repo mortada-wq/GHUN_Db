@@ -1,0 +1,38 @@
+{
+  "maqam": "Iraqi traditional",
+  "maqam_family": "Iraqi folk / traditional",
+  "maqam_description": "A traditional Iraqi folk performance rooted in the rural and street music traditions of Iraq.",
+  "iqa": "Chobi / Hacha rhythm",
+  "iqa_description": "A fast, festive Iraqi rhythmic cycle used in outdoor wedding and street celebrations. Driven by the Zurna and percussion.",
+  "instruments": [
+    "Zurna (double-reed woodwind)",
+    "Darbuka / Tabl (outdoor drum)"
+  ],
+  "style": "Iraqi village wedding folk music",
+  "region": "Rural Iraq — countryside tradition",
+  "mood": [
+    "Festive",
+    "Communal",
+    "Loud",
+    "Expressive",
+    "Authentic"
+  ],
+  "tempo_feel": "Fast, energetic",
+  "recording_notes": "Recorded in iraqi village wedding folk music style.",
+  "caption": "Iraqi Village Wedding - Dual Zurna Drive. A Iraqi traditional maqam performance featuring Zurna. Character: festive, communal. Recorded in iraqi village wedding folk music style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "iraqi-traditional",
+    "zurna",
+    "percussion",
+    "wedding",
+    "celebratory",
+    "rural",
+    "folk",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: iraqi traditional maqam training, zurna timbre recognition, iraqi village wedding folk music, Iraqi folk/wedding music.",
+  "clip_name": "Iraqi traditional - Zurna & Darbuka Tabl - Festive - Village Wedding"
+}

@@ -1,0 +1,37 @@
+{
+  "maqam": "Arwah",
+  "maqam_family": "Sikah branch",
+  "maqam_description": "Maqam Arwah ('Spirits/Souls') is one of the rarest and most ethereal Iraqi maqamat. The Ney's breathy, ancient tone perfectly embodies Arwah's ghostly character — phrases dissolve into air, the dynamic moves from whisper to full breath, and silence becomes part of the performance.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered. The Ney player phrases as if the music is dissolving into air — no percussion, very slow, with wide dynamic range from whisper to full breath.",
+  "instruments": [
+    "Ney (end-blown flute)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Ghostly",
+    "Ethereal",
+    "Dissolving",
+    "Spiritual"
+  ],
+  "tempo_feel": "Very slow, dissolving — silence between phrases",
+  "recording_notes": "Ney solo in Maqam Arwah. Free taqsim — no percussion. Wide dynamic from whisper to full breath. The name means 'spirits.'",
+  "caption": "Arwah: The Spirits (Ney Solo). A Ney solo in Maqam Arwah — the maqam of 'spirits.' Free taqsim, no percussion, very slow with phrases that dissolve into air. Ideal for training AI on the rarest Iraqi maqamat and Ney timbral extremes.",
+  "tags": [
+    "arwah",
+    "ney",
+    "taqsim",
+    "free-rhythm",
+    "ghostly",
+    "ethereal",
+    "spirits",
+    "sikah-branch",
+    "rare-maqam",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Arwah maqam training, Ney extreme dynamics, free taqsim, spiritual Iraqi music, rare maqam dataset.",
+  "clip_name": "Arwah_ The Spirits (Ney Solo)"
+}

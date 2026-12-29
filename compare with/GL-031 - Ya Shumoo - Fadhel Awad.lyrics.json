@@ -1,0 +1,401 @@
+{
+  "schema_version": "iraqi_song_lyrics_alignment_v1",
+  "status": "lyrics_populated_needs_time_alignment",
+  "source_media_file": "ya-shumoo-fadhel-awad.mp3",
+  "track": {
+    "golden_id": "GL-031",
+    "order": "031",
+    "title_english": "Ya Shumoo",
+    "singer_english": "Fadhel Awad",
+    "title_arabic": "يا شموع",
+    "singer_arabic": "فاضل عواد",
+    "gender": "male",
+    "era": "1970s",
+    "year_approx": 1978,
+    "ensemble": "tarab_orchestra",
+    "texture": "solo_male",
+    "language": "Arabic",
+    "dialect": "Iraqi Arabic",
+    "dialect_subregion": "baghdadi",
+    "fusha_excluded": true,
+    "repertoire_notes": "",
+    "drive_status": "on_drive_ready_clean",
+    "local_audio_path": "/Users/mortadagzar/Documents/allsahib/chun/MUSIC/iraqi_authentic_songs/ya-shumoo-fadhel-awad.mp3",
+    "audio_fingerprint": {
+      "sample_rate": 48000,
+      "bit_rate": 192000,
+      "duration_sec": 429.14,
+      "channels": 2,
+      "codec": "mp3"
+    },
+    "script_policy": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text.",
+    "copyright_note": "Fill only from an authorized transcription/source or your own transcription from the recording."
+  },
+  "global_musical_metadata": {
+    "bpm": 92,
+    "rhythm": "Wahda",
+    "maqam_or_key": "Kurd",
+    "poetic_meter": "",
+    "ticks_per_beat": 480,
+    "time_signature": "4/4"
+  },
+  "sections": [
+    {
+      "section_id": "intro_001",
+      "tag": "[المقدمة]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Intro",
+        "bpm": 92,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "madhab_001",
+      "tag": "[المذهب]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Chorus",
+        "bpm": 92,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Tahrir]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_001",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "يَا لِيلْ الْهَجِرْ بِالرُّوحْ صَبِرْ شُمُوعْ",
+          "dialect_normalized_arabic": "يا ليل الهجر بالروح صبر شموع",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يَا",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لِيلْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْهَجِرْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالرُّوحْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "صَبِرْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُمُوعْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_002",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "كُلْ شُوگْ بِصَبِرْ وِالْتَمَّتْ دُمُوعْ",
+          "dialect_normalized_arabic": "كل شوگ بصبر والتمت دموع",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "كُلْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُوگْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِصَبِرْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِالْتَمَّتْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "دُمُوعْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_003",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "عِشَگْتْ هْوَايْ دِنْيَتْنَا هْوَايْ",
+          "dialect_normalized_arabic": "عشگت هواي دنيتنا هواي",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عِشَگْتْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "هْوَايْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "دِنْيَتْنَا",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "هْوَايْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_004",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "نْخَافْ تَهْوَايْ",
+          "dialect_normalized_arabic": "نخاف تهواي",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نْخَافْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تَهْوَايْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_005",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "حَتَّى إِنْتِي وِلِچْ نِدْرِي هُمُومْ",
+          "dialect_normalized_arabic": "حتى إنتي ولچ ندري هموم",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "حَتَّى",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "إِنْتِي",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِلِچْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "نِدْرِي",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "هُمُومْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_006",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "صَبِرْ شُمُوعْ",
+          "dialect_normalized_arabic": "صبر شموع",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_male",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَبِرْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شُمُوعْ",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "kupli_001",
+      "tag": "[الكوبليه]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Verse",
+        "bpm": 92,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Tahrir]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "instrumental_001",
+      "tag": "[الآلات]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Instrumental",
+        "bpm": 92,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "outro_001",
+      "tag": "[الخاتمة]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Outro",
+        "bpm": 92,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    }
+  ],
+  "notes": {
+    "step_1_structural_prosodic_segmentation": "Break the track into explicit sections such as [Intro], [Mawal], [المذهب], [الكوبليه], [Chorus], and [Instrumental]. Add bpm, rhythm, maqam/key, and poetic meter for each section.",
+    "step_2_time_aligned_formatting": "Replace placeholder times with exact MM:SS.ms start/end timestamps at section, line, and word level.",
+    "step_3_phonetic_dialect_normalization": "Keep lyric text in Arabic script. Use Iraqi dialect mappings such as گ or چ only when they match the sung pronunciation.",
+    "step_4_vocal_performance_directives": "Annotate non-lyrical vocal traits such as [Mawal], [Tahrir], [Ad-lib], breath, vocal texture, and energy shifts.",
+    "step_5_grid_validation_daw_export": "After timing is complete, export markers_with_lines.mid or a CSV cue sheet synced to bpm/ticks_per_beat and validate in a DAW."
+  },
+  "daw_export": {
+    "markers_csv_file": "ya-shumoo-fadhel-awad.mp3.markers.csv",
+    "markers_midi_file": "ya-shumoo-fadhel-awad.mp3.markers_with_lines.mid",
+    "validation_status": "not_started"
+  },
+  "vocab_version": "1.0"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi Iraqi Tarab & Reefi vocal recording in Maqam Sikah with microtonal Arabic intonation. Features traditional Iraqi acoustic ensemble (oud, qanun, santur, bowed joza, nay, darbuka, and riq) supporting an emotive Iraqi vocal rich in tahrir ornamentation and shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 32,
+  "maqam": "Sikah",
+  "maqam_bucket": "sikah",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 94.7,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "Nishan Al Khutuba - Lamiya Tawfiq - 046.mp3",
+  "slice_window_sec": [
+    331.75,
+    364.25
+  ],
+  "notes": "Lami'a Tawfiq - Nishan Al-Khotouba. First repeat sings بفرحهم, second repeat sings بعرسهم. Short final phrase in [Outro]."
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Dasht with microtonal Arabic intonation. Driven by a basta percussion groove at 125 BPM. The primary solo instruments are the Violin. Sung by a forceful, gravelly, and slightly nasal high tenor in rifi Iraqi Arabic with tahrir ornamentation, conveying the delivery is rooted in deep rural soulfulness.",
+  "bpm": 125,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 35,
+  "maqam": "Dasht",
+  "maqam_bucket": "lami_dasht",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "339_Dasht - Saad Al-Hilli - Iraqi Song - عشق أخضر.mp3",
+  "slice_window_sec": [
+    50.0,
+    85.25
+  ],
+  "notes": "Saad Al-Hilli 'عشق أخضر' (00:00-00:19 vocal section; 00:19-00:35 instrumental outro). Iraqi گ preserved in عِشِگ."
+}

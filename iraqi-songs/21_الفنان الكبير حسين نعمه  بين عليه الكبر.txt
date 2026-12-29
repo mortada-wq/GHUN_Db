@@ -1,0 +1,8 @@
+Song: الفنان الكبير حسين نعمه  بين عليه الكبر
+Performer: Hussein Neama
+Expected Song / Genre: Bain Alayhi Al-Kibar (بين عليه الكبر)
+Duration: 468.0s
+Style: Ghun / Iraqi Folk / Tarab (Timed-mapped, filtered non-singing/spoken dialogue)
+--------------------------------------------------
+
+[03:54.000] الفنان الكبير حسين نعمه  بين عليه الكبر

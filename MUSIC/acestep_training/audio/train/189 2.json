@@ -1,0 +1,71 @@
+{
+  "track_id": "189",
+  "split": "train",
+  "audio_path": "audio/train/189.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/189.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Rifi",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "regional_family_ref",
+  "diarmaqar_ids": [
+    "maqam_bayyat"
+  ],
+  "iqa": "Samai Darij",
+  "form": "Classical",
+  "instruments": [
+    "Mixed Ensemble"
+  ],
+  "lead_instrument": "other",
+  "mood": "Raw, Earthy, Soulful, Rural",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Iraqi Maqam Rifi",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Rifi in Classical form with Samai Darij rhythm featuring Mixed Ensemble. Mood: Raw, Earthy, Soulful, Rural. Authentic microtonal Arabic quarter-tone intonation. Maqam Rifi - Southern Iraqi Soul. A Rifi maqam performance featuring Mixed Iraqi ensemble. Character: raw, earthy. Recorded in iraqi rifi maqam performance style. Southern Iraqi rural Rifi modal style rooted in Bayati/Lami microtonal inflection. Region: Southern Iraq — rural Rifi tribal tradition.",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Rifi in Classical form with Samai Darij rhythm featuring Mixed Ensemble. Mood: Raw, Earthy, Soulful, Rural. Authentic microtonal Arabic quarter-tone intonation. Maqam Rifi - Southern Iraqi Soul. A Rifi maqam performance featuring Mixed Iraqi ensemble. Character: raw, earthy. Recorded in iraqi rifi maqam performance style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Rifi in Classical form with Samai Darij rhythm featuring Mixed Ensemble. Mood: Raw, Earthy, Soulful, Rural. Authentic microtonal Arabic quarter-tone intonation. Maqam Rifi - Southern Iraqi Soul. A Rifi maqam performance featuring Mixed Iraqi ensemble. Character: raw, earthy. Recorded in iraqi rifi maqam performance style. Southern Iraqi rural Rifi modal style rooted in Bayati/Lami microtonal inflection. Region: Southern Iraq — rural Rifi tribal tradition.",
+  "tags": "rifi, southern-iraq, folk, rural, tribal, ensemble, iraqi-music, maqam, iraqi-rifi-maqam-performance, southern-iraq-rural-rifi-tribal-tradition, iqa-samai-darij, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-bayyat, instrumental",
+  "tags_list": [
+    "rifi",
+    "southern-iraq",
+    "folk",
+    "rural",
+    "tribal",
+    "ensemble",
+    "iraqi-music",
+    "maqam",
+    "iraqi-rifi-maqam-performance",
+    "southern-iraq-rural-rifi-tribal-tradition",
+    "iqa-samai-darij",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-bayyat",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_family_reference",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)"
+    ],
+    "primary_jins": [
+      "jins bayyāt on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins chahārgāh on chahārgāh (III)"
+    ],
+    "ascending_cents_relative": null,
+    "descending_cents_relative": null,
+    "summary": "Southern Iraqi rural Rifi modal style rooted in Bayati/Lami microtonal inflection (reference family: maqām bayyāt)",
+    "matched_diarmaqar_ids": [
+      "maqam_bayyat"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_bayyat.scl"
+    ]
+  }
+}

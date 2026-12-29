@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Dasht with microtonal Arabic intonation. Driven by a jorgina percussion groove at 72 BPM. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Sung by a (deep, husky, warm male voice) in southern baghdadi blend Iraqi Arabic with tahrir_birit ornamentation, rich in shajan and haneen.",
+  "bpm": 72,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "duration": 120,
+  "title_ar": "ومدري وين",
+  "artist_ar": "أغنية أصلية (Original)",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Dasht with microtonal Arabic intonation. Driven by a jorgina percussion groove at 72 BPM. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Sung by a (deep, husky, warm male voice) in southern baghdadi blend Iraqi Arabic with tahrir_birit ornamentation, rich in shajan and haneen.",
+      "lyrics": "[Intro]\n\n[Verse 1]\nوِمَدْرِي وِين\nيِسْحَلْ بْرُوحِي الْحَنِين\nسَاعَة ....\nيَمّ شَطّ الْحُوَيْزَة وَالْفُرَات وْنَخْلَة\nوِمْلُوحَةِ الطِّين\nوْسَاعَة ....\nمِحْتَامَة وِتْرَفْرِف فَوگ بَغْدَاد\nوِتْشَمّ بِالْيَاسَمِين\nوْسَاعَة ....\nتِقْرَه الْفَاتْحَة اِبْبَاب الْحُسِين\nوْسَاعَة ....\nبِگْبُور النَّجَف تِشْبَع وْنِين\nوِمَدْرِي وِين\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 72,
+      "keyscale": "",
+      "timesignature": "",
+      "duration": 120,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+! maqam_janfaza.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām jānfazā (مقام جانفَزا)
+! Family: bayyāt | Tonic: ʿushayrān
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām jānfazā (ʿushayrān) - Allami 2025 - DiArMaqAr
+ 7
+!
+ 152.900946
+ 294.134997
+ 498.044999
+ 650.998090
+ 792.179997
+ 884.358713
+ 2/1

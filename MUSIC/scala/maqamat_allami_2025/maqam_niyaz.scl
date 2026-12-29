@@ -1,0 +1,21 @@
+! maqam_niyaz.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām niyāz (مقام نِياز)
+! Family: ḥijāz | Tonic: dūgāh
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām niyāz (dūgāh) - Allami 2025 - DiArMaqAr
+ 9
+!
+ 111.731285
+ 182.403712
+ 357.095901
+ 386.313714
+ 498.044999
+ 701.955001
+ 854.855947
+ 996.089998
+ 2/1

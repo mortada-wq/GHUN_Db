@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Iraqi Maqam Golden List — Schema v1.1</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 28px 80px;
+    background: #faf8f3;
+    color: #1a1a1a;
+    line-height: 1.55;
+  }
+  header {
+    border-bottom: 3px solid #8b4513;
+    padding-bottom: 18px;
+    margin-bottom: 28px;
+  }
+  .version-badge {
+    display: inline-block;
+    background: #8b4513;
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 8px 0 4px;
+    color: #1a1a1a;
+    letter-spacing: -0.3px;
+  }
+  .subtitle { color: #6b6b6b; margin: 0; font-size: 14px; }
+  .meta-line { color: #8b8b8b; font-size: 12px; margin-top: 6px; font-family: ui-monospace, monospace; }
+
+  nav {
+    background: #fff;
+    border: 1px solid #e5e0d5;
+    border-radius: 6px;
+    padding: 12px 18px;
+    margin-bottom: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 13px;
+  }
+  nav a {
+    color: #8b4513;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  nav a:hover { text-decoration: underline; }
+
+  section {
+    background: #fff;
+    border: 1px solid #e5e0d5;
+    border-radius: 6px;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+  }
+  h2 {
+    font-size: 19px;
+    margin: 0 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #f0ebe0;
+    color: #1a1a1a;
+  }
+  h3 {
+    font-size: 15px;
+    margin: 20px 0 8px;
+    color: #5a3a1c;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+
+  details {
+    border: 1px solid #ece6d8;
+    border-radius: 4px;
+    padding: 10px 14px;
+    margin: 8px 0;
+    background: #fdfbf6;
+  }
+  details summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #5a3a1c;
+    font-size: 13px;
+    user-select: none;
+  }
+  details[open] { background: #fff; }
+  details pre {
+    margin: 10px 0 0;
+    background: #1f1d18;
+    color: #f0ebe0;
+    padding: 12px 14px;
+    border-radius: 4px;
+    overflow-x: auto;
+    font-size: 12px;
+    line-height: 1.5;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+
+  pre {
+    background: #1f1d18;
+    color: #f0ebe0;
+    padding: 14px 16px;
+    border-radius: 4px;
+    overflow-x: auto;
+    font-size: 12px;
+    line-height: 1.55;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    position: relative;
+  }
+  .code-block { position: relative; margin: 10px 0; }
+  .copy-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: #8b4513;
+    color: #fff;
+    border: none;
+    padding: 4px 10px;
+    font-size: 11px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-family: ui-monospace, monospace;
+    opacity: 0.85;
+  }
+  .copy-btn:hover { opacity: 1; }
+  .copy-btn.copied { background: #2d7a2d; }
+
+  ul.vocab { list-style: none; padding: 0; margin: 8px 0; }
+  ul.vocab li {
+    display: inline-block;
+    background: #fdf6e3;
+    border: 1px solid #e8d8a8;
+    padding: 3px 10px;
+    border-radius: 12px;
+    margin: 3px 4px 3px 0;
+    font-size: 12px;
+    font-family: ui-monospace, monospace;
+    color: #5a3a1c;
+  }
+
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13px; }
+  th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid #ece6d8; }
+  th { background: #fdf6e3; color: #5a3a1c; font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.3px; }
+  td code { font-family: ui-monospace, monospace; font-size: 12px; color: #8b4513; }
+
+  .rule { background: #fdf6e3; border-left: 3px solid #c08a3e; padding: 10px 14px; margin: 10px 0; border-radius: 0 4px 4px 0; font-size: 13px; }
+  .rule strong { color: #5a3a1c; }
+
+  .step { display: flex; gap: 12px; margin: 12px 0; }
+  .step-num {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    background: #8b4513;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 13px;
+  }
+  .step-body { flex: 1; padding-top: 3px; }
+
+  footer {
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid #e5e0d5;
+    color: #8b8b8b;
+    font-size: 12px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="version-badge">v1.1 · LOCKED</div>
+  <h1>Iraqi Maqam Golden List — Schema Specification</h1>
+  <p class="subtitle">500 authentic Iraqi dialect songs, 1970–1999 · maqam-primary, lahni-secondary</p>
+  <div class="meta-line">schema_version: iraqi_song_lyrics_alignment_v1.1  ·  locked 2026-12-25  ·  replaces v1.0</div>
+</header>
+
+<nav>
+  <a href="#vocab">1. Controlled Vocabularies</a>
+  <a href="#index">2. Track Index Schema</a>
+  <a href="#lyrics">3. Lyrics Alignment Schema</a>
+  <a href="#rules">4. Locked Rules</a>
+  <a href="#backfill">5. Backfill Plan</a>
+  <a href="#example">6. Complete Example</a>
+  <a href="#log">7. Version Log</a>
+</nav>
+
+<!-- ===================== SECTION 1 ===================== -->
+<section id="vocab">
+<h2>1. Controlled Vocabularies</h2>
+<p style="color:#6b6b6b; font-size:13px; margin-top:0;">All enum values used across the index and lyrics JSONs. Any value not in these lists is invalid.</p>
+
+<h3>1.1 maqam_fine</h3>
+<ul class="vocab">
+  <li>Rast</li><li>Bayati</li><li>Hijaz</li><li>Kurd</li><li>Saba</li><li>Sikah</li><li>Nahawand</li><li>Awj</li><li>Husayni</li><li>Suznak</li><li>Huzam</li><li>Bastanikar</li><li>Uzzal</li><li>Lami</li><li>Awj_Iraqi</li><li>Huzam_Iraqi</li>
+</ul>
+
+<h3>1.2 lahni (dialect subregion / regional song type)</h3>
+<ul class="vocab">
+  <li>baghdadi</li><li>gilit_baghdadi</li><li>rifi_south</li><li>basrawi</li><li>furat_middle</li><li>moslawi</li><li>koistani</li><li>jazrawi</li>
+</ul>
+<p style="font-size:12px; color:#6b6b6b;">Use <code>gilit_baghdadi</code> only for Iraqi Jewish-Baghdadi repertoire; <code>baghdadi</code> for general urban Baghdadi.</p>
+
+<h3>1.3 section_tags (Arabic primary, English alias)</h3>
+<table>
+  <tr><th>Arabic (use in <code>tag</code>)</th><th>English alias</th><th>Purpose</th></tr>
+  <tr><td><code>[المقدمة]</code></td><td><code>[Intro]</code></td><td>opening</td></tr>
+  <tr><td><code>[الموّال]</code></td><td><code>[Mawal]</code></td><td>free-rhythm prelude (maqam-establishing)</td></tr>
+  <tr><td><code>[المذهب]</code></td><td><code>[Chorus]</code></td><td>recurring refrain (madhhab)</td></tr>
+  <tr><td><code>[الكوبليه]</code></td><td><code>[Verse]</code></td><td>stanza (kuplī)</td></tr>
+  <tr><td><code>[الآلات]</code></td><td><code>[Instrumental]</code></td><td>taqsim / interlude</td></tr>
+  <tr><td><code>[القرار]</code></td><td><code>[Bridge]</code></td><td>bridge</td></tr>
+  <tr><td><code>[الخاتمة]</code></td><td><code>[Outro]</code></td><td>closing</td></tr>
+</table>
+
+<h3>1.4 performance_directives</h3>
+<ul class="vocab">
+  <li>[Mawal]</li><li>[Tahrir]</li><li>[Takhmis]</li><li>[Ad-lib]</li><li>[Layli]</li><li>[Instrumental]</li><li>[Breath]</li><li>[Silence]</li><li>[Tarab-Crescendo]</li>
+</ul>
+
+<h3>1.5 ensemble</h3>
+<ul class="vocab">
+  <li>tarab_orchestra</li><li>radio_orchestra</li><li>studio_small</li><li>live_concert</li><li>folk_field</li><li>cassette_backing</li><li>modern_orchestra</li>
+</ul>
+
+<h3>1.6 texture (vocal)</h3>
+<ul class="vocab">
+  <li>solo_female</li><li>solo_male</li><li>duet_mf</li><li>duet_ff</li><li>duet_mm</li><li>chorus_lead</li><li>ensemble</li>
+</ul>
+
+<h3>1.7 rhythm (iqa')</h3>
+<ul class="vocab">
+  <li>Maqsum</li><li>Wahda</li><li>Samai</li><li>Chiftetelli</li><li>Ayub</li><li>Masmudi</li><li>Baladi</li><li>Yarkah</li><li>Dawri</li><li>free_rhythm</li>
+</ul>
+
+<h3>1.8 gender (canonical)</h3>
+<ul class="vocab">
+  <li>female</li><li>male</li><li>duet_mf</li><li>ensemble</li><li>chorus</li><li>mixed</li>
+</ul>
+
+<h3>1.9 production_era</h3>
+<ul class="vocab">
+  <li>analog_tape_1960s</li><li>analog_tape_1970s</li><li>analog_tape_1980s</li><li>fm_broadcast_1970s</li><li>cassette_first_gen_1980s</li><li>digital_emerging_1990s</li><li>digital_full_1990s</li><li>digital_remaster_2000s_plus</li>
+</ul>
+
+<h3>1.10 audio_quality.fidelity_tier</h3>
+<ul class="vocab">
+  <li>studio_master</li><li>broadcast</li><li>cassette_dub</li><li>vinyl_rip</li><li>youtube_rip</li><li>mp3_192</li><li>mp3_320</li>
+</ul>
+
+<h3>1.11 tashkeel_status</h3>
+<ul class="vocab">
+  <li>none</li><li>selective</li><li>full</li><li>scholarly</li>
+</ul>
+
+<h3>1.12 year_production_confidence</h3>
+<ul class="vocab">
+  <li>low</li><li>medium</li><li>high</li>
+</ul>
+
+<h3>1.13 vocal_register</h3>
+<ul class="vocab">
+  <li>soprano</li><li>mezzo</li><li>contralto</li><li>tenor</li><li>baritone</li><li>bass</li>
+</ul>
+
+<h3>1.14 tape_saturation</h3>
+<ul class="vocab">
+  <li>none</li><li>subtle</li><li>moderate</li><li>heavy</li>
+</ul>
+</section>
+
+<!-- ===================== SECTION 2 ===================== -->
+<section id="index">
+<h2>2. Track Index JSON Schema</h2>
+<p style="color:#6b6b6b; font-size:13px;">One row per song in <code>the_golden_list/songs/GL-XXX…json</code>. Identifies the recording; carries no lyrics.</p>
+
+<div class="code-block">
+<button class="copy-btn" onclick="copyCode(this)">copy</button>
+<pre>{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Iraqi Maqam Track Index v1.1",
+  "type": "object",
+  "required": [
+    "golden_id", "rank", "title_ar", "title_en",
+    "artist_ar", "artist_en", "gender", "decade",
+    "dialect", "dialect_subregion", "maqam_hint",
+    "drive_status", "lyrics_status", "local_audio_path"
+  ],
+  "properties": {
+    "golden_id":     { "type": "string",  "pattern": "^GL-[0-9]{3}$" },
+    "rank":          { "type": "integer", "minimum": 1, "maximum": 500 },
+    "title_ar":      { "type": "string" },
+    "title_en":      { "type": "string" },
+    "artist_ar":     { "type": "string" },
+    "artist_en":     { "type": "string" },
+    "gender":        { "enum": ["female","male","duet_mf","ensemble","chorus","mixed"] },
+    "decade":        { "enum": ["1970s","1980s","1990s"] },
+    "year_approx":   { "type": "integer", "minimum": 1970, "maximum": 1999 },
+    "dialect":       { "const": "iraqi_arabic" },
+    "dialect_subregion": { "enum": ["baghdadi","gilit_baghdadi","rifi_south","basrawi","furat_middle","moslawi"] },
+    "fusha_excluded":{ "const": true },
+    "maqam_hint":    { "type": "string" },
+    "vocal_style":   { "type": "string", "description": "legacy single-string; being deprecated" },
+    "standard_tag_schema_status": { "const": "iraqi_song_lyrics_alignment_v1.1" },
+    "drive_status":  { "enum": ["on_drive_ready_clean","on_drive_needs_json_cleanup","on_drive_needs_lyrics","on_drive_audio_only_needs_json","to_source"] },
+    "has_existing_json":   { "type": "boolean" },
+    "lyrics_status": { "enum": ["needs_transcription_and_grid_validation","lyrics_populated_needs_time_alignment","transcribed_tashkeel_complete","populated_clean"] },
+    "local_audio_path": { "type": "string" },
+    "local_json_path":  { "type": "string" },
+    "sample_rate":   { "type": ["integer","null"] },
+    "bit_rate":      { "type": ["integer","null"] },
+    "duration_sec":  { "type": ["number","null"] },
+    "golden_json_file": { "type": "string" },
+    "golden_json_path": { "type": "string" }
+  }
+}</pre>
+</div>
+</section>
+
+<!-- ===================== SECTION 3 ===================== -->
+<section id="lyrics">
+<h2>3. Lyrics Alignment JSON Schema (v1.1)</h2>
+<p style="color:#6b6b6b; font-size:13px;">One file per song. Carries DAW-grade time alignment + vocal performance + voice/cover metadata + recording provenance.</p>
+
+<details>
+<summary>Track block</summary>
+<pre>{
+  "track": {
+    "type": "object",
+    "required": ["golden_id","order","title_arabic","title_english","singer_arabic","singer_english","language","dialect"],
+    "properties": {
+      "golden_id":       { "type": "string", "pattern": "^GL-[0-9]{3}$" },
+      "order":           { "type": "string" },
+      "title_arabic":    { "type": "string" },
+      "title_english":   { "type": "string" },
+      "singer_arabic":   { "type": "string" },
+      "singer_english":  { "type": "string" },
+      "language":        { "const": "Arabic" },
+      "dialect":         { "const": "Iraqi Arabic" },
+      "script_policy":   { "const": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text." },
+      "copyright_note":  { "type": "string" }
+    }
+  }
+}</pre>
+</details>
+
+<details>
+<summary>Global metadata block (bpm · production_era · audio_quality · voice_profile · cover candidates)</summary>
+<pre>{
+  "metadata_global": {
+    "type": "object",
+    "properties": {
+      "bpm": {
+        "type": "object",
+        "properties": {
+          "mawal":      { "type": ["null","integer"] },
+          "main_pulse": { "type": "integer" },
+          "avg":        { "type": "integer" },
+          "source":     { "enum": ["felt_pulse_chorus","felt_pulse_verse","click_track","human","auto_detected"] },
+          "confidence": { "enum": ["low","medium","high"] }
+        }
+      },
+      "rhythm":          { "type": "string", "description": "see §1.7" },
+      "maqam_fine":      { "type": "string", "description": "see §1.1" },
+      "lahni":           { "type": "string", "description": "see §1.2" },
+      "ensemble":        { "type": "string", "description": "see §1.5" },
+      "texture":         { "type": "string", "description": "see §1.6" },
+      "production_era":  { "type": "string", "description": "see §1.9" },
+      "recording_format":{ "type": "string" },
+      "remastered":      { "type": "boolean" },
+      "remaster_year":   { "type": ["integer","null"] },
+      "audio_quality": {
+        "type": "object",
+        "properties": {
+          "fidelity_tier":      { "enum": ["studio_master","broadcast","cassette_dub","vinyl_rip","youtube_rip","mp3_192","mp3_320"] },
+          "noise_floor_db":     { "type": "number" },
+          "dynamic_range_db":   { "type": "number" },
+          "tape_saturation":    { "enum": ["none","subtle","moderate","heavy"] },
+          "high_freq_rolloff_hz": { "type": "integer" },
+          "source_provenance":  { "type": "string" },
+          "source_provenance_url": { "type": "string" }
+        }
+      },
+      "year_production":          { "type": "integer" },
+      "year_production_source":   { "type": "string" },
+      "year_production_confidence": { "enum": ["low","medium","high"] },
+      "year_recording":           { "type": ["integer","null"] },
+      "year_release_first":       { "type": ["integer","null"] },
+      "year_release_format":      { "type": "string" },
+      "voice_gender_original":    { "enum": ["female","male"] },
+      "cover_gender_flexible":    { "type": "boolean" },
+      "gender_swap_octave_default": { "type": "integer" },
+      "gender_swap_notes_en":     { "type": "string" },
+      "voice_profile_original": {
+        "type": "object",
+        "properties": {
+          "gender":       { "type": "string" },
+          "register":     { "enum": ["soprano","mezzo","contralto","tenor","baritone","bass"] },
+          "timbre":       { "type": "array", "items": { "type": "string" } },
+          "range_semitones_est": { "type": "integer" },
+          "ornaments_native":   { "type": "array", "items": { "type": "string" } },
+          "reference_persona_ar": { "type": "string" },
+          "reference_persona_en": { "type": "string" }
+        }
+      },
+      "voice_candidates_for_cover": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "voice_id":       { "type": "string" },
+            "gender":         { "type": "string" },
+            "register":       { "type": "string" },
+            "timbre":         { "type": "array" },
+            "ornaments_required": { "type": "array" },
+            "octave_shift_from_original": { "type": "integer" },
+            "suitability_score": { "type": "number" },
+            "rationale_en":    { "type": "string" }
+          }
+        }
+      },
+      "cover_prompt_en": { "type": "string" },
+      "cover_prompt_ar": { "type": "string" },
+      "composer_ar":     { "type": "string" },
+      "composer_en":     { "type": "string" },
+      "lyricist_ar":     { "type": "string" },
+      "lyricist_en":     { "type": "string" },
+      "arranger_ar":     { "type": "string" },
+      "arranger_en":     { "type": "string" },
+      "label_ar":        { "type": "string" },
+      "label_en":        { "type": "string" },
+      "recording_location_ar": { "type": "string" },
+      "recording_location_en": { "type": "string" },
+      "ai_caption":      { "type": "string" },
+      "instrumentation": { "type": "array", "items": { "type": "string" } },
+      "youtube_url":     { "type": "string" },
+      "original_file":   { "type": "string" }
+    }
+  }
+}</pre>
+</details>
+
+<details>
+<summary>Tashkeel settings block</summary>
+<pre>{
+  "tashkeel_settings": {
+    "type": "object",
+    "properties": {
+      "tashkeel_status":         { "enum": ["none","selective","full","scholarly"] },
+      "tashkeel_dialect_caveats":{ "type": "string" },
+      "melisma_alignment_ready": { "type": "boolean" }
+    }
+  }
+}</pre>
+</details>
+
+<details>
+<summary>Sections → lines → words → syllables (with melisma + tahrir)</summary>
+<pre>{
+  "sections": {
+    "type": "array",
+    "items": {
+      "type": "object",
+      "required": ["section_id","tag","start","end"],
+      "properties": {
+        "section_id":            { "type": "string", "pattern": "^[a-z_]+_[0-9]{3}$" },
+        "tag":                   { "type": "string", "description": "Arabic primary, see §1.3" },
+        "section_description_en":{ "type": "string" },
+        "section_description_ar":{ "type": "string" },
+        "start":                 { "type": "string", "pattern": "^[0-9]{2}:[0-9]{2}.[0-9]{3}$" },
+        "end":                   { "type": "string", "pattern": "^[0-9]{2}:[0-9]{2}.[0-9]{3}$" },
+        "metadata": {
+          "type": "object",
+          "properties": {
+            "bpm":                  { "type": ["null","integer"] },
+            "rhythm":               { "type": "string" },
+            "maqam_fine":           { "type": "string" },
+            "poetic_meter":         { "type": "string" },
+            "performance_directives": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["line_id","start","end","words"],
+            "properties": {
+              "line_id":                   { "type": "string" },
+              "start":                     { "type": "string" },
+              "end":                       { "type": "string" },
+              "lyrics_arabic":             { "type": "string", "description": "plain, unvocalized" },
+              "lyrics_arabic_vocalized":   { "type": "string", "description": "fully vocalized with tashkeel" },
+              "dialect_normalized_arabic": { "type": "string" },
+              "phonetic_notes":            { "type": "string" },
+              "performance": {
+                "type": "object",
+                "properties": {
+                  "vocal_texture": { "type": "string" },
+                  "energy":        { "type": "string" },
+                  "ornaments":     { "type": "array", "items": { "type": "string" } }
+                }
+              },
+              "words": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required":

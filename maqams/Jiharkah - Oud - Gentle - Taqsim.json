@@ -1,0 +1,36 @@
+{
+  "maqam": "Jiharkah",
+  "maqam_family": "Rast branch",
+  "maqam_description": "Maqam Jiharkah is a gentle and poetic maqam from the Rast family with a tender, lyrical quality. It falls between the warmth of Rast and the romanticism of Nahawand, favored for intimate and expressive performances. On the Oud, Jiharkah is at its most expressive — the fretless neck allows full microtonal flexibility and ornamental depth.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered improvisation — the performer shapes the melody without rhythmic constraint, following the emotional arc of the maqam.",
+  "instruments": [
+    "Oud (short-neck lute)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Gentle",
+    "Poetic",
+    "Lyrical",
+    "Tender"
+  ],
+  "tempo_feel": "Moderate, lyrical",
+  "recording_notes": "Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption": "Maqam Jiharkah - Gentle Oud Solo. A Jiharkah maqam performance featuring Oud. Character: gentle, poetic. Recorded in solo iraqi maqam improvisation (taqsim) style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "jiharkah",
+    "lyrical",
+    "gentle",
+    "poetic",
+    "oud",
+    "taqsim",
+    "improvisation",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: jiharkah maqam training, oud timbre recognition, solo iraqi maqam improvisation (taqsim), free-rhythm melodic patterns.",
+  "clip_name": "Jiharkah - Oud - Gentle - Taqsim"
+}

@@ -1,0 +1,130 @@
+version: "1.0"
+name: "iraqi_golden_list_controlled_vocabulary"
+description: "Locked Controlled Vocabulary v1.0 for The Golden List (500 Authentic Iraqi Dialect Songs, 1970-1999)."
+bilingual_policy:
+  index_fields: "English transliteration, snake_case, machine-readable"
+  lyrics_section_tag: "Arabic primary in `tag` ([الموّال] not [Mawal]); English alias in `metadata.section_type_en`"
+  fusha_policy: "strictly_excluded_zero_fusha"
+
+maqam:
+  principal:
+    - Rast
+    - Bayati
+    - Hijaz
+    - Kurd
+    - Saba
+    - Sikah
+    - Nahawand
+    - Awj
+    - Ajam
+  iraqi_specific:
+    - Husayni
+    - Suznak
+    - Huzam
+    - Bastanikar
+    - Uzzal
+    - Lami
+    - Dasht
+
+dialect_subregion:
+  canonical:
+    - baghdadi
+    - rifi_south
+    - basrawi
+    - furat_middle
+    - moslawi
+  optional_narrow:
+    - koistani
+    - jazrawi
+    - gilit_baghdadi
+
+section_tags:
+  "[المقدمة]":
+    en: "[Intro]"
+    section_type_en: "Intro"
+    section_id_prefix: "intro"
+    use_for: "opening"
+  "[الموّال]":
+    en: "[Mawal]"
+    section_type_en: "Mawal"
+    section_id_prefix: "mawal"
+    use_for: "free-rhythm prelude"
+  "[المذهب]":
+    en: "[Chorus]"
+    section_type_en: "Chorus"
+    section_id_prefix: "madhab"
+    use_for: "recurring refrain"
+  "[الكوبليه]":
+    en: "[Verse]"
+    section_type_en: "Verse"
+    section_id_prefix: "kupli"
+    use_for: "stanza"
+  "[الآلات]":
+    en: "[Instrumental]"
+    section_type_en: "Instrumental"
+    section_id_prefix: "instrumental"
+    use_for: "taqsim / interlude"
+  "[الخاتمة]":
+    en: "[Outro]"
+    section_type_en: "Outro"
+    section_id_prefix: "outro"
+    use_for: "closing"
+  "[القرار]":
+    en: "[Bridge]"
+    section_type_en: "Bridge"
+    section_id_prefix: "qarar"
+    use_for: "bridge (if present)"
+
+performance_directives:
+  - "[Mawal]"
+  - "[Tahrir]"
+  - "[Takhmis]"
+  - "[Ad-lib]"
+  - "[Layli]"
+  - "[Instrumental]"
+  - "[Breath]"
+  - "[Silence]"
+  - "[Tarab-Crescendo]"
+
+vocal_style_split:
+  era:
+    - "1970s"
+    - "1980s"
+    - "1990s"
+  ensemble:
+    - tarab_orchestra
+    - radio_orchestra
+    - studio_small
+    - live_concert
+    - folk_field
+  texture:
+    - solo_female
+    - solo_male
+    - duet_mf
+    - chorus_lead
+
+rhythm:
+  - Maqsum
+  - Wahda
+  - Samai
+  - Chiftetelli
+  - Ayub
+  - Masmudi
+  - Baladi
+  - Yarkah
+  - Dawri
+
+poetic_meter_hints:
+  - mutaqarib
+  - ramal
+  - hazaj
+  - munsarih
+  - sarf
+  - instrumental
+
+gender:
+  - female
+  - male
+  - duet_mf
+  - ensemble
+  - chorus

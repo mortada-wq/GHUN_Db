@@ -1,0 +1,31 @@
+{
+  "caption": "1990s Baghdadi Acoustic Folk-Pop in Maqam Bayati with microtonal Arabic intonation. Driven by a hacha rumba fusion percussion groove at 122 BPM. Features Nylon-string Spanish Guitar (primary melodic and rhythmic driver), Joza. Sung by a warm, weathered, raspy, and deeply resonant male vocal in gilit baghdadi Iraqi Arabic with shajan ornamentation, conveying \"shajan\" (sweet sorrow/melancholy) mixed with fragile \"farah\" (joy).",
+  "bpm": 122,
+  "keyscale": "",
+  "timesignature": "3",
+  "language": "ar",
+  "duration": 325,
+  "title_ar": "خطار",
+  "artist_ar": "إلهام المدفعي",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1990s Baghdadi Acoustic Folk-Pop in Maqam Bayati with microtonal Arabic intonation. Driven by a hacha rumba fusion percussion groove at 122 BPM. Features Nylon-string Spanish Guitar (primary melodic and rhythmic driver), Joza. Sung by a warm, weathered, raspy, and deeply resonant male vocal in gilit baghdadi Iraqi Arabic with shajan ornamentation, conveying \"shajan\" (sweet sorrow/melancholy) mixed with fragile \"farah\" (joy).",
+      "lyrics": "[Intro - Spanish Guitar, Darbuka, Riq, Acoustic]\n\n[Verse 1 - Close-mic intimacy, conversational but deeply]\nخَطَّارْ عِدْنَا الْفَرَحْ\nنِعْلِگْ صَوَانِي شْمُوعْ\n\n[Chorus - Joza weaves around the vocal]\nخَافَنْ يَمُرْ بِالْعَگِدْ\nرَشِّ الْعَگِدْ بِدْمُوعْ\n\n[Verse 2 - Bass provides a soft, walking counter-melody, Heavy]\nيَا گَلْبِي وَيْنِ الْحَزِنْ\nحَدَرِ الْحَدَرِ مَرْفُوعْ\nدُومَكْ تَوِنْ وِنَّتَكْ\nتِبْچِي بِدَمَعْ مَفْجُوعْ\n\n[Instrumental Break]",
+      "vocal_language": "ar",
+      "bpm": 122,
+      "keyscale": "",
+      "timesignature": "3",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

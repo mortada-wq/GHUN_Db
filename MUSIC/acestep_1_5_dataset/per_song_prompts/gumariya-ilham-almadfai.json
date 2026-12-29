@@ -1,0 +1,31 @@
+{
+  "caption": "contemporary tv studio authentic Iraqi Tarab in Maqam Ambient Bayati Rast Family with microtonal Arabic intonation. Driven by a ambient malfouf folk percussion groove at 105 BPM. Features warm nylon-string acoustic guitar blended with Iraqi oud, qanun, darbuka, riq, and khashaba. Features a relaxed, charismatic Baghdadi baritone vocal over acoustic guitar and Iraqi percussion in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 105,
+  "keyscale": "",
+  "timesignature": "2",
+  "language": "ar",
+  "duration": 120,
+  "title_ar": "گمرية",
+  "artist_ar": "إلهام المدفعي",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "contemporary tv studio authentic Iraqi Tarab in Maqam Ambient Bayati Rast Family with microtonal Arabic intonation. Driven by a ambient malfouf folk percussion groove at 105 BPM. Features warm nylon-string acoustic guitar blended with Iraqi oud, qanun, darbuka, riq, and khashaba. Features a relaxed, charismatic Baghdadi baritone vocal over acoustic guitar and Iraqi percussion in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Verse - Welcoming, clear articulation, formal]\nأَهْلًا وَسَهْلًا بِيكْ أُسْتَاذْنَا الكَبِيرْ إِلْهَامْ مِدْفَعِي\n\n[Verse - Ambient oud and strings continue, serving as a soft sonic cushion, Informal, warm, and brief]\nأَهْلًا وَسَهْلًا. هَلَو. هَيْتُ.\n\n[Verse - Clear, inquisitive, prompting a reflective]\nأُسْتَاذْ إِلْهَامْ، انْتَبَهْتْ إِلَى إِنُّهُ بِالمُؤْتَمَرْ الصَّحَفِي حْكَيْتْ عَنْ كْثِيرْ ذِكْرَيَاتْ عَنْ هَذِهِ المَدِينَة.\n\n[Verse - Explanatory, drawing on historical detail, slightly]\nأَوَّلًا كَانَتْ اسْتِقْرَارْ اجْتِمَاعِي مَوْجُودْ هْنَايَا. وَكَانَتْ شَرِكَاتْ النَّفِطْ لِلْمُوَظَّفِينَ الإنْكِلِيزْ لِلْمَاعَرْفْ شْنُو كَذَا كَذَا كَذَا فَكَانْ كُلّ فِئَة عِنْدْهُمْ فَدْ مَجَالْ التَّرْفِيهْ.\n\n[Verse - The ambient music continues its subtle]\nوَالله صَحِيحْ هُوَ بَسْ أَنَا لَاحَظْتْ الطَّمَاطَا بَعْدَهَا مَا صَارَتْ غَالِيَة. كُلّهَا بَعْدَهَا نَفْسْ الشِّي. أَحْلَى شِي فِي هَذَا البَلَدْ هَذَا يَعْنِي شَطْ الْعَرَبْ.\n\n[Verse - Ambient oud and strings support the reflective tone, Expressing empathy and the universal]\nبِالعَكْسْ ذُولَاكَ اِجَوْ كَأَنَّمَا هَذَا حِلْمْهُمْ إِنُّهُ يْشُوفُونَ هَالمَدِينَة الحِلْوَة.\n\n[Verse - The subtle instrumental bed]\nهَذَا أَهَمّ شِي عِنْدْنَا.\n\n[Verse - The background string and oud elements continue, Expressing optimism for the future, a common]\nإِنْشَاءَ الله فِي أَقْرَبْ وَقْتْ.",
+      "vocal_language": "ar",
+      "bpm": 105,
+      "keyscale": "",
+      "timesignature": "2",
+      "duration": 120,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

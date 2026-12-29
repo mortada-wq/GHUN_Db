@@ -1,0 +1,35 @@
+{
+  "maqam": "Bayati",
+  "maqam_family": "Bayati",
+  "maqam_description": "Maqam Bayati — the quintessential Iraqi maqam of earthy, heavy sorrow and nostalgia. The 'Georgina' series presents curated, studio-quality performances of each maqam. Take 2 represents a refined iteration of the Bayati performance, potentially differing in dynamics, ornamentation, or tempo from other takes.",
+  "iqa": "Wahda / Iraqi Maqsum (4/4)",
+  "iqa_description": "A steady, mid-tempo 4/4 rhythmic pattern characteristic of the Iraqi song tradition. Provides the emotional foundation without overpowering the melodic line.",
+  "instruments": [
+    "Georgina ensemble — likely Oud, Santur or Violin, Percussion"
+  ],
+  "style": "Georgina series — Bayati",
+  "region": "Iraq — studio recording",
+  "mood": [
+    "Sorrowful",
+    "Earthy",
+    "Heavy",
+    "Nostalgic"
+  ],
+  "tempo_feel": "Mid-tempo, heavy",
+  "recording_notes": "Georgina series Take 2 — refined Bayati performance.",
+  "caption": "Take 2 of a Maqam Bayati performance from the Georgina curated series. Embodies the quintessential Iraqi musical soul — earthy, heavy with Shajan (inherent sorrow), and deeply rooted in the Bayati mode's characteristic quarter-tone sadness.",
+  "tags": [
+    "bayati",
+    "georgina",
+    "take-2",
+    "iraqi-maqam",
+    "sorrow",
+    "haneen",
+    "shajan",
+    "studio",
+    "classical"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Bayati maqam core training, Georgina series style, Iraqi maqam studio performance.",
+  "clip_name": "Bayati - Georgina Ensemble - Sorrowful - Classical"
+}

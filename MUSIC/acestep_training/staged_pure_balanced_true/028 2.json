@@ -1,0 +1,12 @@
+{
+  "audio_path": "028.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati in Taqsim form with Muharrer rhythm featuring Joza. Mood: Mournful, Deeply sorrowful, Meditative, Raw. Authentic microtonal Arabic quarter-tone intonation. A solo Joza taqsim in Maqam Bayati from the Basra tradition. The Joza's raw, plaintive gut-string sound navigates the quarter-tones of Bayati with deep Shajan (inherent sorrow). One of the most emotionally authentic sounds in all of Iraqi music. Arabic mode: maqām bayyāt (مقام بَيّات), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins chahārgāh on chahārgāh (III). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "tags": "basra, joza, taqsim, bayati, solo, improvisation, southern-iraq, sorrow, haneen, shajan, spike-fiddle, instrumental, solo-taqsim-basra-joza-tradition, basra-southern-iraq, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-bayyat",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām bayyāt",
+  "duration": 30.0,
+  "maqam": "Bayati",
+  "diarmaqar_ids": [
+    "maqam_bayyat"
+  ]
+}

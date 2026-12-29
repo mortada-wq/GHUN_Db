@@ -1,0 +1,21 @@
+{
+  "caption": "Traditional Baghdadi Classical Iraqi Maqam vocal recital in Maqam Husayni & Awj (مقام الحسيني والأوج) with authentic Iraqi microtonal intonation. Accompanied by acoustic Chalghi Baghdadi ensemble (hammered santur, weeping bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq) supporting a commanding Iraqi Maqam vocal delivering free-rhythm tahrir exposition, meyana climax, and traditional basta.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 43,
+  "family": "classical_maqam",
+  "class_id": "maqam_husayni_awj",
+  "tawr_or_maqam_en": "Maqam Husayni & Awj",
+  "tawr_or_maqam_ar": "مقام الحسيني والأوج",
+  "poetic_form": "qasida_tahrir",
+  "register": "fusha_maqam",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "youtube_url": "https://www.youtube.com/watch?v=BjZ5FtgGPug",
+  "youtube_title": "الاستاذ محمد القبانجي   مقام الحسيني   طُلتَ يا ليلُ ولم تبدي صباحا",
+  "slice_window": "35s-73s"
+}

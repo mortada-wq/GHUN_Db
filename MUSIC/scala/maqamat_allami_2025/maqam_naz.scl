@@ -1,0 +1,20 @@
+! maqam_naz.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām nāz (مقام ناز)
+! Family: rāst | Tonic: rāst
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām nāz (rāst) - Allami 2025 - DiArMaqAr
+ 8
+!
+ 203.910002
+ 356.863093
+ 498.044999
+ 590.223716
+ 701.955001
+ 905.865003
+ 1019.558026
+ 2/1

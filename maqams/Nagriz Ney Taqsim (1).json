@@ -1,0 +1,35 @@
+{
+  "maqam": "Nagriz",
+  "maqam_family": "Nawa Athar branch / independent",
+  "maqam_description": "Maqam Nagriz features a distinctive augmented second between scale degrees 4 and 5. Ney taqsim — soulful and spiritual.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free taqsim — spiritual woodwind improvisation.",
+  "instruments": [
+    "Ney (end-blown flute)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Soulful",
+    "Spiritual",
+    "Searching",
+    "Noble"
+  ],
+  "tempo_feel": "Free, soulful",
+  "recording_notes": "Nagriz Ney Taqsim — alternate take.",
+  "caption": "Nagriz Ney Taqsim — alternate take. Ney in rare Maqam Nagriz, free taqsim.",
+  "tags": [
+    "nagriz",
+    "niqriz",
+    "ney",
+    "taqsim",
+    "soulful",
+    "rare-maqam",
+    "alternate-take",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Nagriz maqam, Ney taqsim. Alternate take.",
+  "clip_name": "Nagriz Ney Taqsim (1)"
+}

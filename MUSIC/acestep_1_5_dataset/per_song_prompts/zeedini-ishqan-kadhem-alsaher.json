@@ -1,0 +1,31 @@
+{
+  "caption": "1990s authentic Iraqi Tarab in Maqam Bayat with microtonal Arabic intonation. Driven by a Wahda percussion groove at 106 BPM. Features lush Middle Eastern strings, solo Iraqi oud, qanun, nay, deep bass, and crisp khashaba and darbuka. Features a dramatic, wide-ranging Iraqi romantic baritone-tenor vocal in Gilit Baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 106,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 453,
+  "title_ar": "زيديني عشقاً",
+  "artist_ar": "كاظم الساهر",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1990s authentic Iraqi Tarab in Maqam Bayat with microtonal Arabic intonation. Driven by a Wahda percussion groove at 106 BPM. Features lush Middle Eastern strings, solo Iraqi oud, qanun, nay, deep bass, and crisp khashaba and darbuka. Features a dramatic, wide-ranging Iraqi romantic baritone-tenor vocal in Gilit Baghdadi Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Intro]\n\n[Verse 1 - Qanun, Santur, Joza/Violin provide delicate melodic counterpoints, Delivered with deep]\nزيديني عشقاً زيديني\nيا أحلى نوباتِ جُنوني زيديني\n\n[Verse 2 - More dramatic and pleading]\nزيديني غرقاً يا سيدتي\nإنَّ البحرَ يُناديني\nزيديني موتاً علّ الموتِ\nإذا يقتلُني يُحييني\n\n[Chorus - Powerful, resonant chest]\nزيديني عشقاً زيديني\nيا أحلى نوباتِ جُنوني زيديني\n\n[Verse 3 - Qanun and Joza/Violin engage in more intricate melodic]\nويا أحلى امرأةٍ بين نساءِ الكَونِ أحبيني\nويا من أحببتكِ حتّى احترَقَ الحُبُّ أحبيني\n\n[Verse 5 - Strings swell and recede, Delivered with resolute]\nإن كُنتِ تُريدينَ السكنى\nأسكنتُكِ في ضوءِ عُيوني\nوحبُّكِ خارطتي حبُّكِ خارطتي\nما عادت خارطةُ العالمِ تعنيني\n\n[Verse 6 - The Joza/Violin carries a somber melodic line, Delivered with gravitas and deep]\nأنا أقدمُ عاصمةٍ للحزنِ\nوجرحي نقشٌ فرعوني\nووجعي يمتدُّ\nكسربِ حَمامٍ من بغدادَ إلى الصينِ\n\n[Verse 9 - Qanun and Santur play more ethereal, questioning melodies, Delivered with a mix of wonder and]\nيا طعمَ الثلجِ وطعمَ النارِ\nونكهةَ شَكّي ويقيني\nأشعرُ بالخوفِ أشعرُ بالخوفِ\nمن المجهولِ فآويني\n\n[Verse 12 - Delivered with a soaring, almost desperate]\nفأنا من بدءِ التكوينِ\nأبحثُ عن وطنٍ لجَبيني\nعن حُبِّ امرأةٍ يأخذني\nبحدودِ الشمسِ ويرميني\n\n[Verse 14]\nوضَعيني مِشطاً عاجياً\nفي عُتمةِ شعركِ وانسيني\nمن أجلِكِ اعتقتُ نسائي\nوتركتُ التاريخَ ورائي\nوشطبتُ شهادةَ ميلادي\nوقطّعتُ جميعَ شراييني\n\n[Chorus - Ultimate Tarab and emotional]\nزيديني عشقاً زيديني\nيا أحلى نوباتِ جُنوني زيديني\nزيديني",
+      "vocal_language": "ar",
+      "bpm": 106,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

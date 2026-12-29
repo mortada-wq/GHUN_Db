@@ -1,0 +1,22 @@
+! maqam_shawq_afza.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām shawq afzā (مقام شَوق أفزا)
+! Family: mahrān | Tonic: ʿajam ʿushayrān
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām shawq afzā (ʿajam ʿushayrān) - Allami 2025 - DiArMaqAr
+ 10
+!
+ 180.441974
+ 292.173259
+ 384.351975
+ 496.083261
+ 537.305066
+ 566.755687
+ 678.486973
+ 770.665689
+ 1086.306976
+ 2/1

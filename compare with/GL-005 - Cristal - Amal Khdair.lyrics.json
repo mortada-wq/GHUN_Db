@@ -1,0 +1,1537 @@
+{
+  "schema_version": "iraqi_song_lyrics_alignment_v1",
+  "status": "transcribed_tashkeel_complete",
+  "source_media_file": "cristal-amal-khdair.mp3",
+  "track": {
+    "golden_id": "GL-005",
+    "order": "005",
+    "title_english": "Cristal",
+    "singer_english": "Amal Khdair",
+    "title_arabic": "كريستال",
+    "singer_arabic": "أمل خضير",
+    "gender": "female",
+    "era": "1970s",
+    "year_approx": 1978,
+    "ensemble": "tarab_orchestra",
+    "texture": "solo_female",
+    "language": "Arabic",
+    "dialect": "Iraqi Arabic",
+    "dialect_subregion": "baghdadi",
+    "fusha_excluded": true,
+    "repertoire_notes": "",
+    "drive_status": "on_drive_ready_clean",
+    "local_audio_path": "/Users/mortadagzar/Documents/allsahib/chun/MUSIC/iraqi_authentic_songs/cristal-amal-khdair.mp3",
+    "audio_fingerprint": {
+      "sample_rate": 48000,
+      "bit_rate": 192000,
+      "duration_sec": 213.31,
+      "channels": 2,
+      "codec": "mp3"
+    },
+    "script_policy": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text.",
+    "copyright_note": "Fill only from an authorized transcription/source or your own transcription from the recording."
+  },
+  "global_musical_metadata": {
+    "bpm": 82,
+    "rhythm": "Wahda",
+    "maqam_or_key": "Kurd",
+    "poetic_meter": "",
+    "ticks_per_beat": 480,
+    "time_signature": "4/4"
+  },
+  "sections": [
+    {
+      "section_id": "intro_001",
+      "tag": "[Intro]",
+      "start": "00:00.000",
+      "end": "00:34.200",
+      "metadata": {
+        "bpm": 82,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "madhhab_001",
+      "tag": "[المذهب]",
+      "start": "00:34.200",
+      "end": "00:59.000",
+      "metadata": {
+        "bpm": 82,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_001",
+          "start": "00:34.200",
+          "end": "00:38.700",
+          "lyrics_arabic": "مَرَّة مَرْنِي الطَّيْف نَسْمَة عَلَى جِنِح",
+          "dialect_normalized_arabic": "مرة مرني الطيف نسمة على جنح",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَرَّة",
+              "start": "00:34.200",
+              "end": "00:34.814",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرْنِي",
+              "start": "00:34.814",
+              "end": "00:35.632",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الطَّيْف",
+              "start": "00:35.632",
+              "end": "00:36.655",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "نَسْمَة",
+              "start": "00:36.655",
+              "end": "00:37.473",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "00:37.473",
+              "end": "00:38.086",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "جِنِح",
+              "start": "00:38.086",
+              "end": "00:38.700",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_002",
+          "start": "00:39.000",
+          "end": "00:43.500",
+          "lyrics_arabic": "بَلَّل عْيُونِي بْدَمْعَتَيْن الصُّبُح",
+          "dialect_normalized_arabic": "بلل عيوني بدمعتين الصبح",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "بَلَّل",
+              "start": "00:39.000",
+              "end": "00:39.675",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عْيُونِي",
+              "start": "00:39.675",
+              "end": "00:40.800",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بْدَمْعَتَيْن",
+              "start": "00:40.800",
+              "end": "00:42.375",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الصُّبُح",
+              "start": "00:42.375",
+              "end": "00:43.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_003",
+          "start": "00:44.000",
+          "end": "00:48.600",
+          "lyrics_arabic": "وَمَرَّة مَرْنِي الطَّيْف نَسْمَة عَلَى جِنِح",
+          "dialect_normalized_arabic": "ومرة مرني الطيف نسمة على جنح",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وَمَرَّة",
+              "start": "00:44.000",
+              "end": "00:44.800",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرْنِي",
+              "start": "00:44.800",
+              "end": "00:45.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الطَّيْف",
+              "start": "00:45.600",
+              "end": "00:46.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "نَسْمَة",
+              "start": "00:46.600",
+              "end": "00:47.400",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "00:47.400",
+              "end": "00:48.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "جِنِح",
+              "start": "00:48.000",
+              "end": "00:48.600",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_004",
+          "start": "00:48.800",
+          "end": "00:53.500",
+          "lyrics_arabic": "بَلَّل عْيُونِي بْدَمْعَتَيْن الصُّبُح",
+          "dialect_normalized_arabic": "بلل عيوني بدمعتين الصبح",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "بَلَّل",
+              "start": "00:48.800",
+              "end": "00:49.505",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عْيُونِي",
+              "start": "00:49.505",
+              "end": "00:50.680",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بْدَمْعَتَيْن",
+              "start": "00:50.680",
+              "end": "00:52.325",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الصُّبُح",
+              "start": "00:52.325",
+              "end": "00:53.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_005",
+          "start": "00:53.800",
+          "end": "00:59.000",
+          "lyrics_arabic": "سُولَف بْهِيدَة عَلَى رُوحِي الْغَافْيَة سْوَالِف عِرِس",
+          "dialect_normalized_arabic": "سولف بهيدة على روحي الغافية سوالف عرس",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "سُولَف",
+              "start": "00:53.800",
+              "end": "00:54.471",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بْهِيدَة",
+              "start": "00:54.471",
+              "end": "00:55.310",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَى",
+              "start": "00:55.310",
+              "end": "00:55.813",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "رُوحِي",
+              "start": "00:55.813",
+              "end": "00:56.484",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْغَافْيَة",
+              "start": "00:56.484",
+              "end": "00:57.658",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْوَالِف",
+              "start": "00:57.658",
+              "end": "00:58.497",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عِرِس",
+              "start": "00:58.497",
+              "end": "00:59.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "refrain_001",
+      "tag": "[لازمة]",
+      "start": "00:59.000",
+      "end": "01:09.500",
+      "metadata": {
+        "bpm": 82,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_006",
+          "start": "00:59.000",
+          "end": "01:02.000",
+          "lyrics_arabic": "چَانَت الْگِدْلَة ذَهَب",
+          "dialect_normalized_arabic": "چانت الگدلة ذهب",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "چَانَت",
+              "start": "00:59.000",
+              "end": "00:59.923",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْگِدْلَة",
+              "start": "00:59.923",
+              "end": "01:01.308",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذَهَب",
+              "start": "01:01.308",
+              "end": "01:02.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_007",
+          "start": "01:02.000",
+          "end": "01:05.600",
+          "lyrics_arabic": "صَارَت الدِّنْيَا كْرِيسْتَال وَشَمِس",
+          "dialect_normalized_arabic": "صارت الدنيا كريستال وشمس",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَارَت",
+              "start": "01:02.000",
+              "end": "01:02.686",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدِّنْيَا",
+              "start": "01:02.686",
+              "end": "01:03.714",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "كْرِيسْتَال",
+              "start": "01:03.714",
+              "end": "01:04.914",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَشَمِس",
+              "start": "01:04.914",
+              "end": "01:05.600",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_008",
+          "start": "01:05.600",
+          "end": "01:09.500",
+          "lyrics_arabic": "صَارَت الدِّنْيَا كْرِيسْتَال وَشَمِس",
+          "dialect_normalized_arabic": "صارت الدنيا كريستال وشمس",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَارَت",
+              "start": "01:05.600",
+              "end": "01:06.343",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدِّنْيَا",
+              "start": "01:06.343",
+              "end": "01:07.457",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "كْرِيسْتَال",
+              "start": "01:07.457",
+              "end": "01:08.757",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَشَمِس",
+              "start": "01:08.757",
+              "end": "01:09.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_001",
+      "tag": "[Instrumental]",
+      "start": "01:09.500",
+      "end": "01:38.200",
+      "metadata": {
+        "bpm": 82,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "couplet_001",
+      "tag": "[الكوبليه]",
+      "start": "01:38.200",
+      "end": "02:03.300",
+      "metadata": {
+        "bpm": 82,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_009",
+          "start": "01:38.200",
+          "end": "01:42.800",
+          "lyrics_arabic": "مَرَّة مَرْنِي الطَّيْف وَبْثُوبِي الْجِدِيد",
+          "dialect_normalized_arabic": "مرة مرني الطيف وبثوبي الجديد",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَرَّة",
+              "start": "01:38.200",
+              "end": "01:38.775",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرْنِي",
+              "start": "01:38.775",
+              "end": "01:39.542",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الطَّيْف",
+              "start": "01:39.542",
+              "end": "01:40.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَبْثُوبِي",
+              "start": "01:40.500",
+              "end": "01:41.650",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْجِدِيد",
+              "start": "01:41.650",
+              "end": "01:42.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_010",
+          "start": "01:43.200",
+          "end": "01:47.800",
+          "lyrics_arabic": "خَضَّر بْرُوحِي گُمَر وَهْلَال عِيد",
+          "dialect_normalized_arabic": "خضر بروحي گمر وهلال عيد",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "خَضَّر",
+              "start": "01:43.200",
+              "end": "01:43.926",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بْرُوحِي",
+              "start": "01:43.926",
+              "end": "01:45.137",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "گُمَر",
+              "start": "01:45.137",
+              "end": "01:45.863",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَهْلَال",
+              "start": "01:45.863",
+              "end": "01:47.074",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عِيد",
+              "start": "01:47.074",
+              "end": "01:47.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_011",
+          "start": "01:48.300",
+          "end": "01:52.800",
+          "lyrics_arabic": "مَرَّة مَرْنِي الطَّيْف وَبْثُوبِي الْجِدِيد",
+          "dialect_normalized_arabic": "مرة مرني الطيف وبثوبي الجديد",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَرَّة",
+              "start": "01:48.300",
+              "end": "01:48.862",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرْنِي",
+              "start": "01:48.862",
+              "end": "01:49.612",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الطَّيْف",
+              "start": "01:49.612",
+              "end": "01:50.550",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَبْثُوبِي",
+              "start": "01:50.550",
+              "end": "01:51.675",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْجِدِيد",
+              "start": "01:51.675",
+              "end": "01:52.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_012",
+          "start": "01:53.200",
+          "end": "01:57.800",
+          "lyrics_arabic": "خَضَّر بْرُوحِي گُمَر وَهْلَال عِيد",
+          "dialect_normalized_arabic": "خضر بروحي گمر وهلال عيد",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "خَضَّر",
+              "start": "01:53.200",
+              "end": "01:53.926",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بْرُوحِي",
+              "start": "01:53.926",
+              "end": "01:55.137",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "گُمَر",
+              "start": "01:55.137",
+              "end": "01:55.863",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَهْلَال",
+              "start": "01:55.863",
+              "end": "01:57.074",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عِيد",
+              "start": "01:57.074",
+              "end": "01:57.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_013",
+          "start": "01:58.200",
+          "end": "02:03.300",
+          "lyrics_arabic": "وَآنَا وَصَّيْتَه وَعَدْنِي وَگَال نَرْجَعْلِچ سَوَا",
+          "dialect_normalized_arabic": "وآنا وصيته وعدني وگال نرجعلچ سوا",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وَآنَا",
+              "start": "01:58.200",
+              "end": "01:58.956",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَصَّيْتَه",
+              "start": "01:58.956",
+              "end": "01:59.900",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَعَدْنِي",
+              "start": "01:59.900",
+              "end": "02:00.844",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَگَال",
+              "start": "02:00.844",
+              "end": "02:01.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "نَرْجَعْلِچ",
+              "start": "02:01.600",
+              "end": "02:02.733",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سَوَا",
+              "start": "02:02.733",
+              "end": "02:03.300",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "refrain_002",
+      "tag": "[لازمة]",
+      "start": "02:03.400",
+      "end": "02:13.600",
+      "metadata": {
+        "bpm": 82,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_014",
+          "start": "02:03.400",
+          "end": "02:06.100",
+          "lyrics_arabic": "چَانَت الْگِدْلَة ذَهَب",
+          "dialect_normalized_arabic": "چانت الگدلة ذهب",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "چَانَت",
+              "start": "02:03.400",
+              "end": "02:04.231",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْگِدْلَة",
+              "start": "02:04.231",
+              "end": "02:05.477",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذَهَب",
+              "start": "02:05.477",
+              "end": "02:06.100",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_015",
+          "start": "02:06.100",
+          "end": "02:09.700",
+          "lyrics_arabic": "صَارَت الدِّنْيَا كْرِيسْتَال وَضُوَة",
+          "dialect_normalized_arabic": "صارت الدنيا كريستال وضوة",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَارَت",
+              "start": "02:06.100",
+              "end": "02:06.786",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدِّنْيَا",
+              "start": "02:06.786",
+              "end": "02:07.814",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "كْرِيسْتَال",
+              "start": "02:07.814",
+              "end": "02:09.014",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَضُوَة",
+              "start": "02:09.014",
+              "end": "02:09.700",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_016",
+          "start": "02:09.800",
+          "end": "02:13.600",
+          "lyrics_arabic": "صَارَت الدِّنْيَا كْرِيسْتَال وَضُوَة",
+          "dialect_normalized_arabic": "صارت الدنيا كريستال وضوة",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَارَت",
+              "start": "02:09.800",
+              "end": "02:10.524",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدِّنْيَا",
+              "start": "02:10.524",
+              "end": "02:11.610",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "كْرِيسْتَال",
+              "start": "02:11.610",
+              "end": "02:12.876",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَضُوَة",
+              "start": "02:12.876",
+              "end": "02:13.600",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_002",
+      "tag": "[Instrumental]",
+      "start": "02:13.600",
+      "end": "02:42.800",
+      "metadata": {
+        "bpm": 82,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "couplet_002",
+      "tag": "[الكوبليه]",
+      "start": "02:42.800",
+      "end": "03:07.800",
+      "metadata": {
+        "bpm": 82,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_017",
+          "start": "02:42.800",
+          "end": "02:47.500",
+          "lyrics_arabic": "مَرَّة مَرْنِي الطَّيْف وَبْثُوبِي الْجِدِيد",
+          "dialect_normalized_arabic": "مرة مرني الطيف وبثوبي الجديد",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَرَّة",
+              "start": "02:42.800",
+              "end": "02:43.388",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرْنِي",
+              "start": "02:43.388",
+              "end": "02:44.171",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الطَّيْف",
+              "start": "02:44.171",
+              "end": "02:45.150",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَبْثُوبِي",
+              "start": "02:45.150",
+              "end": "02:46.325",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْجِدِيد",
+              "start": "02:46.325",
+              "end": "02:47.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_018",
+          "start": "02:48.000",
+          "end": "02:52.500",
+          "lyrics_arabic": "خَضَّر بْرُوحِي گُمَر وَهْلَال عِيد",
+          "dialect_normalized_arabic": "خضر بروحي گمر وهلال عيد",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "خَضَّر",
+              "start": "02:48.000",
+              "end": "02:48.711",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بْرُوحِي",
+              "start": "02:48.711",
+              "end": "02:49.895",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "گُمَر",
+              "start": "02:49.895",
+              "end": "02:50.605",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَهْلَال",
+              "start": "02:50.605",
+              "end": "02:51.789",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عِيد",
+              "start": "02:51.789",
+              "end": "02:52.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_019",
+          "start": "02:53.000",
+          "end": "02:57.500",
+          "lyrics_arabic": "مَرَّة مَرْنِي الطَّيْف وَبْثُوبِي الْجِدِيد",
+          "dialect_normalized_arabic": "مرة مرني الطيف وبثوبي الجديد",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مَرَّة",
+              "start": "02:53.000",
+              "end": "02:53.562",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرْنِي",
+              "start": "02:53.562",
+              "end": "02:54.312",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الطَّيْف",
+              "start": "02:54.312",
+              "end": "02:55.250",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَبْثُوبِي",
+              "start": "02:55.250",
+              "end": "02:56.375",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْجِدِيد",
+              "start": "02:56.375",
+              "end": "02:57.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_020",
+          "start": "02:58.000",
+          "end": "03:02.500",
+          "lyrics_arabic": "خَضَّر بْرُوحِي گُمَر وَهْلَال عِيد",
+          "dialect_normalized_arabic": "خضر بروحي گمر وهلال عيد",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "خَضَّر",
+              "start": "02:58.000",
+              "end": "02:58.711",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بْرُوحِي",
+              "start": "02:58.711",
+              "end": "02:59.895",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "گُمَر",
+              "start": "02:59.895",
+              "end": "03:00.605",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَهْلَال",
+              "start": "03:00.605",
+              "end": "03:01.789",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عِيد",
+              "start": "03:01.789",
+              "end": "03:02.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_021",
+          "start": "03:03.000",
+          "end": "03:07.800",
+          "lyrics_arabic": "وَآنَا وَصَّيْتَه وَعَدْنِي وَگَال نَرْجَعْلِچ سَوَا",
+          "dialect_normalized_arabic": "وآنا وصيته وعدني وگال نرجعلچ سوا",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وَآنَا",
+              "start": "03:03.000",
+              "end": "03:03.711",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَصَّيْتَه",
+              "start": "03:03.711",
+              "end": "03:04.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَعَدْنِي",
+              "start": "03:04.600",
+              "end": "03:05.489",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَگَال",
+              "start": "03:05.489",
+              "end": "03:06.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "نَرْجَعْلِچ",
+              "start": "03:06.200",
+              "end": "03:07.267",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سَوَا",
+              "start": "03:07.267",
+              "end": "03:07.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "refrain_003",
+      "tag": "[لازمة]",
+      "start": "03:08.000",
+      "end": "03:33.000",
+      "metadata": {
+        "bpm": 82,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Kurd",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_022",
+          "start": "03:08.000",
+          "end": "03:11.000",
+          "lyrics_arabic": "چَانَت الْگِدْلَة ذَهَب",
+          "dialect_normalized_arabic": "چانت الگدلة ذهب",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "چَانَت",
+              "start": "03:08.000",
+              "end": "03:08.923",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْگِدْلَة",
+              "start": "03:08.923",
+              "end": "03:10.308",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذَهَب",
+              "start": "03:10.308",
+              "end": "03:11.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_023",
+          "start": "03:11.000",
+          "end": "03:14.500",
+          "lyrics_arabic": "صَارَت الدِّنْيَا كْرِيسْتَال وَضُوَة",
+          "dialect_normalized_arabic": "صارت الدنيا كريستال وضوة",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَارَت",
+              "start": "03:11.000",
+              "end": "03:11.667",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدِّنْيَا",
+              "start": "03:11.667",
+              "end": "03:12.667",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "كْرِيسْتَال",
+              "start": "03:12.667",
+              "end": "03:13.833",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَضُوَة",
+              "start": "03:13.833",
+              "end": "03:14.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_024",
+          "start": "03:14.500",
+          "end": "03:18.200",
+          "lyrics_arabic": "صَارَت الدِّنْيَا كْرِيسْتَال وَضُوَة",
+          "dialect_normalized_arabic": "صارت الدنيا كريستال وضوة",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَارَت",
+              "start": "03:14.500",
+              "end": "03:15.205",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدِّنْيَا",
+              "start": "03:15.205",
+              "end": "03:16.262",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "كْرِيسْتَال",
+              "start": "03:16.262",
+              "end": "03:17.495",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَضُوَة",
+              "start": "03:17.495",
+              "end": "03:18.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_025",
+          "start": "03:18.200",
+          "end": "03:21.800",
+          "lyrics_arabic": "صَارَت الدِّنْيَا كْرِيسْتَال وَضُوَة",
+          "dialect_normalized_arabic": "صارت الدنيا كريستال وضوة",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَارَت",
+              "start": "03:18.200",
+              "end": "03:18.886",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدِّنْيَا",
+              "start": "03:18.886",
+              "end": "03:19.914",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "كْرِيسْتَال",
+              "start": "03:19.914",
+              "end": "03:21.114",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَضُوَة",
+              "start": "03:21.114",
+              "end": "03:21.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_026",
+          "start": "03:21.800",
+          "end": "03:25.400",
+          "lyrics_arabic": "صَارَت الدِّنْيَا كْرِيسْتَال وَضُوَة",
+          "dialect_normalized_arabic": "صارت الدنيا كريستال وضوة",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَارَت",
+              "start": "03:21.800",
+              "end": "03:22.486",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدِّنْيَا",
+              "start": "03:22.486",
+              "end": "03:23.514",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "كْرِيسْتَال",
+              "start": "03:23.514",
+              "end": "03:24.714",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَضُوَة",
+              "start": "03:24.714",
+              "end": "03:25.400",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_027",
+          "start": "03:25.400",
+          "end": "03:29.000",
+          "lyrics_arabic": "صَارَت الدِّنْيَا كْرِيسْتَال وَضُوَة",
+          "dialect_normalized_arabic": "صارت الدنيا كريستال وضوة",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَارَت",
+              "start": "03:25.400",
+              "end": "03:26.086",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدِّنْيَا",
+              "start": "03:26.086",
+              "end": "03:27.114",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "كْرِيسْتَال",
+              "start": "03:27.114",
+              "end": "03:28.314",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَضُوَة",
+              "start": "03:28.314",
+              "end": "03:29.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_028",
+          "start": "03:29.000",
+          "end": "03:33.000",
+          "lyrics_arabic": "صَارَت الدِّنْيَا كْرِيسْتَال وَضُوَة",
+          "dialect_normalized_arabic": "صارت الدنيا كريستال وضوة",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَارَت",
+              "start": "03:29.000",
+              "end": "03:29.762",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدِّنْيَا",
+              "start": "03:29.762",
+              "end": "03:30.905",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "كْرِيسْتَال",
+              "start": "03:30.905",
+              "end": "03:32.238",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَضُوَة",
+              "start": "03:32.238",
+              "end": "03:33.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": {
+    "step_1_structural_prosodic_segmentation": "Break the track into explicit sections such as [Intro], [Mawal], [المذهب], [الكوبليه], [Chorus], and [Instrumental]. Add bpm, rhythm, maqam/key, and poetic meter for each section.",
+    "step_2_time_aligned_formatting": "Replace placeholder times with exact MM:SS.ms start/end timestamps at section, line, and word level.",
+    "step_3_phonetic_dialect_normalization": "Keep lyric text in Arabic script. Use Iraqi dialect mappings such as گ or چ only when they match the sung pronunciation.",
+    "step_4_vocal_performance_directives": "Annotate non-lyrical vocal traits such as [Mawal], [Tahrir], [Ad-lib], breath, vocal texture, and energy shifts.",
+    "step_5_grid_validation_daw_export": "After timing is complete, export markers_with_lines.mid or a CSV cue sheet synced to bpm/ticks_per_beat and validate in a DAW."
+  },
+  "daw_export": {
+    "markers_csv_file": "cristal-amal-khdair.mp3.markers.csv",
+    "markers_midi_file": "cristal-amal-khdair.mp3.markers_with_lines.mid",
+    "validation_status": "not_started"
+  },
+  "vocab_version": "1.0",
+  "audio_audit": {
+    "audited_at_utc": "2026-12-21T08:21:39.370414+00:00",
+    "audio_listened": true,
+    "audio_matches_title_and_artist": true,
+    "actual_song_detected": "",
+    "previous_lyrics_verdict": "inaccurate_or_incomplete",
+    "audit_notes": "Confirmed authentic recording of Cristal (كريستال) by Amal Khdair. Existing JSON only contained 5 unaligned partial lines of the opening section with wording errors (جناح instead of جنح, missing چانت الگدلة ذهب and صارت الدنيا) and omitted all repeats and both verses; transcribed full performance with timestamps and Case C Iraqi Arabic tashkil.",
+    "tashkeel_standard": "iraqi_ammiyya_case_c",
+    "validator_status": "PASS",
+    "harakat_coverage_pct": 100.0,
+    "critical_errors": [],
+    "warnings": [],
+    "tashkeel_status": "pending_human_approval"
+  }
+}

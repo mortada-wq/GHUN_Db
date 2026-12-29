@@ -1,0 +1,1937 @@
+{
+  "maqam": {
+    "id": "71",
+    "idName": "maqam_shahnaz",
+    "displayName": "maqām shahnāz",
+    "version": "2026-07-28T10:41:23.423Z",
+    "isBaseForm": true,
+    "formType": "base",
+    "displayNameAr": "مقام شَهناز"
+  },
+  "family": {
+    "idName": "hijaz",
+    "displayName": "ḥijāz",
+    "displayNameAr": "حِجاز"
+  },
+  "tonic": {
+    "idName": "dugah",
+    "displayName": "dūgāh",
+    "displayNameAr": "دوكاه"
+  },
+  "stats": {
+    "numberOfTranspositions": 0,
+    "numberOfPitchClasses": 10,
+    "numberOfMaqamModulations": 61,
+    "numberOfAjnasModulations": 24
+  },
+  "characteristics": {
+    "isOctaveRepeating": false,
+    "hasAsymmetricDescending": true,
+    "hasSuyur": true
+  },
+  "availableTranspositions": [],
+  "availableOctaveRenderings": [
+    {
+      "idName": "maqam_shahnaz_al_qarar_dugah",
+      "displayName": "maqām shahnāz al-qarār dūgāh",
+      "displayNameAr": "مقام شَهناز القَرار دوكاه",
+      "formType": "octaveRendering",
+      "tonic": {
+        "idName": "qarar_dugah",
+        "displayName": "qarār dūgāh",
+        "displayNameAr": "قَرار دوكاه"
+      }
+    },
+    {
+      "idName": "maqam_shahnaz_al_muhayyar",
+      "displayName": "maqām shahnāz al-muḥayyar",
+      "displayNameAr": "مقام شَهناز المُحَيَّر",
+      "formType": "octaveRendering",
+      "tonic": {
+        "idName": "muhayyar",
+        "displayName": "muḥayyar",
+        "displayNameAr": "مُحَيَّر"
+      }
+    }
+  ],
+  "comments": {
+    "english": "This maqām's data is compiled from al-Shawwā (1946:66). al-Ḥilū's maqāmāt chapter carries no analysis of maqām shahnāz.\n\nal-Shawwā builds the maqām from three ajnās. He names \"jins nagham ḥijāz on the degree dūgāh\" first, then \"jins nagham ḥijāz on the degree ḥusaynī\", then \"jins būselīk on the degree muḥayyar\" (1946:66). The first gives dūgāh, kurdī, ḥijāz and nawā, and the second gives ḥusaynī, ʿajam, shahnāz and muḥayyar. They are two ḥijāz tetrachords standing apart, nawā closing the first and ḥusaynī opening the second a whole tone above it.\n\nHis two columns agree through muḥayyar and part at the top two degrees. The parting comes from his third jins, which changes between the directions. In the ascent it is jins būselīk on muḥayyar, which gives jawāb nīm būselīk and māhūrān. In the descent it is jins ḥijāz on muḥayyar, which gives sunbuleh/zawāl and jawāb ḥijāz, and those are the two degrees his descending column prints. His description of the descent states it directly, that \"a jins ḥijāz is rendered on muḥayyar, then on ḥusaynī, and it ends by rendering ḥijāz on dūgāh\" (1946:66).\n\nHe prints his ninth ascending degree as nīm būselīk. It is recorded here as jawāb nīm būselīk, the octave his third jins requires. He prints his tenth ascending degree as buzurk. That degree lies one comma below jawāb nīm būselīk, so the column would descend at its final step, and jins būselīk on muḥayyar closes on māhūrān. The printed reading is judged an error, and the degree is corrected to māhūrān in the note names recorded here. al-Shawwā's own use of the name is unstable. In maqām sūznāk he glosses his top descending degree \"buzurk, the jawāb of segāh\" (1946:30), while in maqām ṣafā he opens \"from the degree buzurk, that is, the jawāb of chahārgāh\" (1946:95), which is māhūrān. Maqām ḥijāz carries the same printed pair at its ninth and tenth degrees as maqām shahnāz, and is corrected the same way. Two of his other entries close on māhūrān and their tenth degree is not in question, maqām ʿarḍibār (1946:79) and maqām bayyāt ʿarabān (1946:73).\n\nal-Shawwā names no junction degree in this maqām. The degree ḥusaynī is assigned here as ghammāz, being the tonic of his second jins ḥijāz. His sayr opens by rendering ḥijāz on ḥusaynī, entered from muḥayyar with a touch of the shahnāz position (1946:66). Nawā closes his first jins and takes no further part in his analysis.\n\nal-Ḥilū names the maqām once. In his analysis of maqām ḥusaynī ʿushayrān he writes that presenting jins ḥiṣār on dūgāh and jins ḥijāz on ḥusaynī serves \"only to distinguish this maqām from its look-alike, maqām shahnāz transposed onto ʿushayrān al-ḥusaynī\" (1961:99).",
+    "arabic": "جُمعت بيانات هذا المقام من الشوا (1946: 66). ولم يضع الحلو تحليلاً لمقام شاهناز في فصل مقاماته.\n\nيبني الشوا هذا المقام من ثلاثة اجناس. يسمي اولاً «جنس نغم حجاز على صوت الدوكاه»، ثم «جنس نغم حجاز على صوت الحسينى»، ثم «جنس بوسليك على صوت المحير» (1946: 66). يعطي الاول الدوكاه والكردي والحجاز والنوا، ويعطي الثاني الحسيني والعجم والشاهناز والمحير. وهما جنسا حجاز منفصلان، تختم النوا الاول وتفتتح الحسيني الثاني على مسافة طنينية كاملة فوقها.\n\nيتفق عمودا جدوله حتى المحير ويفترقان في الدرجتين الاخيرتين. وسبب هذا الافتراق جنسه الثالث، اذ يتغير بين الاتجاهين. ففي الصعود هو جنس بوسليك على المحير، ويعطي جواب نيم بوسليك وماهوران. وفي الهبوط هو جنس حجاز على المحير، ويعطي سنبله/زوال وجواب حجاز، وهما الدرجتان اللتان يطبعهما عموده الهابط. ويقول وصفه للهبوط ذلك صراحة، اذ «يعمل جنس حجاز على المحير ثم على الحسينى وينتهى بعمل حجاز على الدوكاه» (1946: 66).\n\nويطبع درجته التاسعة صعوداً نيم بوسليك. وقد أُثبتت الدرجة هنا جواب نيم بوسليك، وهو الديوان الذي يقتضيه جنسه الثالث. ويطبع درجته العاشرة صعوداً بزرك. وهي تقع دون جواب نيم بوسليك بفاصلة واحدة، فيهبط العمود في خطوته الاخيرة، وجنس البوسليك على المحير ينتهي على ماهوران. ويُعدّ المطبوع خطأً، وقد صُحّحت الدرجة الى ماهوران في اسماء النغمات المثبتة هنا. واستعمال الشوا لهذا الاسم غير مستقر. ففي مقام سوزناك يشرح درجته العليا هبوطاً بقوله «بزرك ، جواب ثيه كاه ،» (1946: 30)، بينما يبدأ مقام صفا «من صوت البزرك أى جواب الجهاركاه» (1946: 95)، وهو ماهوران. ويطبع مقام حجاز الزوج نفسه في درجتيه التاسعة والعاشرة كما في مقام شاهناز، وقد صُحّح على النحو نفسه. وتنتهي مدونتان اخريان له على ماهوران ولا اشكال في درجتهما العاشرة، مقام عرضبار (1946: 79) ومقام بيات عربان (1946: 73).\n\nولا يسمي الشوا درجة وصل في هذا المقام. وقد اعتُمد الحسيني هنا غمازاً، وهو قرار جنسه الثاني الحجاز. ويفتتح سيره بعمل حجاز على الحسيني، داخلاً اليه من المحير مع لمس عربة الشاهناز (1946: 66). اما النوا فتختم جنسه الاول ولا دور لها بعد ذلك في تحليله.\n\nويذكر الحلو هذا المقام مرة واحدة. ففي تحليله لمقام حسيني عشيران يقول ان اظهار جنس الحصار على الدوكاه وجنس الحجاز على الحسيني ليس «الا لتميز هذا المقام عن شبيهه مقام الشاهناز المصوّر على عشيران الحسيني» (1961: 99)."
+  },
+  "sources": [
+    {
+      "sourceId": "alshawwa_1946",
+      "page": "66"
+    }
+  ],
+  "pitchData": {
+    "ascending": [
+      {
+        "pitchClassIndex": 4,
+        "octave": 1,
+        "scaleDegree": "I",
+        "noteName": "dugah",
+        "noteNameDisplay": "dūgāh",
+        "noteNameDisplayAr": "دوكاه",
+        "englishName": "D3",
+        "solfege": "Re3",
+        "abjadName": "",
+        "fraction": "9/8",
+        "cents": 203.91000173077484,
+        "decimalRatio": 1.125,
+        "stringLength": 8888.888888888889,
+        "frequency": 146.66625,
+        "fretDivision": "1111.111",
+        "midiNoteDecimal": 49.98040080849078,
+        "midiNotePlusCentsDeviation": "50 -2.0",
+        "centsDeviation": -1.9599191509220146,
+        "ipnReferenceNoteName": "D"
+      },
+      {
+        "pitchClassIndex": 6,
+        "octave": 1,
+        "scaleDegree": "II",
+        "noteName": "kurdi",
+        "noteNameDisplay": "kurdī",
+        "noteNameDisplayAr": "كُردي",
+        "englishName": "Eb3",
+        "solfege": "Mib3",
+        "abjadName": "",
+        "fraction": "6/5",
+        "cents": 315.64128700055255,
+        "decimalRatio": 1.2,
+        "stringLength": 8333.333333333334,
+        "frequency": 156.444,
+        "fretDivision": "1666.667",
+        "midiNoteDecimal": 51.09771366118855,
+        "midiNotePlusCentsDeviation": "51 +9.8",
+        "centsDeviation": 9.771366118855235,
+        "ipnReferenceNoteName": "Eb"
+      },
+      {
+        "pitchClassIndex": 12,
+        "octave": 1,
+        "scaleDegree": "III",
+        "noteName": "hijaz",
+        "noteNameDisplay": "ḥijāz",
+        "noteNameDisplayAr": "حِجاز",
+        "englishName": "F#3",
+        "solfege": "Fa#3",
+        "abjadName": "",
+        "fraction": "45/32",
+        "cents": 590.2237155956096,
+        "decimalRatio": 1.40625,
+        "stringLength": 7111.111111111111,
+        "frequency": 183.33281250000002,
+        "fretDivision": "2888.889",
+        "midiNoteDecimal": 53.843537947139126,
+        "midiNotePlusCentsDeviation": "54 -15.6",
+        "centsDeviation": -15.646205286087696,
+        "ipnReferenceNoteName": "F#"
+      },
+      {
+        "pitchClassIndex": 14,
+        "octave": 1,
+        "scaleDegree": "IV",
+        "noteName": "nawa",
+        "noteNameDisplay": "nawā",
+        "noteNameDisplayAr": "نوى",
+        "englishName": "G3",
+        "solfege": "Sol3",
+        "abjadName": "",
+        "fraction": "3/2",
+        "cents": 701.9550008653874,
+        "decimalRatio": 1.5,
+        "stringLength": 6666.666666666667,
+        "frequency": 195.555,
+        "fretDivision": "3333.333",
+        "midiNoteDecimal": 54.960850799836905,
+        "midiNotePlusCentsDeviation": "55 -3.9",
+        "centsDeviation": -3.9149200163090963,
+        "ipnReferenceNoteName": "G"
+      },
+      {
+        "pitchClassIndex": 18,
+        "octave": 1,
+        "scaleDegree": "V",
+        "noteName": "husayni",
+        "noteNameDisplay": "ḥusaynī",
+        "noteNameDisplayAr": "حُسَيني",
+        "englishName": "A3",
+        "solfege": "La3",
+        "abjadName": "",
+        "fraction": "27/16",
+        "cents": 905.8650025961623,
+        "decimalRatio": 1.6875,
+        "stringLength": 5925.925925925926,
+        "frequency": 219.99937500000001,
+        "fretDivision": "4074.074",
+        "midiNoteDecimal": 56.99995081714465,
+        "midiNotePlusCentsDeviation": "57 -0.0",
+        "centsDeviation": -0.004918285534800304,
+        "ipnReferenceNoteName": "A"
+      },
+      {
+        "pitchClassIndex": 20,
+        "octave": 1,
+        "scaleDegree": "VI",
+        "noteName": "ajam",
+        "noteNameDisplay": "ʿajam",
+        "noteNameDisplayAr": "عَجَم",
+        "englishName": "Bb3",
+        "solfege": "Sib3",
+        "abjadName": "",
+        "fraction": "883/490",
+        "cents": 1019.5580263750745,
+        "decimalRatio": 1.8020408163265307,
+        "stringLength": 5549.263873159683,
+        "frequency": 234.93206122448981,
+        "fretDivision": "4450.736",
+        "midiNoteDecimal": 58.136881054933774,
+        "midiNotePlusCentsDeviation": "58 +13.7",
+        "centsDeviation": 13.688105493377188,
+        "ipnReferenceNoteName": "Bb"
+      },
+      {
+        "pitchClassIndex": 2,
+        "octave": 2,
+        "scaleDegree": "VII",
+        "noteName": "shahnaz",
+        "noteNameDisplay": "shahnāz",
+        "noteNameDisplayAr": "شَهناز",
+        "englishName": "C#4",
+        "solfege": "Do#4",
+        "abjadName": "",
+        "fraction": "32/15",
+        "cents": 1311.7312852697778,
+        "decimalRatio": 2.1333333333333333,
+        "stringLength": 4687.5,
+        "frequency": 278.12266666666665,
+        "fretDivision": "5312.500",
+        "midiNoteDecimal": 61.058613643880804,
+        "midiNotePlusCentsDeviation": "61 +5.9",
+        "centsDeviation": 5.861364388080716,
+        "ipnReferenceNoteName": "C#"
+      },
+      {
+        "pitchClassIndex": 4,
+        "octave": 2,
+        "scaleDegree": "VIII",
+        "noteName": "muhayyar",
+        "noteNameDisplay": "muḥayyar",
+        "noteNameDisplayAr": "مُحَيَّر",
+        "englishName": "D4",
+        "solfege": "Re4",
+        "abjadName": "",
+        "fraction": "9/4",
+        "cents": 1403.9100017307749,
+        "decimalRatio": 2.25,
+        "stringLength": 4444.444444444444,
+        "frequency": 293.3325,
+        "fretDivision": "5555.556",
+        "midiNoteDecimal": 61.98040080849078,
+        "midiNotePlusCentsDeviation": "62 -2.0",
+        "centsDeviation": -1.9599191509222071,
+        "ipnReferenceNoteName": "D"
+      },
+      {
+        "pitchClassIndex": 8,
+        "octave": 2,
+        "scaleDegree": "IX",
+        "noteName": "jawab_nim_buselik",
+        "noteNameDisplay": "jawāb nīm būselīk",
+        "noteNameDisplayAr": "جَواب نيم بوسِليك",
+        "englishName": "E-4",
+        "solfege": "Mi-4",
+        "abjadName": "",
+        "fraction": "5/2",
+        "cents": 1586.3137138648349,
+        "decimalRatio": 2.5,
+        "stringLength": 4000,
+        "frequency": 325.925,
+        "fretDivision": "6000.000",
+        "midiNoteDecimal": 63.80443792983138,
+        "midiNotePlusCentsDeviation": "64 -19.6",
+        "centsDeviation": -19.55620701686202,
+        "ipnReferenceNoteName": "E"
+      },
+      {
+        "pitchClassIndex": 10,
+        "octave": 2,
+        "scaleDegree": "X",
+        "noteName": "mahuran",
+        "noteNameDisplay": "māhūrān",
+        "noteNameDisplayAr": "ماهوران",
+        "englishName": "F4",
+        "solfege": "Fa4",
+        "abjadName": "",
+        "fraction": "8/3",
+        "cents": 1698.0449991346125,
+        "decimalRatio": 2.6666666666666665,
+        "stringLength": 3750,
+        "frequency": 347.6533333333333,
+        "fretDivision": "6250.000",
+        "midiNoteDecimal": 64.92175078252916,
+        "midiNotePlusCentsDeviation": "65 -7.8",
+        "centsDeviation": -7.824921747084253,
+        "ipnReferenceNoteName": "F"
+      }
+    ],
+    "descending": [
+      {
+        "pitchClassIndex": 12,
+        "octave": 2,
+        "scaleDegree": "X",
+        "noteName": "jawab_hijaz",
+        "noteNameDisplay": "jawāb ḥijāz",
+        "noteNameDisplayAr": "جَواب حِجاز",
+        "englishName": "F#4",
+        "solfege": "Fa#4",
+        "abjadName": "",
+        "fraction": "45/16",
+        "cents": 1790.2237155956097,
+        "decimalRatio": 2.8125,
+        "stringLength": 3555.5555555555557,
+        "frequency": 366.66562500000003,
+        "fretDivision": "6444.444",
+        "midiNoteDecimal": 65.84353794713913,
+        "midiNotePlusCentsDeviation": "66 -15.6",
+        "centsDeviation": -15.646205286087696,
+        "ipnReferenceNoteName": "F#"
+      },
+      {
+        "pitchClassIndex": 6,
+        "octave": 2,
+        "scaleDegree": "IX",
+        "noteName": "sunbuleh_zawal",
+        "noteNameDisplay": "sunbuleh/zawāl",
+        "noteNameDisplayAr": "سُنبُله/زَوال",
+        "englishName": "Eb4",
+        "solfege": "Mib4",
+        "abjadName": "",
+        "fraction": "12/5",
+        "cents": 1515.6412870005524,
+        "decimalRatio": 2.4,
+        "stringLength": 4166.666666666667,
+        "frequency": 312.888,
+        "fretDivision": "5833.333",
+        "midiNoteDecimal": 63.09771366118855,
+        "midiNotePlusCentsDeviation": "63 +9.8",
+        "centsDeviation": 9.771366118855235,
+        "ipnReferenceNoteName": "Eb"
+      },
+      {
+        "pitchClassIndex": 4,
+        "octave": 2,
+        "scaleDegree": "VIII",
+        "noteName": "muhayyar",
+        "noteNameDisplay": "muḥayyar",
+        "noteNameDisplayAr": "مُحَيَّر",
+        "englishName": "D4",
+        "solfege": "Re4",
+        "abjadName": "",
+        "fraction": "9/4",
+        "cents": 1403.9100017307749,
+        "decimalRatio": 2.25,
+        "stringLength": 4444.444444444444,
+        "frequency": 293.3325,
+        "fretDivision": "5555.556",
+        "midiNoteDecimal": 61.98040080849078,
+        "midiNotePlusCentsDeviation": "62 -2.0",
+        "centsDeviation": -1.9599191509222071,
+        "ipnReferenceNoteName": "D"
+      },
+      {
+        "pitchClassIndex": 2,
+        "octave": 2,
+        "scaleDegree": "VII",
+        "noteName": "shahnaz",
+        "noteNameDisplay": "shahnāz",
+        "noteNameDisplayAr": "شَهناز",
+        "englishName": "C#4",
+        "solfege": "Do#4",
+        "abjadName": "",
+        "fraction": "32/15",
+        "cents": 1311.7312852697778,
+        "decimalRatio": 2.1333333333333333,
+        "stringLength": 4687.5,
+        "frequency": 278.12266666666665,
+        "fretDivision": "5312.500",
+        "midiNoteDecimal": 61.058613643880804,
+        "midiNotePlusCentsDeviation": "61 +5.9",
+        "centsDeviation": 5.861364388080716,
+        "ipnReferenceNoteName": "C#"
+      },
+      {
+        "pitchClassIndex": 20,
+        "octave": 1,
+        "scaleDegree": "VI",
+        "noteName": "ajam",
+        "noteNameDisplay": "ʿajam",
+        "noteNameDisplayAr": "عَجَم",
+        "englishName": "Bb3",
+        "solfege": "Sib3",
+        "abjadName": "",
+        "fraction": "883/490",
+        "cents": 1019.5580263750745,
+        "decimalRatio": 1.8020408163265307,
+        "stringLength": 5549.263873159683,
+        "frequency": 234.93206122448981,
+        "fretDivision": "4450.736",
+        "midiNoteDecimal": 58.136881054933774,
+        "midiNotePlusCentsDeviation": "58 +13.7",
+        "centsDeviation": 13.688105493377188,
+        "ipnReferenceNoteName": "Bb"
+      },
+      {
+        "pitchClassIndex": 18,
+        "octave": 1,
+        "scaleDegree": "V",
+        "noteName": "husayni",
+        "noteNameDisplay": "ḥusaynī",
+        "noteNameDisplayAr": "حُسَيني",
+        "englishName": "A3",
+        "solfege": "La3",
+        "abjadName": "",
+        "fraction": "27/16",
+        "cents": 905.8650025961623,
+        "decimalRatio": 1.6875,
+        "stringLength": 5925.925925925926,
+        "frequency": 219.99937500000001,
+        "fretDivision": "4074.074",
+        "midiNoteDecimal": 56.99995081714465,
+        "midiNotePlusCentsDeviation": "57 -0.0",
+        "centsDeviation": -0.004918285534800304,
+        "ipnReferenceNoteName": "A"
+      },
+      {
+        "pitchClassIndex": 14,
+        "octave": 1,
+        "scaleDegree": "IV",
+        "noteName": "nawa",
+        "noteNameDisplay": "nawā",
+        "noteNameDisplayAr": "نوى",
+        "englishName": "G3",
+        "solfege": "Sol3",
+        "abjadName": "",
+        "fraction": "3/2",
+        "cents": 701.9550008653874,
+        "decimalRatio": 1.5,
+        "stringLength": 6666.666666666667,
+        "frequency": 195.555,
+        "fretDivision": "3333.333",
+        "midiNoteDecimal": 54.960850799836905,
+        "midiNotePlusCentsDeviation": "55 -3.9",
+        "centsDeviation": -3.9149200163090963,
+        "ipnReferenceNoteName": "G"
+      },
+      {
+        "pitchClassIndex": 12,
+        "octave": 1,
+        "scaleDegree": "III",
+        "noteName": "hijaz",
+        "noteNameDisplay": "ḥijāz",
+        "noteNameDisplayAr": "حِجاز",
+        "englishName": "F#3",
+        "solfege": "Fa#3",
+        "abjadName": "",
+        "fraction": "45/32",
+        "cents": 590.2237155956096,
+        "decimalRatio": 1.40625,
+        "stringLength": 7111.111111111111,
+        "frequency": 183.33281250000002,
+        "fretDivision": "2888.889",
+        "midiNoteDecimal": 53.843537947139126,
+        "midiNotePlusCentsDeviation": "54 -15.6",
+        "centsDeviation": -15.646205286087696,
+        "ipnReferenceNoteName": "F#"
+      },
+      {
+        "pitchClassIndex": 6,
+        "octave": 1,
+        "scaleDegree": "II",
+        "noteName": "kurdi",
+        "noteNameDisplay": "kurdī",
+        "noteNameDisplayAr": "كُردي",
+        "englishName": "Eb3",
+        "solfege": "Mib3",
+        "abjadName": "",
+        "fraction": "6/5",
+        "cents": 315.64128700055255,
+        "decimalRatio": 1.2,
+        "stringLength": 8333.333333333334,
+        "frequency": 156.444,
+        "fretDivision": "1666.667",
+        "midiNoteDecimal": 51.09771366118855,
+        "midiNotePlusCentsDeviation": "51 +9.8",
+        "centsDeviation": 9.771366118855235,
+        "ipnReferenceNoteName": "Eb"
+      },
+      {
+        "pitchClassIndex": 4,
+        "octave": 1,
+        "scaleDegree": "I",
+        "noteName": "dugah",
+        "noteNameDisplay": "dūgāh",
+        "noteNameDisplayAr": "دوكاه",
+        "englishName": "D3",
+        "solfege": "Re3",
+        "abjadName": "",
+        "fraction": "9/8",
+        "cents": 203.91000173077484,
+        "decimalRatio": 1.125,
+        "stringLength": 8888.888888888889,
+        "frequency": 146.66625,
+        "fretDivision": "1111.111",
+        "midiNoteDecimal": 49.98040080849078,
+        "midiNotePlusCentsDeviation": "50 -2.0",
+        "centsDeviation": -1.9599191509220146,
+        "ipnReferenceNoteName": "D"
+      }
+    ]
+  },
+  "intervals": {
+    "ascending": [
+      {
+        "fraction": "16/15",
+        "cents": 111.73128526977771,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": -555.5555555555547,
+        "fretDivision": 555.5559999999998
+      },
+      {
+        "fraction": "75/64",
+        "cents": 274.5824285950571,
+        "decimalRatio": 1.171875,
+        "stringLength": -1222.2222222222226,
+        "fretDivision": 1222.2220000000002
+      },
+      {
+        "fraction": "16/15",
+        "cents": 111.7312852697778,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": -444.44444444444434,
+        "fretDivision": 444.44399999999996
+      },
+      {
+        "fraction": "9/8",
+        "cents": 203.91000173077487,
+        "decimalRatio": 1.125,
+        "stringLength": -740.7407407407409,
+        "fretDivision": 740.741
+      },
+      {
+        "fraction": "7064/6615",
+        "cents": 113.69302377891222,
+        "decimalRatio": 1.0678760393046107,
+        "stringLength": -376.6620527662435,
+        "fretDivision": 376.6619999999998
+      },
+      {
+        "fraction": "3136/2649",
+        "cents": 292.1732588947033,
+        "decimalRatio": 1.183842959607399,
+        "stringLength": -861.7638731596826,
+        "fretDivision": 861.7640000000001
+      },
+      {
+        "fraction": "135/128",
+        "cents": 92.17871646099707,
+        "decimalRatio": 1.0546875,
+        "stringLength": -243.05555555555566,
+        "fretDivision": 243.05599999999959
+      },
+      {
+        "fraction": "10/9",
+        "cents": 182.40371213406002,
+        "decimalRatio": 1.1111111111111112,
+        "stringLength": -444.44444444444434,
+        "fretDivision": 444.4440000000004
+      },
+      {
+        "fraction": "16/15",
+        "cents": 111.73128526977757,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": -250,
+        "fretDivision": 250
+      }
+    ],
+    "descending": [
+      {
+        "fraction": "75/64",
+        "cents": 274.5824285950573,
+        "decimalRatio": 1.171875,
+        "stringLength": -611.1111111111113,
+        "fretDivision": 611.1110000000008
+      },
+      {
+        "fraction": "16/15",
+        "cents": 111.73128526977757,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": -277.7777777777774,
+        "fretDivision": 277.77700000000004
+      },
+      {
+        "fraction": "135/128",
+        "cents": 92.17871646099707,
+        "decimalRatio": 1.0546875,
+        "stringLength": -243.05555555555566,
+        "fretDivision": 243.05599999999959
+      },
+      {
+        "fraction": "3136/2649",
+        "cents": 292.1732588947033,
+        "decimalRatio": 1.183842959607399,
+        "stringLength": -861.7638731596826,
+        "fretDivision": 861.7640000000001
+      },
+      {
+        "fraction": "7064/6615",
+        "cents": 113.69302377891222,
+        "decimalRatio": 1.0678760393046107,
+        "stringLength": -376.6620527662435,
+        "fretDivision": 376.6619999999998
+      },
+      {
+        "fraction": "9/8",
+        "cents": 203.91000173077487,
+        "decimalRatio": 1.125,
+        "stringLength": -740.7407407407409,
+        "fretDivision": 740.741
+      },
+      {
+        "fraction": "16/15",
+        "cents": 111.7312852697778,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": -444.44444444444434,
+        "fretDivision": 444.44399999999996
+      },
+      {
+        "fraction": "75/64",
+        "cents": 274.5824285950571,
+        "decimalRatio": 1.171875,
+        "stringLength": -1222.2222222222226,
+        "fretDivision": 1222.2220000000002
+      },
+      {
+        "fraction": "16/15",
+        "cents": 111.73128526977771,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": -555.5555555555547,
+        "fretDivision": 555.5559999999998
+      }
+    ]
+  },
+  "ajnas": {
+    "ascending": {
+      "dugah": [
+        {
+          "id": "12",
+          "idName": "jins_hijaz",
+          "displayName": "jins ḥijāz",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس حِجاز"
+        }
+      ],
+      "kurdi": [],
+      "hijaz": [],
+      "nawa": [
+        {
+          "id": "1",
+          "idName": "jins_nikriz_alsabbagh_al_nawa",
+          "displayName": "jins nikrīz (al-Ṣabbāgh) al-nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نِكريز (الصَبّاغ) النوى"
+        }
+      ],
+      "husayni": [
+        {
+          "id": "35",
+          "idName": "jins_suzdal_al_husayni",
+          "displayName": "jins sūzdal al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس سوزدَل الحُسَيني"
+        },
+        {
+          "id": "23",
+          "idName": "jins_hijaz_kar_al_husayni",
+          "displayName": "jins ḥijāz kār al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز كار الحُسَيني"
+        },
+        {
+          "id": "48",
+          "idName": "jins_shad_araban_al_husayni",
+          "displayName": "jins shad ʿarabān al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس شَد عَرَبان الحُسَيني"
+        }
+      ],
+      "ajam": [],
+      "shahnaz": [],
+      "muhayyar": [
+        {
+          "id": "21",
+          "idName": "jins_buselik_alshawwa_al_muhayyar",
+          "displayName": "jins būselīk (al-Shawwā) al-muḥayyar",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس بوسِليك (الشوّا) المُحَيَّر"
+        }
+      ],
+      "jawab_nim_buselik": [],
+      "mahuran": [
+        {
+          "id": "31",
+          "idName": "jins_chahargah_al_mahuran",
+          "displayName": "jins chahārgāh al-māhūrān",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس جَهاركاه الماهوران"
+        }
+      ]
+    },
+    "descending": {
+      "jawab_hijaz": [],
+      "sunbuleh_zawal": [],
+      "muhayyar": [
+        {
+          "id": "12",
+          "idName": "jins_hijaz_al_muhayyar",
+          "displayName": "jins ḥijāz al-muḥayyar",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس حِجاز المُحَيَّر"
+        }
+      ],
+      "shahnaz": [],
+      "ajam": [
+        {
+          "id": "42",
+          "idName": "jins_ajam_sultani_al_ajam",
+          "displayName": "jins ʿajam sulṭānī al-ʿajam",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس عَجَم سُلطاني العَجَم"
+        }
+      ],
+      "husayni": [
+        {
+          "id": "35",
+          "idName": "jins_suzdal_al_husayni",
+          "displayName": "jins sūzdal al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس سوزدَل الحُسَيني"
+        },
+        {
+          "id": "23",
+          "idName": "jins_hijaz_kar_al_husayni",
+          "displayName": "jins ḥijāz kār al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز كار الحُسَيني"
+        },
+        {
+          "id": "48",
+          "idName": "jins_shad_araban_al_husayni",
+          "displayName": "jins shad ʿarabān al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس شَد عَرَبان الحُسَيني"
+        }
+      ],
+      "nawa": [
+        {
+          "id": "1",
+          "idName": "jins_nikriz_alsabbagh_al_nawa",
+          "displayName": "jins nikrīz (al-Ṣabbāgh) al-nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نِكريز (الصَبّاغ) النوى"
+        }
+      ],
+      "hijaz": [],
+      "kurdi": [],
+      "dugah": [
+        {
+          "id": "12",
+          "idName": "jins_hijaz",
+          "displayName": "jins ḥijāz",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس حِجاز"
+        }
+      ]
+    }
+  },
+  "primaryJins": [
+    {
+      "noteName": "dugah",
+      "noteNameDisplay": "dūgāh",
+      "noteNameDisplayAr": "دوكاه",
+      "maqamDegree": "I",
+      "jinsStatus": "matched",
+      "jinsId": "12",
+      "jinsIdName": "jins_hijaz",
+      "jinsDisplayName": "jins ḥijāz",
+      "jinsIsBaseForm": true,
+      "jinsFormType": "base",
+      "jinsDisplayNameAr": "جنس حِجاز"
+    }
+  ],
+  "primaryJinsDescending": [
+    {
+      "noteName": "dugah",
+      "noteNameDisplay": "dūgāh",
+      "noteNameDisplayAr": "دوكاه",
+      "maqamDegree": "I",
+      "jinsStatus": "matched",
+      "jinsId": "12",
+      "jinsIdName": "jins_hijaz",
+      "jinsDisplayName": "jins ḥijāz",
+      "jinsIsBaseForm": true,
+      "jinsFormType": "base",
+      "jinsDisplayNameAr": "جنس حِجاز"
+    }
+  ],
+  "secondaryJins": [
+    {
+      "noteName": "husayni",
+      "noteNameDisplay": "ḥusaynī",
+      "noteNameDisplayAr": "حُسَيني",
+      "maqamDegree": "V",
+      "jinsStatus": "matched",
+      "jinsId": "35",
+      "jinsIdName": "jins_suzdal_al_husayni",
+      "jinsDisplayName": "jins sūzdal al-ḥusaynī",
+      "jinsIsBaseForm": false,
+      "jinsFormType": "octaveRendering",
+      "jinsDisplayNameAr": "جنس سوزدَل الحُسَيني"
+    }
+  ],
+  "secondaryJinsDescending": [
+    {
+      "noteName": "husayni",
+      "noteNameDisplay": "ḥusaynī",
+      "noteNameDisplayAr": "حُسَيني",
+      "maqamDegree": "V",
+      "jinsStatus": "matched",
+      "jinsId": "35",
+      "jinsIdName": "jins_suzdal_al_husayni",
+      "jinsDisplayName": "jins sūzdal al-ḥusaynī",
+      "jinsIsBaseForm": false,
+      "jinsFormType": "octaveRendering",
+      "jinsDisplayNameAr": "جنس سوزدَل الحُسَيني"
+    }
+  ],
+  "tertiaryJins": [
+    {
+      "noteName": "muhayyar",
+      "noteNameDisplay": "muḥayyar",
+      "noteNameDisplayAr": "مُحَيَّر",
+      "maqamDegree": "VIII",
+      "jinsStatus": "matched",
+      "jinsId": "21",
+      "jinsIdName": "jins_buselik_alshawwa_al_muhayyar",
+      "jinsDisplayName": "jins būselīk (al-Shawwā) al-muḥayyar",
+      "jinsIsBaseForm": false,
+      "jinsFormType": "octaveRendering",
+      "jinsDisplayNameAr": "جنس بوسِليك (الشوّا) المُحَيَّر"
+    }
+  ],
+  "tertiaryJinsDescending": [
+    {
+      "noteName": "muhayyar",
+      "noteNameDisplay": "muḥayyar",
+      "noteNameDisplayAr": "مُحَيَّر",
+      "maqamDegree": "VIII",
+      "jinsStatus": "matched",
+      "jinsId": "12",
+      "jinsIdName": "jins_hijaz_al_muhayyar",
+      "jinsDisplayName": "jins ḥijāz al-muḥayyar",
+      "jinsIsBaseForm": false,
+      "jinsFormType": "octaveRendering",
+      "jinsDisplayNameAr": "جنس حِجاز المُحَيَّر"
+    }
+  ],
+  "ghammaz": [
+    {
+      "noteName": "husayni",
+      "noteNameDisplay": "ḥusaynī",
+      "noteNameDisplayAr": "حُسَيني",
+      "maqamDegree": "V",
+      "intervalFromTonic": {
+        "cents": 701.9550008653874,
+        "fraction": "3/2",
+        "decimalRatio": 1.5
+      }
+    }
+  ],
+  "suyur": [
+    {
+      "id": "sayr_alshawwa_1946",
+      "creatorEnglish": "",
+      "creatorArabic": "",
+      "sourceId": "alshawwa_1946",
+      "page": "66",
+      "commentsEnglish": "Begins from muḥayyar with a touch of shahnāz, to perform ḥijāz on ḥusaynī; then ascends above muḥayyar, then descends to the qarār of the maqām, which is dūgāh.",
+      "commentsArabic": "هذا المقام يبدأ من صوت المحير مع لمس عربة الشاهناز لعمل حجاز على الحسينى ثم صعوداً إلى مافوق صوت المحير يليه هبوطا إلى قرار المقام وقراره صوت الدوكاه .",
+      "stops": [
+        {
+          "type": "note",
+          "value": "muḥayyar"
+        },
+        {
+          "type": "note",
+          "value": "shahnāz"
+        },
+        {
+          "type": "jins",
+          "value": "12",
+          "startingNote": "ḥusaynī"
+        },
+        {
+          "type": "direction",
+          "value": "ascending"
+        },
+        {
+          "type": "direction",
+          "value": "descending"
+        },
+        {
+          "type": "note",
+          "value": "dūgāh"
+        }
+      ],
+      "version": "2026-07-19T19:12:36.330Z"
+    }
+  ],
+  "modulations": {
+    "maqamat": {
+      "firstDegree": [],
+      "thirdDegree": [],
+      "altThirdDegree": [],
+      "fourthDegree": [
+        {
+          "id": "3",
+          "idName": "maqam_kurd_al_nawa",
+          "displayName": "maqām kurd al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام كُرد النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "6",
+          "idName": "maqam_nawa_athar_al_nawa",
+          "displayName": "maqām nawā athar al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نوى أثَر النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "7",
+          "idName": "maqam_bayyat_al_nawa",
+          "displayName": "maqām bayyāt al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام بَيّات النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "8",
+          "idName": "maqam_yegah_abbas_al_nawa",
+          "displayName": "maqām yegāh (ʿAbbās) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": false,
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "مقام يكاه (عَبّاس) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "9",
+          "idName": "maqam_lami_al_nawa",
+          "displayName": "maqām lāmī al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام لامي النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "11",
+          "idName": "maqam_nahawand_kabir_al_nawa",
+          "displayName": "maqām nahāwand kabīr al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نَهاوَند كَبير النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "13",
+          "idName": "maqam_qarjaghar_al_nawa",
+          "displayName": "maqām qārjaghār al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام قارجَغار النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "14",
+          "idName": "maqam_rast_alsabbagh_al_nawa",
+          "displayName": "maqām rāst (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام راست (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "15",
+          "idName": "maqam_saba_al_nawa",
+          "displayName": "maqām ṣabā al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام صَبا النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "16",
+          "idName": "maqam_saba_zamzam_al_nawa",
+          "displayName": "maqām ṣabā zamzam al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام صَبا زَمزَم النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "23",
+          "idName": "maqam_hijaz_kar_al_nawa",
+          "displayName": "maqām ḥijāz kār al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حِجاز كار النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "24",
+          "idName": "maqam_nahawand_alsabbagh_al_nawa",
+          "displayName": "maqām nahāwand (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نَهاوَند (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "28",
+          "idName": "maqam_nawa_athar_alsabbagh_abbas_al_nawa",
+          "displayName": "maqām nawā athar (al-Ṣabbāgh/ʿAbbās) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نوى أثَر (الصَبّاغ/عَبّاس) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "29",
+          "idName": "maqam_yegah_al_nawa",
+          "displayName": "maqām yegāh al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": false,
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "مقام يكاه النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "30",
+          "idName": "maqam_farahfazza_al_nawa",
+          "displayName": "maqām faraḥfazzā al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": false,
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "مقام فَرَحفَزّا النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "31",
+          "idName": "maqam_shat_araban_al_nawa",
+          "displayName": "maqām shat ʿarabān al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": false,
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "مقام شَت عَرَبان النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "32",
+          "idName": "maqam_sultani_yegah_al_nawa",
+          "displayName": "maqām sulṭānī yegāh al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": false,
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "مقام سُلطاني يكاه النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "33",
+          "idName": "maqam_majlis_afruz_al_nawa",
+          "displayName": "maqām majlis afrūz al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": false,
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "مقام مَجلِس أفروز النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "34",
+          "idName": "maqam_dilkeshidah_al_nawa",
+          "displayName": "maqām dilkeshīdah al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": false,
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "مقام دِلكِشيدَه النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "37",
+          "idName": "maqam_husayni_ushayran_al_nawa",
+          "displayName": "maqām ḥusaynī ʿushayrān al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حُسَيني عُشَيران النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "50",
+          "idName": "maqam_nikriz_alsabbagh_al_nawa",
+          "displayName": "maqām nikrīz (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نِكريز (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "51",
+          "idName": "maqam_dilkisha_al_nawa",
+          "displayName": "maqām dilkishā al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام دِلكِشا النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "53",
+          "idName": "maqam_hijaz_kar_kurd_alsabbagh_al_nawa",
+          "displayName": "maqām ḥijāz kār kurd (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حِجاز كار كُرد (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "54",
+          "idName": "maqam_hijaz_alsabbagh_abbas_al_nawa",
+          "displayName": "maqām ḥijāz (al-Ṣabbāgh/ʿAbbās) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حِجاز (الصَبّاغ/عَبّاس) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "59",
+          "idName": "maqam_hijaz_kar_alsabbagh_abbas_al_nawa",
+          "displayName": "maqām ḥijāz kār (al-Ṣabbāgh/ʿAbbās) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حِجاز كار (الصَبّاغ/عَبّاس) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "60",
+          "idName": "maqam_zangulah_zanjaran_alsabbagh_al_nawa",
+          "displayName": "maqām zangulāh/zanjarān (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام زَنكُلاه/زَنجَران (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "61",
+          "idName": "maqam_bayyat_alsabbagh_al_nawa",
+          "displayName": "maqām bayyāt (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام بَيّات (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "62",
+          "idName": "maqam_qarjaghar_bayyat_shuri_alsabbagh_al_nawa",
+          "displayName": "maqām qarjaghār/bayyāt shūrī (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام قَرجَغار/بَيّات شوري (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "66",
+          "idName": "maqam_ushshaq_al_nawa",
+          "displayName": "maqām ʿushshāq al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام عُشّاق النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "68",
+          "idName": "maqam_muhayyar_al_nawa",
+          "displayName": "maqām muḥayyar al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام مُحَيَّر النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "69",
+          "idName": "maqam_husayni_al_nawa",
+          "displayName": "maqām ḥusaynī al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حُسَيني النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "70",
+          "idName": "maqam_qarjahar_al_nawa",
+          "displayName": "maqām qarjahār al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام قَرجَهار النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "73",
+          "idName": "maqam_bayyat_araban_al_nawa",
+          "displayName": "maqām bayyāt ʿarabān al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام بَيّات عَرَبان النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "77",
+          "idName": "maqam_ardibar_al_nawa",
+          "displayName": "maqām ʿarḍibār al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام عَرضِبار النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "78",
+          "idName": "maqam_ajam_ajam_murassa_al_nawa",
+          "displayName": "maqām ʿajam/ʿajam muraṣṣaʿ al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام عَجَم/عَجَم مُرَصَّع النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "82",
+          "idName": "maqam_shawq_dil_al_nawa",
+          "displayName": "maqām shawq dil al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": false,
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "مقام شَوق دِل النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "83",
+          "idName": "maqam_saba_alsabbagh_al_nawa",
+          "displayName": "maqām ṣabā (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام صَبا (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "84",
+          "idName": "maqam_baba_tahir_al_nawa",
+          "displayName": "maqām bābā ṭāhir al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام بابا طاهِر النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "85",
+          "idName": "maqam_gulazar_al_nawa",
+          "displayName": "maqām gulʿazār al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام كُلعَزار النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "90",
+          "idName": "maqam_kuchek_al_nawa",
+          "displayName": "maqām kūchek al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام كوجك النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "91",
+          "idName": "maqam_kurdan_al_nawa",
+          "displayName": "maqām kurdān al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام كُردان النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "93",
+          "idName": "maqam_dhawq_tarab_al_nawa",
+          "displayName": "maqām dhawq ṭarab al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام ذَوق طَرَب النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "94",
+          "idName": "maqam_hijaz_ushayran_al_nawa",
+          "displayName": "maqām ḥijāz ʿushayrān al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حِجاز عُشَيران النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "95",
+          "idName": "maqam_janfaza_al_nawa",
+          "displayName": "maqām jānfazā al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام جانفَزا النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "96",
+          "idName": "maqam_safa_al_nawa",
+          "displayName": "maqām ṣafā al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام صَفا النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "99",
+          "idName": "maqam_negar_al_nawa",
+          "displayName": "maqām negār al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نكار النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "111",
+          "idName": "maqam_ajam_kurdi_al_nawa",
+          "displayName": "maqām ʿajam kurdī al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام عَجَم كُردي النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "112",
+          "idName": "maqam_muhayyar_kurdi_al_nawa",
+          "displayName": "maqām muḥayyar kurdī al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام مُحَيَّر كُردي النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "113",
+          "idName": "maqam_saba_kurdi_al_nawa",
+          "displayName": "maqām ṣabā kurdī al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام صَبا كُردي النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "116",
+          "idName": "maqam_shahnaz_kurdi_al_nawa",
+          "displayName": "maqām shahnāz kurdī al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام شَهناز كُردي النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "117",
+          "idName": "maqam_anbar_afshan_al_nawa",
+          "displayName": "maqām ʿanbar afshān al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": false,
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "مقام عَنبَر أفشان النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "119",
+          "idName": "maqam_shahr_naz_al_nawa",
+          "displayName": "maqām shahr nāz al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام شَهر ناز النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "124",
+          "idName": "maqam_chahargah_alsabbagh_al_nawa",
+          "displayName": "maqām chahārgāh (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام جَهاركاه (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "125",
+          "idName": "maqam_ajam_ushayran_alsabbagh_al_nawa",
+          "displayName": "maqām ʿajam ʿushayrān (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام عَجَم عُشَيران (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "128",
+          "idName": "maqam_suznak_abbas_al_nawa",
+          "displayName": "maqām sūznāk (ʿAbbās) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام سوزناك (عَبّاس) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "133",
+          "idName": "maqam_shat_araban_abbas_al_nawa",
+          "displayName": "maqām shat ʿarabān (ʿAbbās) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": false,
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "مقام شَت عَرَبان (عَبّاس) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "136",
+          "idName": "maqam_buselik_abbas_al_nawa",
+          "displayName": "maqām būselīk (ʿAbbās) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام بوسِليك (عَبّاس) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "138",
+          "idName": "maqam_nishaburek_abbas_al_nawa",
+          "displayName": "maqām nīshaburek (ʿAbbās) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نيشَبُرك (عَبّاس) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "140",
+          "idName": "maqam_hisar_abbas_al_nawa",
+          "displayName": "maqām ḥiṣār (ʿAbbās) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حِصار (عَبّاس) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "141",
+          "idName": "maqam_shahnaz_abbas_al_nawa",
+          "displayName": "maqām shahnāz (ʿAbbās) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام شَهناز (عَبّاس) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "142",
+          "idName": "maqam_nuhuft_abbas_al_nawa",
+          "displayName": "maqām nuhuft (ʿAbbās) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نُهُفت (عَبّاس) النوى",
+          "tonicDisplayNameAr": "نوى"
+        }
+      ],
+      "fifthDegree": [],
+      "sixthDegreeAsc": [],
+      "sixthDegreeDesc": [],
+      "sixthDegreeIfNoThird": [],
+      "noteNameNisfBelowThird": ""
+    },
+    "ajnas": {
+      "firstDegree": [],
+      "thirdDegree": [],
+      "altThirdDegree": [],
+      "fourthDegree": [
+        {
+          "id": "1",
+          "idName": "jins_nikriz_alsabbagh_al_nawa",
+          "displayName": "jins nikrīz (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نِكريز (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "2",
+          "idName": "jins_bayyat_al_nawa",
+          "displayName": "jins bayyāt al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس بَيّات النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "4",
+          "idName": "jins_saba_al_nawa",
+          "displayName": "jins ṣabā al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس صَبا النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "6",
+          "idName": "jins_nahawand_al_nawa",
+          "displayName": "jins nahāwand al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نَهاوَند النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "7",
+          "idName": "jins_kurd_al_nawa",
+          "displayName": "jins kurd al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس كُرد النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "8",
+          "idName": "jins_saba_alsabbagh_al_nawa",
+          "displayName": "jins ṣabā (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس صَبا (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "9",
+          "idName": "jins_saba_zamzam_al_nawa",
+          "displayName": "jins ṣabā zamzam al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس صَبا زَمزَم النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "10",
+          "idName": "jins_chahargah_alsabbagh_al_nawa",
+          "displayName": "jins chahārgāh (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس جَهاركاه (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "11",
+          "idName": "jins_athar_kurd_al_nawa",
+          "displayName": "jins athar kurd al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس أثَر كُرد النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "12",
+          "idName": "jins_hijaz_al_nawa",
+          "displayName": "jins ḥijāz al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "14",
+          "idName": "jins_nahawand_alsabbagh_al_nawa",
+          "displayName": "jins nahāwand (al-Ṣabbāgh) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نَهاوَند (الصَبّاغ) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "17",
+          "idName": "jins_hijaz_kar_kurd_al_nawa",
+          "displayName": "jins ḥijāz kār kurd al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز كار كُرد النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "19",
+          "idName": "jins_rast_al_nawa",
+          "displayName": "jins rāst al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس راست النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "22",
+          "idName": "jins_buselik_alhilu_al_nawa",
+          "displayName": "jins būselīk (al-Ḥilū) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس بوسِليك (الحِلو) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "23",
+          "idName": "jins_hijaz_kar_al_nawa",
+          "displayName": "jins ḥijāz kār al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز كار النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "32",
+          "idName": "jins_yegah_al_nawa",
+          "displayName": "jins yegāh al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس يكاه النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "33",
+          "idName": "jins_nawa_athar_al_nawa",
+          "displayName": "jins nawā athar al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نوى أثَر النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "35",
+          "idName": "jins_suzdal_al_nawa",
+          "displayName": "jins sūzdal al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس سوزدَل النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "39",
+          "idName": "jins_qaf_al_nawa",
+          "displayName": "jins qāf al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس قاف النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "40",
+          "idName": "jins_bint_abqar_al_nawa",
+          "displayName": "jins bint ʿabqar al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس بِنت عَبقَر النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "42",
+          "idName": "jins_ajam_sultani_al_nawa",
+          "displayName": "jins ʿajam sulṭānī al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس عَجَم سُلطاني النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "48",
+          "idName": "jins_shad_araban_al_nawa",
+          "displayName": "jins shad ʿarabān al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس شَد عَرَبان النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "49",
+          "idName": "jins_awj_ara_alhilu_al_nawa",
+          "displayName": "jins awj ʾārāʾ (al-Ḥilū) al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس أوج آراء (الحِلو) النوى",
+          "tonicDisplayNameAr": "نوى"
+        },
+        {
+          "id": "50",
+          "idName": "jins_nikriz_al_nawa",
+          "displayName": "jins nikrīz al-nawā",
+          "tonicIdName": "nawa",
+          "tonicDisplayName": "nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نِكريز النوى",
+          "tonicDisplayNameAr": "نوى"
+        }
+      ],
+      "fifthDegree": [],
+      "sixthDegreeAsc": [],
+      "sixthDegreeDesc": [],
+      "sixthDegreeIfNoThird": [],
+      "noteNameNisfBelowThird": ""
+    }
+  }
+}

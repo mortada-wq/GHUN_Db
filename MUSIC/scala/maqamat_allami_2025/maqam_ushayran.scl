@@ -1,0 +1,20 @@
+! maqam_ushayran.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām ʿushayrān (مقام عُشَيران)
+! Family: bayyāt | Tonic: ʿushayrān
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām ʿushayrān (ʿushayrān) - Allami 2025 - DiArMaqAr
+ 8
+!
+ 152.900946
+ 294.134997
+ 498.044999
+ 650.998090
+ 680.448711
+ 792.179997
+ 996.089998
+ 2/1

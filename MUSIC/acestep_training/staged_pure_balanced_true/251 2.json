@@ -1,0 +1,12 @@
+{
+  "audio_path": "251.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Husayni in Classical form with Muharrer rhythm featuring Ney, Joza. Mood: Contemplative, Intimate, Soulful, Interlocking. Authentic microtonal Arabic quarter-tone intonation. Husayni - Joza & Ney - Contemplative - Classical. Intimate acoustic dialogue between Joza spike fiddle and Ney flute in Maqam Husayni. Arabic mode: maqām ḥusaynī (مقام حُسَيني), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins bayyāt al-ḥusaynī on ḥusaynī (V). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "husayni, bayati-branch, joza, ney, duet, dialogue, iraqi-music, maqam, duet-classical-dialogue, iraq-classical-maqam-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-husayni, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ḥusaynī",
+  "duration": 30.0,
+  "maqam": "Husayni",
+  "diarmaqar_ids": [
+    "maqam_husayni"
+  ]
+}

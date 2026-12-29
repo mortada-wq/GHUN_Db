@@ -1,0 +1,84 @@
+{
+  "track_id": "160",
+  "split": "train",
+  "audio_path": "audio/train/160.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/160.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Nawa Athar",
+  "maqam_family": "Nawa_Athar_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_nawa_athar"
+  ],
+  "iqa": "Muharrer",
+  "form": "Taqsim",
+  "instruments": [
+    "Qanun"
+  ],
+  "lead_instrument": "qanun",
+  "mood": "Mysterious, Haunting, Dark, Otherworldly",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "C maqām nawā athar",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Nawa Athar in Taqsim form with Muharrer rhythm featuring Qanun. Mood: Mysterious, Haunting, Dark, Otherworldly. Maqam Nawa Athar - Qanun Taqsim. A Nawa Athar maqam performance featuring Qanun. Character: mysterious, haunting. Recorded in solo iraqi maqam improvisation (taqsim) style. Arabic mode: maqām nawā athar (مقام نوى أثَر), family nawā athar, tonic rāst. Primary jins: jins nikrīz on rāst (I); secondary jins: jins ḥijāz al-nawā on nawā (V). Ghammaz: nawā (V).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Nawa Athar in Taqsim form with Muharrer rhythm featuring Qanun. Mood: Mysterious, Haunting, Dark, Otherworldly. Maqam Nawa Athar - Qanun Taqsim. A Nawa Athar maqam performance featuring Qanun. Character: mysterious, haunting. Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Nawa Athar in Taqsim form with Muharrer rhythm featuring Qanun. Mood: Mysterious, Haunting, Dark, Otherworldly. Maqam Nawa Athar - Qanun Taqsim. A Nawa Athar maqam performance featuring Qanun. Character: mysterious, haunting. Recorded in solo iraqi maqam improvisation (taqsim) style. Arabic mode: maqām nawā athar (مقام نوى أثَر), family nawā athar, tonic rāst. Primary jins: jins nikrīz on rāst (I); secondary jins: jins ḥijāz al-nawā on nawā (V). Ghammaz: nawā (V).",
+  "tags": "nawa-athar, mysterious, double-augmented, dark, qanun, taqsim, improvisation, iraqi-music, maqam, solo-iraqi-maqam-improvisation-taqsim, iraq-classical-maqam-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, maqam-nawa-athar, instrumental",
+  "tags_list": [
+    "nawa-athar",
+    "mysterious",
+    "double-augmented",
+    "dark",
+    "qanun",
+    "taqsim",
+    "improvisation",
+    "iraqi-music",
+    "maqam",
+    "solo-iraqi-maqam-improvisation-taqsim",
+    "iraq-classical-maqam-tradition",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "maqam-nawa-athar",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": false,
+    "quarter_tone_degrees": [],
+    "primary_jins": [
+      "jins nikrīz on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins ḥijāz al-nawā on nawā (V)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      203.91,
+      315.64,
+      590.22,
+      701.96,
+      815.52,
+      1088.27
+    ],
+    "descending_cents_relative": [
+      1088.27,
+      815.52,
+      701.96,
+      590.22,
+      315.64,
+      203.91,
+      0.0
+    ],
+    "summary": "Arabic maqam intonation (maqām nawā athar) without quarter-tone neutral steps",
+    "matched_diarmaqar_ids": [
+      "maqam_nawa_athar"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_nawa_athar.scl"
+    ]
+  }
+}

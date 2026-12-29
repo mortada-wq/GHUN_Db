@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi Iraqi Tarab & Reefi vocal recording in Maqam Rast with microtonal Arabic intonation. Features traditional Iraqi acoustic ensemble (oud, qanun, santur, bowed joza, nay, darbuka, and riq) supporting an emotive Iraqi vocal rich in tahrir ornamentation and shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 36,
+  "maqam": "Rast",
+  "maqam_bucket": "rast",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 97.3,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "Shifta W Bil Ajal Habayta Wallah - Lamiya Tawfiq - 045.mp3",
+  "slice_window_sec": [
+    85.5,
+    121.25
+  ],
+  "notes": "Lamia Tawfiq (Rast), Iraqi ammiyya. Clip begins mid-word at the tail of the prior refrain ('...أحاچي' echoed by chorus). Full audible verses transcribed verbatim with native Iraqi گ and چ preserved and no word-final sukun/tanwin/i'rab."
+}

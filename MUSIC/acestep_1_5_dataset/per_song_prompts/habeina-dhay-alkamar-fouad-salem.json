@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Kurd with microtonal Arabic intonation. Driven by a basta percussion groove at 78 BPM. Features Lush, sweeping Orchestral Violins (Kamanjat) provide. Sung by a deep, velvety, warm baritone in baghdadi Iraqi Arabic with tahrir ornamentation, conveying nostalgic 'itab (gentle reproach) and deep longing.",
+  "bpm": 78,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 459,
+  "title_ar": "حبينا ضي الگمر",
+  "artist_ar": "فؤاد سالم",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Kurd with microtonal Arabic intonation. Driven by a basta percussion groove at 78 BPM. Features Lush, sweeping Orchestral Violins (Kamanjat) provide. Sung by a deep, velvety, warm baritone in baghdadi Iraqi Arabic with tahrir ornamentation, conveying nostalgic 'itab (gentle reproach) and deep longing.",
+      "lyrics": "[Intro]\n\n[Verse 1]\nحَبِّينَا ضَيّ الْگَمَرْ .. وَالْگَمَرْ نَاسِينَا إِحْنَا الْگَضِينَا الْعُمُرْ\n.. عُمْرِينْ بِسْنِينَه مَا وَدَّه طَارِشْ وَلا .. بِالْچَذِبْ مَرّ بِينَا\nيَامَا يَامَا گَضِينَا الْعُمُرْ .. بِينْ الشَّوَاطِي شْرَاعْ نِتْمَنَّى\nبِينَا تَمُرْ .. مَلْگَى بَلايَا وَدَاعْ أَحْبَابْ إِحْنَا وِنْظَلْ ..\nوَالْوَفَى مَا يِنْبَاعْ مُرْنِي قَصَايِدْ عِشِگْ .. مُرْ لا تُخَلِّينَا\nحَسْبَنَا يِگْضِي الْعُمُرْ .. وَإِحْنَا النِّظَلْ أَحْبَابْ بِينَا\nيِبَاتْ الْوَفَى .. نَجْمَة وَگَمَرْ وَعْتَابْ مَا نِدْرِي حُبَّكْ شَمَعْ ..\nنُصّ اللَّيَالِي وَذَابْ مُرْنِي سُوَالِفْ وَفَى .. مُرْ لا تُخَلِّينَا\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 78,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

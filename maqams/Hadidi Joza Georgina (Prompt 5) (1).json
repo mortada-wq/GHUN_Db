@@ -1,0 +1,37 @@
+{
+  "maqam": "Hadidi",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Hadidi is a rare Iraqi maqam in the Bayati family with a sorrowful, heavy character. Its flat 2nd degree creates a dark, weighted quality. In Georgina 10/8, it takes on a bittersweet dance character with folk village feel.",
+  "iqa": "Georgina 10/8",
+  "iqa_description": "Georgina 10/8 compound cycle, medium tempo, bittersweet village dance.",
+  "instruments": [
+    "Joza (Iraqi spike fiddle)"
+  ],
+  "style": "Solo Iraqi folk maqam — Georgina rhythmic cycle",
+  "region": "Iraq — rural village tradition",
+  "mood": [
+    "Bittersweet",
+    "Sorrowful",
+    "Folk",
+    "Dancing"
+  ],
+  "tempo_feel": "Medium tempo — Georgina 10/8",
+  "recording_notes": "Hadidi Joza Georgina — alternate take 1. (Prompt 5)",
+  "caption": "Hadidi Joza Georgina (Prompt 5) — alternate take 1. Joza solo in rare Maqam Hadidi, Georgina 10/8. Ideal for rare Iraqi maqam training dataset.",
+  "tags": [
+    "hadidi",
+    "joza",
+    "georgina",
+    "10-8",
+    "folk",
+    "bittersweet",
+    "bayati-branch",
+    "rare-maqam",
+    "alternate-take",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Hadidi maqam, Joza, Georgina 10/8. Alternate take.",
+  "clip_name": "Hadidi Joza Georgina (Prompt 5) (1)"
+}

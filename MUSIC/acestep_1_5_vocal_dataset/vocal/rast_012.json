@@ -1,0 +1,21 @@
+{
+  "caption": "Traditional Baghdadi Classical Iraqi Maqam vocal performance in Maqam Rast with authentic Iraqi microtonal intonation. Accompanied by acoustic Chalghi Baghdadi ensemble (maqam, maqam rast, santur, joza and dumbug, moderate tempo, reflective, expressive). Expressive Iraqi Maqam vocal delivering ornate tahrir melisma and emotional shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 36,
+  "maqam": "Rast",
+  "maqam_bucket": "rast",
+  "register": "fusha_maqam",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 83.3,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "track_108_clip_01.wav",
+  "slice_window_sec": [
+    21.25,
+    57.5
+  ],
+  "notes": "Archival male Iraqi maqam Rast tahrir/badwa with melismatic vocalizations on 'ah', 'ya rabb', and 'ya Allah'."
+}

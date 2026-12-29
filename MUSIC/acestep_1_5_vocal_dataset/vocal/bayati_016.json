@@ -1,0 +1,21 @@
+{
+  "caption": "1970s Iraqi Reefi Folk Music / Chobi style in Maqam Bayat with microtonal Arabic intonation. Driven by a Iraqi Folk Rhythm (Chobi/Jurjina) percussion groove at 114 BPM. Features Santur : A hammered dulcimer, providing crisp, bright melodic lines and arpeggiated figures. Sung by a distinctive male voice, somewhat high-pitched, reedy in Southern Reefi/Gilit Baghdadi Iraqi Arabic with Tahrir/Zalagat ornamentation, conveying shajan.",
+  "bpm": 114,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 37,
+  "maqam": "Bayat",
+  "maqam_bucket": "bayati",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 95.4,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "288_Bayat - Nasim Ouda - Iraqi Song - گلت جانه.mp3",
+  "slice_window_sec": [
+    109.0,
+    146.0
+  ],
+  "notes": "Direct continuation of the mawwal in bayati_015."
+}

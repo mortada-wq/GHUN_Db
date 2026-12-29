@@ -1,0 +1,21 @@
+! maqam_tarznwin.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām ṭarznwīn (مقام طَرزنوين)
+! Family: ḥijāz kār kurd | Tonic: rāst
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām ṭarznwīn (rāst) - Allami 2025 - DiArMaqAr
+ 9
+!
+ 111.731285
+ 315.641287
+ 386.313714
+ 498.044999
+ 568.717426
+ 701.955001
+ 905.865003
+ 1019.558026
+ 2/1

@@ -1,0 +1,12 @@
+{
+  "audio_path": "156.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Nahawand in Classical form with Wahda rhythm featuring Qanun, Santur, Oud, Riqq, Violin, Takht Ensemble. Mood: Urban romance, Sophisticated, Dreamy, Elegant, Bittersweet. A Baghdad Nahawand Session — Maqam Nahawand performed in the urbane, sophisticated Jalsa tradition of the Iraqi capital. The romantic, dreamy Nahawand finds its most refined expression in Baghdad's musical salon culture, evoking the Golden Age of Iraqi intellectual and artistic life. Arabic mode: maqām nahāwand (مقام نَهاوَند), family nahāwand, tonic rāst. Primary jins: jins nahāwand on rāst (I); secondary jins: jins nawā athar al-chahārgāh on chahārgāh (IV). Ghammaz: nawā (V).",
+  "tags": "baghdad, nahawand, session, jalsa, urban, sophisticated, romantic, dreamy, golden-age, oud, violin, baghdad-jalsa-nahawand-session, baghdad-urban-salon-tradition, iqa-wahda, iraqi-maqam, arabic-traditional, maqam-nahawand, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "C maqām nahāwand",
+  "duration": 30.0,
+  "maqam": "Nahawand",
+  "diarmaqar_ids": [
+    "maqam_nahawand"
+  ]
+}

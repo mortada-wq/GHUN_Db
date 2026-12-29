@@ -1,0 +1,21 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Hijaz-Kar-D-Tonic with microtonal Arabic intonation. Driven by a jurjina percussion groove at 90 BPM. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Sung by a hussein ni'ma's voice is a rich, warm baritone in gilit-baghdadi-ahwari Iraqi Arabic with tahrir ornamentation, conveying the song is steeped in ghurba (melancholy of separation/estrangement).",
+  "bpm": 90,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 34,
+  "maqam": "Hijaz-Kar-D-Tonic",
+  "maqam_bucket": "hijaz",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "343_Hijaz-Kar-D-Tonic - Hussein Ne'ma - Iraqi Song - غريبة الرُّوح.mp3",
+  "slice_window_sec": [
+    113.0,
+    147.0
+  ],
+  "notes": "Instrumental introduction from 0:00-0:24; actual vocal entry occurs at 0:25 singing 'غريبة الروح' twice. Candidate lyrics were shifted ahead of this audio slice."
+}

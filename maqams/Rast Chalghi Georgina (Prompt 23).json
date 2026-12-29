@@ -1,0 +1,43 @@
+{
+  "maqam": "Rast",
+  "maqam_family": "Rast branch",
+  "maqam_description": "Maqam Rast is the foundational maqam of Arabic-Persian music, warm, dignified, and balanced. In the full Chalghi Baghdadi ensemble with fast Georgina 10/8, Rast becomes a joyful, celebratory wedding processional — all instruments at full dynamic, embodying the peak of Baghdad joy.",
+  "iqa": "Georgina 10/8",
+  "iqa_description": "Fast Georgina (Jurjina) 10/8 — all instruments at full dynamic. Wedding processional energy. The fastest, most celebratory expression of the Chalghi Baghdadi tradition.",
+  "instruments": [
+    "Santur (hammered dulcimer)",
+    "Joza (Iraqi spike fiddle)",
+    "Riqq (small frame drum)",
+    "Naqqarat (small kettle drums)"
+  ],
+  "style": "Full Chalghi Baghdadi ensemble — wedding processional",
+  "region": "Iraq — Baghdad classical tradition",
+  "mood": [
+    "Joyful",
+    "Celebratory",
+    "Festive",
+    "Grand"
+  ],
+  "tempo_feel": "Fast — Georgina 10/8, full dynamic",
+  "recording_notes": "Full Chalghi Baghdadi in Maqam Rast. Fast Georgina 10/8. Wedding processional energy. All instruments at full dynamic. Baghdad joy. (Prompt 23)",
+  "caption": "Rast Chalghi Georgina (Prompt 23). Full Chalghi Baghdadi (Santur, Joza, Riqq, Naqqarat) in Maqam Rast with fast Georgina 10/8. Wedding processional energy — the peak of Baghdad joy. Ideal for training AI on Iraqi Chalghi ensemble and Georgina rhythmic cycle.",
+  "tags": [
+    "rast",
+    "chalghi",
+    "ensemble",
+    "santur",
+    "joza",
+    "riqq",
+    "naqqarat",
+    "georgina",
+    "10-8",
+    "wedding",
+    "celebratory",
+    "baghdad",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Rast maqam training, Chalghi Baghdadi full ensemble, Georgina 10/8 rhythm, Iraqi wedding processional, celebratory music.",
+  "clip_name": "Rast Chalghi Georgina (Prompt 23)"
+}

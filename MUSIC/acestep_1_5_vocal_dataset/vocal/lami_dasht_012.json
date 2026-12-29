@@ -1,0 +1,21 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Lami with microtonal Arabic intonation. Driven by a wahda percussion groove at 68 BPM. Features bowed joza spike-fiddle, breathy nay flute, Iraqi oud, khashaba hand drum, and daf. Features a lively Southern Iraqi Reefi and Chobi folk male vocal in iraqi reefi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 68,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 32,
+  "maqam": "Lami",
+  "maqam_bucket": "lami_dasht",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "367_Lami - Nasim Ouda - Iraqi Song - ساري الضعن.mp3",
+  "slice_window_sec": [
+    77.5,
+    109.75
+  ],
+  "notes": "Nasim Ouda Mawwal in Lami (00:00-00:12 vocal phrase; 00:12-00:29 nay instrumental solo; ends mid-exclamation 'يا صاح...' at 00:29-00:32, excluded)."
+}

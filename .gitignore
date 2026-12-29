@@ -1,0 +1,80 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Node
+node_modules/
+
+# Audio and video (kept locally; publish via Releases/Hugging Face if needed)
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.oga
+*.opus
+*.aac
+*.aif
+*.aiff
+*.wma
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+
+# Model weights and training artifacts
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+*.onnx
+*.h5
+*.keras
+*.tflite
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.joblib
+*.hdf5
+checkpoints/
+events.out.tfevents*
+*.tfrecord
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.bz2
+*.xz
+
+# Third-party downloaded model repository
+ghunn model/ACE-Step-1.5/
+
+# Excluded backups and raw archives
+_excluded/
+
+# Logs
+*.log
+
+# iCloud placeholder currently unavailable locally
+maqams/iraqi_dialect_gemma.jsonl

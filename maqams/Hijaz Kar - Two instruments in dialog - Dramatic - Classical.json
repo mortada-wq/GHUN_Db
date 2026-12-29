@@ -1,0 +1,36 @@
+{
+  "maqam": "Hijaz Kar",
+  "maqam_family": "Hijaz",
+  "maqam_description": "Maqam Hijaz Kar presented as a dialogue — two instruments (or two voices within one instrument) conversing in the dramatic, grand Hijaz Kar scale. The dialogue format is a fundamental concept in Iraqi music: the call-and-response between instruments mirrors the poetic tradition of dialogue between the lover and the beloved.",
+  "iqa": "Wahda / call-and-response structure",
+  "iqa_description": "The rhythmic framework supports alternating phrases between two instruments or voices — the classic Iraqi musical dialogue.",
+  "instruments": [
+    "Two instruments in dialogue — e.g., Oud + Violin, Joza + Qanun"
+  ],
+  "style": "Hijaz Kar dialogue — call and response",
+  "region": "Iraq — classical dialogue tradition",
+  "mood": [
+    "Dramatic",
+    "Conversational",
+    "Grand",
+    "Tense beauty",
+    "Emotional exchange"
+  ],
+  "tempo_feel": "Flowing, dialogic, expressive",
+  "recording_notes": "Hijaz Kar in dialogue/call-and-response format.",
+  "caption": "Hijaz Kar Dialogue — two instruments conversing in the dramatic, grand Maqam Hijaz Kar. The dialogue format reflects the poetic tradition of lover's conversation — grand, tense, and deeply emotional across the augmented second-rich landscape of Hijaz Kar.",
+  "tags": [
+    "hijaz-kar",
+    "dialogue",
+    "call-response",
+    "two-instrument",
+    "dramatic",
+    "grand",
+    "conversational",
+    "classical",
+    "tension"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Hijaz Kar ensemble dialogue, call-response musical structure, grand dramatic Iraqi maqam.",
+  "clip_name": "Hijaz Kar - Two instruments in dialog - Dramatic - Classical"
+}

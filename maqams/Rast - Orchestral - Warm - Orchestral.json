@@ -1,0 +1,35 @@
+{
+  "maqam": "Rast",
+  "maqam_family": "Rast branch",
+  "maqam_description": "Maqam Rast is the foundational maqam of Arabic-Persian music, built on a balanced scale that produces a warm, dignified, and noble character. It is considered the mother of all maqamat. In orchestral form, Rast expands into a grand, cinematic emotional landscape while retaining its essential microtonal character.",
+  "iqa": "Sama'i Thaqil 10/8",
+  "iqa_description": "A grand 10-beat compound Iraqi rhythmic cycle used in orchestral and large-ensemble maqam arrangements.",
+  "instruments": [
+    "Orchestral arrangement (strings, winds, percussion)"
+  ],
+  "style": "Orchestral Iraqi maqam arrangement",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Warm",
+    "Dignified",
+    "Balanced",
+    "Noble"
+  ],
+  "tempo_feel": "Moderate to grand",
+  "recording_notes": "Recorded in orchestral iraqi maqam arrangement style.",
+  "caption": "Maqam Rast - Orchestral Grandeur. A Rast maqam performance featuring Orchestral arrangement. Character: warm, dignified. Recorded in orchestral iraqi maqam arrangement style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "rast",
+    "foundational",
+    "warm",
+    "classical",
+    "orchestral",
+    "symphonic",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: rast maqam training, orchestral arrangement timbre recognition, orchestral iraqi maqam arrangement.",
+  "clip_name": "Rast - Orchestral - Warm - Orchestral"
+}

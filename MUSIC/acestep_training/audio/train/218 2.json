@@ -1,0 +1,83 @@
+{
+  "track_id": "218",
+  "split": "train",
+  "audio_path": "audio/train/218.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/218.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Bayati Saba",
+  "maqam_family": "Saba_family",
+  "diarmaqar_match_type": "exact_modulating",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_saba"
+  ],
+  "iqa": "Wahda",
+  "form": "Taqsim",
+  "instruments": [
+    "Ney",
+    "Oud",
+    "Light Percussion"
+  ],
+  "lead_instrument": "oud",
+  "mood": "Exile, Alienation, Nostalgia, Melancholic, Lost",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Modulating: maqām bayyāt -> maqām ṣabā",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Saba in Taqsim form with Wahda rhythm featuring Ney, Oud, Light Percussion. Mood: Exile, Alienation, Nostalgia, Melancholic, Lost. Authentic microtonal Arabic quarter-tone intonation. A Ghurba (exile/alienation) piece set in the emotional landscape of the Old City. Draws on the Saba/Bayati tradition to express the devastating Iraqi concept of being a stranger in your own beloved place — surrounded by familiar walls but utterly lost. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām ṣabā (مقام صَبا). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Bayati Saba in Taqsim form with Wahda rhythm featuring Ney, Oud, Light Percussion. Mood: Exile, Alienation, Nostalgia, Melancholic, Lost. Authentic microtonal Arabic quarter-tone intonation. A Ghurba (exile/alienation) piece set in the emotional landscape of the Old City. Draws on the Saba/Bayati tradition to express the devastating Iraqi concept of being a stranger in your own beloved place — surrounded by familiar walls but utterly lost.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Bayati Saba in Taqsim form with Wahda rhythm featuring Ney, Oud, Light Percussion. Mood: Exile, Alienation, Nostalgia, Melancholic, Lost. Authentic microtonal Arabic quarter-tone intonation. A Ghurba (exile/alienation) piece set in the emotional landscape of the Old City. Draws on the Saba/Bayati tradition to express the devastating Iraqi concept of being a stranger in your own beloved place — surrounded by familiar walls but utterly lost. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām ṣabā (مقام صَبا). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c).",
+  "tags": "ghurba, exile, alienation, old-city, saba, bayati, nostalgia, oud, nay, urban, melancholic, haneen, ghurba-urban-nostalgia-exile, old-city-urban-iraqi-tradition, iqa-wahda, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-saba, instrumental",
+  "tags_list": [
+    "ghurba",
+    "exile",
+    "alienation",
+    "old-city",
+    "saba",
+    "bayati",
+    "nostalgia",
+    "oud",
+    "nay",
+    "urban",
+    "melancholic",
+    "haneen",
+    "ghurba-urban-nostalgia-exile",
+    "old-city-urban-iraqi-tradition",
+    "iqa-wahda",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-modulation",
+    "maqam-bayyat",
+    "maqam-saba",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)"
+    ],
+    "primary_jins": [
+      "jins bayyāt on dūgāh (I)",
+      "jins ṣabā on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins chahārgāh on chahārgāh (III)"
+    ],
+    "ascending_cents_relative": null,
+    "descending_cents_relative": null,
+    "summary": "Modulating maqam sequence (maqām bayyāt -> maqām ṣabā) with microtonal quarter-tone degrees (segāh (E-b3, -49.0c))",
+    "matched_diarmaqar_ids": [
+      "maqam_bayyat",
+      "maqam_saba"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_bayyat.scl",
+      "scala/maqamat_allami_2025/maqam_saba.scl"
+    ]
+  }
+}

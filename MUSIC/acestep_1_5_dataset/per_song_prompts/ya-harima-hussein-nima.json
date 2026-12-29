@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Kurd with microtonal Arabic intonation. Driven by a wahda kabira percussion groove at 62 BPM. Features Large sweeping Kamanjat (Violins) section, prominent Qanun for melodic punctuation, Oud for rhythmic-harmonic bedding. Sung by an earthy, highly resonant, and deeply masculine male vocal in gilit southern iraqi Iraqi Arabic with shajan_hasra ornamentation, conveying shajan (grief/sorrow), hasra (regret/heartbreak).",
+  "bpm": 62,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 568,
+  "title_ar": "يا حريمة",
+  "artist_ar": "حسين نعمة",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Kurd with microtonal Arabic intonation. Driven by a wahda kabira percussion groove at 62 BPM. Features Large sweeping Kamanjat (Violins) section, prominent Qanun for melodic punctuation, Oud for rhythmic-harmonic bedding. Sung by an earthy, highly resonant, and deeply masculine male vocal in gilit southern iraqi Iraqi Arabic with shajan_hasra ornamentation, conveying shajan (grief/sorrow), hasra (regret/heartbreak).",
+      "lyrics": "[Intro]\n\n[Verse 1 - Strings mirror the vocalist, Delivery is slow, conversational yet intensely]\nيَا حَرِيمَة\nيَا حَرِيمَة انْبَاگَت الچِلْمَات مِنْ فُوگ الشَّفَايِفْ\n\n[Chorus - Full string section swells, Push into the higher chest]\nسِنِينَك العِشْرِين مَا مَرّها العِشِگ والعِشِگ خَايِفْ\nيَا حَرِيمَة\n\n[Chorus - Call and response between the vocalist and the]\nلَا ولَكْ لَا لَا عَلَى بَخْتَكْ مَانِي سَالُوفَة صِرِت بَيْن الطَّوَايِفْ\nيَا حَرِيمَة\n\n[Verse 2 - Intimate, narrative]\nيَا زِلِفْ يِتْغَاوَى وِيَّا اللَّيْل بَطْرَاف الگِصِيبَة\nهَاك رُوحِي المَا غِفَت والطَّيْف مَا مَرّها حَبِيبَه\nوهَاك جُرْحِي المَا تِعَطَّبْ وإِنْتَ طَابُوگَة لَهِيبَه",
+      "vocal_language": "ar",
+      "bpm": 62,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

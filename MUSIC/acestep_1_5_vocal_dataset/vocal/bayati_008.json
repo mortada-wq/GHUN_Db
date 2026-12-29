@@ -1,0 +1,21 @@
+{
+  "caption": "1950s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda percussion groove at 92 BPM. Features bowed joza spike-fiddle, breathy nay flute, Iraqi oud, khashaba hand drum, and daf. Features a raw, emotive female contralto vocal steeped in Baghdadi haneen in iraqi gilit Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 92,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 27,
+  "maqam": "Bayati",
+  "maqam_bucket": "bayati",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "336_Bayati - Zuhour Hussein - Iraqi Song - عليمن يا قلب تعتب عليمن.mp3",
+  "slice_window_sec": [
+    68.0,
+    95.0
+  ],
+  "notes": "Actual audio differs from candidate_lyrics_if_any; singer performs 'لا تعتب بعد وترك عتابك / أظن ملو كما چانوا أحبابك' (repeats then cuts off at 'أظن ملو...')."
+}

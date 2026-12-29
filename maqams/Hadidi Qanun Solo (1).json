@@ -1,0 +1,36 @@
+{
+  "maqam": "Hadidi",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Hadidi is a rare Iraqi maqam in the Bayati family. On Qanun with Sama'i Thaqil 10/8, its sorrowful microtonal character is rendered with classical precision.",
+  "iqa": "Sama'i Thaqil 10/8",
+  "iqa_description": "Grand 10-beat classical Iraqi cycle. Stately and measured.",
+  "instruments": [
+    "Qanun (zither)"
+  ],
+  "style": "Solo Iraqi classical maqam — Sama'i Thaqil",
+  "region": "Iraq — Baghdad classical tradition",
+  "mood": [
+    "Sorrowful",
+    "Intricate",
+    "Classical",
+    "Heavy"
+  ],
+  "tempo_feel": "Moderate — Sama'i Thaqil 10/8",
+  "recording_notes": "Hadidi Qanun Solo — alternate take.",
+  "caption": "Hadidi Qanun Solo — alternate take. Qanun in rare Maqam Hadidi, Sama'i Thaqil 10/8.",
+  "tags": [
+    "hadidi",
+    "qanun",
+    "samai-thaqil",
+    "10-8",
+    "classical",
+    "bayati-branch",
+    "rare-maqam",
+    "alternate-take",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Hadidi maqam, Qanun, Sama'i Thaqil. Alternate take.",
+  "clip_name": "Hadidi Qanun Solo (1)"
+}

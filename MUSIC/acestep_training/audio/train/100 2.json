@@ -1,0 +1,53 @@
+{
+  "track_id": "100",
+  "split": "train",
+  "audio_path": "audio/train/100.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/100.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Iraqi traditional",
+  "maqam_family": "Iraqi_Traditional_family",
+  "diarmaqar_match_type": "folk_or_percussion_only",
+  "diarmaqar_ids": [],
+  "iqa": "Hacha",
+  "form": "Hacha",
+  "instruments": [
+    "Darbuka",
+    "Khishba"
+  ],
+  "lead_instrument": "other",
+  "mood": "Intense, Driving, Expressive, Authentic",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Iraqi Maqam Iraqi traditional",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental music (Iraqi traditional) in Hacha form with Hacha rhythm featuring Darbuka, Khishba. Mood: Intense, Driving, Expressive, Authentic. Iraqi Hacha - Aggressive Street Beat. An Iraqi traditional maqam performance featuring Khishba. Character: intense, driving. Recorded in iraqi hacha street/folk rhythm style. Traditional Iraqi folk/street modal style. Region: Urban Iraq — Baghdad / southern cities.",
+  "caption_concise": "Traditional Iraqi instrumental music (Iraqi traditional) in Hacha form with Hacha rhythm featuring Darbuka, Khishba. Mood: Intense, Driving, Expressive, Authentic. Iraqi Hacha - Aggressive Street Beat. An Iraqi traditional maqam performance featuring Khishba. Character: intense, driving. Recorded in iraqi hacha street/folk rhythm style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental music (Iraqi traditional) in Hacha form with Hacha rhythm featuring Darbuka, Khishba. Mood: Intense, Driving, Expressive, Authentic. Iraqi Hacha - Aggressive Street Beat. An Iraqi traditional maqam performance featuring Khishba. Character: intense, driving. Recorded in iraqi hacha street/folk rhythm style. Traditional Iraqi folk/street modal style. Region: Urban Iraq — Baghdad / southern cities.",
+  "tags": "iraqi-traditional, khishba, percussion, street-music, urban, hacha, folk-rhythm, iraqi-music, maqam, iraqi-hacha-street-folk-rhythm, urban-iraq-baghdad-southern-cities, iqa-hacha, iraqi-maqam, arabic-traditional, instrumental",
+  "tags_list": [
+    "iraqi-traditional",
+    "khishba",
+    "percussion",
+    "street-music",
+    "urban",
+    "hacha",
+    "folk-rhythm",
+    "iraqi-music",
+    "maqam",
+    "iraqi-hacha-street-folk-rhythm",
+    "urban-iraq-baghdad-southern-cities",
+    "iqa-hacha",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "iraqi_regional_manual",
+    "has_quarter_tones": null,
+    "summary": "Traditional Iraqi folk/street modal style",
+    "matched_diarmaqar_ids": [],
+    "scala_files": []
+  }
+}

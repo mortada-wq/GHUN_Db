@@ -1,0 +1,13 @@
+{
+  "audio_path": "048.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Rast in Classical form featuring Santur. Mood: Percussive, Shimmering, Technical, Rhythmic beauty. Authentic microtonal Arabic quarter-tone intonation. Santur Hammering Miniature — a miniature piece showcasing the distinctive mezrab (hammer) technique of the Iraqi Santur. Rapid, alternating hammer strikes create a shimmering percussive-melodic texture unique to this ancient hammered dulcimer. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām rāst (مقام راست). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "santur, hammering, mini, 1, mezrab, technique, shimmering, percussive, rhythmic, hammered-dulcimer, solo, santur-technique-mini-hammering-focus-1, iraq-santur-tradition, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-rast, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "Modulating: maqām bayyāt -> maqām rāst",
+  "duration": 30.0,
+  "maqam": "Bayati Rast",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_rast"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "caption": "2000s Modern Iraqi Pop / Ghazal-Chobi Hybrid in Maqam Kurd with microtonal Arabic intonation. Driven by a ruba'i percussion groove at 110 BPM. Features Korg PA-series synth-strings, synthesized Kawala (reed flute). Sung by a full-throated, slightly raspy, resonant chest voice (tenor/high baritone) with high in gilit baghdadi Iraqi Arabic with upbeat_tahrir ornamentation, conveying ghazal (romantic yearning) mixed with farah.",
+  "bpm": 110,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 293,
+  "title_ar": "دوروا عليها",
+  "artist_ar": "حسام الرسام",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "2000s Modern Iraqi Pop / Ghazal-Chobi Hybrid in Maqam Kurd with microtonal Arabic intonation. Driven by a ruba'i percussion groove at 110 BPM. Features Korg PA-series synth-strings, synthesized Kawala (reed flute). Sung by a full-throated, slightly raspy, resonant chest voice (tenor/high baritone) with high in gilit baghdadi Iraqi Arabic with upbeat_tahrir ornamentation, conveying ghazal (romantic yearning) mixed with farah.",
+      "lyrics": "[Intro]\n\n[Chorus - Sung entirely in the upper register (chest]\nدَوِّرُوا عَلِيهَا وْيَايَهْ\nمِشْتَاگِلْهَا هْوَايَهْ\nبْگَدْ اَلْهَوَى وْبْگَدْ اَلْمَايْ\nوَاَلْعَالَمْ بْدِنْيَايَهْ\n\n[Verse 1 - Strings drop to lower octaves to give the vocal more]\nحَبِّيتْ حُبْ مُو عَادِي\nچَانْ اَلْعِشِگْ بَغْدَادِي\nفِدْوَهْ وْنِذِرْ لِلْغَالِينْ\nحَبَايِبْ أَهْلْ بْلَادِي\n\n[Pre-Chorus - Synth brass introduced to reinforce the melody, Phrasing becomes sharper, almost]\nلِلْغِيمْ شَوْگِي وَاصِلْ\nشِتْرِيدْ مِنِّي قَابِلْ\nأَكْتِبْ بْحُبْهَا اَلتَّارِيخْ\nحَبِيبْتِي مِنْ بَابِلْ\n\n[Chorus - Maximum chest resonance, slight grit on the higher]\nدَوِّرُوا عَلِيهَا وْيَايَهْ\nمِشْتَاگِلْهَا هْوَايَهْ\nبْگَدْ اَلْهَوَى وْبْگَدْ اَلْمَايْ\nوَاَلْعَالَمْ بْدِنْيَايَهْ",
+      "vocal_language": "ar",
+      "bpm": 110,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

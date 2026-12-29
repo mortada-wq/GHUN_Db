@@ -1,0 +1,13 @@
+{
+  "audio_path": "218.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Saba in Taqsim form with Wahda rhythm featuring Ney, Oud, Light Percussion. Mood: Exile, Alienation, Nostalgia, Melancholic, Lost. Authentic microtonal Arabic quarter-tone intonation. A Ghurba (exile/alienation) piece set in the emotional landscape of the Old City. Draws on the Saba/Bayati tradition to express the devastating Iraqi concept of being a stranger in your own beloved place — surrounded by familiar walls but utterly lost. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām ṣabā (مقام صَبا). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c).",
+  "tags": "ghurba, exile, alienation, old-city, saba, bayati, nostalgia, oud, nay, urban, melancholic, haneen, ghurba-urban-nostalgia-exile, old-city-urban-iraqi-tradition, iqa-wahda, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-saba, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "Modulating: maqām bayyāt -> maqām ṣabā",
+  "duration": 30.0,
+  "maqam": "Bayati Saba",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_saba"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "caption": "1970s Iraqi Reefi Folk Music / Chobi style in Maqam Bayat with microtonal Arabic intonation. Driven by a Iraqi Folk Rhythm (Chobi/Jurjina) percussion groove at 114 BPM. Features Santur : A hammered dulcimer, providing crisp, bright melodic lines and arpeggiated figures. Sung by a distinctive male voice, somewhat high-pitched, reedy in Southern Reefi/Gilit Baghdadi Iraqi Arabic with Tahrir/Zalagat ornamentation, conveying shajan.",
+  "bpm": 114,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "duration": 343,
+  "title_ar": "گلت جانه",
+  "artist_ar": "نسيم عودة",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s Iraqi Reefi Folk Music / Chobi style in Maqam Bayat with microtonal Arabic intonation. Driven by a Iraqi Folk Rhythm (Chobi/Jurjina) percussion groove at 114 BPM. Features Santur : A hammered dulcimer, providing crisp, bright melodic lines and arpeggiated figures. Sung by a distinctive male voice, somewhat high-pitched, reedy in Southern Reefi/Gilit Baghdadi Iraqi Arabic with Tahrir/Zalagat ornamentation, conveying shajan.",
+      "lyrics": "[Intro]\n\n[Verse - Mawal]\nيَابَهْ يَا يَابَهْ يَا يَابَهْ يَا يَابَهْ يَا يَابَهْ يَا يَبَا\nيَابَهْ عَلَيَّ صَاحَتْ الْخِلَّانْ\nوَانَا بِهْوَاهُمْ مَا مَا بْطَلْ لِلقَلْبْ يَا لِحْبِيبْ يَا يَابَهْ\n\n[Verse - Mawal]\nبِالْلَا وَانَا وَانَا وَانَا وَانَا وَانَا\nحَبِيبِي انْتَ، يَا غَالِي انْتَ\nعَزِيزِي انْتَ، وْ يَا الْعِذَالْ حَبِيبْ انْتَ انْتَ وْ يَا الْعِذَالْ يَا يَابَهْ\nحَبِيبِي انْتَ وْ يَا الْعِذَالْ وَانَا\nخَلَصْ عُمْرِي بِحُبَّكْ وَلَا اعْتَابْ\nإِلَّا يَا يَا يَا يَابَهْ يَا الْحْبِيبْ يَا يَابَهْ\n\n[Chorus]\nگِلِتْ جَانَهْ\nوَلَا جَانَهْ جَانَهْ هِجَا وْ مَا حَابْ\nوْلْهَنَالَهْ جَانَهْ\n\n[Instrumental Break]\n\n[Verse 1 - Expressive narration, maintaining rhythmic]\nگِلِتْ جَانَهْ جَانَهْ وُبْگِذِلَّهْ\nذَكَّرْ حُبْنَا الْغَالِي وْ مُوَاوِيلَهْ\nگِلِتْ جَانَهْ جَانَهْ وُبْگِذِلَّهْ\nذَكَّرْ حُبْنَا الْغَالِي وْ مُوَاوِيلَهْ\nيِنَاغِينِي حْبِيبِي وْ أَغْنِيلَهْ\nيِنَاغِينِي الْغَالِي وْ أَغْنِيلَهْ\nحِلُو طَبْعَهْ وْ هْوَايَهْ الْوَفَا شَاْنَهْ\n\n[Chorus]\nگِلِتْ جَانَهْ\nوَلَا جَانَهْ جَانَهْ هِجَا وْ مَا حَابْ\nوْلْهَنَالَهْ جَانَهْ\n\n[Instrumental Break]\n\n[Verse 2 - Vocal delivery shifts between pleading and]\nيَا السَّاعَةْ سَاعَةْ وْ يَا رِفْقَ گَلْبَهْ\nيِحِنِّي وِيِرْجَعْ الْحُبَّهْ\nيَا السَّاعَةْ حْبِيبِي وْ يَا رِفْقَ گَلْبَهْ\nيِحِنِّي وِيِرْجَعْ الْحُبَّهْ\nتَمُرْ حَاسْبَهْ بْيِنَا وْ تِجِي حَاسْبَهْ\nتَمُرْ حَاسْبَهْ وْ وِيلِي تِجِي حَاسْبَهْ\nتِكْوِي أَيَّامِنَا وِيْ فِرْگَانَهْ\n\n[Chorus - Powerful, climactic delivery, full Tahrir and robust]\nگِلِتْ جَانَهْ\nوَلَا جَانَهْ جَانَهْ هِجَا وْ مَا حَابْ\nوْلْهَنَالَهْ جَانَهْ\n\n[Instrumental Break - Santur and Joza play a final, brief melodic phrase, then]",
+      "vocal_language": "ar",
+      "bpm": 114,
+      "keyscale": "",
+      "timesignature": "",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

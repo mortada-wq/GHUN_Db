@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi Rifi vocal performance in Tawr Lami Rifi (طور اللامي الريفي) with signature Iraqi Lami intonation. Features acoustic Iraqi oud, nay reed flute, and bowed joza accompanying a plaintive Iraqi Rifi vocal delivering emotional Abudhiyya and rural Mawal.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 48,
+  "family": "atwar_rifi",
+  "class_id": "tawr_lami_rifi",
+  "tawr_or_maqam_en": "Tawr Lami Rifi",
+  "tawr_or_maqam_ar": "طور اللامي الريفي",
+  "poetic_form": "abudhiyya",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 96.3,
+  "tashkeel_status": "pending_human_review",
+  "youtube_url": "https://www.youtube.com/watch?v=C7abV5HBitA",
+  "youtube_title": "وانه دشداشتي من العوز هدله الله واكبر طور اللامي تفليش طركاعه بلبل ذي قار(المنشد علي الجابري)2021",
+  "slice_window": "20s-58s"
+}

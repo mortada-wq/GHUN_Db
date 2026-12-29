@@ -1,0 +1,94 @@
+{
+  "track_id": "073",
+  "split": "train",
+  "audio_path": "audio/train/073.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/073.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Hijaz",
+  "maqam_family": "Hijaz_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_hijaz"
+  ],
+  "iqa": "Unspecified",
+  "form": "Classical",
+  "instruments": [
+    "Joza",
+    "Santur"
+  ],
+  "lead_instrument": "joza",
+  "mood": "Dramatic, Intense, Spiritual, Tense",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "D maqām ḥijāz",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Hijaz in Classical form featuring Joza, Santur. Mood: Dramatic, Intense, Spiritual, Tense. Authentic microtonal Arabic quarter-tone intonation. Authentic Iraqi Hijaz - Joza & Santur. A Hijaz maqam performance featuring Joza. Character: dramatic, intense. Recorded in authentic iraqi hijaz maqam — classical style style. Arabic mode: maqām ḥijāz (مقام حِجاز), family ḥijāz, tonic dūgāh. Primary jins: jins ḥijāz on dūgāh (I); secondary jins: jins rāst al-nawā on nawā (IV). Ghammaz: nawā (IV). Microtonal degrees: awj (B-b3, -47.1c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Hijaz in Classical form featuring Joza, Santur. Mood: Dramatic, Intense, Spiritual, Tense. Authentic microtonal Arabic quarter-tone intonation. Authentic Iraqi Hijaz - Joza & Santur. A Hijaz maqam performance featuring Joza. Character: dramatic, intense. Recorded in authentic iraqi hijaz maqam — classical style style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Hijaz in Classical form featuring Joza, Santur. Mood: Dramatic, Intense, Spiritual, Tense. Authentic microtonal Arabic quarter-tone intonation. Authentic Iraqi Hijaz - Joza & Santur. A Hijaz maqam performance featuring Joza. Character: dramatic, intense. Recorded in authentic iraqi hijaz maqam — classical style style. Arabic mode: maqām ḥijāz (مقام حِجاز), family ḥijāz, tonic dūgāh. Primary jins: jins ḥijāz on dūgāh (I); secondary jins: jins rāst al-nawā on nawā (IV). Ghammaz: nawā (IV). Microtonal degrees: awj (B-b3, -47.1c).",
+  "tags": "hijaz, augmented-second, dramatic, spiritual, joza, santur, authentic, iraqi-music, maqam, authentic-iraqi-hijaz-maqam-classical-style, iraq-classical-maqam-tradition, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-hijaz, instrumental",
+  "tags_list": [
+    "hijaz",
+    "augmented-second",
+    "dramatic",
+    "spiritual",
+    "joza",
+    "santur",
+    "authentic",
+    "iraqi-music",
+    "maqam",
+    "authentic-iraqi-hijaz-maqam-classical-style",
+    "iraq-classical-maqam-tradition",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-hijaz",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "awj (B-b3, -47.1c)"
+    ],
+    "primary_jins": [
+      "jins ḥijāz on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins rāst al-nawā on nawā (IV)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      111.73,
+      386.31,
+      498.04,
+      701.96,
+      854.86,
+      996.09,
+      1200.0,
+      1382.4,
+      1494.13
+    ],
+    "descending_cents_relative": [
+      1494.13,
+      1382.4,
+      1200.0,
+      996.09,
+      815.65,
+      701.96,
+      498.04,
+      386.31,
+      111.73,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām ḥijāz): neutral/quarter-tone degrees awj (B-b3, -47.1c)",
+    "matched_diarmaqar_ids": [
+      "maqam_hijaz"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_hijaz.scl"
+    ]
+  }
+}

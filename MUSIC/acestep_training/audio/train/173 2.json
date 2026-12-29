@@ -1,0 +1,91 @@
+{
+  "track_id": "173",
+  "split": "train",
+  "audio_path": "audio/train/173.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/173.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Rast",
+  "maqam_family": "Rast_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_rast"
+  ],
+  "iqa": "Muharrer",
+  "form": "Taqsim",
+  "instruments": [
+    "Ney"
+  ],
+  "lead_instrument": "ney",
+  "mood": "Open, Mountain-plateau, Balanced, Spiritual, Breathing",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "C maqām rāst",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Rast in Taqsim form with Muharrer rhythm featuring Ney. Mood: Open, Mountain-plateau, Balanced, Spiritual, Breathing. Authentic microtonal Arabic quarter-tone intonation. North Iraqi Ney (Rast) — the reed flute in the northern Iraqi style exploring Maqam Rast's balanced, warm character. The northern Ney's style reflects influences from Kurdish, Turkish, and Persian traditions, giving Rast an open, mountain-plateau quality different from its southern presentation. Arabic mode: maqām rāst (مقام راست), family rāst, tonic rāst. Primary jins: jins rāst on rāst (I); secondary jins: jins rāst al-nawā on nawā (V). Ghammaz: nawā (V). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Rast in Taqsim form with Muharrer rhythm featuring Ney. Mood: Open, Mountain-plateau, Balanced, Spiritual, Breathing. Authentic microtonal Arabic quarter-tone intonation. North Iraqi Ney (Rast) — the reed flute in the northern Iraqi style exploring Maqam Rast's balanced, warm character. The northern Ney's style reflects influences from Kurdish, Turkish, and Persian traditions, giving Rast an open, mountain-plateau quality different from its southern presentation.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Rast in Taqsim form with Muharrer rhythm featuring Ney. Mood: Open, Mountain-plateau, Balanced, Spiritual, Breathing. Authentic microtonal Arabic quarter-tone intonation. North Iraqi Ney (Rast) — the reed flute in the northern Iraqi style exploring Maqam Rast's balanced, warm character. The northern Ney's style reflects influences from Kurdish, Turkish, and Persian traditions, giving Rast an open, mountain-plateau quality different from its southern presentation. Arabic mode: maqām rāst (مقام راست), family rāst, tonic rāst. Primary jins: jins rāst on rāst (I); secondary jins: jins rāst al-nawā on nawā (V). Ghammaz: nawā (V). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "north, northern-iraq, ney, rast, solo, reed-flute, mountain, open, balanced, spiritual, kurdish-influence, north-iraqi-ney-rast-taqsim, northern-iraq-ney-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-rast, instrumental",
+  "tags_list": [
+    "north",
+    "northern-iraq",
+    "ney",
+    "rast",
+    "solo",
+    "reed-flute",
+    "mountain",
+    "open",
+    "balanced",
+    "spiritual",
+    "kurdish-influence",
+    "north-iraqi-ney-rast-taqsim",
+    "northern-iraq-ney-tradition",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-rast",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)",
+      "awj (B-b3, -47.1c)"
+    ],
+    "primary_jins": [
+      "jins rāst on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins rāst al-nawā on nawā (V)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      203.91,
+      356.86,
+      498.04,
+      701.96,
+      905.87,
+      1058.77
+    ],
+    "descending_cents_relative": [
+      1019.56,
+      905.87,
+      701.96,
+      498.04,
+      356.86,
+      203.91,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām rāst): neutral/quarter-tone degrees segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+    "matched_diarmaqar_ids": [
+      "maqam_rast"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_rast.scl"
+    ]
+  }
+}

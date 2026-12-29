@@ -1,0 +1,21 @@
+{
+  "caption": "1960s-1980s vintage Baghdadi Classical Iraqi Maqam recital in Maqam Mansuri with authentic Iraqi microtonal intonation. Accompanied by traditional Chalghi Baghdadi ensemble of hammered santur, weeping bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a powerful classical Iraqi female contralto-alto vocal delivering free-rhythm tahrir exposition, soaring meyana high-register climax, and cadential taslim.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 37,
+  "maqam": "Mansuri",
+  "maqam_bucket": "mansuri",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 97.4,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "033_Mansuri - Abdul Rahman Khidr - Classical Maqam - عبد الرحمن خضر مقام المنصوري.mp3",
+  "slice_window_sec": [
+    77.75,
+    114.5
+  ],
+  "notes": "Iraqi colloquial Basta in Maqam Mansuri (Abdul Rahman Khidr) featuring the classic Baghdadi heritage song 'Chalchal 'Alayya al-Rumman' (sung here with sh- onset 'Shalshal'). Native Iraqi letter گ preserved in گَاطِع. No tanwin, classical I'rab endings, or word-final sukun."
+}

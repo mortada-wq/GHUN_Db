@@ -1,0 +1,41 @@
+{
+  "maqam": "Lami",
+  "maqam_family": "Lami (unique to Iraq)",
+  "maqam_description": "Maqam Lami is Iraq's most unique and ancient maqam — found nowhere else in the Arab world. It has an extraordinarily deep, plaintive character built on very small, tight intervals that create a sound of immense, contained sorrow. Lami is not the sharp pain of Saba or the earthiness of Bayati — it is an ancient, dignified, almost sacred grief. A 'Lami Lament' in instrumental form strips the emotion to its purest musical essence.",
+  "iqa": "Free / unmetered lament",
+  "iqa_description": "Without lyrics or rhythm to anchor it, the Lami instrumental lament flows freely, each note carrying the full weight of the maqam's profound grief.",
+  "instruments": [
+    "Joza (Iraqi spike fiddle)",
+    "Oud",
+    "Nay — solo or sparse"
+  ],
+  "style": "Lami lament — pure instrumental",
+  "region": "Iraq — unique Iraqi heritage",
+  "mood": [
+    "Ancient grief",
+    "Sacred sorrow",
+    "Dignified pain",
+    "Pure",
+    "Profound"
+  ],
+  "tempo_feel": "Free, extremely slow, meditative",
+  "recording_notes": "Pure instrumental Lami lament.",
+  "caption": "A pure instrumental Lami lament — the rarest and most uniquely Iraqi maqam in its most stripped-down form. Maqam Lami's ancient, sacred grief is expressed without words or percussion, letting the melody carry the full weight of a sorrow that is thousands of years old.",
+  "tags": [
+    "lami",
+    "lament",
+    "instrumental",
+    "iraqi-unique",
+    "ancient",
+    "grief",
+    "sacred-sorrow",
+    "pure",
+    "solo",
+    "joza",
+    "oud",
+    "nay"
+  ],
+  "lyrics": "",
+  "training_notes": "Critical training data: Maqam Lami is unique to Iraq. Use for core Lami interval patterns, Lami's emotional character, ancient Iraqi musical DNA.",
+  "clip_name": "Lami - Joza & Oud - Ancient grief - Taqsim"
+}

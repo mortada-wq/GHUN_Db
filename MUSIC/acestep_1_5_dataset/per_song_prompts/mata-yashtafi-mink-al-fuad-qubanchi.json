@@ -1,0 +1,31 @@
+{
+  "caption": "1930s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda 4 4 percussion groove at 58 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a commanding Iraqi Maqam master tenor vocal with traditional Baghdadi tahrir in fusha iraqi accent Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 58,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 219,
+  "title_ar": "متى يشتفي منك الفؤاد",
+  "artist_ar": "محمد القبانجي",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1930s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda 4 4 percussion groove at 58 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a commanding Iraqi Maqam master tenor vocal with traditional Baghdadi tahrir in fusha iraqi accent Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Intro - Classic Iraqi]\nآهٍ يَا لَيْل ... آه\n\n[Verse 1 - Deliver with heavy Shajan]\nمَتَى يَشْتَفِي مِنْكَ الْفُؤَادُ الْمُعَذَّبُ\nوَسَهْمُ الْمَنَايَا مِنْ وِصَالِكَ أَقْرَبُ\n\n[Verse 2 - Repetitive, insistent]\nأَمَا مِنْكَ إِنْصَافٌ أَمَا مِنْكَ رَحْمَةٌ\nأَمَا مِنْكَ إِسْعَافٌ أَمَا مِنْكَ مَهْرَبُ\n\n[Chorus - Ascend to the upper tetrachord of]\nأَغَارَ الْهَوَى عَمْدًا عَلَيَّ فَصَادَنِي\nفَأَصْبَحْتُ فِي أَشْرَاكِهِ أَتَقَلَّبُ\n\n[Outro - Drop back to the lower register]\nكَعُصْفُورَةٍ فِي كَفِّ طِفْلٍ يُهِينُهَا\nتَذُوقُ شَرَابَ الْمَوْتِ وَالطِّفْلُ يَلْعَبُ",
+      "vocal_language": "ar",
+      "bpm": 58,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "caption": "1950s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda kabira percussion groove at 105 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a soulful classic Baghdadi female alto vocal with delicate microtonal tahrir in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 105,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 193,
+  "title_ar": "خدري الجاي خدري",
+  "artist_ar": "سليمة مراد",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1950s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda kabira percussion groove at 105 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a soulful classic Baghdadi female alto vocal with delicate microtonal tahrir in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Intro - Monophonic heterophony led by Santur and]\n\n[Chorus]\nخَدْرِي لْچَايْ خَدْرِي\nعْيُونِي لْمَنْ اَخَدْرَهْ\nشْمَالِچْ يَا بَعَدِ الرُّوحْ\nدُومِچْ مِتْكَدْرَةْ\n\n[Verse 2 - Santur takes a more active arpeggiated role behind the]\nگَالُوا لِي خَدْرِي لْچَايْ\nوِشْلُونْ اَخَدْرَهْ\nوِشْلُونْ اَصَفِّي الْمَايْ\nوِشْلُونْ اَفَوِّرَهْ\n\n[Instrumental Break - Joza solo with Oud and Santur unison]\n\n[Verse 3 - Full Chalghi ensemble in tight unison with the vocal]\nهَيْهَاتَه خَدْرِي لْچَايْ\nبِالْگُوَّه شُرْبَه\nمِنْ عُگُبْ عَيْنِي وْوَايْ\nالْمَا نَصُبَّه\n\n[Instrumental Break - Highlights the Qanun]\n\n[Outro - Strong Santur strikes on]\nوِبْشَارِعْ حَرَّمْ لْچَايْ\nوِلْوِيلِي فْگَايِه\nعَنِّي لْشَكَرْ وِلْچَايْ\nجَايِزْ وْتَايِه",
+      "vocal_language": "ar",
+      "bpm": 105,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

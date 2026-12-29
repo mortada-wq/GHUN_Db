@@ -1,0 +1,35 @@
+{
+  "maqam": "Ajam",
+  "maqam_family": "Ajam branch",
+  "maqam_description": "Maqam Ajam sits on a near-Western major scale, making it the brightest and most joyful of the Iraqi maqamat. It is the go-to maqam for celebrations, weddings, and festive occasions across Iraq.",
+  "iqa": "Sama'i Darij 3/4",
+  "iqa_description": "A flowing 3-beat classical Iraqi rhythmic cycle, the most common metered cycle in Iraqi maqam performance.",
+  "instruments": [
+    "Khishba (wooden frame drum)"
+  ],
+  "style": "Iraqi Ajam maqam performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Intense",
+    "Driving",
+    "Joyful",
+    "Bright",
+    "Festive"
+  ],
+  "tempo_feel": "Fast, energetic",
+  "recording_notes": "Recorded in iraqi ajam maqam performance style.",
+  "caption": "Iraqi Maqam Ajam - Intense Khishba Energy. A Ajam maqam performance featuring Khishba. Character: intense, driving. Recorded in iraqi ajam maqam performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "ajam",
+    "major-scale",
+    "festive",
+    "bright",
+    "khishba",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: ajam maqam training, khishba timbre recognition, iraqi ajam maqam performance.",
+  "clip_name": "Ajam - Khishba - Intense - Classical"
+}

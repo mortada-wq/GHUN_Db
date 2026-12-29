@@ -1,0 +1,17 @@
+ghun-dataset/
+├── maqams-instrumental/
+│   └── 243 existing pairs
+│
+├── maqams-vocal/
+│   ├── classical-maqam/
+│   ├── pesteh/
+│   ├── mawwal/
+│   ├── abuthiyya/
+│   ├── rifi/
+│   └── baghdadi/
+│
+└── iraqi-songs/
+    ├── traditional/
+    ├── romantic/
+    ├── folk/
+    └── contemporary/

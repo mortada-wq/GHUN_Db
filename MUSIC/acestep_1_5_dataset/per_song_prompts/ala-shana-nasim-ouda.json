@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a chobi percussion groove at 112 BPM. Features A traditional, slightly scratchy Kamanja (rural violin). Sung by a robust, unpolished, and earthy baritone in basri Iraqi Arabic with tahrir ornamentation, conveying pure farah (joy) and flirtation.",
+  "bpm": 112,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 261,
+  "title_ar": "على شانه",
+  "artist_ar": "نسيم عودة",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a chobi percussion groove at 112 BPM. Features A traditional, slightly scratchy Kamanja (rural violin). Sung by a robust, unpolished, and earthy baritone in basri Iraqi Arabic with tahrir ornamentation, conveying pure farah (joy) and flirtation.",
+      "lyrics": "[Intro]\n\n[Verse 1]\nعَلَى شَانَه عَلَى شَانَه .. أَخَلِّي الدِّنْيَا فَرْحَانَة عَلَى شَانَه عَلَى\nشَانَه .. أَحِبّ أَهْلَه وَخِلَّانَه حَبِيبِي وْيَاخِذْ عْيُونِي .. وَعَنَّه لَا\nتِبْعِدُونِي وَأَرِيدْ أَرْتَاحْ بِأَحْضَانَه .. عَلَى شَانَه عَلَى شَانَه\nأَمُوتْ أَنَا عَلَى شَانَه .. أَمُوتْ أَنَا عَلَى شَانَه الْگَمَرْ لَوْ\nبِيدِي خَلِّيتَه .. عَلَى شَانَه عَلَى شَانَه يِضَوِّي بَسْ عَلَى بِيتَه ..\nعَلَى شَانَه عَلَى شَانَه أَنَا مَا أَعِيشْ مِنْ دُونَهُ .. وَفِدْوَة عْيُونِي\nلْعْيُونَهُ\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 112,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

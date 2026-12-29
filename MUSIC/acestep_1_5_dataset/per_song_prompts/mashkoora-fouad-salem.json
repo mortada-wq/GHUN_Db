@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a basta percussion groove at 98 BPM. The Oud is highly prominent, playing rhythmic staccato. Sung by a rich, resonant, warm baritone in baghdadi Iraqi Arabic with tahrir ornamentation, conveying pure 'itab (reproach) and lament.",
+  "bpm": 98,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 443,
+  "title_ar": "مشكورة",
+  "artist_ar": "فؤاد سالم",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a basta percussion groove at 98 BPM. The Oud is highly prominent, playing rhythmic staccato. Sung by a rich, resonant, warm baritone in baghdadi Iraqi Arabic with tahrir ornamentation, conveying pure 'itab (reproach) and lament.",
+      "lyrics": "[Intro]\n\n[Verse 1]\nهَايْ تَالِيهَا صَفَتْ .. هِيچِي وَبِسُرْعَة مْشِيتِي رِحْتِي حَتَّى بِالْچَذِبْ\n.. بِالْچَذِبْ مَا اتْعَذَّرِيتِي لا لا لا لا .. لا لا لا لا خِفْتِي الله وَمَا\nحَسَبْتِي حْسَابْ حُوبَةْ دَمْعِي وَگْلِيبِي وَخَطِيتِي شَرِدْ أَگُلِّچْ غِيرْ\nوَآنَا مُسَافِرْ لْدِيرَةْ غُرُبْ مَشْكُورَة .. تُرْدِينْ الصِّدِگْ مَا\nقَصَّرِيتِي چِنِتْ أَشُوفِچْ يَقْظَة بِأَحْلامْ السَّعَادَة .. وِدِنْيَا\nمَلْيَانَة أَمَلْ چِنِتْ أَشُوفِچْ فَرَحْ عُرْسِي وَشَمَعْ لِيلِي .. وِدَهَرْ\nأَيَّامَه عَسَلْ هَدَّمْتِي بِيَّه شْمَا بَنِيتْ .. كِتَبْتِي بِيَّه شْمَا\nمَحِيتْ يَعْنِي شِفْتِينِي رَچِيچْ الْحَالْ يَا مَعْوَدَة شْتَفِيتِي؟ مَشْكُورَة\n.. تُرْدِينْ الصِّدِگْ مَا قَصَّرِيتِي\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 98,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

@@ -1,0 +1,1383 @@
+{
+  "policy": "STRICT_APPROVAL_GATE: Vocal clips cannot enter ACE-Step 1.5 until validator_status=='PASS' AND tashkeel_status=='approved'.",
+  "recommended_stage2_target": {
+    "core_vocal_maqamat": [
+      "rast",
+      "bayati",
+      "hijaz",
+      "saba",
+      "sikah",
+      "husayni",
+      "mansuri",
+      "lami_or_dasht"
+    ],
+    "clips_per_maqam_min": 15,
+    "clips_per_maqam_sweet_spot": 25,
+    "clips_per_maqam_cap": 40,
+    "clip_duration_target_sec": "25-45s"
+  },
+  "existing_tash_files_audited": [
+    {
+      "status": "PASS",
+      "register": "iraqi_ammiyya",
+      "arabic_tokens": 267,
+      "vocalizable_consonants": 898,
+      "diacritized_consonants": 886,
+      "harakat_coverage_pct": 98.7,
+      "shadda_count": 37,
+      "critical_errors": [],
+      "warnings": [],
+      "file": ".tools/fixed/113.tash.txt",
+      "paired_raw": ".tools/fixed/113.lang.txt"
+    },
+    {
+      "status": "FAIL",
+      "register": "iraqi_ammiyya",
+      "arabic_tokens": 94,
+      "vocalizable_consonants": 296,
+      "diacritized_consonants": 296,
+      "harakat_coverage_pct": 100.0,
+      "shadda_count": 20,
+      "critical_errors": [
+        "IRAQI_LETTER_CORRUPTION: Letter 'گ' dropped: 8 in raw -> 0 in tashkeel!"
+      ],
+      "warnings": [
+        "POSSIBLE_MSA_CASE_CONTAMINATION: 10 words end in damma (-u) inside iraqi_ammiyya (e.g. يَقُولُ, يَقُولُ, وَالْكَلْبُ, يَنْحِبُ, تَلْتَهِبُ) — verify whether sung as colloquial sukun instead."
+      ],
+      "file": ".tools/fixed/123.tash.txt",
+      "paired_raw": ".tools/fixed/123.lang.txt"
+    }
+  ],
+  "maqams_vocal_segments_worklist": [
+    {
+      "clip_id": "track_002_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_002_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 123.4,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_002_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_002_clip_02.wav",
+      "maqam": "rast",
+      "duration_sec": 121.2,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_002_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_002_clip_03.wav",
+      "maqam": "rast",
+      "duration_sec": 118.9,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_002_clip_04",
+      "audio_rel": "segments/vocal_instrumental/track_002_clip_04.wav",
+      "maqam": "rast",
+      "duration_sec": 39.0,
+      "recommended_35s_slices": 1,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_002_clip_05",
+      "audio_rel": "segments/vocal_instrumental/track_002_clip_05.wav",
+      "maqam": "rast",
+      "duration_sec": 145.0,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_002_clip_06",
+      "audio_rel": "segments/vocal_instrumental/track_002_clip_06.wav",
+      "maqam": "rast",
+      "duration_sec": 180.3,
+      "recommended_35s_slices": 5,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_002_clip_07",
+      "audio_rel": "segments/vocal_instrumental/track_002_clip_07.wav",
+      "maqam": "rast",
+      "duration_sec": 74.6,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_003_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_003_clip_01.wav",
+      "maqam": "arwah",
+      "duration_sec": 120.8,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_003_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_003_clip_02.wav",
+      "maqam": "arwah",
+      "duration_sec": 113.6,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_003_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_003_clip_03.wav",
+      "maqam": "arwah",
+      "duration_sec": 120.6,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_003_clip_04",
+      "audio_rel": "segments/vocal_instrumental/track_003_clip_04.wav",
+      "maqam": "arwah",
+      "duration_sec": 114.5,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_003_clip_05",
+      "audio_rel": "segments/vocal_instrumental/track_003_clip_05.wav",
+      "maqam": "arwah",
+      "duration_sec": 113.8,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_004_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_004_clip_01.wav",
+      "maqam": "mansuri",
+      "duration_sec": 138.8,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_004_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_004_clip_02.wav",
+      "maqam": "mansuri",
+      "duration_sec": 61.3,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_006_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_006_clip_01.wav",
+      "maqam": "nuhi",
+      "duration_sec": 101.7,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_006_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_006_clip_02.wav",
+      "maqam": "nuhi",
+      "duration_sec": 131.1,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_006_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_006_clip_03.wav",
+      "maqam": "nuhi",
+      "duration_sec": 110.6,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_006_clip_04",
+      "audio_rel": "segments/vocal_instrumental/track_006_clip_04.wav",
+      "maqam": "nuhi",
+      "duration_sec": 163.1,
+      "recommended_35s_slices": 5,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 148.5,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_02.wav",
+      "maqam": "rast",
+      "duration_sec": 56.4,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_03.wav",
+      "maqam": "rast",
+      "duration_sec": 140.0,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_04",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_04.wav",
+      "maqam": "rast",
+      "duration_sec": 225.7,
+      "recommended_35s_slices": 6,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_05",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_05.wav",
+      "maqam": "rast",
+      "duration_sec": 210.3,
+      "recommended_35s_slices": 6,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_06",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_06.wav",
+      "maqam": "rast",
+      "duration_sec": 120.4,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_07",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_07.wav",
+      "maqam": "rast",
+      "duration_sec": 102.0,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_08",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_08.wav",
+      "maqam": "rast",
+      "duration_sec": 112.2,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_09",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_09.wav",
+      "maqam": "rast",
+      "duration_sec": 125.4,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_10",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_10.wav",
+      "maqam": "rast",
+      "duration_sec": 100.0,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_11",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_11.wav",
+      "maqam": "rast",
+      "duration_sec": 54.7,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_12",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_12.wav",
+      "maqam": "rast",
+      "duration_sec": 188.5,
+      "recommended_35s_slices": 5,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_13",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_13.wav",
+      "maqam": "rast",
+      "duration_sec": 166.4,
+      "recommended_35s_slices": 5,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_14",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_14.wav",
+      "maqam": "rast",
+      "duration_sec": 209.6,
+      "recommended_35s_slices": 6,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_15",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_15.wav",
+      "maqam": "rast",
+      "duration_sec": 89.6,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_16",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_16.wav",
+      "maqam": "rast",
+      "duration_sec": 75.4,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_17",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_17.wav",
+      "maqam": "rast",
+      "duration_sec": 165.5,
+      "recommended_35s_slices": 5,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_18",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_18.wav",
+      "maqam": "rast",
+      "duration_sec": 69.3,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_19",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_19.wav",
+      "maqam": "rast",
+      "duration_sec": 118.8,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_007_clip_20",
+      "audio_rel": "segments/vocal_instrumental/track_007_clip_20.wav",
+      "maqam": "rast",
+      "duration_sec": 72.8,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_011_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_011_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 131.3,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_011_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_011_clip_02.wav",
+      "maqam": "rast",
+      "duration_sec": 112.5,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_011_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_011_clip_03.wav",
+      "maqam": "rast",
+      "duration_sec": 118.4,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_011_clip_04",
+      "audio_rel": "segments/vocal_instrumental/track_011_clip_04.wav",
+      "maqam": "rast",
+      "duration_sec": 114.6,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_012_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_012_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 112.2,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_012_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_012_clip_02.wav",
+      "maqam": "rast",
+      "duration_sec": 92.8,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_013_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_013_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 121.3,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_013_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_013_clip_02.wav",
+      "maqam": "rast",
+      "duration_sec": 91.7,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_013_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_013_clip_03.wav",
+      "maqam": "rast",
+      "duration_sec": 158.9,
+      "recommended_35s_slices": 5,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_013_clip_04",
+      "audio_rel": "segments/vocal_instrumental/track_013_clip_04.wav",
+      "maqam": "rast",
+      "duration_sec": 65.2,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_018_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_018_clip_01.wav",
+      "maqam": "bazringosh",
+      "duration_sec": 123.5,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_018_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_018_clip_02.wav",
+      "maqam": "bazringosh",
+      "duration_sec": 33.9,
+      "recommended_35s_slices": 1,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_038_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_038_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 113.5,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_038_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_038_clip_02.wav",
+      "maqam": "rast",
+      "duration_sec": 119.1,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_038_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_038_clip_03.wav",
+      "maqam": "rast",
+      "duration_sec": 119.4,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_038_clip_04",
+      "audio_rel": "segments/vocal_instrumental/track_038_clip_04.wav",
+      "maqam": "rast",
+      "duration_sec": 120.3,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_038_clip_05",
+      "audio_rel": "segments/vocal_instrumental/track_038_clip_05.wav",
+      "maqam": "rast",
+      "duration_sec": 124.2,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_038_clip_06",
+      "audio_rel": "segments/vocal_instrumental/track_038_clip_06.wav",
+      "maqam": "rast",
+      "duration_sec": 116.7,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_038_clip_07",
+      "audio_rel": "segments/vocal_instrumental/track_038_clip_07.wav",
+      "maqam": "rast",
+      "duration_sec": 110.7,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_038_clip_08",
+      "audio_rel": "segments/vocal_instrumental/track_038_clip_08.wav",
+      "maqam": "rast",
+      "duration_sec": 117.1,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_052_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_052_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 122.3,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_052_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_052_clip_02.wav",
+      "maqam": "rast",
+      "duration_sec": 117.2,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_052_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_052_clip_03.wav",
+      "maqam": "rast",
+      "duration_sec": 102.3,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_052_clip_04",
+      "audio_rel": "segments/vocal_instrumental/track_052_clip_04.wav",
+      "maqam": "rast",
+      "duration_sec": 122.0,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_052_clip_05",
+      "audio_rel": "segments/vocal_instrumental/track_052_clip_05.wav",
+      "maqam": "rast",
+      "duration_sec": 119.8,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_052_clip_06",
+      "audio_rel": "segments/vocal_instrumental/track_052_clip_06.wav",
+      "maqam": "rast",
+      "duration_sec": 77.5,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_059_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_059_clip_01.wav",
+      "maqam": "hijaz",
+      "duration_sec": 125.0,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_059_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_059_clip_02.wav",
+      "maqam": "hijaz",
+      "duration_sec": 115.7,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_059_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_059_clip_03.wav",
+      "maqam": "hijaz",
+      "duration_sec": 50.1,
+      "recommended_35s_slices": 1,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_059_clip_04",
+      "audio_rel": "segments/vocal_instrumental/track_059_clip_04.wav",
+      "maqam": "hijaz",
+      "duration_sec": 61.4,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_061_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_061_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 119.8,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_061_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_061_clip_02.wav",
+      "maqam": "rast",
+      "duration_sec": 126.7,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_061_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_061_clip_03.wav",
+      "maqam": "rast",
+      "duration_sec": 122.8,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_061_clip_04",
+      "audio_rel": "segments/vocal_instrumental/track_061_clip_04.wav",
+      "maqam": "rast",
+      "duration_sec": 80.9,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_062_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_062_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 121.2,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_062_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_062_clip_02.wav",
+      "maqam": "rast",
+      "duration_sec": 105.1,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_062_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_062_clip_03.wav",
+      "maqam": "rast",
+      "duration_sec": 43.5,
+      "recommended_35s_slices": 1,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_071_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_071_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 113.7,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_071_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_071_clip_02.wav",
+      "maqam": "rast",
+      "duration_sec": 118.8,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_071_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_071_clip_03.wav",
+      "maqam": "rast",
+      "duration_sec": 120.0,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_071_clip_04",
+      "audio_rel": "segments/vocal_instrumental/track_071_clip_04.wav",
+      "maqam": "rast",
+      "duration_sec": 94.6,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_072_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_072_clip_01.wav",
+      "maqam": "mansuri",
+      "duration_sec": 86.0,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_072_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_072_clip_02.wav",
+      "maqam": "mansuri",
+      "duration_sec": 122.0,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_072_clip_03",
+      "audio_rel": "segments/vocal_instrumental/track_072_clip_03.wav",
+      "maqam": "mansuri",
+      "duration_sec": 125.7,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_076_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_076_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 122.6,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_076_clip_02",
+      "audio_rel": "segments/vocal_instrumental/track_076_clip_02.wav",
+      "maqam": "rast",
+      "duration_sec": 90.0,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_089_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_089_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 60.9,
+      "recommended_35s_slices": 2,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_108_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_108_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 122.8,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_117_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_117_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 131.5,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_121_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_121_clip_01.wav",
+      "maqam": "mansuri",
+      "duration_sec": 124.3,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_122_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_122_clip_01.wav",
+      "maqam": "mansuri",
+      "duration_sec": 115.2,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_127_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_127_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 113.3,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_128_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_128_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 104.7,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_129_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_129_clip_01.wav",
+      "maqam": "mansuri",
+      "duration_sec": 142.2,
+      "recommended_35s_slices": 4,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_144_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_144_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 102.8,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_155_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_155_clip_01.wav",
+      "maqam": "sega",
+      "duration_sec": 120.5,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    },
+    {
+      "clip_id": "track_163_clip_01",
+      "audio_rel": "segments/vocal_instrumental/track_163_clip_01.wav",
+      "maqam": "rast",
+      "duration_sec": 118.0,
+      "recommended_35s_slices": 3,
+      "current_language": "Arabic",
+      "validator_status": "FAIL",
+      "tashkeel_status": "needs_transcription_and_tashkeel",
+      "critical_errors": [
+        "PLACEHOLDER_OR_EMPTY_LYRICS: Lyrics are missing or still a placeholder tag.",
+        "INVALID_ACESTEP_LANGUAGE: language='Arabic' (ACE-Step 1.5 requires ISO code 'ar')."
+      ]
+    }
+  ]
+}

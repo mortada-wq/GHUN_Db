@@ -1,0 +1,93 @@
+{
+  "track_id": "042",
+  "split": "train",
+  "audio_path": "audio/train/042.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/042.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Bayati Hijaz Nahawand",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "exact_modulating",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_hijaz",
+    "maqam_nahawand"
+  ],
+  "iqa": "Jurjina",
+  "form": "Chalghi",
+  "instruments": [
+    "Joza",
+    "Santur",
+    "Oud",
+    "Riqq",
+    "Takht Ensemble",
+    "Naqqarat"
+  ],
+  "lead_instrument": "other",
+  "mood": "Classical, Varied character, Refined, Compact",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Modulating: maqām bayyāt -> maqām ḥijāz -> maqām nahāwand",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Hijaz Nahawand in Chalghi form with Jurjina rhythm featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Naqqarat. Mood: Classical, Varied character, Refined, Compact. Authentic microtonal Arabic quarter-tone intonation. Baghdadi Chalghi Miniature — a second condensed classical Iraqi ensemble piece. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām ḥijāz (مقام حِجاز) -> maqām nahāwand (مقام نَهاوَند). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Bayati Hijaz Nahawand in Chalghi form with Jurjina rhythm featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Naqqarat. Mood: Classical, Varied character, Refined, Compact. Authentic microtonal Arabic quarter-tone intonation. Baghdadi Chalghi Miniature — a second condensed classical Iraqi ensemble piece.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Bayati Hijaz Nahawand in Chalghi form with Jurjina rhythm featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Naqqarat. Mood: Classical, Varied character, Refined, Compact. Authentic microtonal Arabic quarter-tone intonation. Baghdadi Chalghi Miniature — a second condensed classical Iraqi ensemble piece. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām ḥijāz (مقام حِجاز) -> maqām nahāwand (مقام نَهاوَند). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "baghdad, chalghi, mini, 2, classical, condensed, ensemble, comparative, oud, santur, joza, baghdad-chalghi-mini-format-2, baghdad-classical-tradition, iqa-jurjina, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-hijaz, maqam-nahawand, instrumental",
+  "tags_list": [
+    "baghdad",
+    "chalghi",
+    "mini",
+    "2",
+    "classical",
+    "condensed",
+    "ensemble",
+    "comparative",
+    "oud",
+    "santur",
+    "joza",
+    "baghdad-chalghi-mini-format-2",
+    "baghdad-classical-tradition",
+    "iqa-jurjina",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-modulation",
+    "maqam-bayyat",
+    "maqam-hijaz",
+    "maqam-nahawand",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)",
+      "awj (B-b3, -47.1c)"
+    ],
+    "primary_jins": [
+      "jins bayyāt on dūgāh (I)",
+      "jins ḥijāz on dūgāh (I)",
+      "jins nahāwand on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins chahārgāh on chahārgāh (III)",
+      "jins rāst al-nawā on nawā (IV)",
+      "jins nawā athar al-chahārgāh on chahārgāh (IV)"
+    ],
+    "ascending_cents_relative": null,
+    "descending_cents_relative": null,
+    "summary": "Modulating maqam sequence (maqām bayyāt -> maqām ḥijāz -> maqām nahāwand) with microtonal quarter-tone degrees (segāh (E-b3, -49.0c), awj (B-b3, -47.1c))",
+    "matched_diarmaqar_ids": [
+      "maqam_bayyat",
+      "maqam_hijaz",
+      "maqam_nahawand"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_bayyat.scl",
+      "scala/maqamat_allami_2025/maqam_hijaz.scl",
+      "scala/maqamat_allami_2025/maqam_nahawand.scl"
+    ]
+  }
+}

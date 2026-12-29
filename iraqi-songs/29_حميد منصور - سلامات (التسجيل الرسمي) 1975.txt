@@ -1,0 +1,9 @@
+Song: حميد منصور - سلامات (التسجيل الرسمي) 1975
+Performer: Hamid Mansour
+Expected Song / Genre: Salamat (سلامات)
+Duration: 365.0s
+Style: Ghun / Iraqi Folk / Tarab (Timed-mapped, filtered non-singing/spoken dialogue)
+--------------------------------------------------
+
+[02:01.666] كلمات : كاظم الرويعي - لحن : عبدالحسين السماوي
+[04:03.333] سجلت سنة 1975

@@ -1,0 +1,13 @@
+{
+  "audio_path": "027.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Kurd in Folk form with Dabke rhythm featuring Buzuq. Mood: Northern character, Open, Plateau, Multi-cultural, Folk. Authentic microtonal Arabic quarter-tone intonation. Kirkuk Buzuq (North) — the long-necked lute from Iraq's northern cultural crossroads city of Kirkuk, where Arab, Kurdish, and Turkmen musical traditions intersect. The Kirkuk Buzuq's character has an open, plateau quality distinct from southern Iraqi instruments. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām kurd (مقام كُرد). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c).",
+  "tags": "kirkuk, buzuq, north, northern-iraq, folk, kurdish-influence, crossroads, long-neck-lute, multicultural, kirkuk-buzuq-northern-iraqi-folk, kirkuk-northern-iraq-cultural-crossroads, vocal-like-instrumental, iqa-dabke, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-kurd, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "Modulating: maqām bayyāt -> maqām kurd",
+  "duration": 30.0,
+  "maqam": "Bayati Kurd",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_kurd"
+  ]
+}

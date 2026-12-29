@@ -1,0 +1,31 @@
+{
+  "caption": "1950s Iraqi Pesta / Baghdadi Tarab in Maqam Nahawand with microtonal Arabic intonation. Driven by a wahda percussion groove at 105 BPM. Features Qanun (bright, metallic cascades), Oud (warm, rhythmic strumming), Nay (breathy woodwind counter-melodies). Sung by a piercing, resonant tenor in baghdadi Iraqi Arabic with tahrir ornamentation, conveying ghazal (flirtatious yearning), tarab (musical ecstasy).",
+  "bpm": 105,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 255,
+  "title_ar": "يا أم العيون السود",
+  "artist_ar": "ناظم الغزالي",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1950s Iraqi Pesta / Baghdadi Tarab in Maqam Nahawand with microtonal Arabic intonation. Driven by a wahda percussion groove at 105 BPM. Features Qanun (bright, metallic cascades), Oud (warm, rhythmic strumming), Nay (breathy woodwind counter-melodies). Sung by a piercing, resonant tenor in baghdadi Iraqi Arabic with tahrir ornamentation, conveying ghazal (flirtatious yearning), tarab (musical ecstasy).",
+      "lyrics": "[Chorus - [Bright tenor projection, slight Tahrir (throat trill) on]\nيَا أُمِّ العُيُونِ السُّودْ مَا جُوزَنْ أَنَا\nخَدِّچِ الْگَيْمَرْ أَنَا أَتْرَيَّگْ مِنَّهْ\nيَا أُمِّ العُيُونِ السُّودْ مَا جُوزَنْ أَنَا\nخَدِّچِ الْگَيْمَرْ أَنَا أَتْرَيَّگْ مِنَّهْ\n\n[Verse 1 - [Pushing into the upper register]\nلابْسَة الفُسْتَانْ وَگَالَتْ لِي أَنَا\nحِلْوَة مَشْيَتْهَا تِمْشِي بِرَهْدَنَةْ\nوَلَوْ تِحِبْ خَادِمْ خَادِمْهَا أَنَا\nوَلأَعُوفِ الدَّوْلَة وَأَعُوفِ السَّلْطَنَةْ\n\n[Chorus - [Confident, full-voiced]\nيَا أُمِّ العُيُونِ السُّودْ مَا جُوزَنْ أَنَا\nخَدِّچِ الْگَيْمَرْ أَنَا أَتْرَيَّگْ مِنَّهْ\n\n[Verse 2 - [More conversational phrasing, leaning into the]\nوَاقْفَة بِالْبَابْ وِتِصْرَخْ يَا لَطِيفْ\nلانِّي مَجْنُونَة وَلا عَقْلِي خَفِيفْ\nمِنْ وَرَى التَّنُّورْ تِنَاوِشْنِي الرِّغِيفْ\nيَا رِغِيفِ الحِلْوَة يِكْفِينِي سَنَةْ\n\n[Chorus - [Full Firqa orchestra firing on all cylinders, lush and dense], [Give it the maximum vocal]\nيَا أُمِّ العُيُونِ السُّودْ مَا جُوزَنْ أَنَا\nخَدِّچِ الْگَيْمَرْ أَنَا أَتْرَيَّگْ مِنَّهْ",
+      "vocal_language": "ar",
+      "bpm": 105,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

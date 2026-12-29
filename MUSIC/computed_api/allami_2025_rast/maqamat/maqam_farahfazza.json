@@ -1,0 +1,1952 @@
+{
+  "maqam": {
+    "id": "30",
+    "idName": "maqam_farahfazza",
+    "displayName": "maqām faraḥfazzā",
+    "version": "2026-07-25T15:22:12.206Z",
+    "isBaseForm": true,
+    "formType": "base",
+    "displayNameAr": "مقام فَرَحفَزّا"
+  },
+  "family": {
+    "idName": "nahawand",
+    "displayName": "nahāwand",
+    "displayNameAr": "نَهاوَند"
+  },
+  "tonic": {
+    "idName": "yegah",
+    "displayName": "yegāh",
+    "displayNameAr": "يكاه"
+  },
+  "stats": {
+    "numberOfTranspositions": 7,
+    "numberOfPitchClasses": 7,
+    "numberOfMaqamModulations": 65,
+    "numberOfAjnasModulations": 28
+  },
+  "characteristics": {
+    "isOctaveRepeating": true,
+    "hasAsymmetricDescending": true,
+    "hasSuyur": true
+  },
+  "availableTranspositions": [
+    {
+      "idName": "maqam_farahfazza_al_qarar_rast",
+      "displayName": "maqām faraḥfazzā al-qarār rāst",
+      "displayNameAr": "مقام فَرَحفَزّا القَرار راست",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "qarar_rast",
+        "displayName": "qarār rāst",
+        "displayNameAr": "قَرار راست"
+      }
+    },
+    {
+      "idName": "maqam_farahfazza_al_qarar_chahargah",
+      "displayName": "maqām faraḥfazzā al-qarār chahārgāh",
+      "displayNameAr": "مقام فَرَحفَزّا القَرار جَهاركاه",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "qarar_chahargah",
+        "displayName": "qarār chahārgāh",
+        "displayNameAr": "قَرار جَهاركاه"
+      }
+    },
+    {
+      "idName": "maqam_farahfazza_al_rast",
+      "displayName": "maqām faraḥfazzā al-rāst",
+      "displayNameAr": "مقام فَرَحفَزّا الراست",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "rast",
+        "displayName": "rāst",
+        "displayNameAr": "راست"
+      }
+    },
+    {
+      "idName": "maqam_farahfazza_al_chahargah",
+      "displayName": "maqām faraḥfazzā al-chahārgāh",
+      "displayNameAr": "مقام فَرَحفَزّا الجَهاركاه",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "chahargah",
+        "displayName": "chahārgāh",
+        "displayNameAr": "جَهاركاه"
+      }
+    },
+    {
+      "idName": "maqam_farahfazza_al_kurdan",
+      "displayName": "maqām faraḥfazzā al-kurdān",
+      "displayNameAr": "مقام فَرَحفَزّا الكُردان",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "kurdan",
+        "displayName": "kurdān",
+        "displayNameAr": "كُردان"
+      }
+    },
+    {
+      "idName": "maqam_farahfazza_al_mahuran",
+      "displayName": "maqām faraḥfazzā al-māhūrān",
+      "displayNameAr": "مقام فَرَحفَزّا الماهوران",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "mahuran",
+        "displayName": "māhūrān",
+        "displayNameAr": "ماهوران"
+      }
+    },
+    {
+      "idName": "maqam_farahfazza_al_jawab_kurdan",
+      "displayName": "maqām faraḥfazzā al-jawāb kurdān",
+      "displayNameAr": "مقام فَرَحفَزّا الجواب كُردان",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "jawab_kurdan",
+        "displayName": "jawāb kurdān",
+        "displayNameAr": "جَواب كُردان"
+      }
+    }
+  ],
+  "availableOctaveRenderings": [
+    {
+      "idName": "maqam_farahfazza_al_nawa",
+      "displayName": "maqām faraḥfazzā al-nawā",
+      "displayNameAr": "مقام فَرَحفَزّا النوى",
+      "formType": "octaveRendering",
+      "tonic": {
+        "idName": "nawa",
+        "displayName": "nawā",
+        "displayNameAr": "نوى"
+      }
+    },
+    {
+      "idName": "maqam_farahfazza_al_saham_ramal_tuti",
+      "displayName": "maqām faraḥfazzā al-saham/ramal tūtī",
+      "displayNameAr": "مقام فَرَحفَزّا السَهَم/رَمَل توتي",
+      "formType": "octaveRendering",
+      "tonic": {
+        "idName": "saham_ramal_tuti",
+        "displayName": "saham/ramal tūtī",
+        "displayNameAr": "سَهَم/رَمَل توتي"
+      }
+    }
+  ],
+  "comments": {
+    "english": "This maqām's data is compiled from al-Shawwā (1946:19) and al-Ḥilū (1961:95). The two sources share the ascending scale and differ in the descent: the descending ḥijāz derives from al-Shawwā, while al-Ḥilū's note names are identical in both directions, with chahārgāh throughout, ḥijāz entering only as a substitution at the repose: \"and at the repose ḥijāz is substituted for chahārgāh\" (1961:95). His footnote stresses that \"the note ḥijāz is not part of the constitution of faraḥfazzā; rather it occurs incidentally at the repose\", unlike sulṭānī yegāh where its occurrence \"is considered fundamental to the constitution of the maqām\" (1961:95). In descent al-Ḥilū also transforms the jins on rāst: \"and in the descent the jins nahāwand on rāst turns into the jins nawā athar on rāst\" (1961:95). On the ghammāz, given here as rāst, al-Ḥilū writes of the chahārgāh-on-chahārgāh ʿiqd joining the ʿajam on ʿajam ʿushayrān: \"from these two ʿiqds is formed the ʿajam colour, whose ghammāz is chahārgāh\" (1961:95). His footnote further compares the maqām with sulṭānī yegāh, called by the Turks malī sulṭānī: \"the two maqāms are in truth nothing but nahāwand transposed onto the degree yegāh\", their difference being \"very slight, like the difference between ḥijāz kār and shad ʿarabān\" (1961:95).",
+    "arabic": "جُمعت بيانات هذا المقام من الشوا (1946: 19) والحلو (1961: 95). يتفق المصدران على سلّم الصعود ويختلفان في الهبوط: الحجاز في الهبوط مصدره الشوا، اما اسماء الدرجات عند الحلو فواحدة في الاتجاهين بالجهاركاه، ولا يدخل الحجاز الا بديلاً عند الاستقرار: «وعند الاستقرار يستبدل الحجاز بالجهاركاه» (1961: 95). وتشدد حاشيته على «ان نغمة الحجاز ليست داخلة في تكوين الفرحفزا ، بل ترد عرضاً عند الاستقرار» بخلاف السلطاني يكاه حيث «ورودها في السلطاني يكاه يعتبر اساساً في تكوين المقام» (1961: 95). في الهبوط ايضاً يحوّل الحلو الجنس على الراست: «وفي الهبوط يتحول جنس النهاوند على الراست الى جنس نوأثر على الراست» (1961: 95). اما الغماز المعتمد هنا، وهو راست، فيكتب الحلو عن اشتراك عقد الجهاركاه على الجهاركاه مع العجم على عجم العشيران: «يتألف من هذين العقدين نغمة العجم وغمازها الجهاركاه» (1961: 95). وتقارن حاشيته المقام بالسلطاني يكاه المسمى عند الاتراك ملي سلطاني: «والمقامان ليسا في الحقيقة سوى النهاوند مصوراً على درجة اليكاه» والفرق بينهما «بسيط جداً ، فهو كالفرق بين الحجازكار والشد عربان» (1961: 95)."
+  },
+  "sources": [
+    {
+      "sourceId": "alshawwa_1946",
+      "page": "19"
+    },
+    {
+      "sourceId": "alhilu_1961",
+      "page": "95"
+    }
+  ],
+  "pitchData": {
+    "ascending": [
+      {
+        "pitchClassIndex": 15,
+        "octave": 0,
+        "scaleDegree": "I",
+        "noteName": "yegah",
+        "noteNameDisplay": "yegāh",
+        "noteNameDisplayAr": "يكاه",
+        "englishName": "G2",
+        "solfege": "Sol2",
+        "abjadName": "",
+        "fraction": "3/4",
+        "cents": -498.04499913461257,
+        "decimalRatio": 0.75,
+        "stringLength": 1333.3333333333333,
+        "frequency": 97.7775,
+        "fretDivision": "-333.333",
+        "midiNoteDecimal": 42.960850799836905,
+        "midiNotePlusCentsDeviation": "43 -3.9",
+        "centsDeviation": -3.914920016309867,
+        "ipnReferenceNoteName": "G"
+      },
+      {
+        "pitchClassIndex": 20,
+        "octave": 0,
+        "scaleDegree": "II",
+        "noteName": "ushayran",
+        "noteNameDisplay": "ʿushayrān",
+        "noteNameDisplayAr": "عُشَيران",
+        "englishName": "A2",
+        "solfege": "La2",
+        "abjadName": "",
+        "fraction": "27/32",
+        "cents": -294.13499740383776,
+        "decimalRatio": 0.84375,
+        "stringLength": 1185.1851851851852,
+        "frequency": 109.99968750000001,
+        "fretDivision": "-185.185",
+        "midiNoteDecimal": 44.99995081714465,
+        "midiNotePlusCentsDeviation": "45 -0.0",
+        "centsDeviation": -0.0049182855351847165,
+        "ipnReferenceNoteName": "A"
+      },
+      {
+        "pitchClassIndex": 23,
+        "octave": 0,
+        "scaleDegree": "III",
+        "noteName": "ajam_ushayran",
+        "noteNameDisplay": "ʿajam ʿushayrān",
+        "noteNameDisplayAr": "عَجَم عُشَيران",
+        "englishName": "Bb2",
+        "solfege": "Sib2",
+        "abjadName": "",
+        "fraction": "883/980",
+        "cents": -180.4419736249254,
+        "decimalRatio": 0.9010204081632653,
+        "stringLength": 1109.8527746319364,
+        "frequency": 117.46603061224491,
+        "fretDivision": "-109.853",
+        "midiNoteDecimal": 46.136881054933774,
+        "midiNotePlusCentsDeviation": "46 +13.7",
+        "centsDeviation": 13.688105493377188,
+        "ipnReferenceNoteName": "Bb"
+      },
+      {
+        "pitchClassIndex": 0,
+        "octave": 1,
+        "scaleDegree": "IV",
+        "noteName": "rast",
+        "noteNameDisplay": "rāst",
+        "noteNameDisplayAr": "راست",
+        "englishName": "C3",
+        "solfege": "Do3",
+        "abjadName": "",
+        "fraction": "1/1",
+        "cents": 0,
+        "decimalRatio": 1,
+        "stringLength": 1000,
+        "frequency": 130.37,
+        "fretDivision": "0.000",
+        "midiNoteDecimal": 47.94130079118303,
+        "midiNotePlusCentsDeviation": "48 -5.9",
+        "centsDeviation": -5.869920881696821,
+        "ipnReferenceNoteName": "C"
+      },
+      {
+        "pitchClassIndex": 4,
+        "octave": 1,
+        "scaleDegree": "V",
+        "noteName": "dugah",
+        "noteNameDisplay": "dūgāh",
+        "noteNameDisplayAr": "دوكاه",
+        "englishName": "D3",
+        "solfege": "Re3",
+        "abjadName": "",
+        "fraction": "9/8",
+        "cents": 203.91000173077484,
+        "decimalRatio": 1.125,
+        "stringLength": 888.8888888888889,
+        "frequency": 146.66625,
+        "fretDivision": "111.111",
+        "midiNoteDecimal": 49.98040080849078,
+        "midiNotePlusCentsDeviation": "50 -2.0",
+        "centsDeviation": -1.9599191509220146,
+        "ipnReferenceNoteName": "D"
+      },
+      {
+        "pitchClassIndex": 6,
+        "octave": 1,
+        "scaleDegree": "VI",
+        "noteName": "kurdi",
+        "noteNameDisplay": "kurdī",
+        "noteNameDisplayAr": "كُردي",
+        "englishName": "Eb3",
+        "solfege": "Mib3",
+        "abjadName": "",
+        "fraction": "6/5",
+        "cents": 315.64128700055255,
+        "decimalRatio": 1.2,
+        "stringLength": 833.3333333333334,
+        "frequency": 156.444,
+        "fretDivision": "166.667",
+        "midiNoteDecimal": 51.09771366118855,
+        "midiNotePlusCentsDeviation": "51 +9.8",
+        "centsDeviation": 9.771366118855235,
+        "ipnReferenceNoteName": "Eb"
+      },
+      {
+        "pitchClassIndex": 10,
+        "octave": 1,
+        "scaleDegree": "VII",
+        "noteName": "chahargah",
+        "noteNameDisplay": "chahārgāh",
+        "noteNameDisplayAr": "جَهاركاه",
+        "englishName": "F3",
+        "solfege": "Fa3",
+        "abjadName": "",
+        "fraction": "4/3",
+        "cents": 498.0449991346125,
+        "decimalRatio": 1.3333333333333333,
+        "stringLength": 750,
+        "frequency": 173.82666666666665,
+        "fretDivision": "250.000",
+        "midiNoteDecimal": 52.92175078252916,
+        "midiNotePlusCentsDeviation": "53 -7.8",
+        "centsDeviation": -7.824921747084253,
+        "ipnReferenceNoteName": "F"
+      }
+    ],
+    "descending": [
+      {
+        "pitchClassIndex": 13,
+        "octave": 1,
+        "scaleDegree": "VII",
+        "noteName": "hijaz",
+        "noteNameDisplay": "ḥijāz",
+        "noteNameDisplayAr": "حِجاز",
+        "englishName": "F#3",
+        "solfege": "Fa#3",
+        "abjadName": "",
+        "fraction": "45/32",
+        "cents": 590.2237155956096,
+        "decimalRatio": 1.40625,
+        "stringLength": 711.1111111111111,
+        "frequency": 183.33281250000002,
+        "fretDivision": "288.889",
+        "midiNoteDecimal": 53.843537947139126,
+        "midiNotePlusCentsDeviation": "54 -15.6",
+        "centsDeviation": -15.646205286087696,
+        "ipnReferenceNoteName": "F#"
+      },
+      {
+        "pitchClassIndex": 6,
+        "octave": 1,
+        "scaleDegree": "VI",
+        "noteName": "kurdi",
+        "noteNameDisplay": "kurdī",
+        "noteNameDisplayAr": "كُردي",
+        "englishName": "Eb3",
+        "solfege": "Mib3",
+        "abjadName": "",
+        "fraction": "6/5",
+        "cents": 315.64128700055255,
+        "decimalRatio": 1.2,
+        "stringLength": 833.3333333333334,
+        "frequency": 156.444,
+        "fretDivision": "166.667",
+        "midiNoteDecimal": 51.09771366118855,
+        "midiNotePlusCentsDeviation": "51 +9.8",
+        "centsDeviation": 9.771366118855235,
+        "ipnReferenceNoteName": "Eb"
+      },
+      {
+        "pitchClassIndex": 4,
+        "octave": 1,
+        "scaleDegree": "V",
+        "noteName": "dugah",
+        "noteNameDisplay": "dūgāh",
+        "noteNameDisplayAr": "دوكاه",
+        "englishName": "D3",
+        "solfege": "Re3",
+        "abjadName": "",
+        "fraction": "9/8",
+        "cents": 203.91000173077484,
+        "decimalRatio": 1.125,
+        "stringLength": 888.8888888888889,
+        "frequency": 146.66625,
+        "fretDivision": "111.111",
+        "midiNoteDecimal": 49.98040080849078,
+        "midiNotePlusCentsDeviation": "50 -2.0",
+        "centsDeviation": -1.9599191509220146,
+        "ipnReferenceNoteName": "D"
+      },
+      {
+        "pitchClassIndex": 0,
+        "octave": 1,
+        "scaleDegree": "IV",
+        "noteName": "rast",
+        "noteNameDisplay": "rāst",
+        "noteNameDisplayAr": "راست",
+        "englishName": "C3",
+        "solfege": "Do3",
+        "abjadName": "",
+        "fraction": "1/1",
+        "cents": 0,
+        "decimalRatio": 1,
+        "stringLength": 1000,
+        "frequency": 130.37,
+        "fretDivision": "0.000",
+        "midiNoteDecimal": 47.94130079118303,
+        "midiNotePlusCentsDeviation": "48 -5.9",
+        "centsDeviation": -5.869920881696821,
+        "ipnReferenceNoteName": "C"
+      },
+      {
+        "pitchClassIndex": 23,
+        "octave": 0,
+        "scaleDegree": "III",
+        "noteName": "ajam_ushayran",
+        "noteNameDisplay": "ʿajam ʿushayrān",
+        "noteNameDisplayAr": "عَجَم عُشَيران",
+        "englishName": "Bb2",
+        "solfege": "Sib2",
+        "abjadName": "",
+        "fraction": "883/980",
+        "cents": -180.4419736249254,
+        "decimalRatio": 0.9010204081632653,
+        "stringLength": 1109.8527746319364,
+        "frequency": 117.46603061224491,
+        "fretDivision": "-109.853",
+        "midiNoteDecimal": 46.136881054933774,
+        "midiNotePlusCentsDeviation": "46 +13.7",
+        "centsDeviation": 13.688105493377188,
+        "ipnReferenceNoteName": "Bb"
+      },
+      {
+        "pitchClassIndex": 20,
+        "octave": 0,
+        "scaleDegree": "II",
+        "noteName": "ushayran",
+        "noteNameDisplay": "ʿushayrān",
+        "noteNameDisplayAr": "عُشَيران",
+        "englishName": "A2",
+        "solfege": "La2",
+        "abjadName": "",
+        "fraction": "27/32",
+        "cents": -294.13499740383776,
+        "decimalRatio": 0.84375,
+        "stringLength": 1185.1851851851852,
+        "frequency": 109.99968750000001,
+        "fretDivision": "-185.185",
+        "midiNoteDecimal": 44.99995081714465,
+        "midiNotePlusCentsDeviation": "45 -0.0",
+        "centsDeviation": -0.0049182855351847165,
+        "ipnReferenceNoteName": "A"
+      },
+      {
+        "pitchClassIndex": 15,
+        "octave": 0,
+        "scaleDegree": "I",
+        "noteName": "yegah",
+        "noteNameDisplay": "yegāh",
+        "noteNameDisplayAr": "يكاه",
+        "englishName": "G2",
+        "solfege": "Sol2",
+        "abjadName": "",
+        "fraction": "3/4",
+        "cents": -498.04499913461257,
+        "decimalRatio": 0.75,
+        "stringLength": 1333.3333333333333,
+        "frequency": 97.7775,
+        "fretDivision": "-333.333",
+        "midiNoteDecimal": 42.960850799836905,
+        "midiNotePlusCentsDeviation": "43 -3.9",
+        "centsDeviation": -3.914920016309867,
+        "ipnReferenceNoteName": "G"
+      }
+    ]
+  },
+  "intervals": {
+    "ascending": [
+      {
+        "fraction": "9/8",
+        "cents": 203.9100017307748,
+        "decimalRatio": 1.125,
+        "stringLength": -148.14814814814804,
+        "fretDivision": 148.14800000000002
+      },
+      {
+        "fraction": "7064/6615",
+        "cents": 113.69302377891236,
+        "decimalRatio": 1.0678760393046107,
+        "stringLength": -75.33241055324879,
+        "fretDivision": 75.33200000000001
+      },
+      {
+        "fraction": "980/883",
+        "cents": 180.4419736249254,
+        "decimalRatio": 1.1098527746319367,
+        "stringLength": -109.85277463193643,
+        "fretDivision": 109.853
+      },
+      {
+        "fraction": "9/8",
+        "cents": 203.91000173077484,
+        "decimalRatio": 1.125,
+        "stringLength": -111.11111111111109,
+        "fretDivision": 111.111
+      },
+      {
+        "fraction": "16/15",
+        "cents": 111.73128526977771,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": -55.55555555555554,
+        "fretDivision": 55.556
+      },
+      {
+        "fraction": "10/9",
+        "cents": 182.40371213405996,
+        "decimalRatio": 1.1111111111111112,
+        "stringLength": -83.33333333333337,
+        "fretDivision": 83.333
+      }
+    ],
+    "descending": [
+      {
+        "fraction": "75/64",
+        "cents": 274.5824285950571,
+        "decimalRatio": 1.171875,
+        "stringLength": -122.22222222222229,
+        "fretDivision": 122.22200000000001
+      },
+      {
+        "fraction": "16/15",
+        "cents": 111.73128526977771,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": -55.55555555555554,
+        "fretDivision": 55.556
+      },
+      {
+        "fraction": "9/8",
+        "cents": 203.91000173077484,
+        "decimalRatio": 1.125,
+        "stringLength": -111.11111111111109,
+        "fretDivision": 111.111
+      },
+      {
+        "fraction": "980/883",
+        "cents": 180.4419736249254,
+        "decimalRatio": 1.1098527746319367,
+        "stringLength": -109.85277463193643,
+        "fretDivision": 109.853
+      },
+      {
+        "fraction": "7064/6615",
+        "cents": 113.69302377891236,
+        "decimalRatio": 1.0678760393046107,
+        "stringLength": -75.33241055324879,
+        "fretDivision": 75.33200000000001
+      },
+      {
+        "fraction": "9/8",
+        "cents": 203.9100017307748,
+        "decimalRatio": 1.125,
+        "stringLength": -148.14814814814804,
+        "fretDivision": 148.14800000000002
+      }
+    ]
+  },
+  "ajnas": {
+    "ascending": {
+      "yegah": [
+        {
+          "id": "6",
+          "idName": "jins_nahawand_al_yegah",
+          "displayName": "jins nahāwand al-yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نَهاوَند اليكاه"
+        }
+      ],
+      "ushayran": [
+        {
+          "id": "7",
+          "idName": "jins_kurd_al_ushayran",
+          "displayName": "jins kurd al-ʿushayrān",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس كُرد العُشَيران"
+        }
+      ],
+      "ajam_ushayran": [
+        {
+          "id": "5",
+          "idName": "jins_ajam_ushayran",
+          "displayName": "jins ʿajam ʿushayrān",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس عَجَم عُشَيران"
+        }
+      ],
+      "rast": [
+        {
+          "id": "6",
+          "idName": "jins_nahawand",
+          "displayName": "jins nahāwand",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس نَهاوَند"
+        }
+      ],
+      "dugah": [
+        {
+          "id": "7",
+          "idName": "jins_kurd",
+          "displayName": "jins kurd",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس كُرد"
+        }
+      ],
+      "kurdi": [],
+      "chahargah": [
+        {
+          "id": "31",
+          "idName": "jins_chahargah",
+          "displayName": "jins chahārgāh",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس جَهاركاه"
+        }
+      ]
+    },
+    "descending": {
+      "hijaz": [],
+      "kurdi": [],
+      "dugah": [
+        {
+          "id": "12",
+          "idName": "jins_hijaz",
+          "displayName": "jins ḥijāz",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس حِجاز"
+        }
+      ],
+      "rast": [
+        {
+          "id": "50",
+          "idName": "jins_nikriz",
+          "displayName": "jins nikrīz",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس نِكريز"
+        },
+        {
+          "id": "33",
+          "idName": "jins_nawa_athar",
+          "displayName": "jins nawā athar",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس نوى أثَر"
+        }
+      ],
+      "ajam_ushayran": [
+        {
+          "id": "5",
+          "idName": "jins_ajam_ushayran",
+          "displayName": "jins ʿajam ʿushayrān",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس عَجَم عُشَيران"
+        }
+      ],
+      "ushayran": [
+        {
+          "id": "7",
+          "idName": "jins_kurd_al_ushayran",
+          "displayName": "jins kurd al-ʿushayrān",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس كُرد العُشَيران"
+        }
+      ],
+      "yegah": [
+        {
+          "id": "6",
+          "idName": "jins_nahawand_al_yegah",
+          "displayName": "jins nahāwand al-yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نَهاوَند اليكاه"
+        }
+      ]
+    }
+  },
+  "primaryJins": [
+    {
+      "noteName": "yegah",
+      "noteNameDisplay": "yegāh",
+      "noteNameDisplayAr": "يكاه",
+      "maqamDegree": "I",
+      "jinsStatus": "matched",
+      "jinsId": "6",
+      "jinsIdName": "jins_nahawand_al_yegah",
+      "jinsDisplayName": "jins nahāwand al-yegāh",
+      "jinsIsBaseForm": false,
+      "jinsFormType": "transposition",
+      "jinsDisplayNameAr": "جنس نَهاوَند اليكاه"
+    }
+  ],
+  "primaryJinsDescending": [
+    {
+      "noteName": "yegah",
+      "noteNameDisplay": "yegāh",
+      "noteNameDisplayAr": "يكاه",
+      "maqamDegree": "I",
+      "jinsStatus": "matched",
+      "jinsId": "6",
+      "jinsIdName": "jins_nahawand_al_yegah",
+      "jinsDisplayName": "jins nahāwand al-yegāh",
+      "jinsIsBaseForm": false,
+      "jinsFormType": "transposition",
+      "jinsDisplayNameAr": "جنس نَهاوَند اليكاه"
+    }
+  ],
+  "secondaryJins": [
+    {
+      "noteName": "rast",
+      "noteNameDisplay": "rāst",
+      "noteNameDisplayAr": "راست",
+      "maqamDegree": "IV",
+      "jinsStatus": "matched",
+      "jinsId": "6",
+      "jinsIdName": "jins_nahawand",
+      "jinsDisplayName": "jins nahāwand",
+      "jinsIsBaseForm": true,
+      "jinsFormType": "base",
+      "jinsDisplayNameAr": "جنس نَهاوَند"
+    }
+  ],
+  "secondaryJinsDescending": [
+    {
+      "noteName": "rast",
+      "noteNameDisplay": "rāst",
+      "noteNameDisplayAr": "راست",
+      "maqamDegree": "IV",
+      "jinsStatus": "matched",
+      "jinsId": "50",
+      "jinsIdName": "jins_nikriz",
+      "jinsDisplayName": "jins nikrīz",
+      "jinsIsBaseForm": true,
+      "jinsFormType": "base",
+      "jinsDisplayNameAr": "جنس نِكريز"
+    }
+  ],
+  "tertiaryJins": null,
+  "tertiaryJinsDescending": null,
+  "ghammaz": [
+    {
+      "noteName": "rast",
+      "noteNameDisplay": "rāst",
+      "noteNameDisplayAr": "راست",
+      "maqamDegree": "IV",
+      "intervalFromTonic": {
+        "cents": 498.04499913461257,
+        "fraction": "4/3",
+        "decimalRatio": 1.3333333333333333
+      }
+    }
+  ],
+  "suyur": [
+    {
+      "id": "sayr_alshawwa_1946",
+      "creatorEnglish": "al-Shawwā",
+      "creatorArabic": "الشوّا",
+      "sourceId": "alshawwa_1946",
+      "page": "19",
+      "commentsEnglish": "Begins on nawā, then ḥusaynī and 'ajam until muḥayyar ascending and descending, then descends from nawā until yegāh with a touch of qarār ḥijāz before ending on its qarār, yegāh. Therefore it is assumed that the initial ascents and descents are in jins nahāwand nawā as per the construction of the maqām. Also the note qarār ḥijāz does not exist in the list of note names provided by Shawwā in his book.",
+      "commentsArabic": "هذا المقام يبدأ من صوت النواه إلى الحسينى والعجم لغاية المحير مراراً صعوداً وهبوطاً ثم يعود من النواه هبوطاً لغاية صوت اليك كاه مع مس عربة قرار الحجاز وينتهى قراره على صوت اليك كاه .",
+      "stops": [
+        {
+          "type": "jins",
+          "value": "6",
+          "startingNote": "nawā",
+          "direction": "ascending"
+        },
+        {
+          "type": "jins",
+          "value": "6",
+          "startingNote": "nawā",
+          "direction": "descending"
+        },
+        {
+          "type": "note",
+          "value": "nawā"
+        },
+        {
+          "type": "note",
+          "value": "chahārgāh"
+        },
+        {
+          "type": "note",
+          "value": "kurdī"
+        },
+        {
+          "type": "note",
+          "value": "dūgāh"
+        },
+        {
+          "type": "note",
+          "value": "rāst"
+        },
+        {
+          "type": "note",
+          "value": "ʿajam ʿushayrān"
+        },
+        {
+          "type": "note",
+          "value": "ʿushayrān"
+        },
+        {
+          "type": "note",
+          "value": "qarār ḥijāz"
+        },
+        {
+          "type": "note",
+          "value": "yegāh"
+        }
+      ],
+      "version": "2026-07-19T19:12:36.330Z"
+    },
+    {
+      "id": "sayr_alhilu_1961",
+      "creatorEnglish": "al-Ḥilū",
+      "creatorArabic": "الحلو",
+      "sourceId": "alhilu_1961",
+      "page": "95",
+      "commentsEnglish": "Method of procedure: the work in maqām faraḥfazzā begins by presenting the third ʿiqd, entering it from chahārgāh or ʿajam. Some make it obligatory to enter it from the note nawā, but it is not stipulated that nawā be the presenter of the melody (2); touching the ḥassās (3) before the repose is obligatory, and this repose was originally on yegāh only. Today it has also become permissible on nawā, regarded as the jawāb.\n\n(2) The ẓahīr is a note a whole interval below the resting note; it is good to descend to it before the repose and to enter from it at the opening.\n\n(3) The ḥassās is the seventh note of the scale of the maqām, any maqām, with half an interval between it and the eighth; by touching the ḥassās we mean here the qarār of this seventh, which is also the ẓahīr itself.",
+      "commentsArabic": "اجراء العمل ـ يبدأ العمل من مقام الفرحفزا باظهار العقد الثالث دخولاً اليه من الجهاركاه او العجم . والبعض يحتم الدخول اليه من درجة النوا ، ولكنه لا يشترط ان يكون النوا مظهراً للحن (٢) ومحتوم لمس الحساس (٣) قبل الاستقرار ، وهذا الاستقرار كان في الاصل على اليكاه فقط . فاصبح اليوم يجوز ايضاً على النوا باعتباره الجواب .\n\n(٢) الظهير ـ هو صوت ذو مسافة كاملة يسفل المستقر يحسن الهبوط اليه قبل الاستقرار والدخول منه عند الاستهلال .\n\n(٣) الحسّاس ـ هو الصوت السابع من سلم المقام ـ أي مقام ـ بينه وبين الثامن نصف مسافة ، ونعني هنا بلمس الحساس قرار هذا السابع الذي هو ايضاً الظهير بذاته .",
+      "stops": [
+        {
+          "type": "note",
+          "value": "chahārgāh"
+        },
+        {
+          "type": "jins",
+          "value": "6",
+          "startingNote": "nawā"
+        },
+        {
+          "type": "direction",
+          "value": "descending"
+        },
+        {
+          "type": "note",
+          "value": "qarār chahārgāh"
+        },
+        {
+          "type": "note",
+          "value": "yegāh"
+        }
+      ],
+      "version": "2026-07-25T15:22:12.206Z"
+    }
+  ],
+  "modulations": {
+    "maqamat": {
+      "firstDegree": [
+        {
+          "id": "3",
+          "idName": "maqam_kurd_al_yegah",
+          "displayName": "maqām kurd al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام كُرد اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "6",
+          "idName": "maqam_nawa_athar_al_yegah",
+          "displayName": "maqām nawā athar al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نوى أثَر اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "7",
+          "idName": "maqam_bayyat_al_yegah",
+          "displayName": "maqām bayyāt al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام بَيّات اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "8",
+          "idName": "maqam_yegah_abbas",
+          "displayName": "maqām yegāh (ʿAbbās)",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام يكاه (عَبّاس)",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "9",
+          "idName": "maqam_lami_al_yegah",
+          "displayName": "maqām lāmī al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام لامي اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "11",
+          "idName": "maqam_nahawand_kabir_al_yegah",
+          "displayName": "maqām nahāwand kabīr al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نَهاوَند كَبير اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "13",
+          "idName": "maqam_qarjaghar_al_yegah",
+          "displayName": "maqām qārjaghār al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام قارجَغار اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "14",
+          "idName": "maqam_rast_alsabbagh_al_yegah",
+          "displayName": "maqām rāst (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام راست (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "15",
+          "idName": "maqam_saba_al_yegah",
+          "displayName": "maqām ṣabā al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام صَبا اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "16",
+          "idName": "maqam_saba_zamzam_al_yegah",
+          "displayName": "maqām ṣabā zamzam al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام صَبا زَمزَم اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "23",
+          "idName": "maqam_hijaz_kar_al_yegah",
+          "displayName": "maqām ḥijāz kār al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حِجاز كار اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "24",
+          "idName": "maqam_nahawand_alsabbagh_al_yegah",
+          "displayName": "maqām nahāwand (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نَهاوَند (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "28",
+          "idName": "maqam_nawa_athar_alsabbagh_abbas_al_yegah",
+          "displayName": "maqām nawā athar (al-Ṣabbāgh/ʿAbbās) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نوى أثَر (الصَبّاغ/عَبّاس) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "29",
+          "idName": "maqam_yegah",
+          "displayName": "maqām yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام يكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "31",
+          "idName": "maqam_shat_araban",
+          "displayName": "maqām shat ʿarabān",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام شَت عَرَبان",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "32",
+          "idName": "maqam_sultani_yegah",
+          "displayName": "maqām sulṭānī yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام سُلطاني يكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "33",
+          "idName": "maqam_majlis_afruz",
+          "displayName": "maqām majlis afrūz",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام مَجلِس أفروز",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "34",
+          "idName": "maqam_dilkeshidah",
+          "displayName": "maqām dilkeshīdah",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام دِلكِشيدَه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "37",
+          "idName": "maqam_husayni_ushayran_al_yegah",
+          "displayName": "maqām ḥusaynī ʿushayrān al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حُسَيني عُشَيران اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "50",
+          "idName": "maqam_nikriz_alsabbagh_al_yegah",
+          "displayName": "maqām nikrīz (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نِكريز (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "51",
+          "idName": "maqam_dilkisha_al_yegah",
+          "displayName": "maqām dilkishā al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام دِلكِشا اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "53",
+          "idName": "maqam_hijaz_kar_kurd_alsabbagh_al_yegah",
+          "displayName": "maqām ḥijāz kār kurd (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حِجاز كار كُرد (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "54",
+          "idName": "maqam_hijaz_alsabbagh_abbas_al_yegah",
+          "displayName": "maqām ḥijāz (al-Ṣabbāgh/ʿAbbās) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حِجاز (الصَبّاغ/عَبّاس) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "59",
+          "idName": "maqam_hijaz_kar_alsabbagh_abbas_al_yegah",
+          "displayName": "maqām ḥijāz kār (al-Ṣabbāgh/ʿAbbās) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حِجاز كار (الصَبّاغ/عَبّاس) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "60",
+          "idName": "maqam_zangulah_zanjaran_alsabbagh_al_yegah",
+          "displayName": "maqām zangulāh/zanjarān (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام زَنكُلاه/زَنجَران (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "61",
+          "idName": "maqam_bayyat_alsabbagh_al_yegah",
+          "displayName": "maqām bayyāt (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام بَيّات (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "62",
+          "idName": "maqam_qarjaghar_bayyat_shuri_alsabbagh_al_yegah",
+          "displayName": "maqām qarjaghār/bayyāt shūrī (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام قَرجَغار/بَيّات شوري (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "66",
+          "idName": "maqam_ushshaq_al_yegah",
+          "displayName": "maqām ʿushshāq al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام عُشّاق اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "68",
+          "idName": "maqam_muhayyar_al_yegah",
+          "displayName": "maqām muḥayyar al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام مُحَيَّر اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "69",
+          "idName": "maqam_husayni_al_yegah",
+          "displayName": "maqām ḥusaynī al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حُسَيني اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "70",
+          "idName": "maqam_qarjahar_al_yegah",
+          "displayName": "maqām qarjahār al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام قَرجَهار اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "73",
+          "idName": "maqam_bayyat_araban_al_yegah",
+          "displayName": "maqām bayyāt ʿarabān al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام بَيّات عَرَبان اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "77",
+          "idName": "maqam_ardibar_al_yegah",
+          "displayName": "maqām ʿarḍibār al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام عَرضِبار اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "78",
+          "idName": "maqam_ajam_ajam_murassa_al_yegah",
+          "displayName": "maqām ʿajam/ʿajam muraṣṣaʿ al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام عَجَم/عَجَم مُرَصَّع اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "82",
+          "idName": "maqam_shawq_dil",
+          "displayName": "maqām shawq dil",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام شَوق دِل",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "83",
+          "idName": "maqam_saba_alsabbagh_al_yegah",
+          "displayName": "maqām ṣabā (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام صَبا (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "84",
+          "idName": "maqam_baba_tahir_al_yegah",
+          "displayName": "maqām bābā ṭāhir al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام بابا طاهِر اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "85",
+          "idName": "maqam_gulazar_al_yegah",
+          "displayName": "maqām gulʿazār al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام كُلعَزار اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "90",
+          "idName": "maqam_kuchek_al_yegah",
+          "displayName": "maqām kūchek al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام كوجك اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "91",
+          "idName": "maqam_kurdan_al_yegah",
+          "displayName": "maqām kurdān al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام كُردان اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "93",
+          "idName": "maqam_dhawq_tarab_al_yegah",
+          "displayName": "maqām dhawq ṭarab al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام ذَوق طَرَب اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "94",
+          "idName": "maqam_hijaz_ushayran_al_yegah",
+          "displayName": "maqām ḥijāz ʿushayrān al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حِجاز عُشَيران اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "95",
+          "idName": "maqam_janfaza_al_yegah",
+          "displayName": "maqām jānfazā al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام جانفَزا اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "96",
+          "idName": "maqam_safa_al_yegah",
+          "displayName": "maqām ṣafā al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام صَفا اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "99",
+          "idName": "maqam_negar_al_yegah",
+          "displayName": "maqām negār al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نكار اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "111",
+          "idName": "maqam_ajam_kurdi_al_yegah",
+          "displayName": "maqām ʿajam kurdī al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام عَجَم كُردي اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "112",
+          "idName": "maqam_muhayyar_kurdi_al_yegah",
+          "displayName": "maqām muḥayyar kurdī al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام مُحَيَّر كُردي اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "113",
+          "idName": "maqam_saba_kurdi_al_yegah",
+          "displayName": "maqām ṣabā kurdī al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام صَبا كُردي اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "116",
+          "idName": "maqam_shahnaz_kurdi_al_yegah",
+          "displayName": "maqām shahnāz kurdī al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام شَهناز كُردي اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "117",
+          "idName": "maqam_anbar_afshan",
+          "displayName": "maqām ʿanbar afshān",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام عَنبَر أفشان",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "119",
+          "idName": "maqam_shahr_naz_al_yegah",
+          "displayName": "maqām shahr nāz al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام شَهر ناز اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "124",
+          "idName": "maqam_chahargah_alsabbagh_al_yegah",
+          "displayName": "maqām chahārgāh (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام جَهاركاه (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "125",
+          "idName": "maqam_ajam_ushayran_alsabbagh_al_yegah",
+          "displayName": "maqām ʿajam ʿushayrān (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام عَجَم عُشَيران (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "128",
+          "idName": "maqam_suznak_abbas_al_yegah",
+          "displayName": "maqām sūznāk (ʿAbbās) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام سوزناك (عَبّاس) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "133",
+          "idName": "maqam_shat_araban_abbas",
+          "displayName": "maqām shat ʿarabān (ʿAbbās)",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام شَت عَرَبان (عَبّاس)",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "136",
+          "idName": "maqam_buselik_abbas_al_yegah",
+          "displayName": "maqām būselīk (ʿAbbās) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام بوسِليك (عَبّاس) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "138",
+          "idName": "maqam_nishaburek_abbas_al_yegah",
+          "displayName": "maqām nīshaburek (ʿAbbās) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نيشَبُرك (عَبّاس) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "140",
+          "idName": "maqam_hisar_abbas_al_yegah",
+          "displayName": "maqām ḥiṣār (ʿAbbās) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام حِصار (عَبّاس) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "141",
+          "idName": "maqam_shahnaz_abbas_al_yegah",
+          "displayName": "maqām shahnāz (ʿAbbās) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام شَهناز (عَبّاس) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "142",
+          "idName": "maqam_nuhuft_abbas_al_yegah",
+          "displayName": "maqām nuhuft (ʿAbbās) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نُهُفت (عَبّاس) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        }
+      ],
+      "thirdDegree": [
+        {
+          "id": "17",
+          "idName": "maqam_ajam_ushayran",
+          "displayName": "maqām ʿajam ʿushayrān",
+          "tonicIdName": "ajam_ushayran",
+          "tonicDisplayName": "ʿajam ʿushayrān",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام عَجَم عُشَيران",
+          "tonicDisplayNameAr": "عَجَم عُشَيران"
+        },
+        {
+          "id": "41",
+          "idName": "maqam_shawq_afza",
+          "displayName": "maqām shawq afzā",
+          "tonicIdName": "ajam_ushayran",
+          "tonicDisplayName": "ʿajam ʿushayrān",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام شَوق أفزا",
+          "tonicDisplayNameAr": "عَجَم عُشَيران"
+        },
+        {
+          "id": "42",
+          "idName": "maqam_shawq_awr",
+          "displayName": "maqām shawq āwr",
+          "tonicIdName": "ajam_ushayran",
+          "tonicDisplayName": "ʿajam ʿushayrān",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام شَوق اور",
+          "tonicDisplayNameAr": "عَجَم عُشَيران"
+        },
+        {
+          "id": "100",
+          "idName": "maqam_tarz_jadid",
+          "displayName": "maqām ṭarz jadīd",
+          "tonicIdName": "ajam_ushayran",
+          "tonicDisplayName": "ʿajam ʿushayrān",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام طَرز جَديد",
+          "tonicDisplayNameAr": "عَجَم عُشَيران"
+        },
+        {
+          "id": "137",
+          "idName": "maqam_shawq_afza_abbas",
+          "displayName": "maqām shawq afzā (ʿAbbās)",
+          "tonicIdName": "ajam_ushayran",
+          "tonicDisplayName": "ʿajam ʿushayrān",
+          "isTransposition": false,
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "مقام شَوق أفزا (عَبّاس)",
+          "tonicDisplayNameAr": "عَجَم عُشَيران"
+        }
+      ],
+      "altThirdDegree": [],
+      "fourthDegree": [],
+      "fifthDegree": [],
+      "sixthDegreeAsc": [],
+      "sixthDegreeDesc": [],
+      "sixthDegreeIfNoThird": [],
+      "noteNameNisfBelowThird": ""
+    },
+    "ajnas": {
+      "firstDegree": [
+        {
+          "id": "1",
+          "idName": "jins_nikriz_alsabbagh_al_yegah",
+          "displayName": "jins nikrīz (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نِكريز (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "2",
+          "idName": "jins_bayyat_al_yegah",
+          "displayName": "jins bayyāt al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس بَيّات اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "4",
+          "idName": "jins_saba_al_yegah",
+          "displayName": "jins ṣabā al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس صَبا اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "6",
+          "idName": "jins_nahawand_al_yegah",
+          "displayName": "jins nahāwand al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نَهاوَند اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "7",
+          "idName": "jins_kurd_al_yegah",
+          "displayName": "jins kurd al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس كُرد اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "8",
+          "idName": "jins_saba_alsabbagh_al_yegah",
+          "displayName": "jins ṣabā (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس صَبا (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "9",
+          "idName": "jins_saba_zamzam_al_yegah",
+          "displayName": "jins ṣabā zamzam al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس صَبا زَمزَم اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "10",
+          "idName": "jins_chahargah_alsabbagh_al_yegah",
+          "displayName": "jins chahārgāh (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس جَهاركاه (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "11",
+          "idName": "jins_athar_kurd_al_yegah",
+          "displayName": "jins athar kurd al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس أثَر كُرد اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "12",
+          "idName": "jins_hijaz_al_yegah",
+          "displayName": "jins ḥijāz al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "14",
+          "idName": "jins_nahawand_alsabbagh_al_yegah",
+          "displayName": "jins nahāwand (al-Ṣabbāgh) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نَهاوَند (الصَبّاغ) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "17",
+          "idName": "jins_hijaz_kar_kurd_al_yegah",
+          "displayName": "jins ḥijāz kār kurd al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز كار كُرد اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "19",
+          "idName": "jins_rast_al_yegah",
+          "displayName": "jins rāst al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس راست اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "22",
+          "idName": "jins_buselik_alhilu_al_yegah",
+          "displayName": "jins būselīk (al-Ḥilū) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس بوسِليك (الحِلو) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "23",
+          "idName": "jins_hijaz_kar_al_yegah",
+          "displayName": "jins ḥijāz kār al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز كار اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "32",
+          "idName": "jins_yegah",
+          "displayName": "jins yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس يكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "33",
+          "idName": "jins_nawa_athar_al_yegah",
+          "displayName": "jins nawā athar al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نوى أثَر اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "35",
+          "idName": "jins_suzdal_al_yegah",
+          "displayName": "jins sūzdal al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس سوزدَل اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "39",
+          "idName": "jins_qaf",
+          "displayName": "jins qāf",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس قاف",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "40",
+          "idName": "jins_bint_abqar_al_yegah",
+          "displayName": "jins bint ʿabqar al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس بِنت عَبقَر اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "42",
+          "idName": "jins_ajam_sultani_al_yegah",
+          "displayName": "jins ʿajam sulṭānī al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس عَجَم سُلطاني اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "48",
+          "idName": "jins_shad_araban",
+          "displayName": "jins shad ʿarabān",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس شَد عَرَبان",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "49",
+          "idName": "jins_awj_ara_alhilu_al_yegah",
+          "displayName": "jins awj ʾārāʾ (al-Ḥilū) al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس أوج آراء (الحِلو) اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        },
+        {
+          "id": "50",
+          "idName": "jins_nikriz_al_yegah",
+          "displayName": "jins nikrīz al-yegāh",
+          "tonicIdName": "yegah",
+          "tonicDisplayName": "yegāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نِكريز اليكاه",
+          "tonicDisplayNameAr": "يكاه"
+        }
+      ],
+      "thirdDegree": [
+        {
+          "id": "5",
+          "idName": "jins_ajam_ushayran",
+          "displayName": "jins ʿajam ʿushayrān",
+          "tonicIdName": "ajam_ushayran",
+          "tonicDisplayName": "ʿajam ʿushayrān",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس عَجَم عُشَيران",
+          "tonicDisplayNameAr": "عَجَم عُشَيران"
+        },
+        {
+          "id": "21",
+          "idName": "jins_buselik_alshawwa_al_ajam_ushayran",
+          "displayName": "jins būselīk (al-Shawwā) al-ʿajam ʿushayrān",
+          "tonicIdName": "ajam_ushayran",
+          "tonicDisplayName": "ʿajam ʿushayrān",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس بوسِليك (الشوّا) العَجَم عُشَيران",
+          "tonicDisplayNameAr": "عَجَم عُشَيران"
+        },
+        {
+          "id": "41",
+          "idName": "jins_mahran",
+          "displayName": "jins mahrān",
+          "tonicIdName": "ajam_ushayran",
+          "tonicDisplayName": "ʿajam ʿushayrān",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس مَهران",
+          "tonicDisplayNameAr": "عَجَم عُشَيران"
+        },
+        {
+          "id": "42",
+          "idName": "jins_ajam_sultani",
+          "displayName": "jins ʿajam sulṭānī",
+          "tonicIdName": "ajam_ushayran",
+          "tonicDisplayName": "ʿajam ʿushayrān",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس عَجَم سُلطاني",
+          "tonicDisplayNameAr": "عَجَم عُشَيران"
+        }
+      ],
+      "altThirdDegree": [],
+      "fourthDegree": [],
+      "fifthDegree": [],
+      "sixthDegreeAsc": [],
+      "sixthDegreeDesc": [],
+      "sixthDegreeIfNoThird": [],
+      "noteNameNisfBelowThird": ""
+    }
+  }
+}

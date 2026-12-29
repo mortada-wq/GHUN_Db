@@ -1,0 +1,37 @@
+{
+  "maqam": "Nawa Athar",
+  "maqam_family": "Nawa Athar branch",
+  "maqam_description": "Maqam Nawa Athar contains two augmented seconds in its scale, creating a profoundly mysterious and haunting character unlike any other Iraqi maqam. It evokes darkness, ancient mystery, and the supernatural. On the Santur (hammered dulcimer), Nawa Athar resonates with bright, metallic microtones that ring across the classical Iraqi Chalghi tradition.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered improvisation — the performer shapes the melody without rhythmic constraint, following the emotional arc of the maqam.",
+  "instruments": [
+    "Santur (hammered dulcimer)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Mysterious",
+    "Haunting",
+    "Dark",
+    "Otherworldly"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption": "Authentic Iraqi Nawa Athar - Santur Solo. A Nawa Athar maqam performance featuring Santur. Character: mysterious, haunting. Recorded in solo iraqi maqam improvisation (taqsim) style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "nawa-athar",
+    "mysterious",
+    "double-augmented",
+    "dark",
+    "santur",
+    "taqsim",
+    "improvisation",
+    "authentic",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: nawa athar maqam training, santur timbre recognition, solo iraqi maqam improvisation (taqsim), free-rhythm melodic patterns.",
+  "clip_name": "Nawa Athar - Santur - Mysterious - Taqsim"
+}

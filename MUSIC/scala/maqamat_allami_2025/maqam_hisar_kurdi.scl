@@ -1,0 +1,22 @@
+! maqam_hisar_kurdi.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām ḥiṣār kurdī (مقام حِصار كُردي)
+! Family: ḥiṣār | Tonic: dūgāh
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām ḥiṣār kurdī (dūgāh) - Allami 2025 - DiArMaqAr
+ 10
+!
+ 111.731285
+ 182.403712
+ 294.134997
+ 498.044999
+ 611.609248
+ 701.955001
+ 815.648025
+ 996.089998
+ 1107.821284
+ 2/1

@@ -1,0 +1,13 @@
+{
+  "audio_path": "045.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Lami in Classical form with Wahda rhythm featuring Ney, Santur, Oud, Violin, Takht Ensemble, Light Percussion. Mood: Haneen, Warm longing, Bittersweet, Pastoral, Sacred. Authentic microtonal Arabic quarter-tone intonation. A Haneen (deep nostalgic longing) piece evoking Iraq's beloved date palms (Nakhal). The Bayati/Lami maqam framework creates the quintessential Iraqi emotional ache for a lost pastoral homeland — the warm shadow of the date grove and the profound sorrow of being far from it. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām lāmī (مقام لامي). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c).",
+  "tags": "haneen, nostalgia, date-palms, nakhal, bayati, lami, iraqi-homeland, pastoral, longing, bittersweet, oud, nay, deep-nostalgia, haneen-iraqi-nostalgic, iraq-rural-agricultural-landscape, iqa-wahda, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-lami, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "Modulating: maqām bayyāt -> maqām lāmī",
+  "duration": 30.0,
+  "maqam": "Bayati Lami",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_lami"
+  ]
+}

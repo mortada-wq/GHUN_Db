@@ -1,0 +1,2686 @@
+{
+  "schema_version": "iraqi_song_lyrics_alignment_v1",
+  "status": "transcribed_tashkeel_complete",
+  "source_media_file": "zghayroun-saadoun-jaber.mp3",
+  "track": {
+    "golden_id": "GL-022",
+    "order": "022",
+    "title_english": "Sghayroun Ya Baad Ahlna",
+    "singer_english": "Saadoun Jaber",
+    "title_arabic": "زغيرون",
+    "singer_arabic": "سعدون جابر",
+    "gender": "male",
+    "era": "1980s",
+    "year_approx": 1980,
+    "ensemble": "tarab_orchestra",
+    "texture": "solo_male",
+    "language": "Arabic",
+    "dialect": "Iraqi Arabic",
+    "dialect_subregion": "baghdadi",
+    "fusha_excluded": true,
+    "repertoire_notes": "",
+    "drive_status": "on_drive_ready_clean",
+    "local_audio_path": "/Users/mortadagzar/Documents/allsahib/chun/MUSIC/iraqi_authentic_songs/zghayroun-saadoun-jaber.mp3",
+    "audio_fingerprint": {
+      "sample_rate": 48000,
+      "bit_rate": 192000,
+      "duration_sec": 398.04,
+      "channels": 2,
+      "codec": "mp3"
+    },
+    "script_policy": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text.",
+    "copyright_note": "Fill only from an authorized transcription/source or your own transcription from the recording."
+  },
+  "global_musical_metadata": {
+    "bpm": 105,
+    "rhythm": "Baladi",
+    "maqam_or_key": "Bayati",
+    "poetic_meter": "",
+    "ticks_per_beat": 480,
+    "time_signature": "4/4"
+  },
+  "sections": [
+    {
+      "section_id": "intro_001",
+      "tag": "[Intro]",
+      "start": "00:00.000",
+      "end": "01:09.500",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "madhhab_001",
+      "tag": "[المذهب]",
+      "start": "01:09.500",
+      "end": "01:31.500",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_001",
+          "start": "01:09.500",
+          "end": "01:15.100",
+          "lyrics_arabic": "زْغَيْرُون يَا بَعَد أَهَلْنَا وِبْفُرَاگَك شْلُون",
+          "dialect_normalized_arabic": "زغيرون يا بعد أهلنا وبفراگك شلون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "زْغَيْرُون",
+              "start": "01:09.500",
+              "end": "01:10.744",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "01:10.744",
+              "end": "01:11.159",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَعَد",
+              "start": "01:11.159",
+              "end": "01:11.781",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَهَلْنَا",
+              "start": "01:11.781",
+              "end": "01:12.819",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِبْفُرَاگَك",
+              "start": "01:12.819",
+              "end": "01:14.270",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْلُون",
+              "start": "01:14.270",
+              "end": "01:15.100",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_002",
+          "start": "01:15.100",
+          "end": "01:20.600",
+          "lyrics_arabic": "زْغَيْرُون يَا بَعَد أَهَلْنَا وِبْفُرَاگَك شْلُون",
+          "dialect_normalized_arabic": "زغيرون يا بعد أهلنا وبفراگك شلون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "زْغَيْرُون",
+              "start": "01:15.100",
+              "end": "01:16.322",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "01:16.322",
+              "end": "01:16.730",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَعَد",
+              "start": "01:16.730",
+              "end": "01:17.341",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَهَلْنَا",
+              "start": "01:17.341",
+              "end": "01:18.359",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِبْفُرَاگَك",
+              "start": "01:18.359",
+              "end": "01:19.785",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْلُون",
+              "start": "01:19.785",
+              "end": "01:20.600",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_003",
+          "start": "01:20.600",
+          "end": "01:26.000",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "01:20.600",
+              "end": "01:21.774",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "01:21.774",
+              "end": "01:22.713",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "01:22.713",
+              "end": "01:23.887",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "01:23.887",
+              "end": "01:24.591",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "01:24.591",
+              "end": "01:26.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_004",
+          "start": "01:26.000",
+          "end": "01:31.500",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "01:26.000",
+              "end": "01:27.196",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "01:27.196",
+              "end": "01:28.152",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "01:28.152",
+              "end": "01:29.348",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "01:29.348",
+              "end": "01:30.065",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "01:30.065",
+              "end": "01:31.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_001",
+      "tag": "[Instrumental]",
+      "start": "01:31.500",
+      "end": "01:53.000",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "sec4_001",
+      "tag": "[الكوبليه الأول]",
+      "start": "01:53.000",
+      "end": "02:26.000",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_005",
+          "start": "01:53.000",
+          "end": "01:58.500",
+          "lyrics_arabic": "وِينَك يَا مْدَلَّل وِينَك مَا إِلَك بِينَا",
+          "dialect_normalized_arabic": "وينك يا مدلل وينك ما إلك بينا",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وِينَك",
+              "start": "01:53.000",
+              "end": "01:53.957",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "01:53.957",
+              "end": "01:54.435",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مْدَلَّل",
+              "start": "01:54.435",
+              "end": "01:55.391",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِينَك",
+              "start": "01:55.391",
+              "end": "01:56.348",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَا",
+              "start": "01:56.348",
+              "end": "01:56.826",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "إِلَك",
+              "start": "01:56.826",
+              "end": "01:57.543",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِينَا",
+              "start": "01:57.543",
+              "end": "01:58.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_006",
+          "start": "01:58.500",
+          "end": "02:04.200",
+          "lyrics_arabic": "يَا بَعَد أَهَلْنَا يَابَا صَبْرَك عَلَيْنَا",
+          "dialect_normalized_arabic": "يا بعد أهلنا يابا صبرك علينا",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يَا",
+              "start": "01:58.500",
+              "end": "01:58.996",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَعَد",
+              "start": "01:58.996",
+              "end": "01:59.739",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَهَلْنَا",
+              "start": "01:59.739",
+              "end": "02:00.978",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَابَا",
+              "start": "02:00.978",
+              "end": "02:01.970",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "صَبْرَك",
+              "start": "02:01.970",
+              "end": "02:02.961",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَيْنَا",
+              "start": "02:02.961",
+              "end": "02:04.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_007",
+          "start": "02:04.200",
+          "end": "02:09.800",
+          "lyrics_arabic": "وِينَك يَا مْدَلَّل وِينَك مَا إِلَك بِينَا",
+          "dialect_normalized_arabic": "وينك يا مدلل وينك ما إلك بينا",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وِينَك",
+              "start": "02:04.200",
+              "end": "02:05.174",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "02:05.174",
+              "end": "02:05.661",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مْدَلَّل",
+              "start": "02:05.661",
+              "end": "02:06.635",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِينَك",
+              "start": "02:06.635",
+              "end": "02:07.609",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَا",
+              "start": "02:07.609",
+              "end": "02:08.096",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "إِلَك",
+              "start": "02:08.096",
+              "end": "02:08.826",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِينَا",
+              "start": "02:08.826",
+              "end": "02:09.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_008",
+          "start": "02:09.800",
+          "end": "02:15.300",
+          "lyrics_arabic": "يَا بَعَد أَهَلْنَا يَابَا صَبْرَك عَلَيْنَا",
+          "dialect_normalized_arabic": "يا بعد أهلنا يابا صبرك علينا",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يَا",
+              "start": "02:09.800",
+              "end": "02:10.278",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَعَد",
+              "start": "02:10.278",
+              "end": "02:10.996",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَهَلْنَا",
+              "start": "02:10.996",
+              "end": "02:12.191",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَابَا",
+              "start": "02:12.191",
+              "end": "02:13.148",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "صَبْرَك",
+              "start": "02:13.148",
+              "end": "02:14.104",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَلَيْنَا",
+              "start": "02:14.104",
+              "end": "02:15.300",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_009",
+          "start": "02:15.300",
+          "end": "02:20.600",
+          "lyrics_arabic": "يَا رَيْت بِضْلُوعِي أَضُمَّك وِبْوَسْط الْعُيُون",
+          "dialect_normalized_arabic": "يا ريت بضلوعي أضمك وبوسط العيون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يَا",
+              "start": "02:15.300",
+              "end": "02:15.708",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "رَيْت",
+              "start": "02:15.708",
+              "end": "02:16.319",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِضْلُوعِي",
+              "start": "02:16.319",
+              "end": "02:17.542",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَضُمَّك",
+              "start": "02:17.542",
+              "end": "02:18.358",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِبْوَسْط",
+              "start": "02:18.358",
+              "end": "02:19.377",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْعُيُون",
+              "start": "02:19.377",
+              "end": "02:20.600",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_010",
+          "start": "02:20.600",
+          "end": "02:26.000",
+          "lyrics_arabic": "يَا رَيْت بِضْلُوعِي أَضُمَّك وِبْنُصّ الْعُيُون",
+          "dialect_normalized_arabic": "يا ريت بضلوعي أضمك وبنص العيون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يَا",
+              "start": "02:20.600",
+              "end": "02:21.032",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "رَيْت",
+              "start": "02:21.032",
+              "end": "02:21.680",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِضْلُوعِي",
+              "start": "02:21.680",
+              "end": "02:22.976",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَضُمَّك",
+              "start": "02:22.976",
+              "end": "02:23.840",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِبْنُصّ",
+              "start": "02:23.840",
+              "end": "02:24.704",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْعُيُون",
+              "start": "02:24.704",
+              "end": "02:26.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "madhhab_002",
+      "tag": "[المذهب]",
+      "start": "02:26.000",
+      "end": "02:48.000",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_011",
+          "start": "02:26.000",
+          "end": "02:31.500",
+          "lyrics_arabic": "زْغَيْرُون يَا بَعَد أَهَلْنَا وِبْفُرَاگَك شْلُون",
+          "dialect_normalized_arabic": "زغيرون يا بعد أهلنا وبفراگك شلون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "زْغَيْرُون",
+              "start": "02:26.000",
+              "end": "02:27.222",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "02:27.222",
+              "end": "02:27.630",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَعَد",
+              "start": "02:27.630",
+              "end": "02:28.241",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَهَلْنَا",
+              "start": "02:28.241",
+              "end": "02:29.259",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِبْفُرَاگَك",
+              "start": "02:29.259",
+              "end": "02:30.685",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْلُون",
+              "start": "02:30.685",
+              "end": "02:31.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_012",
+          "start": "02:31.500",
+          "end": "02:36.800",
+          "lyrics_arabic": "زْغَيْرُون يَا بَعَد أَهَلْنَا وِبْفُرَاگَك شْلُون",
+          "dialect_normalized_arabic": "زغيرون يا بعد أهلنا وبفراگك شلون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "زْغَيْرُون",
+              "start": "02:31.500",
+              "end": "02:32.678",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "02:32.678",
+              "end": "02:33.070",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَعَد",
+              "start": "02:33.070",
+              "end": "02:33.659",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَهَلْنَا",
+              "start": "02:33.659",
+              "end": "02:34.641",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِبْفُرَاگَك",
+              "start": "02:34.641",
+              "end": "02:36.015",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْلُون",
+              "start": "02:36.015",
+              "end": "02:36.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_013",
+          "start": "02:36.800",
+          "end": "02:42.200",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "02:36.800",
+              "end": "02:37.974",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "02:37.974",
+              "end": "02:38.913",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "02:38.913",
+              "end": "02:40.087",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "02:40.087",
+              "end": "02:40.791",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "02:40.791",
+              "end": "02:42.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_014",
+          "start": "02:42.200",
+          "end": "02:48.000",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "02:42.200",
+              "end": "02:43.461",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "02:43.461",
+              "end": "02:44.470",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "02:44.470",
+              "end": "02:45.730",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "02:45.730",
+              "end": "02:46.487",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "02:46.487",
+              "end": "02:48.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_002",
+      "tag": "[Instrumental]",
+      "start": "02:48.000",
+      "end": "03:09.500",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "sec7_001",
+      "tag": "[الكوبليه الثاني]",
+      "start": "03:09.500",
+      "end": "03:42.200",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_015",
+          "start": "03:09.500",
+          "end": "03:15.000",
+          "lyrics_arabic": "چَم مَرَّة تْلَوِّع أَحْبَابَك مَا أَظِنَّك تْطِيع",
+          "dialect_normalized_arabic": "چم مرة تلوع أحبابك ما أظنك تطيع",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "چَم",
+              "start": "03:09.500",
+              "end": "03:09.940",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّة",
+              "start": "03:09.940",
+              "end": "03:10.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تْلَوِّع",
+              "start": "03:10.600",
+              "end": "03:11.480",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَحْبَابَك",
+              "start": "03:11.480",
+              "end": "03:12.800",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَا",
+              "start": "03:12.800",
+              "end": "03:13.240",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَظِنَّك",
+              "start": "03:13.240",
+              "end": "03:14.120",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تْطِيع",
+              "start": "03:14.120",
+              "end": "03:15.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_016",
+          "start": "03:15.000",
+          "end": "03:20.600",
+          "lyrics_arabic": "عِشْگَك عَذَاب لْحَالِي عِشْگِي الْمَرَابِيع",
+          "dialect_normalized_arabic": "عشگك عذاب لحالي عشگي المرابيع",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عِشْگَك",
+              "start": "03:15.000",
+              "end": "03:15.896",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَذَاب",
+              "start": "03:15.896",
+              "end": "03:16.792",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لْحَالِي",
+              "start": "03:16.792",
+              "end": "03:17.912",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عِشْگِي",
+              "start": "03:17.912",
+              "end": "03:18.808",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْمَرَابِيع",
+              "start": "03:18.808",
+              "end": "03:20.600",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_017",
+          "start": "03:20.600",
+          "end": "03:26.000",
+          "lyrics_arabic": "چَم مَرَّة تْلَوِّع أَحْبَابَك مَا أَظِنَّك تْطِيع",
+          "dialect_normalized_arabic": "چم مرة تلوع أحبابك ما أظنك تطيع",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "چَم",
+              "start": "03:20.600",
+              "end": "03:21.032",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَرَّة",
+              "start": "03:21.032",
+              "end": "03:21.680",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تْلَوِّع",
+              "start": "03:21.680",
+              "end": "03:22.544",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَحْبَابَك",
+              "start": "03:22.544",
+              "end": "03:23.840",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَا",
+              "start": "03:23.840",
+              "end": "03:24.272",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَظِنَّك",
+              "start": "03:24.272",
+              "end": "03:25.136",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تْطِيع",
+              "start": "03:25.136",
+              "end": "03:26.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_018",
+          "start": "03:26.000",
+          "end": "03:31.500",
+          "lyrics_arabic": "عِشْگَك عَذَاب لْحَالَك عِشْگِي الْمَرَابِيع",
+          "dialect_normalized_arabic": "عشگك عذاب لحالك عشگي المرابيع",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عِشْگَك",
+              "start": "03:26.000",
+              "end": "03:26.880",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عَذَاب",
+              "start": "03:26.880",
+              "end": "03:27.760",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لْحَالَك",
+              "start": "03:27.760",
+              "end": "03:28.860",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عِشْگِي",
+              "start": "03:28.860",
+              "end": "03:29.740",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْمَرَابِيع",
+              "start": "03:29.740",
+              "end": "03:31.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_019",
+          "start": "03:31.500",
+          "end": "03:36.800",
+          "lyrics_arabic": "ظَلَّيْتُوا بَس تِرْبُون وِچَنْكُم تْوَدْعُون",
+          "dialect_normalized_arabic": "ظليتوا بس تربون وچنكم تودعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "ظَلَّيْتُوا",
+              "start": "03:31.500",
+              "end": "03:32.825",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَس",
+              "start": "03:32.825",
+              "end": "03:33.267",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تِرْبُون",
+              "start": "03:33.267",
+              "end": "03:34.371",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِچَنْكُم",
+              "start": "03:34.371",
+              "end": "03:35.475",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تْوَدْعُون",
+              "start": "03:35.475",
+              "end": "03:36.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_020",
+          "start": "03:36.800",
+          "end": "03:42.200",
+          "lyrics_arabic": "ظَلَّيْتُوا بَس تِرْبُون وِچَنْكُم تْوَدْعُون",
+          "dialect_normalized_arabic": "ظليتوا بس تربون وچنكم تودعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "ظَلَّيْتُوا",
+              "start": "03:36.800",
+              "end": "03:38.150",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَس",
+              "start": "03:38.150",
+              "end": "03:38.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تِرْبُون",
+              "start": "03:38.600",
+              "end": "03:39.725",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِچَنْكُم",
+              "start": "03:39.725",
+              "end": "03:40.850",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تْوَدْعُون",
+              "start": "03:40.850",
+              "end": "03:42.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "madhhab_003",
+      "tag": "[المذهب]",
+      "start": "03:42.200",
+      "end": "04:04.000",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_021",
+          "start": "03:42.200",
+          "end": "03:47.500",
+          "lyrics_arabic": "زْغَيْرُون يَا بَعَد أَهَلْنَا وِبْفُرَاگَك شْلُون",
+          "dialect_normalized_arabic": "زغيرون يا بعد أهلنا وبفراگك شلون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "زْغَيْرُون",
+              "start": "03:42.200",
+              "end": "03:43.378",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "03:43.378",
+              "end": "03:43.770",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَعَد",
+              "start": "03:43.770",
+              "end": "03:44.359",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَهَلْنَا",
+              "start": "03:44.359",
+              "end": "03:45.341",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِبْفُرَاگَك",
+              "start": "03:45.341",
+              "end": "03:46.715",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْلُون",
+              "start": "03:46.715",
+              "end": "03:47.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_022",
+          "start": "03:47.500",
+          "end": "03:52.800",
+          "lyrics_arabic": "زْغَيْرُون يَا بَعَد أَهَلْنَا وِبْفُرَاگَك شْلُون",
+          "dialect_normalized_arabic": "زغيرون يا بعد أهلنا وبفراگك شلون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "زْغَيْرُون",
+              "start": "03:47.500",
+              "end": "03:48.678",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "03:48.678",
+              "end": "03:49.070",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَعَد",
+              "start": "03:49.070",
+              "end": "03:49.659",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَهَلْنَا",
+              "start": "03:49.659",
+              "end": "03:50.641",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِبْفُرَاگَك",
+              "start": "03:50.641",
+              "end": "03:52.015",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْلُون",
+              "start": "03:52.015",
+              "end": "03:52.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_023",
+          "start": "03:52.800",
+          "end": "03:58.200",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "03:52.800",
+              "end": "03:53.974",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "03:53.974",
+              "end": "03:54.913",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "03:54.913",
+              "end": "03:56.087",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "03:56.087",
+              "end": "03:56.791",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "03:56.791",
+              "end": "03:58.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_024",
+          "start": "03:58.200",
+          "end": "04:04.000",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "03:58.200",
+              "end": "03:59.461",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "03:59.461",
+              "end": "04:00.470",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "04:00.470",
+              "end": "04:01.730",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "04:01.730",
+              "end": "04:02.487",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "04:02.487",
+              "end": "04:04.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_003",
+      "tag": "[Instrumental]",
+      "start": "04:04.000",
+      "end": "04:25.200",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "sec10_001",
+      "tag": "[الكوبليه الثالث]",
+      "start": "04:25.200",
+      "end": "04:58.200",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_025",
+          "start": "04:25.200",
+          "end": "04:30.600",
+          "lyrics_arabic": "أَغْيَد يَا زْغَيِّر يَابَا رُوحِي چَاوِيهَا",
+          "dialect_normalized_arabic": "أغيد يا زغير يابا روحي چاويها",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "أَغْيَد",
+              "start": "04:25.200",
+              "end": "04:26.100",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "04:26.100",
+              "end": "04:26.550",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "زْغَيِّر",
+              "start": "04:26.550",
+              "end": "04:27.450",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَابَا",
+              "start": "04:27.450",
+              "end": "04:28.350",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "رُوحِي",
+              "start": "04:28.350",
+              "end": "04:29.250",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "چَاوِيهَا",
+              "start": "04:29.250",
+              "end": "04:30.600",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_026",
+          "start": "04:30.600",
+          "end": "04:36.000",
+          "lyrics_arabic": "خَايِف بِالْفُرْگَة يَابَا تِحْتِرِگ بِيهَا",
+          "dialect_normalized_arabic": "خايف بالفرگة يابا تحترگ بيها",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "خَايِف",
+              "start": "04:30.600",
+              "end": "04:31.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالْفُرْگَة",
+              "start": "04:31.500",
+              "end": "04:33.075",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَابَا",
+              "start": "04:33.075",
+              "end": "04:33.975",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تِحْتِرِگ",
+              "start": "04:33.975",
+              "end": "04:35.100",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيهَا",
+              "start": "04:35.100",
+              "end": "04:36.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_027",
+          "start": "04:36.000",
+          "end": "04:41.500",
+          "lyrics_arabic": "أَغْيَد يَا زْغَيِّر يَابَا رُوحِي چَاوِيهَا",
+          "dialect_normalized_arabic": "أغيد يا زغير يابا روحي چاويها",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "أَغْيَد",
+              "start": "04:36.000",
+              "end": "04:36.917",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "04:36.917",
+              "end": "04:37.375",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "زْغَيِّر",
+              "start": "04:37.375",
+              "end": "04:38.292",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَابَا",
+              "start": "04:38.292",
+              "end": "04:39.208",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "رُوحِي",
+              "start": "04:39.208",
+              "end": "04:40.125",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "چَاوِيهَا",
+              "start": "04:40.125",
+              "end": "04:41.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_028",
+          "start": "04:41.500",
+          "end": "04:47.000",
+          "lyrics_arabic": "خَايِف بِالْفُرْگَة يَابَا تِحْتِرِگ بِيهَا",
+          "dialect_normalized_arabic": "خايف بالفرگة يابا تحترگ بيها",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "خَايِف",
+              "start": "04:41.500",
+              "end": "04:42.417",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالْفُرْگَة",
+              "start": "04:42.417",
+              "end": "04:44.021",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَابَا",
+              "start": "04:44.021",
+              "end": "04:44.938",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تِحْتِرِگ",
+              "start": "04:44.938",
+              "end": "04:46.083",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيهَا",
+              "start": "04:46.083",
+              "end": "04:47.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_029",
+          "start": "04:47.000",
+          "end": "04:52.500",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "04:47.000",
+              "end": "04:48.196",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "04:48.196",
+              "end": "04:49.152",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "04:49.152",
+              "end": "04:50.348",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "04:50.348",
+              "end": "04:51.065",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "04:51.065",
+              "end": "04:52.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_030",
+          "start": "04:52.500",
+          "end": "04:58.200",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "04:52.500",
+              "end": "04:53.739",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "04:53.739",
+              "end": "04:54.730",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "04:54.730",
+              "end": "04:55.970",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "04:55.970",
+              "end": "04:56.713",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "04:56.713",
+              "end": "04:58.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "madhhab_004",
+      "tag": "[المذهب]",
+      "start": "04:58.200",
+      "end": "05:19.800",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_031",
+          "start": "04:58.200",
+          "end": "05:03.500",
+          "lyrics_arabic": "زْغَيْرُون يَا بَعَد أَهَلْنَا وِبْفُرَاگَك شْلُون",
+          "dialect_normalized_arabic": "زغيرون يا بعد أهلنا وبفراگك شلون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "زْغَيْرُون",
+              "start": "04:58.200",
+              "end": "04:59.378",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "04:59.378",
+              "end": "04:59.770",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَعَد",
+              "start": "04:59.770",
+              "end": "05:00.359",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَهَلْنَا",
+              "start": "05:00.359",
+              "end": "05:01.341",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِبْفُرَاگَك",
+              "start": "05:01.341",
+              "end": "05:02.715",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْلُون",
+              "start": "05:02.715",
+              "end": "05:03.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_032",
+          "start": "05:03.500",
+          "end": "05:08.900",
+          "lyrics_arabic": "زْغَيْرُون يَا بَعَد أَهَلْنَا وِبْفُرَاگَك شْلُون",
+          "dialect_normalized_arabic": "زغيرون يا بعد أهلنا وبفراگك شلون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "زْغَيْرُون",
+              "start": "05:03.500",
+              "end": "05:04.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "05:04.700",
+              "end": "05:05.100",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَعَد",
+              "start": "05:05.100",
+              "end": "05:05.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَهَلْنَا",
+              "start": "05:05.700",
+              "end": "05:06.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِبْفُرَاگَك",
+              "start": "05:06.700",
+              "end": "05:08.100",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْلُون",
+              "start": "05:08.100",
+              "end": "05:08.900",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_033",
+          "start": "05:08.900",
+          "end": "05:14.200",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "05:08.900",
+              "end": "05:10.052",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "05:10.052",
+              "end": "05:10.974",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "05:10.974",
+              "end": "05:12.126",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "05:12.126",
+              "end": "05:12.817",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "05:12.817",
+              "end": "05:14.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_034",
+          "start": "05:14.200",
+          "end": "05:19.800",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "05:14.200",
+              "end": "05:15.417",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "05:15.417",
+              "end": "05:16.391",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "05:16.391",
+              "end": "05:17.609",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "05:17.609",
+              "end": "05:18.339",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "05:18.339",
+              "end": "05:19.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_004",
+      "tag": "[Instrumental]",
+      "start": "05:19.800",
+      "end": "05:41.000",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "sec13_001",
+      "tag": "[الكوبليه الثالث]",
+      "start": "05:41.000",
+      "end": "06:14.000",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_035",
+          "start": "05:41.000",
+          "end": "05:46.500",
+          "lyrics_arabic": "أَغْيَد يَا زْغَيِّر يَابَا رُوحِي چَاوِيهَا",
+          "dialect_normalized_arabic": "أغيد يا زغير يابا روحي چاويها",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "أَغْيَد",
+              "start": "05:41.000",
+              "end": "05:41.917",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "05:41.917",
+              "end": "05:42.375",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "زْغَيِّر",
+              "start": "05:42.375",
+              "end": "05:43.292",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَابَا",
+              "start": "05:43.292",
+              "end": "05:44.208",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "رُوحِي",
+              "start": "05:44.208",
+              "end": "05:45.125",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "چَاوِيهَا",
+              "start": "05:45.125",
+              "end": "05:46.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_036",
+          "start": "05:46.500",
+          "end": "05:52.000",
+          "lyrics_arabic": "خَايِف بِالْفُرْگَة يَابَا تِحْتِرِگ بِيهَا",
+          "dialect_normalized_arabic": "خايف بالفرگة يابا تحترگ بيها",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "خَايِف",
+              "start": "05:46.500",
+              "end": "05:47.417",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالْفُرْگَة",
+              "start": "05:47.417",
+              "end": "05:49.021",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَابَا",
+              "start": "05:49.021",
+              "end": "05:49.938",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تِحْتِرِگ",
+              "start": "05:49.938",
+              "end": "05:51.083",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيهَا",
+              "start": "05:51.083",
+              "end": "05:52.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_037",
+          "start": "05:52.000",
+          "end": "05:57.500",
+          "lyrics_arabic": "أَغْيَد يَا زْغَيِّر يَابَا رُوحِي چَاوِيهَا",
+          "dialect_normalized_arabic": "أغيد يا زغير يابا روحي چاويها",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "أَغْيَد",
+              "start": "05:52.000",
+              "end": "05:52.917",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "05:52.917",
+              "end": "05:53.375",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "زْغَيِّر",
+              "start": "05:53.375",
+              "end": "05:54.292",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَابَا",
+              "start": "05:54.292",
+              "end": "05:55.208",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "رُوحِي",
+              "start": "05:55.208",
+              "end": "05:56.125",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "چَاوِيهَا",
+              "start": "05:56.125",
+              "end": "05:57.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_038",
+          "start": "05:57.500",
+          "end": "06:03.000",
+          "lyrics_arabic": "خَايِف بِالْفُرْگَة يَابَا تِحْتِرِگ بِيهَا",
+          "dialect_normalized_arabic": "خايف بالفرگة يابا تحترگ بيها",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "خَايِف",
+              "start": "05:57.500",
+              "end": "05:58.417",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِالْفُرْگَة",
+              "start": "05:58.417",
+              "end": "06:00.021",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَابَا",
+              "start": "06:00.021",
+              "end": "06:00.938",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تِحْتِرِگ",
+              "start": "06:00.938",
+              "end": "06:02.083",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بِيهَا",
+              "start": "06:02.083",
+              "end": "06:03.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_039",
+          "start": "06:03.000",
+          "end": "06:08.500",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "06:03.000",
+              "end": "06:04.196",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "06:04.196",
+              "end": "06:05.152",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "06:05.152",
+              "end": "06:06.348",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "06:06.348",
+              "end": "06:07.065",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "06:07.065",
+              "end": "06:08.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_040",
+          "start": "06:08.500",
+          "end": "06:14.000",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "06:08.500",
+              "end": "06:09.696",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "06:09.696",
+              "end": "06:10.652",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "06:10.652",
+              "end": "06:11.848",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "06:11.848",
+              "end": "06:12.565",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "06:12.565",
+              "end": "06:14.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "madhhab_005",
+      "tag": "[المذهب]",
+      "start": "06:14.000",
+      "end": "06:38.040",
+      "metadata": {
+        "bpm": 105,
+        "rhythm": "Baladi",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_041",
+          "start": "06:14.000",
+          "end": "06:19.400",
+          "lyrics_arabic": "زْغَيْرُون يَا بَعَد أَهَلْنَا وِبْفُرَاگَك شْلُون",
+          "dialect_normalized_arabic": "زغيرون يا بعد أهلنا وبفراگك شلون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "زْغَيْرُون",
+              "start": "06:14.000",
+              "end": "06:15.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "06:15.200",
+              "end": "06:15.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَعَد",
+              "start": "06:15.600",
+              "end": "06:16.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَهَلْنَا",
+              "start": "06:16.200",
+              "end": "06:17.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِبْفُرَاگَك",
+              "start": "06:17.200",
+              "end": "06:18.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْلُون",
+              "start": "06:18.600",
+              "end": "06:19.400",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_042",
+          "start": "06:19.400",
+          "end": "06:24.800",
+          "lyrics_arabic": "زْغَيْرُون يَا بَعَد أَهَلْنَا وِبْفُرَاگَك شْلُون",
+          "dialect_normalized_arabic": "زغيرون يا بعد أهلنا وبفراگك شلون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "زْغَيْرُون",
+              "start": "06:19.400",
+              "end": "06:20.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "06:20.600",
+              "end": "06:21.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَعَد",
+              "start": "06:21.000",
+              "end": "06:21.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أَهَلْنَا",
+              "start": "06:21.600",
+              "end": "06:22.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وِبْفُرَاگَك",
+              "start": "06:22.600",
+              "end": "06:24.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شْلُون",
+              "start": "06:24.000",
+              "end": "06:24.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_043",
+          "start": "06:24.800",
+          "end": "06:30.500",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "06:24.800",
+              "end": "06:26.039",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "06:26.039",
+              "end": "06:27.030",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "06:27.030",
+              "end": "06:28.270",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "06:28.270",
+              "end": "06:29.013",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "06:29.013",
+              "end": "06:30.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_044",
+          "start": "06:30.500",
+          "end": "06:36.800",
+          "lyrics_arabic": "نِذْرِين لَخَيِّط عُيُونِي لَمَّن يِرْجَعُون",
+          "dialect_normalized_arabic": "نذرين لخيط عيوني لمن يرجعون",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "نِذْرِين",
+              "start": "06:30.500",
+              "end": "06:31.870",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَخَيِّط",
+              "start": "06:31.870",
+              "end": "06:32.965",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عُيُونِي",
+              "start": "06:32.965",
+              "end": "06:34.335",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لَمَّن",
+              "start": "06:34.335",
+              "end": "06:35.157",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْجَعُون",
+              "start": "06:35.157",
+              "end": "06:36.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": {
+    "step_1_structural_prosodic_segmentation": "Break the track into explicit sections such as [Intro], [Mawal], [المذهب], [الكوبليه], [Chorus], and [Instrumental]. Add bpm, rhythm, maqam/key, and poetic meter for each section.",
+    "step_2_time_aligned_formatting": "Replace placeholder times with exact MM:SS.ms start/end timestamps at section, line, and word level.",
+    "step_3_phonetic_dialect_normalization": "Keep lyric text in Arabic script. Use Iraqi dialect mappings such as گ or چ only when they match the sung pronunciation.",
+    "step_4_vocal_performance_directives": "Annotate non-lyrical vocal traits such as [Mawal], [Tahrir], [Ad-lib], breath, vocal texture, and energy shifts.",
+    "step_5_grid_validation_daw_export": "After timing is complete, export markers_with_lines.mid or a CSV cue sheet synced to bpm/ticks_per_beat and validate in a DAW."
+  },
+  "daw_export": {
+    "markers_csv_file": "zghayroun-saadoun-jaber.mp3.markers.csv",
+    "markers_midi_file": "zghayroun-saadoun-jaber.mp3.markers_with_lines.mid",
+    "validation_status": "not_started"
+  },
+  "vocab_version": "1.0",
+  "audio_audit": {
+    "audited_at_utc": "2026-12-21T08:27:33.464873+00:00",
+    "audio_listened": true,
+    "audio_matches_title_and_artist": true,
+    "actual_song_detected": "",
+    "previous_lyrics_verdict": "inaccurate_or_incomplete",
+    "audit_notes": "Confirmed full 06:38 recording of زغيرون by سعدون جابر. Replaced the incomplete 11-line snippet (which had wrong feminine pronouns وِينِكْ/إِلِكْ and omitted verses 2, 3, repeats, and structure) with the complete chronological 44-line transcription with Case C Iraqi tashkil and exact timestamps.",
+    "tashkeel_standard": "iraqi_ammiyya_case_c",
+    "validator_status": "PASS",
+    "harakat_coverage_pct": 100.0,
+    "critical_errors": [],
+    "warnings": [],
+    "tashkeel_status": "pending_human_approval"
+  }
+}

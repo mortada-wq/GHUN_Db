@@ -1,0 +1,128 @@
+{
+  "schema_version": "iraqi_song_lyrics_alignment_v1",
+  "status": "needs_transcription_and_grid_validation",
+  "source_media_file": "Saei Al Bareed - Anwar Abdul Wahab - 080.mp3",
+  "track": {
+    "order": "080",
+    "title_english": "Saei Al Bareed",
+    "singer_english": "Anwar Abdul Wahab",
+    "title_arabic": "",
+    "singer_arabic": "",
+    "language": "Arabic",
+    "dialect": "Iraqi Arabic",
+    "script_policy": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text.",
+    "copyright_note": "Fill only from an authorized transcription/source or your own transcription from the recording."
+  },
+  "global_musical_metadata": {
+    "bpm": null,
+    "rhythm": "",
+    "maqam_or_key": "",
+    "poetic_meter": "",
+    "ticks_per_beat": 480,
+    "time_signature": "4/4"
+  },
+  "sections": [
+    {
+      "section_id": "intro_001",
+      "tag": "[Intro]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "mawal_or_verse_001",
+      "tag": "[Mawal]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Mawal]",
+          "[Tahrir]",
+          "[Breath pauses to be marked]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_001",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "chorus_or_madhhab_001",
+      "tag": "[المذهب]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Chorus]",
+          "[Ad-lib if present]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "instrumental_001",
+      "tag": "[Instrumental]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental gap]"
+        ]
+      },
+      "lines": []
+    }
+  ],
+  "notes": {
+    "step_1_structural_prosodic_segmentation": "Break the track into explicit sections such as [Intro], [Mawal], [المذهب], [الكوبليه], [Chorus], and [Instrumental]. Add bpm, rhythm, maqam/key, and poetic meter for each section.",
+    "step_2_time_aligned_formatting": "Replace placeholder times with exact MM:SS.ms start/end timestamps at section, line, and word level.",
+    "step_3_phonetic_dialect_normalization": "Keep lyric text in Arabic script. Use Iraqi dialect mappings such as گ or چ only when they match the sung pronunciation.",
+    "step_4_vocal_performance_directives": "Annotate non-lyrical vocal traits such as [Mawal], [Tahrir], [Ad-lib], breath, vocal texture, and energy shifts.",
+    "step_5_grid_validation_daw_export": "After timing is complete, export markers_with_lines.mid or a CSV cue sheet synced to bpm/ticks_per_beat and validate in a DAW."
+  },
+  "daw_export": {
+    "markers_csv_file": "Saei Al Bareed - Anwar Abdul Wahab - 080.mp3.markers.csv",
+    "markers_midi_file": "Saei Al Bareed - Anwar Abdul Wahab - 080.mp3.markers_with_lines.mid",
+    "validation_status": "not_started"
+  }
+}

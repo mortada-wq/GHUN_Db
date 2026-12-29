@@ -1,0 +1,38 @@
+{
+  "maqam": "Rifi",
+  "maqam_family": "Southern Iraqi folk / Bayati-influenced",
+  "maqam_description": "Maqam Rifi is a southern Iraqi rural folk maqam rooted in the tribal traditions of the countryside. It carries a raw, earthen, deeply emotional character that sets it apart from the more polished urban maqamat. On the Ney, Rifi breathes with an ancient, airy quality — the flute's natural overtones amplify its spiritual character.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered improvisation — the performer shapes the melody without rhythmic constraint, following the emotional arc of the maqam.",
+  "instruments": [
+    "Ney (end-blown flute)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Southern Iraq — rural Rifi tribal tradition",
+  "mood": [
+    "Raw",
+    "Earthy",
+    "Soulful",
+    "Rural"
+  ],
+  "tempo_feel": "Slow, meditative",
+  "recording_notes": "Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption": "Authentic Rifi - Breathy Ney Solo. A Rifi maqam performance featuring Ney. Character: raw, earthy. Recorded in solo iraqi maqam improvisation (taqsim) style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "rifi",
+    "southern-iraq",
+    "folk",
+    "rural",
+    "tribal",
+    "ney",
+    "taqsim",
+    "improvisation",
+    "authentic",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: rifi maqam training, ney timbre recognition, solo iraqi maqam improvisation (taqsim), free-rhythm melodic patterns.",
+  "clip_name": "Rifi - Ney - Raw - Taqsim"
+}

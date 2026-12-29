@@ -1,0 +1,36 @@
+{
+  "maqam": "Saba",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Saba is the maqam of grief and profound sadness in Iraqi music. On the Santur at fast tempo with tremolo technique, Saba's grief becomes intense and heavy — the rapid hammer strokes creating an overwhelming emotional density.",
+  "iqa": "Mursal (free) — fast",
+  "iqa_description": "Free lamentation at fast tempo (110 BPM) with Santur tremolo. Intense, heavy grief — faster tremolo sections create overwhelming emotional density.",
+  "instruments": [
+    "Santur (hammered dulcimer)"
+  ],
+  "style": "Solo Iraqi maqam lamentation — intense",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Intense",
+    "Heavy",
+    "Grief-stricken",
+    "Tremolo"
+  ],
+  "tempo_feel": "Fast — 110 BPM, tremolo sections",
+  "recording_notes": "Santur solo lamentation in Maqam Saba. Fast at 110 BPM with tremolo sections. Intense, heavy grief.",
+  "caption": "Saba Lament: Santur (Fast). Santur solo lamentation in Maqam Saba at 110 BPM — intense, heavy grief with tremolo technique. Part of a three-tempo series (Ney slow / Joza mid / Santur fast).",
+  "tags": [
+    "saba",
+    "santur",
+    "lamentation",
+    "fast",
+    "tremolo",
+    "intense",
+    "heavy-grief",
+    "bayati-branch",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Saba maqam at fast tempo, Santur tremolo technique, intense grief, high-energy lamentation.",
+  "clip_name": "Saba Lament_ Santur (Fast)"
+}

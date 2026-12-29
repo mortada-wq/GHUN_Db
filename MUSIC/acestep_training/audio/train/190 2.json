@@ -1,0 +1,74 @@
+{
+  "track_id": "190",
+  "split": "train",
+  "audio_path": "audio/train/190.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/190.wav",
+  "duration_sec": 29.298667,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Rifi",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "regional_family_ref",
+  "diarmaqar_ids": [
+    "maqam_bayyat"
+  ],
+  "iqa": "Muharrer",
+  "form": "Taqsim",
+  "instruments": [
+    "Joza"
+  ],
+  "lead_instrument": "joza",
+  "mood": "Raw, Unpolished, Earthy, Soulful, Rural",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Iraqi Maqam Rifi",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Rifi in Taqsim form with Muharrer rhythm featuring Joza. Mood: Raw, Unpolished, Earthy, Soulful, Rural. Authentic microtonal Arabic quarter-tone intonation. Authentic Rifi - Raw Joza Solo. A Rifi maqam performance featuring Joza. Character: raw, unpolished. Recorded in solo iraqi maqam improvisation (taqsim) style. Southern Iraqi rural Rifi modal style rooted in Bayati/Lami microtonal inflection. Region: Southern Iraq — rural Rifi tribal tradition.",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Rifi in Taqsim form with Muharrer rhythm featuring Joza. Mood: Raw, Unpolished, Earthy, Soulful, Rural. Authentic microtonal Arabic quarter-tone intonation. Authentic Rifi - Raw Joza Solo. A Rifi maqam performance featuring Joza. Character: raw, unpolished. Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Rifi in Taqsim form with Muharrer rhythm featuring Joza. Mood: Raw, Unpolished, Earthy, Soulful, Rural. Authentic microtonal Arabic quarter-tone intonation. Authentic Rifi - Raw Joza Solo. A Rifi maqam performance featuring Joza. Character: raw, unpolished. Recorded in solo iraqi maqam improvisation (taqsim) style. Southern Iraqi rural Rifi modal style rooted in Bayati/Lami microtonal inflection. Region: Southern Iraq — rural Rifi tribal tradition.",
+  "tags": "rifi, southern-iraq, folk, rural, tribal, joza, taqsim, improvisation, authentic, iraqi-music, maqam, solo-iraqi-maqam-improvisation-taqsim, southern-iraq-rural-rifi-tribal-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-bayyat, instrumental",
+  "tags_list": [
+    "rifi",
+    "southern-iraq",
+    "folk",
+    "rural",
+    "tribal",
+    "joza",
+    "taqsim",
+    "improvisation",
+    "authentic",
+    "iraqi-music",
+    "maqam",
+    "solo-iraqi-maqam-improvisation-taqsim",
+    "southern-iraq-rural-rifi-tribal-tradition",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-bayyat",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_family_reference",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)"
+    ],
+    "primary_jins": [
+      "jins bayyāt on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins chahārgāh on chahārgāh (III)"
+    ],
+    "ascending_cents_relative": null,
+    "descending_cents_relative": null,
+    "summary": "Southern Iraqi rural Rifi modal style rooted in Bayati/Lami microtonal inflection (reference family: maqām bayyāt)",
+    "matched_diarmaqar_ids": [
+      "maqam_bayyat"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_bayyat.scl"
+    ]
+  }
+}

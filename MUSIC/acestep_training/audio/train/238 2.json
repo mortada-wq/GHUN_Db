@@ -1,0 +1,89 @@
+{
+  "track_id": "238",
+  "split": "train",
+  "audio_path": "audio/train/238.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/238.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Sikah",
+  "maqam_family": "Sikah_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_segah"
+  ],
+  "iqa": "Muharrer",
+  "form": "Taqsim",
+  "instruments": [
+    "Oud"
+  ],
+  "lead_instrument": "oud",
+  "mood": "Spiritual, Ethereal, Mystical, Transcendent",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "E maqām segāh",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Sikah in Taqsim form with Muharrer rhythm featuring Oud. Mood: Spiritual, Ethereal, Mystical, Transcendent. Authentic microtonal Arabic quarter-tone intonation. Maqam Sikah - Ethereal Oud Solo. A Sikah maqam performance featuring Oud. Character: spiritual, ethereal. Recorded in solo iraqi maqam improvisation (taqsim) style. Arabic mode: maqām segāh (مقام سيكاه), family segāh (al-Ḥilū), tonic segāh. Primary jins: jins segāh (al-Ḥilū) on segāh (I); secondary jins: jins rāst al-nawā on nawā (III). Ghammaz: nawā (III). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Sikah in Taqsim form with Muharrer rhythm featuring Oud. Mood: Spiritual, Ethereal, Mystical, Transcendent. Authentic microtonal Arabic quarter-tone intonation. Maqam Sikah - Ethereal Oud Solo. A Sikah maqam performance featuring Oud. Character: spiritual, ethereal. Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Sikah in Taqsim form with Muharrer rhythm featuring Oud. Mood: Spiritual, Ethereal, Mystical, Transcendent. Authentic microtonal Arabic quarter-tone intonation. Maqam Sikah - Ethereal Oud Solo. A Sikah maqam performance featuring Oud. Character: spiritual, ethereal. Recorded in solo iraqi maqam improvisation (taqsim) style. Arabic mode: maqām segāh (مقام سيكاه), family segāh (al-Ḥilū), tonic segāh. Primary jins: jins segāh (al-Ḥilū) on segāh (I); secondary jins: jins rāst al-nawā on nawā (III). Ghammaz: nawā (III). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "sikah, spiritual, ethereal, mystical, oud, taqsim, improvisation, iraqi-music, maqam, solo-iraqi-maqam-improvisation-taqsim, iraq-classical-maqam-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-segah, instrumental",
+  "tags_list": [
+    "sikah",
+    "spiritual",
+    "ethereal",
+    "mystical",
+    "oud",
+    "taqsim",
+    "improvisation",
+    "iraqi-music",
+    "maqam",
+    "solo-iraqi-maqam-improvisation-taqsim",
+    "iraq-classical-maqam-tradition",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-segah",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)",
+      "awj (B-b3, -47.1c)"
+    ],
+    "primary_jins": [
+      "jins segāh (al-Ḥilū) on segāh (I)"
+    ],
+    "secondary_jins": [
+      "jins rāst al-nawā on nawā (III)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      141.18,
+      345.09,
+      549.0,
+      701.9,
+      843.14,
+      1047.05
+    ],
+    "descending_cents_relative": [
+      1047.05,
+      843.14,
+      662.69,
+      549.0,
+      345.09,
+      141.18,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām segāh): neutral/quarter-tone degrees segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+    "matched_diarmaqar_ids": [
+      "maqam_segah"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_segah.scl"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "1990s Iraqi Tarab / Authentic Shajan in Maqam Saba with microtonal Arabic intonation. Driven by a wahda iraqi percussion groove at 72 BPM. Features Iraqi Oud (slightly muted, woody tone), Qanun, and Nay (playing breathy, weeping counter-melodies). Sung by a rich, chest-resonant baritone with a slight analog distortion edge at peak volumes in gilit baghdadi Iraqi Arabic with shajan_tahrir ornamentation, conveying overwhelming shajan (deep sorrow), haneen (longing).",
+  "bpm": 72,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 44,
+  "maqam": "Saba",
+  "maqam_bucket": "saba",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "372_Saba - Karim Mansour - Iraqi Song - سنين انگضن.mp3",
+  "slice_window_sec": [
+    90.0,
+    134.0
+  ],
+  "notes": "Karim Mansour in Saba. Corrected candidate lyrics to match actual audio: dropped un-sung first line, corrected 'اللي ظنونه تشابه ظنوني', added full sung second half with Iraqi گ (ألگاه, گلبي, نلگاه)."
+}

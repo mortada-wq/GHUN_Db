@@ -1,0 +1,21 @@
+{
+  "caption": "1930s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a sengin samai thaqil percussion groove at 62 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a soulful classic Baghdadi female alto vocal with delicate microtonal tahrir in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 62,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 44,
+  "maqam": "Bayati",
+  "maqam_bucket": "bayati",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "328_Bayati - Salima Murad - Iraqi Song - على شواطئ دجلة.mp3",
+  "slice_window_sec": [
+    90.0,
+    134.0
+  ],
+  "notes": "Salima Murad sings the soloist verse (with trailing repeated 'يضوي البدر') followed by the chorus refrain (with trailing repeated 'وقت الفجر') and instrumental outro."
+}

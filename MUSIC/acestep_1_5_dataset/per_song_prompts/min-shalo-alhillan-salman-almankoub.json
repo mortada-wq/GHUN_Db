@@ -1,0 +1,31 @@
+{
+  "caption": "1970s Ghina' Reefi Misan/Amara in Maqam Saba Mukhalif with microtonal Arabic intonation. Driven by a Free Rhythm Mawal percussion groove at 60 BPM. Features Iraqi Oud providing sparse melodic response phrases (Lazimat) between vocal stanzas. Sung by a weathered, raspy, deep chest-resonant male voice with intense emotional weight in Southern Iraqi Reefi Iraqi Arabic with Tahrir_Reefi_Zalagat ornamentation, conveying extreme shajan , haneen , ghurba.",
+  "bpm": 60,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 120,
+  "title_ar": "من شالو الحلان",
+  "artist_ar": "سلمان المنكوب",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s Ghina' Reefi Misan/Amara in Maqam Saba Mukhalif with microtonal Arabic intonation. Driven by a Free Rhythm Mawal percussion groove at 60 BPM. Features Iraqi Oud providing sparse melodic response phrases (Lazimat) between vocal stanzas. Sung by a weathered, raspy, deep chest-resonant male voice with intense emotional weight in Southern Iraqi Reefi Iraqi Arabic with Tahrir_Reefi_Zalagat ornamentation, conveying extreme shajan , haneen , ghurba.",
+      "lyrics": "[Intro]\n\n[Verse]\nيَا وِلْ... لِدَايَة...\nبَعِدْ مَا تَمَّتِ الْعِينْ... شَالُوا الْحِلَّانْ وَيَا وِلْ...\n\n[Verse]\nلِدَايَة... بَعِدِ الضَّعَنْ وِعِلْ...\nلِلْحَادِّي تَوَجَّفْ يَا الْغَالِي...\n\n[Verse]\nيَا وِلْ يَا وِلْ...\nيِعُودُوا عَلَيْنَا يَا وِلْ...\nلِدَايَة يِعُودُوا عَلَيْنَا الدَّارْ يَا لَدَارْ...\nلِدَايَة... قِلْتُونِي جِيَا قَبْلِ الْهِلَالِ يَا وِلْ...\n\n[Outro]\nيَا دَارْ يَا دَارْ...\nلِدَايَة... خَذْتُوهْ وِسَنِتْ...\nخَذْتُوهْ وِسَنِتْ عَذَابْ ذَ اللَّيَالِي...\nلِدَايَة... أَبَدْ مَا يِزُولْ... فِكْرِكْ يَا الْغَالِي...",
+      "vocal_language": "ar",
+      "bpm": 60,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 120,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

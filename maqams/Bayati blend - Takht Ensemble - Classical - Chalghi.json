@@ -1,0 +1,41 @@
+{
+  "maqam": "Bayati / Hijaz / Nahawand",
+  "maqam_family": "Classical Chalghi",
+  "maqam_description": "Second miniature Baghdadi Chalghi piece — potentially in a different maqam or with variations in arrangement and emotional character from Mini 1. Together, Minis 1 and 2 provide comparative data on Chalghi style across different musical contexts.",
+  "iqa": "Jurjina / Wahda — condensed",
+  "iqa_description": "Classical Chalghi rhythm in condensed format, potentially with different tempo or feel than Mini 1.",
+  "instruments": [
+    "Oud",
+    "Santur",
+    "Joza",
+    "Naqqarat",
+    "Riq"
+  ],
+  "style": "Baghdad Chalghi mini — format 2",
+  "region": "Baghdad — classical tradition",
+  "mood": [
+    "Classical",
+    "Varied character",
+    "Refined",
+    "Compact"
+  ],
+  "tempo_feel": "Stately, measured",
+  "recording_notes": "Mini Chalghi piece — compact format 2, comparative to Mini 1.",
+  "caption": "Baghdadi Chalghi Mini 2 — a second condensed classical Iraqi ensemble piece. Pairs with Mini 1 to provide the AI model with comparative Chalghi data across different musical moments, maqamat, or emotional shades within the classical Baghdad tradition.",
+  "tags": [
+    "baghdad",
+    "chalghi",
+    "mini",
+    "2",
+    "classical",
+    "condensed",
+    "ensemble",
+    "comparative",
+    "oud",
+    "santur",
+    "joza"
+  ],
+  "lyrics": "",
+  "training_notes": "Use alongside Mini 1 for: Chalghi variation training, comparative classical Iraqi ensemble data.",
+  "clip_name": "Bayati blend - Takht Ensemble - Classical - Chalghi"
+}

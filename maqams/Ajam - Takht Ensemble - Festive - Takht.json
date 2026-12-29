@@ -1,0 +1,40 @@
+{
+  "maqam": "Ajam",
+  "maqam_family": "Ajam branch",
+  "maqam_description": "Maqam Ajam sits on a near-Western major scale, making it the brightest and most joyful of the Iraqi maqamat. It is the go-to maqam for celebrations, weddings, and festive occasions across Iraq. In the Takht ensemble, Ajam is presented in its full classical form — each instrument contributing its unique timbre to the maqam's emotional arc.",
+  "iqa": "Jurjina / Wahda — Chalghi classical",
+  "iqa_description": "The Jurjina (6/8) and Wahda (4/4) cycles used in classical Iraqi Takht and Chalghi ensemble performance.",
+  "instruments": [
+    "Oud (short-neck lute)",
+    "Qanun (zither)",
+    "Ney (end-blown flute)",
+    "Violin",
+    "Riq (small frame drum)"
+  ],
+  "style": "Traditional Iraqi Takht ensemble",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Festive",
+    "Celebratory",
+    "Joyful",
+    "Bright"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in traditional iraqi takht ensemble style.",
+  "caption": "Authentic Iraqi Ajam - Festive Takht. A Ajam maqam performance featuring Oud. Character: festive, celebratory. Recorded in traditional iraqi takht ensemble style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "ajam",
+    "major-scale",
+    "festive",
+    "bright",
+    "takht",
+    "ensemble",
+    "authentic",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: ajam maqam training, oud timbre recognition, traditional iraqi takht ensemble.",
+  "clip_name": "Ajam - Takht Ensemble - Festive - Takht"
+}

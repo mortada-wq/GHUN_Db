@@ -1,0 +1,23 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+=========================================================================================
+
+Source Archive:
+  Digital Arabic Maqām Archive (DiArMaqAr)
+  Developed by Dr. Khyam Allami and Ibrahim El Khansa
+  Music Intelligence Lab, American University of Beirut (2024-2026)
+  Live Application: https://digitalarabicmaqamarchive.net / https://diarmaqar.net
+  GitHub Repository: https://github.com/Music-Intelligence-Lab/DiArMaqAr
+
+Important Notice for Ghun Training Dataset:
+  The underlying musicological data (maqāmāt, ajnās, tuning systems / tanāghīm,
+  melodic pathways / suyūr, modulations / intiqālāt, and microtonal intervals)
+  originates from DiArMaqAr under the CC BY-NC-SA 4.0 license:
+    https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+  - Attribution (BY): Credit must be given to DiArMaqAr (Dr. Khyam Allami,
+    Ibrahim El Khansa, Music Intelligence Lab, American University of Beirut).
+  - NonCommercial (NC): Material may not be used for commercial purposes without
+    prior written permission from the rights holders. Obtain explicit permission
+    before incorporating this dataset into commercial Ghun model training or products.
+  - ShareAlike (SA): Derivatives or adaptations distributed publicly must be
+    shared under the same CC BY-NC-SA 4.0 license.

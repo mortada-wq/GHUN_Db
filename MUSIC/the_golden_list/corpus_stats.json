@@ -1,0 +1,198 @@
+{
+  "vocab_version": "1.0",
+  "total_songs": 500,
+  "on_drive_audio_count": 167,
+  "on_drive_audio_hours": 18.1,
+  "lyrics_ready_count": 63,
+  "maqam_histogram_500": {
+    "Bayati": 171,
+    "Saba": 81,
+    "Hijaz": 74,
+    "Kurd": 70,
+    "Rast": 57,
+    "Nahawand": 24,
+    "Sikah": 12,
+    "Ajam": 8,
+    "Lami": 2,
+    "Dasht": 1
+  },
+  "maqam_histogram_on_drive_167": {
+    "Bayati": 77,
+    "Kurd": 21,
+    "Saba": 20,
+    "Hijaz": 17,
+    "Rast": 15,
+    "Nahawand": 6,
+    "Ajam": 5,
+    "Sikah": 3,
+    "Lami": 2,
+    "Dasht": 1
+  },
+  "dialect_subregion_histogram": {
+    "baghdadi": 373,
+    "rifi_south": 70,
+    "basrawi": 42,
+    "furat_middle": 10,
+    "moslawi": 5
+  },
+  "era_histogram": {
+    "1970s": 215,
+    "1990s": 131,
+    "1980s": 154
+  },
+  "gender_histogram": {
+    "female": 170,
+    "male": 320,
+    "duet_mf": 10
+  },
+  "ensemble_histogram": {
+    "tarab_orchestra": 366,
+    "folk_field": 83,
+    "radio_orchestra": 27,
+    "studio_small": 23,
+    "live_concert": 1
+  },
+  "texture_histogram": {
+    "solo_male": 320,
+    "solo_female": 170,
+    "duet_mf": 10
+  },
+  "sample_rate_on_drive": {
+    "48000": 157,
+    "44100": 10
+  },
+  "maqam_x_lahni": {
+    "Bayati": {
+      "baghdadi": 118,
+      "rifi_south": 34,
+      "furat_middle": 5,
+      "basrawi": 12,
+      "moslawi": 2
+    },
+    "Lami": {
+      "baghdadi": 1,
+      "rifi_south": 1
+    },
+    "Dasht": {
+      "baghdadi": 1
+    },
+    "Kurd": {
+      "baghdadi": 63,
+      "rifi_south": 2,
+      "basrawi": 5
+    },
+    "Rast": {
+      "baghdadi": 43,
+      "basrawi": 9,
+      "rifi_south": 3,
+      "moslawi": 1,
+      "furat_middle": 1
+    },
+    "Nahawand": {
+      "baghdadi": 23,
+      "basrawi": 1
+    },
+    "Saba": {
+      "baghdadi": 46,
+      "rifi_south": 23,
+      "basrawi": 8,
+      "furat_middle": 3,
+      "moslawi": 1
+    },
+    "Hijaz": {
+      "rifi_south": 7,
+      "baghdadi": 60,
+      "basrawi": 5,
+      "moslawi": 1,
+      "furat_middle": 1
+    },
+    "Ajam": {
+      "baghdadi": 8
+    },
+    "Sikah": {
+      "baghdadi": 10,
+      "basrawi": 2
+    }
+  },
+  "maqam_x_era": {
+    "Bayati": {
+      "1970s": 87,
+      "1990s": 32,
+      "1980s": 52
+    },
+    "Lami": {
+      "1970s": 2
+    },
+    "Dasht": {
+      "1970s": 1
+    },
+    "Kurd": {
+      "1970s": 17,
+      "1990s": 28,
+      "1980s": 25
+    },
+    "Rast": {
+      "1970s": 30,
+      "1980s": 19,
+      "1990s": 8
+    },
+    "Nahawand": {
+      "1990s": 13,
+      "1970s": 9,
+      "1980s": 2
+    },
+    "Saba": {
+      "1990s": 27,
+      "1970s": 31,
+      "1980s": 23
+    },
+    "Hijaz": {
+      "1970s": 24,
+      "1980s": 28,
+      "1990s": 22
+    },
+    "Ajam": {
+      "1970s": 6,
+      "1980s": 2
+    },
+    "Sikah": {
+      "1970s": 8,
+      "1990s": 1,
+      "1980s": 3
+    }
+  },
+  "gender_x_era": {
+    "female": {
+      "1970s": 87,
+      "1990s": 38,
+      "1980s": 45
+    },
+    "male": {
+      "1990s": 93,
+      "1970s": 124,
+      "1980s": 103
+    },
+    "duet_mf": {
+      "1980s": 6,
+      "1970s": 4
+    }
+  },
+  "drive_x_alignment": {
+    "on_drive_ready_clean": {
+      "lyrics_populated_needs_time_alignment": 42,
+      "transcribed_tashkeel_complete": 1
+    },
+    "on_drive_needs_json_cleanup": {
+      "lyrics_populated_needs_time_alignment": 20
+    },
+    "on_drive_needs_lyrics": {
+      "needs_transcription_and_grid_validation": 62
+    },
+    "on_drive_audio_only_needs_json": {
+      "needs_transcription_and_grid_validation": 42
+    },
+    "to_source": {
+      "needs_transcription_and_grid_validation": 333
+    }
+  }
+}

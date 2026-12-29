@@ -1,0 +1,12 @@
+{
+  "audio_path": "067.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Hijaz in Classical form with Wahda rhythm featuring Oud, Violin, Georgina, Percussion. Mood: Dramatic, Fiery, Desert, Proud sorrow, Sweeping. Authentic microtonal Arabic quarter-tone intonation. Take 1 of a Maqam Hijaz performance from the Georgina series. Hijaz's augmented second and dramatic character evoke the Iraqi desert, long journeys, and the proud, fiery sorrow of the traveler far from home. Arabic mode: maqām ḥijāz (مقام حِجاز), family ḥijāz, tonic dūgāh. Primary jins: jins ḥijāz on dūgāh (I); secondary jins: jins rāst al-nawā on nawā (IV). Ghammaz: nawā (IV). Microtonal degrees: awj (B-b3, -47.1c).",
+  "tags": "hijaz, georgina, take-1, dramatic, desert, journey, augmented-second, classical, iraqi-maqam, georgina-series-hijaz-take-1, iraq-desert-travel-character, iqa-wahda, arabic-traditional, microtonal, quarter-tone, maqam-hijaz, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ḥijāz",
+  "duration": 30.0,
+  "maqam": "Hijaz",
+  "diarmaqar_ids": [
+    "maqam_hijaz"
+  ]
+}

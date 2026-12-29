@@ -1,0 +1,12 @@
+{
+  "audio_path": "240.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Sikah in Classical form with Muharrer rhythm featuring Santur. Mood: Shimmering warmth, Dreamy, Quarter-tone trance, Beautiful nostalgia, Blooming. Authentic microtonal Arabic quarter-tone intonation. Sikah Santur Shimmer — the hammered dulcimer's natural shimmering sustain applied to Maqam Sikah's warm, quarter-tone nostalgia. Each struck Santur note blooms and fades in Sikah's distinctive scale, creating a trance-inducing texture of warm ancient memory. Arabic mode: maqām segāh (مقام سيكاه), family segāh (al-Ḥilū), tonic segāh. Primary jins: jins segāh (al-Ḥilū) on segāh (I); secondary jins: jins rāst al-nawā on nawā (III). Ghammaz: nawā (III). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "sikah, santur, shimmer, quarter-tone, warm, dreamy, trance, nostalgic, bloom, sustain, hammered-dulcimer, santur-shimmer-maqam-sikah, iraq-santur-sikah-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, maqam-segah, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "E maqām segāh",
+  "duration": 30.0,
+  "maqam": "Sikah",
+  "diarmaqar_ids": [
+    "maqam_segah"
+  ]
+}

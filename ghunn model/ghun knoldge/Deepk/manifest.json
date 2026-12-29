@@ -1,0 +1,169 @@
+{
+  "schema": "sha_db.knowledge-manifest/1",
+  "title": "Shared music and dialect knowledge",
+  "description": "This layer is separate from every app. It is owned by sha_DB, not by ugun.fun, igun.fun, notghun or sahib. A music app consumes it; it never carries its own competing copy as the source of truth.",
+  "updated": "2026-11-15",
+  "rules": [
+    "Knowledge is written here once and read by apps; app folders are never the source of truth for music facts.",
+    "Every dataset below is read-only for apps.",
+    "The 'real talks' folder is not part of this layer and must not be touched.",
+    "If an app has a local copy (for example the web knowledge-base), that copy is app-owned data and is listed in that app's manifest, not here."
+  ],
+  "datasets": [
+    {
+      "id": "knowledge.music",
+      "label": "Arabic music pack — sources (9 topic files)",
+      "root": "sha_db",
+      "path": "knowledge/music",
+      "kind": "knowledge",
+      "format": "markdown",
+      "mode": "runtime-rag",
+      "authority": "verified",
+      "minFiles": 9,
+      "owner": "sha_DB",
+      "notes": "Maqam, iqa'at, instruments, forms, Iraqi maqam, schools, vocal craft, production mapping, essentials."
+    },
+    {
+      "id": "knowledge.music_block",
+      "label": "Compiled prompt digest for music apps",
+      "root": "sha_db",
+      "path": "knowledge/music/dist/ghun-knowledge-block.md",
+      "kind": "knowledge",
+      "format": "markdown",
+      "mode": "runtime-prompt",
+      "authority": "canonical",
+      "minFiles": 1,
+      "owner": "sha_DB",
+      "notes": "4.3k chars. Injected in the turn prompt by the music apps."
+    },
+    {
+      "id": "knowledge.music_ts",
+      "label": "Drop-in TypeScript module (knowledgeBlock)",
+      "root": "sha_db",
+      "path": "knowledge/music/dist/ghun-knowledge.ts",
+      "kind": "knowledge",
+      "format": "typescript",
+      "mode": "runtime-prompt",
+      "authority": "canonical",
+      "minFiles": 1,
+      "owner": "sha_DB",
+      "notes": "Generated. Replaces the hand-written knowledge.ts in a music app without changing its API."
+    },
+    {
+      "id": "knowledge.music_corpus",
+      "label": "Chunked knowledge with citations (79 rows)",
+      "root": "sha_db",
+      "path": "knowledge/music/dist/arabic-music.jsonl",
+      "kind": "knowledge",
+      "format": "jsonl",
+      "mode": "runtime-rag",
+      "authority": "canonical",
+      "minFiles": 1,
+      "owner": "sha_DB",
+      "notes": "One row per heading, with source name/url, authority tier and sha256."
+    },
+    {
+      "id": "knowledge.dialect_box",
+      "label": "Iraqi dialect box and Gilit tashkeel rules",
+      "root": "sha_db",
+      "path": "صندوق اللهجة",
+      "kind": "dialect",
+      "format": "markdown",
+      "mode": "runtime-rag",
+      "authority": "canonical",
+      "minFiles": 7,
+      "owner": "sha_DB",
+      "notes": "Copy words exactly; never guess spelling."
+    },
+    {
+      "id": "knowledge.rules",
+      "label": "Iraqi system prompt and song request schema",
+      "root": "sha_db",
+      "path": "iraq",
+      "kind": "prompt",
+      "format": "markdown",
+      "mode": "runtime-prompt",
+      "authority": "canonical",
+      "minFiles": 2,
+      "owner": "sha_DB",
+      "notes": "Shared by the music apps and the sahib pipeline. Keep byte-identical with the copies in sahib_waffai/iraq."
+    },
+    {
+      "id": "knowledge.studio_capabilities",
+      "label": "What the studio can actually produce",
+      "root": "sha_db",
+      "path": "knowledge/studio-capabilities.md",
+      "kind": "prompt",
+      "format": "markdown",
+      "mode": "runtime-prompt",
+      "authority": "canonical",
+      "minFiles": 1,
+      "owner": "sha_DB",
+      "notes": "Keeps promises limited to real capability."
+    },
+    {
+      "id": "knowledge.hussaini",
+      "label": "Latmiya and marthiya terminology",
+      "root": "sha_db",
+      "path": "knowledge/hussaini_latmiya.md",
+      "kind": "prompt",
+      "format": "markdown",
+      "mode": "runtime-prompt",
+      "authority": "canonical",
+      "minFiles": 1,
+      "owner": "sha_DB",
+      "notes": "A Hussaini latmiya is never called a song."
+    },
+    {
+      "id": "knowledge.interviews",
+      "label": "Iraqi music interviews (research material)",
+      "root": "sha_db",
+      "path": "iraqi_transcriptions",
+      "kind": "transcript",
+      "format": "text",
+      "mode": "runtime-rag",
+      "authority": "research",
+      "minFiles": 2,
+      "owner": "sha_DB",
+      "notes": "Internal research only; do not republish."
+    },
+    {
+      "id": "knowledge.legacy_notes",
+      "label": "Legacy short music notes (superseded)",
+      "root": "sha_db",
+      "path": "knowledge",
+      "kind": "knowledge",
+      "format": "markdown",
+      "mode": "reference",
+      "authority": "needs-review",
+      "minFiles": 5,
+      "owner": "sha_DB",
+      "notes": "maqamat.md, instruments.md and music_history.md at the top of knowledge/. Kept for compatibility; knowledge/music supersedes them.",
+      "recursive": false
+    },
+    {
+      "id": "knowledge.kb_service",
+      "label": "Reference knowledge service (BM25, stdlib)",
+      "root": "sha_db",
+      "path": "kb",
+      "kind": "code",
+      "format": "python",
+      "mode": "runtime-rag",
+      "authority": "canonical",
+      "minFiles": 3,
+      "owner": "sha_DB",
+      "notes": "Implements POST /internal/kb/retrieve. Contract in kb/CONTRACT.md."
+    }
+  ],
+  "consumers": {
+    "music": [
+      "ugun-web",
+      "ugun-mobile",
+      "notghun"
+    ],
+    "lyrics": [
+      "sahib",
+      "sahib-studio"
+    ]
+  }
+}

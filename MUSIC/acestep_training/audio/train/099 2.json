@@ -1,0 +1,51 @@
+{
+  "track_id": "099",
+  "split": "train",
+  "audio_path": "audio/train/099.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/099.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Iraqi traditional",
+  "maqam_family": "Iraqi_Traditional_family",
+  "diarmaqar_match_type": "folk_or_percussion_only",
+  "diarmaqar_ids": [],
+  "iqa": "Samai Darij",
+  "form": "Rural Folk",
+  "instruments": [
+    "Darbuka",
+    "Khishba"
+  ],
+  "lead_instrument": "other",
+  "mood": "Expressive, Authentic",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Iraqi Maqam Iraqi traditional",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental music (Iraqi traditional) in Rural Folk form with Samai Darij rhythm featuring Darbuka, Khishba. Mood: Expressive, Authentic. Rural Maqam Vibe. An Iraqi traditional maqam performance featuring Khishba. Character: expressive, authentic. Recorded in rural iraqi folk music style. Traditional Iraqi folk/street modal style. Region: Rural Iraq — countryside tradition.",
+  "caption_concise": "Traditional Iraqi instrumental music (Iraqi traditional) in Rural Folk form with Samai Darij rhythm featuring Darbuka, Khishba. Mood: Expressive, Authentic. Rural Maqam Vibe. An Iraqi traditional maqam performance featuring Khishba. Character: expressive, authentic. Recorded in rural iraqi folk music style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental music (Iraqi traditional) in Rural Folk form with Samai Darij rhythm featuring Darbuka, Khishba. Mood: Expressive, Authentic. Rural Maqam Vibe. An Iraqi traditional maqam performance featuring Khishba. Character: expressive, authentic. Recorded in rural iraqi folk music style. Traditional Iraqi folk/street modal style. Region: Rural Iraq — countryside tradition.",
+  "tags": "iraqi-traditional, khishba, percussion, rural, folk, iraqi-music, maqam, rural-iraqi-folk-music, rural-iraq-countryside-tradition, iqa-samai-darij, iraqi-maqam, arabic-traditional, instrumental",
+  "tags_list": [
+    "iraqi-traditional",
+    "khishba",
+    "percussion",
+    "rural",
+    "folk",
+    "iraqi-music",
+    "maqam",
+    "rural-iraqi-folk-music",
+    "rural-iraq-countryside-tradition",
+    "iqa-samai-darij",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "iraqi_regional_manual",
+    "has_quarter_tones": null,
+    "summary": "Traditional Iraqi folk/street modal style",
+    "matched_diarmaqar_ids": [],
+    "scala_files": []
+  }
+}

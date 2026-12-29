@@ -1,0 +1,85 @@
+{
+  "track_id": "150",
+  "split": "train",
+  "audio_path": "audio/train/150.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/150.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Nahawand",
+  "maqam_family": "Nahawand_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_nahawand"
+  ],
+  "iqa": "Muharrer",
+  "form": "Taqsim",
+  "instruments": [
+    "Oud"
+  ],
+  "lead_instrument": "oud",
+  "mood": "Romantic, Bittersweet, Warm, Dreamy, Nostalgic",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "C maqām nahāwand",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Nahawand in Taqsim form with Muharrer rhythm featuring Oud. Mood: Romantic, Bittersweet, Warm, Dreamy, Nostalgic. Nahawand Oud Solo — the king of Arabic instruments in a free taqsim exploring the romantic, bittersweet landscape of Maqam Nahawand. The Oud's full, warm resonance perfectly embodies Nahawand's cinematic nostalgia and elegant sorrow. Arabic mode: maqām nahāwand (مقام نَهاوَند), family nahāwand, tonic rāst. Primary jins: jins nahāwand on rāst (I); secondary jins: jins nawā athar al-chahārgāh on chahārgāh (IV). Ghammaz: nawā (V).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Nahawand in Taqsim form with Muharrer rhythm featuring Oud. Mood: Romantic, Bittersweet, Warm, Dreamy, Nostalgic. Nahawand Oud Solo — the king of Arabic instruments in a free taqsim exploring the romantic, bittersweet landscape of Maqam Nahawand. The Oud's full, warm resonance perfectly embodies Nahawand's cinematic nostalgia and elegant sorrow.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Nahawand in Taqsim form with Muharrer rhythm featuring Oud. Mood: Romantic, Bittersweet, Warm, Dreamy, Nostalgic. Nahawand Oud Solo — the king of Arabic instruments in a free taqsim exploring the romantic, bittersweet landscape of Maqam Nahawand. The Oud's full, warm resonance perfectly embodies Nahawand's cinematic nostalgia and elegant sorrow. Arabic mode: maqām nahāwand (مقام نَهاوَند), family nahāwand, tonic rāst. Primary jins: jins nahāwand on rāst (I); secondary jins: jins nawā athar al-chahārgāh on chahārgāh (IV). Ghammaz: nawā (V).",
+  "tags": "nahawand, oud, solo, taqsim, romantic, bittersweet, warm, dreamy, lute, free-improvisation, solo-oud-taqsim-nahawand, iraq-oud-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, maqam-nahawand, instrumental",
+  "tags_list": [
+    "nahawand",
+    "oud",
+    "solo",
+    "taqsim",
+    "romantic",
+    "bittersweet",
+    "warm",
+    "dreamy",
+    "lute",
+    "free-improvisation",
+    "solo-oud-taqsim-nahawand",
+    "iraq-oud-tradition",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "maqam-nahawand",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": false,
+    "quarter_tone_degrees": [],
+    "primary_jins": [
+      "jins nahāwand on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins nawā athar al-chahārgāh on chahārgāh (IV)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      203.91,
+      315.64,
+      498.04,
+      701.96,
+      815.52,
+      1088.27
+    ],
+    "descending_cents_relative": [
+      1019.56,
+      815.52,
+      701.96,
+      498.04,
+      315.64,
+      203.91,
+      0.0
+    ],
+    "summary": "Arabic maqam intonation (maqām nahāwand) without quarter-tone neutral steps",
+    "matched_diarmaqar_ids": [
+      "maqam_nahawand"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_nahawand.scl"
+    ]
+  }
+}

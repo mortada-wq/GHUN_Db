@@ -1,0 +1,12 @@
+{
+  "audio_path": "199.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Saba in Lament form with Muharrer rhythm featuring Joza. Mood: Melancholic, Expressive, Lamenting, Flowing. Authentic microtonal Arabic quarter-tone intonation. Saba Lament: Joza (Mid-Tempo). Joza solo lamentation in Maqam Saba at 85 BPM. Melancholic, expressive sliding ornamentation — grief in motion. Part of a three-tempo Saba lamentation series (Ney slow / Joza mid / Santur fast). Arabic mode: maqām ṣabā (مقام صَبا), family ṣabā, tonic dūgāh. Primary jins: jins ṣabā on dūgāh (I). Ghammaz: ḥusaynī (V). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "tags": "saba, joza, lamentation, mid-tempo, melancholic, expressive, grief, bayati-branch, iraqi-music, solo-iraqi-maqam-lamentation, iraq-classical-maqam-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-saba, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ṣabā",
+  "duration": 30.0,
+  "maqam": "Saba",
+  "diarmaqar_ids": [
+    "maqam_saba"
+  ]
+}

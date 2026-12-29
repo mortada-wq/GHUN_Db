@@ -1,0 +1,31 @@
+{
+  "caption": "1950s-1960s Iraqi Maqam / Chalgji Baghdadi in Maqam Bayat with microtonal Arabic intonation. Driven by a Wahda percussion groove at 100 BPM. Features Santur , Joza , and Oud. Sung by a salima murad's voice is full-bodied, rich, and resonant in Gilit Baghdadi Iraqi Arabic with Tahrir ornamentation, conveying the dominant emotional mode is haneen.",
+  "bpm": 100,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 282,
+  "title_ar": "يا نبعة الريحان",
+  "artist_ar": "سليمة مراد",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1950s-1960s Iraqi Maqam / Chalgji Baghdadi in Maqam Bayat with microtonal Arabic intonation. Driven by a Wahda percussion groove at 100 BPM. Features Santur , Joza , and Oud. Sung by a salima murad's voice is full-bodied, rich, and resonant in Gilit Baghdadi Iraqi Arabic with Tahrir ornamentation, conveying the dominant emotional mode is haneen.",
+      "lyrics": "[Intro]\n\n[Verse 1 - Initial vocal delivery is intimate, building in]\nيَا نَبْعَةَ الرَّيْحَانْ حِنِّي\nعَلَى الْوَلْهَانْ حِنِّي\nعَلَى الْوَلْهَانْ\nجِسْمِي مَحِلّ وِرُوحْ ذَابَتْ\nوَعَظْمِي بَانْ ذَابَتْ\nوَعَظْمِي بَانْ\n\n[Verse 1 - Santur offers more elaborate melodic responses, More pronounced vocal Tahrir, especially at]\nيَا نَبْعَةَ الرَّيْحَانْ حِنِّي\nعَلَى الْوَلْهَانْ حِنِّي\nعَلَى الْوَلْهَانْ\nجِسْمِي مَحِلّ وِرُوحْ ذَابَتْ\nوَعَظْمِي بَانْ ذَابَتْ\nوَعَظْمِي بَانْ\n\n[Verse 2]\nمِنْ عِلَّةِ الْبَحْشَايْ مَا ظَلْ\nلَعِنْدِي رَايْ مَا ظَلْ\nلَعِنْدِي رَايْ\n\n[Verse 3 - Vocal delivery is introspective, conveying a sense of]\nلَا إِصْعَبْ وَتْوَايْ مَا يَرْ\nرُفَقْ إِنْسَانْ مَايَرْ\nرُفَقْ إِنْسَانْ\n\n[Verse 4 - Santur plays more prominent melodic flourishes, Vocal phrasing is lyrical, expressing a sweet]\nيَوْمْ الَّذِي حَبِّيْتْ يَا مُو\nيِتِي تْسَنَّيْتْ يَا مُو\nيِتِي تْسَنَّيْتْ\n\n[Verse 5 - Santur and Joza provide subtle melodic]\nخَايِرْ أَنَا تَمْنِيتْ مَا عَادْ\nلِذَنبِي شَكْ مَا عَادْ\nلِذَنبِي شَكْ\n\n[Verse 6]\nمَا عِنْدِي كُلْ ذُنُوبْ إِلَّا\nهَوَى الْمَحْبُوبْ إِلَّا\nهَوَى الْمَحْبُوبْ\n\n[Verse 7]\nلَا هُوَ ذَاتِي بْلاَ صُوبْ\nوَتْشَاقَفْ لَا صُوبْ\nوَشْقَفْ رَحْمَةْ\n\n[Outro]\nيَا نَبْعَةَ الرَّيْحَانْ",
+      "vocal_language": "ar",
+      "bpm": 100,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

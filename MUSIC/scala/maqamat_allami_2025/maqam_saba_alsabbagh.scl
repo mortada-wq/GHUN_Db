@@ -1,0 +1,19 @@
+! maqam_saba_alsabbagh.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām ṣabā (al-Ṣabbāgh) (مقام صَبا (الصَبّاغ))
+! Family: ṣabā (al-Ṣabbāgh) | Tonic: dūgāh
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām ṣabā (al-Ṣabbāgh) (dūgāh) - Allami 2025 - DiArMaqAr
+ 7
+!
+ 152.953091
+ 294.134997
+ 407.820003
+ 701.955001
+ 792.179997
+ 996.089998
+ 2/1

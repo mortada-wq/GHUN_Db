@@ -1,0 +1,92 @@
+{
+  "track_id": "243",
+  "split": "train",
+  "audio_path": "audio/train/243.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/243.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Sikah",
+  "maqam_family": "Sikah_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_segah"
+  ],
+  "iqa": "Muharrer",
+  "form": "Taqsim",
+  "instruments": [
+    "Joza"
+  ],
+  "lead_instrument": "joza",
+  "mood": "Spiritual nostalgia, Warm longing, Quarter-tone warmth, Old memory, Rural spiritual",
+  "vocal": false,
+  "vocal_like_instrumental": true,
+  "keyscale": "E maqām segāh",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Sikah in Taqsim form with Muharrer rhythm featuring Joza. Mood: Spiritual nostalgia, Warm longing, Quarter-tone warmth, Old memory, Rural spiritual. Authentic microtonal Arabic quarter-tone intonation. Take 3 of a Sikah Mawwal in the rural Rifi style. Maqam Sikah's warm quarter-tone nostalgia (it begins on a quarter-tone between E and F) is delivered in the free, unfiltered Rifi countryside tradition — creating a uniquely spiritual, old-memory rural Iraqi musical experience. Arabic mode: maqām segāh (مقام سيكاه), family segāh (al-Ḥilū), tonic segāh. Primary jins: jins segāh (al-Ḥilū) on segāh (I); secondary jins: jins rāst al-nawā on nawā (III). Ghammaz: nawā (III). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Sikah in Taqsim form with Muharrer rhythm featuring Joza. Mood: Spiritual nostalgia, Warm longing, Quarter-tone warmth, Old memory, Rural spiritual. Authentic microtonal Arabic quarter-tone intonation. Take 3 of a Sikah Mawwal in the rural Rifi style. Maqam Sikah's warm quarter-tone nostalgia (it begins on a quarter-tone between E and F) is delivered in the free, unfiltered Rifi countryside tradition — creating a uniquely spiritual, old-memory rural Iraqi musical experience.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Sikah in Taqsim form with Muharrer rhythm featuring Joza. Mood: Spiritual nostalgia, Warm longing, Quarter-tone warmth, Old memory, Rural spiritual. Authentic microtonal Arabic quarter-tone intonation. Take 3 of a Sikah Mawwal in the rural Rifi style. Maqam Sikah's warm quarter-tone nostalgia (it begins on a quarter-tone between E and F) is delivered in the free, unfiltered Rifi countryside tradition — creating a uniquely spiritual, old-memory rural Iraqi musical experience. Arabic mode: maqām segāh (مقام سيكاه), family segāh (al-Ḥilū), tonic segāh. Primary jins: jins segāh (al-Ḥilū) on segāh (I); secondary jins: jins rāst al-nawā on nawā (III). Ghammaz: nawā (III). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "sikah, mawwal, rifi, take-3, rural, spiritual, quarter-tone, nostalgia, warm, free-rhythm, countryside, source-label-voice-or-joza, sikah-mawwal-rifi-take-3, rural-iraq-rifi-tradition, vocal-like-instrumental, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, maqam-segah, instrumental",
+  "tags_list": [
+    "sikah",
+    "mawwal",
+    "rifi",
+    "take-3",
+    "rural",
+    "spiritual",
+    "quarter-tone",
+    "nostalgia",
+    "warm",
+    "free-rhythm",
+    "countryside",
+    "source-label-voice-or-joza",
+    "sikah-mawwal-rifi-take-3",
+    "rural-iraq-rifi-tradition",
+    "vocal-like-instrumental",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "maqam-segah",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)",
+      "awj (B-b3, -47.1c)"
+    ],
+    "primary_jins": [
+      "jins segāh (al-Ḥilū) on segāh (I)"
+    ],
+    "secondary_jins": [
+      "jins rāst al-nawā on nawā (III)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      141.18,
+      345.09,
+      549.0,
+      701.9,
+      843.14,
+      1047.05
+    ],
+    "descending_cents_relative": [
+      1047.05,
+      843.14,
+      662.69,
+      549.0,
+      345.09,
+      141.18,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām segāh): neutral/quarter-tone degrees segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+    "matched_diarmaqar_ids": [
+      "maqam_segah"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_segah.scl"
+    ]
+  }
+}

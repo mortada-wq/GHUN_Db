@@ -1,0 +1,505 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Iraqi Maqam Lyrics Alignment Schema v1.1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "status",
+    "track",
+    "metadata_global",
+    "tashkeel_settings",
+    "sections",
+    "daw_export"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "iraqi_song_lyrics_alignment_v1.1"
+    },
+    "status": {
+      "enum": [
+        "needs_transcription_and_grid_validation",
+        "lyrics_populated_needs_time_alignment",
+        "transcribed_tashkeel_complete",
+        "populated_clean"
+      ]
+    },
+    "track": {
+      "type": "object",
+      "required": [
+        "golden_id",
+        "order",
+        "title_arabic",
+        "title_english",
+        "singer_arabic",
+        "singer_english",
+        "language",
+        "dialect"
+      ],
+      "properties": {
+        "golden_id": {
+          "type": "string",
+          "pattern": "^GL-[0-9]{3}$"
+        },
+        "order": {
+          "type": "string"
+        },
+        "title_arabic": {
+          "type": "string"
+        },
+        "title_english": {
+          "type": "string"
+        },
+        "singer_arabic": {
+          "type": "string"
+        },
+        "singer_english": {
+          "type": "string"
+        },
+        "language": {
+          "const": "Arabic"
+        },
+        "dialect": {
+          "const": "Iraqi Arabic"
+        },
+        "script_policy": {
+          "const": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text."
+        },
+        "copyright_note": {
+          "type": "string"
+        }
+      }
+    },
+    "metadata_global": {
+      "type": "object",
+      "required": [
+        "bpm",
+        "rhythm",
+        "maqam_fine",
+        "lahni",
+        "ensemble",
+        "texture",
+        "production_era",
+        "audio_quality",
+        "year_production",
+        "voice_gender_original",
+        "voice_profile_original"
+      ],
+      "properties": {
+        "bpm": {
+          "type": "object",
+          "required": ["main_pulse", "source", "confidence"],
+          "properties": {
+            "mawal": {
+              "type": ["null", "integer"]
+            },
+            "main_pulse": {
+              "type": "integer"
+            },
+            "avg": {
+              "type": "integer"
+            },
+            "source": {
+              "enum": [
+                "felt_pulse_chorus",
+                "felt_pulse_verse",
+                "click_track",
+                "human",
+                "auto_detected"
+              ]
+            },
+            "confidence": {
+              "enum": ["low", "medium", "high"]
+            }
+          }
+        },
+        "rhythm": {
+          "enum": [
+            "Maqsum",
+            "Wahda",
+            "Samai",
+            "Chiftetelli",
+            "Ayub",
+            "Masmudi",
+            "Baladi",
+            "Yarkah",
+            "Dawri",
+            "free_rhythm"
+          ]
+        },
+        "maqam_fine": {
+          "enum": [
+            "Rast",
+            "Bayati",
+            "Hijaz",
+            "Kurd",
+            "Saba",
+            "Sikah",
+            "Nahawand",
+            "Awj",
+            "Husayni",
+            "Suznak",
+            "Huzam",
+            "Bastanikar",
+            "Uzzal",
+            "Lami",
+            "Awj_Iraqi",
+            "Huzam_Iraqi"
+          ]
+        },
+        "lahni": {
+          "enum": [
+            "baghdadi",
+            "gilit_baghdadi",
+            "rifi_south",
+            "basrawi",
+            "furat_middle",
+            "moslawi",
+            "koistani",
+            "jazrawi"
+          ]
+        },
+        "ensemble": {
+          "enum": [
+            "tarab_orchestra",
+            "radio_orchestra",
+            "studio_small",
+            "live_concert",
+            "folk_field",
+            "cassette_backing",
+            "modern_orchestra"
+          ]
+        },
+        "texture": {
+          "enum": [
+            "solo_female",
+            "solo_male",
+            "duet_mf",
+            "duet_ff",
+            "duet_mm",
+            "chorus_lead",
+            "ensemble"
+          ]
+        },
+        "production_era": {
+          "enum": [
+            "analog_tape_1960s",
+            "analog_tape_1970s",
+            "analog_tape_1980s",
+            "fm_broadcast_1970s",
+            "cassette_first_gen_1980s",
+            "digital_emerging_1990s",
+            "digital_full_1990s",
+            "digital_remaster_2000s_plus"
+          ]
+        },
+        "recording_format": {
+          "type": "string"
+        },
+        "remastered": {
+          "type": "boolean"
+        },
+        "remaster_year": {
+          "type": ["integer", "null"]
+        },
+        "audio_quality": {
+          "type": "object",
+          "required": ["fidelity_tier", "tape_saturation"],
+          "properties": {
+            "fidelity_tier": {
+              "enum": [
+                "studio_master",
+                "broadcast",
+                "cassette_dub",
+                "vinyl_rip",
+                "youtube_rip",
+                "mp3_192",
+                "mp3_320"
+              ]
+            },
+            "noise_floor_db": {
+              "type": "number"
+            },
+            "dynamic_range_db": {
+              "type": "number"
+            },
+            "tape_saturation": {
+              "enum": ["none", "subtle", "moderate", "heavy"]
+            },
+            "high_freq_rolloff_hz": {
+              "type": "integer"
+            },
+            "source_provenance": {
+              "type": "string"
+            },
+            "source_provenance_url": {
+              "type": "string"
+            }
+          }
+        },
+        "year_production": {
+          "type": "integer"
+        },
+        "year_production_source": {
+          "type": "string"
+        },
+        "year_production_confidence": {
+          "enum": ["low", "medium", "high"]
+        },
+        "year_recording": {
+          "type": ["integer", "null"]
+        },
+        "year_release_first": {
+          "type": ["integer", "null"]
+        },
+        "year_release_format": {
+          "type": "string"
+        },
+        "voice_gender_original": {
+          "enum": ["female", "male"]
+        },
+        "cover_gender_flexible": {
+          "type": "boolean"
+        },
+        "gender_swap_octave_default": {
+          "type": "integer"
+        },
+        "gender_swap_notes_en": {
+          "type": "string"
+        },
+        "voice_profile_original": {
+          "type": "object",
+          "required": ["gender", "register", "timbre"],
+          "properties": {
+            "gender": {
+              "type": "string"
+            },
+            "register": {
+              "enum": [
+                "soprano",
+                "mezzo",
+                "contralto",
+                "tenor",
+                "baritone",
+                "bass"
+              ]
+            },
+            "timbre": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "range_semitones_est": {
+              "type": "integer"
+            },
+            "ornaments_native": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "reference_persona_ar": {
+              "type": "string"
+            },
+            "reference_persona_en": {
+              "type": "string"
+            }
+          }
+        },
+        "voice_candidates_for_cover": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "voice_id": { "type": "string" },
+              "gender": { "type": "string" },
+              "register": { "type": "string" },
+              "timbre": { "type": "array", "items": { "type": "string" } },
+              "ornaments_required": { "type": "array", "items": { "type": "string" } },
+              "octave_shift_from_original": { "type": "integer" },
+              "suitability_score": { "type": "number" },
+              "rationale_en": { "type": "string" }
+            }
+          }
+        },
+        "cover_prompt_en": { "type": "string" },
+        "cover_prompt_ar": { "type": "string" },
+        "composer_ar": { "type": "string" },
+        "composer_en": { "type": "string" },
+        "lyricist_ar": { "type": "string" },
+        "lyricist_en": { "type": "string" },
+        "arranger_ar": { "type": "string" },
+        "arranger_en": { "type": "string" },
+        "label_ar": { "type": "string" },
+        "label_en": { "type": "string" },
+        "recording_location_ar": { "type": "string" },
+        "recording_location_en": { "type": "string" },
+        "ai_caption": { "type": "string" },
+        "instrumentation": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "youtube_url": { "type": "string" },
+        "original_file": { "type": "string" }
+      }
+    },
+    "tashkeel_settings": {
+      "type": "object",
+      "required": ["tashkeel_status"],
+      "properties": {
+        "tashkeel_status": {
+          "enum": ["none", "selective", "full", "scholarly"]
+        },
+        "tashkeel_dialect_caveats": {
+          "type": "string"
+        },
+        "melisma_alignment_ready": {
+          "type": "boolean"
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["section_id", "tag", "start", "end", "metadata", "lines"],
+        "properties": {
+          "section_id": {
+            "type": "string",
+            "pattern": "^[a-z_]+_[0-9]{3}$"
+          },
+          "tag": {
+            "enum": [
+              "[المقدمة]",
+              "[الموّال]",
+              "[المذهب]",
+              "[الكوبليه]",
+              "[الآلات]",
+              "[القرار]",
+              "[الخاتمة]"
+            ]
+          },
+          "section_description_en": {
+            "type": "string"
+          },
+          "section_description_ar": {
+            "type": "string"
+          },
+          "start": {
+            "type": "string",
+            "pattern": "^[0-9]{2}:[0-9]{2}\\.[0-9]{3}$"
+          },
+          "end": {
+            "type": "string",
+            "pattern": "^[0-9]{2}:[0-9]{2}\\.[0-9]{3}$"
+          },
+          "metadata": {
+            "type": "object",
+            "properties": {
+              "bpm": {
+                "type": ["null", "integer"]
+              },
+              "rhythm": {
+                "type": "string"
+              },
+              "maqam_fine": {
+                "type": "string"
+              },
+              "poetic_meter": {
+                "type": "string"
+              },
+              "performance_directives": {
+                "type": "array",
+                "items": { "type": "string" }
+              }
+            }
+          },
+          "lines": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["line_id", "start", "end", "words"],
+              "properties": {
+                "line_id": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "string"
+                },
+                "end": {
+                  "type": "string"
+                },
+                "lyrics_arabic": {
+                  "type": "string"
+                },
+                "lyrics_arabic_vocalized": {
+                  "type": "string"
+                },
+                "dialect_normalized_arabic": {
+                  "type": "string"
+                },
+                "phonetic_notes": {
+                  "type": "string"
+                },
+                "performance": {
+                  "type": "object",
+                  "properties": {
+                    "vocal_texture": { "type": "string" },
+                    "energy": { "type": "string" },
+                    "ornaments": {
+                      "type": "array",
+                      "items": { "type": "string" }
+                    }
+                  }
+                },
+                "words": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["word", "start", "end"],
+                    "properties": {
+                      "word": { "type": "string" },
+                      "start": { "type": "string" },
+                      "end": { "type": "string" },
+                      "beat": { "type": ["null", "number"] },
+                      "melisma_status": {
+                        "enum": ["spoken", "sustained", "melismatic"]
+                      },
+                      "syllables": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "required": ["text", "start", "end"],
+                          "properties": {
+                            "text": { "type": "string" },
+                            "start": { "type": "string" },
+                            "end": { "type": "string" },
+                            "held_duration_sec": { "type": "number" },
+                            "note_pitch_hz": { "type": ["null", "number"] },
+                            "tahrir_present": { "type": "boolean" },
+                            "tahrir_pitch_bend_cents": { "type": "integer" }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "daw_export": {
+      "type": "object",
+      "required": ["validation_status"],
+      "properties": {
+        "markers_csv_file": {
+          "type": "string"
+        },
+        "markers_midi_file": {
+          "type": "string"
+        },
+        "validation_status": {
+          "enum": ["not_started", "in_progress", "validated"]
+        }
+      }
+    }
+  }
+}

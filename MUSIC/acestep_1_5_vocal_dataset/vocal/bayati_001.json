@@ -1,0 +1,21 @@
+{
+  "caption": "1980s Iraqi Tarab / Basta Baghdadiyya in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda w nuss percussion groove at 95 BPM. Features Qanun, traditional Arabic Violins (Kamandjat) playing in unison (mudraj), Nay, Oud, and double bass. Sung by a warm, resonant, slightly nasal baritone with a deep chest foundation in gilit baghdadi Iraqi Arabic with tahrir ornamentation, conveying shajan (deep, melancholic yearning), haneen (nostalgia).",
+  "bpm": 95,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 44,
+  "maqam": "Bayati",
+  "maqam_bucket": "bayati",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "303_Bayati - Hamid Mansour - Iraqi Song - أعذرك ليش.mp3",
+  "slice_window_sec": [
+    45.0,
+    89.0
+  ],
+  "notes": "Hamid Mansour (Bayati), Iraqi ammiyya. Clip starts right at the trailing '-nt l-w'ūd' of the preceding line before 'غلطت وياي'. Also includes the repeated pre-chorus and 'أويل شگد چنت بهواك محسود' refrain with instrumental outro."
+}

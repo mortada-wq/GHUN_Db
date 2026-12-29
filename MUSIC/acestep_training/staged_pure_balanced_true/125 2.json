@@ -1,0 +1,12 @@
+{
+  "audio_path": "125.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Lami in Taqsim form with Wahda rhythm featuring Ney, Joza, Oud. Mood: Deep longing, Microtonal ache, Ancient, Yearning. A Lami longing piece with enhanced microtonal processing — specifically tuned to exaggerate the quarter-tone inflections unique to Maqam Lami. Arabic mode: maqām lāmī (مقام لامي), family kurd, tonic dūgāh. Primary jins: jins kurd on dūgāh (I); secondary jins: jins ḥijāz kār kurd al-nawā on nawā (IV). Ghammaz: nawā (IV).",
+  "tags": "lami, longing, microtonal, quarter-tone, enhancement, iraqi-unique, yearning, deep, training-optimized, joza, oud, lami-longing-microtonal-enhanced-version, iraq-specialized-microtonal-treatment, iqa-wahda, iraqi-maqam, arabic-traditional, maqam-lami, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām lāmī",
+  "duration": 30.0,
+  "maqam": "Lami",
+  "diarmaqar_ids": [
+    "maqam_lami"
+  ]
+}

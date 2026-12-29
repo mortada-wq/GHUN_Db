@@ -1,0 +1,16 @@
+{
+  "caption": "Iraqi Maqam Rast, vocal mawwal, takht ensemble accompaniment, expressive, classical",
+  "bpm": 75,
+  "keyscale": "Rast",
+  "timesignature": "4/4",
+  "language": "Arabic",
+  "lyrics": "[Classical Mawwal]",
+  "is_instrumental": false,
+  "custom_tag": "iraqi maqam",
+  "tag_position": "prepend",
+  "flagged_possible_modulation": false,
+  "source_file": "generated_vocal_rast_01.mp3",
+  "duration": 65.0,
+  "vocal_classification": "Vocal (Mawwal Performance)",
+  "music_type": "Classical Iraqi Maqam Performance"
+}

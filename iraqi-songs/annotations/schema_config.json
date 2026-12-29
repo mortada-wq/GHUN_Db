@@ -1,0 +1,20 @@
+{
+  "controlled_vocabulary": {
+    "primary_maqam": [
+      "bayati",
+      "hijaz",
+      "rast",
+      "saba",
+      "kurd",
+      "nahawand",
+      "segah",
+      "ajam"
+    ],
+    "iqa_rhythm": [
+      "jurjina",
+      "wahda",
+      "chobi",
+      "samai"
+    ]
+  }
+}

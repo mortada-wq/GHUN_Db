@@ -1,0 +1,12 @@
+{
+  "audio_path": "029.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati in Classical form featuring Joza. Mood: Worn, Aged, Earthy sorrow, Rural decay, Authentic rawness. Authentic microtonal Arabic quarter-tone intonation. Southern Joza Decay in Bayati — the Joza spike fiddle performing southern Iraqi Bayati with an emphasis on the instrument's natural decay, aged resonance, and raw, worn sound quality. Represents the authentic, unpolished beauty of a well-used traditional instrument. Arabic mode: maqām bayyāt (مقام بَيّات), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins chahārgāh on chahārgāh (III). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "tags": "joza, bayati, southern-iraq, decay, aged, raw, earthy, authentic, worn, folk, spike-fiddle, southern-joza-bayati-decay-aged-aesthetic, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-bayyat, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām bayyāt",
+  "duration": 30.0,
+  "maqam": "Bayati",
+  "diarmaqar_ids": [
+    "maqam_bayyat"
+  ]
+}

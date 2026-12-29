@@ -1,0 +1,35 @@
+{
+  "maqam": "Rifi",
+  "maqam_family": "Southern Iraqi folk / Bayati-influenced",
+  "maqam_description": "Maqam Rifi is a southern Iraqi rural folk maqam rooted in the tribal traditions of the countryside. It carries a raw, earthen, deeply emotional character that sets it apart from the more polished urban maqamat. The violin's sustained bowing brings out Rifi's lyrical, lamenting quality in a style influenced by both classical Iraqi and pan-Arab traditions.",
+  "iqa": "Slow Wahda / Free",
+  "iqa_description": "A slow, meditative 4/4 pulse or entirely free rhythm allowing deep emotional expression.",
+  "instruments": [
+    "Violin"
+  ],
+  "style": "Iraqi Rifi maqam performance",
+  "region": "Southern Iraq — rural Rifi tribal tradition",
+  "mood": [
+    "Raw",
+    "Earthy",
+    "Soulful",
+    "Rural"
+  ],
+  "tempo_feel": "Slow, meditative",
+  "recording_notes": "Recorded in iraqi rifi maqam performance style.",
+  "caption": "Maqam Rifi - Southern Violin Lament. A Rifi maqam performance featuring Violin. Character: raw, earthy. Recorded in iraqi rifi maqam performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "rifi",
+    "southern-iraq",
+    "folk",
+    "rural",
+    "tribal",
+    "violin",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: rifi maqam training, violin timbre recognition, iraqi rifi maqam performance.",
+  "clip_name": "Rifi - Violin - Raw - Taqsim"
+}

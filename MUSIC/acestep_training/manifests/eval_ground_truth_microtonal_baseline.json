@@ -1,0 +1,1049 @@
+{
+  "summary": {
+    "evaluated_clips": 48,
+    "skipped_clips": 2,
+    "mean_diarmaqar_cosine": 0.7069,
+    "mean_in_scale_energy_ratio": 0.6919,
+    "microtonal_single_clips": 30,
+    "mean_microtonal_gain_over_12tet": 0.0179,
+    "pct_beating_12tet": 26.7
+  },
+  "per_clip": [
+    {
+      "maqam_id": "maqam_ajam_ushayran",
+      "maqam_name": "maqām ʿajam ʿushayrān",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 0.0,
+      "diarmaqar_cosine": 0.4737,
+      "tet12_cosine": 0.4696,
+      "microtonal_gain_over_12tet": 0.0041,
+      "in_scale_energy_ratio": 0.4027,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 678.5,
+          "detected_cents": 653.5,
+          "error_cents": -25.0,
+          "energy": 0.0743
+        }
+      ],
+      "track_id": "019",
+      "manual_maqam": "Ajam",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_ajam_ushayran",
+      "maqam_name": "maqām ʿajam ʿushayrān",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 315.0,
+      "diarmaqar_cosine": 0.8388,
+      "tet12_cosine": 0.7364,
+      "microtonal_gain_over_12tet": 0.1024,
+      "in_scale_energy_ratio": 0.8757,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 678.5,
+          "detected_cents": 683.5,
+          "error_cents": 5.0,
+          "energy": 0.1953
+        }
+      ],
+      "track_id": "023",
+      "manual_maqam": "Ajam",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_bayyat",
+      "maqam_name": "maqām bayyāt",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 910.0,
+      "diarmaqar_cosine": 0.7234,
+      "tet12_cosine": 0.7278,
+      "microtonal_gain_over_12tet": -0.0044,
+      "in_scale_energy_ratio": 0.7807,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 113.0,
+          "error_cents": -40.0,
+          "energy": 0.0078
+        }
+      ],
+      "track_id": "030",
+      "manual_maqam": "Bayati",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_bayyat",
+      "maqam_name": "maqām bayyāt",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 0.0,
+      "diarmaqar_cosine": 0.8334,
+      "tet12_cosine": 0.8641,
+      "microtonal_gain_over_12tet": -0.0307,
+      "in_scale_energy_ratio": 0.671,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 113.0,
+          "error_cents": -40.0,
+          "energy": 0.0079
+        }
+      ],
+      "track_id": "033",
+      "manual_maqam": "Bayati",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_bayyat",
+      "maqam_name": "maqām bayyāt",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 400.0,
+      "diarmaqar_cosine": 0.7832,
+      "tet12_cosine": 0.8004,
+      "microtonal_gain_over_12tet": -0.0172,
+      "in_scale_energy_ratio": 0.7007,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 113.0,
+          "error_cents": -40.0,
+          "energy": 0.0375
+        }
+      ],
+      "track_id": "038",
+      "manual_maqam": "Bayati",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_bayyat",
+      "maqam_name": "maqām bayyāt",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 900.0,
+      "diarmaqar_cosine": 0.7355,
+      "tet12_cosine": 0.7419,
+      "microtonal_gain_over_12tet": -0.0063,
+      "in_scale_energy_ratio": 0.7324,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 193.0,
+          "error_cents": 40.0,
+          "energy": 0.0046
+        }
+      ],
+      "track_id": "044",
+      "manual_maqam": "Bayati Huwayzawi",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_bayyat",
+      "maqam_name": "maqām bayyāt",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 0.0,
+      "diarmaqar_cosine": 0.6127,
+      "tet12_cosine": 0.5918,
+      "microtonal_gain_over_12tet": 0.0209,
+      "in_scale_energy_ratio": 0.6298,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 148.0,
+          "error_cents": -5.0,
+          "energy": 0.0316
+        }
+      ],
+      "track_id": "050",
+      "manual_maqam": "Bayati Rast",
+      "is_modulating": true
+    },
+    {
+      "maqam_id": "maqam_bayyat",
+      "maqam_name": "maqām bayyāt",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 0.0,
+      "diarmaqar_cosine": 0.6042,
+      "tet12_cosine": 0.5621,
+      "microtonal_gain_over_12tet": 0.0422,
+      "in_scale_energy_ratio": 0.4832,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 143.0,
+          "error_cents": -10.0,
+          "energy": 0.0589
+        }
+      ],
+      "track_id": "051",
+      "manual_maqam": "Bayati Rast",
+      "is_modulating": true
+    },
+    {
+      "maqam_id": "maqam_nahawand",
+      "maqam_name": "maqām nahāwand",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 195.0,
+      "diarmaqar_cosine": 0.75,
+      "tet12_cosine": 0.8081,
+      "microtonal_gain_over_12tet": -0.0581,
+      "in_scale_energy_ratio": 0.7524,
+      "neutral_degree_peaks": [],
+      "track_id": "057",
+      "manual_maqam": "Dasht",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_nahawand",
+      "maqam_name": "maqām nahāwand",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 5.0,
+      "diarmaqar_cosine": 0.82,
+      "tet12_cosine": 0.8271,
+      "microtonal_gain_over_12tet": -0.007,
+      "in_scale_energy_ratio": 0.7472,
+      "neutral_degree_peaks": [],
+      "track_id": "059",
+      "manual_maqam": "Dasht",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_bayyat",
+      "maqam_name": "maqām bayyāt",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 400.0,
+      "diarmaqar_cosine": 0.8439,
+      "tet12_cosine": 0.8642,
+      "microtonal_gain_over_12tet": -0.0204,
+      "in_scale_energy_ratio": 0.6793,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 143.0,
+          "error_cents": -10.0,
+          "energy": 0.0826
+        }
+      ],
+      "track_id": "060",
+      "manual_maqam": "Hadidi",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_bayyat",
+      "maqam_name": "maqām bayyāt",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 700.0,
+      "diarmaqar_cosine": 0.7361,
+      "tet12_cosine": 0.7404,
+      "microtonal_gain_over_12tet": -0.0043,
+      "in_scale_energy_ratio": 0.6666,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 193.0,
+          "error_cents": 40.0,
+          "energy": 0.0027
+        }
+      ],
+      "track_id": "063",
+      "manual_maqam": "Hadidi",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_hijaz",
+      "maqam_name": "maqām ḥijāz",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 200.0,
+      "diarmaqar_cosine": 0.6801,
+      "tet12_cosine": 0.7262,
+      "microtonal_gain_over_12tet": -0.046,
+      "in_scale_energy_ratio": 0.8796,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 854.9,
+          "detected_cents": 814.9,
+          "error_cents": -40.0,
+          "energy": 0.0089
+        }
+      ],
+      "track_id": "074",
+      "manual_maqam": "Hijaz",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_hijaz",
+      "maqam_name": "maqām ḥijāz",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 0.0,
+      "diarmaqar_cosine": 0.7675,
+      "tet12_cosine": 0.7968,
+      "microtonal_gain_over_12tet": -0.0293,
+      "in_scale_energy_ratio": 0.842,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 854.9,
+          "detected_cents": 814.9,
+          "error_cents": -40.0,
+          "energy": 0.0124
+        }
+      ],
+      "track_id": "076",
+      "manual_maqam": "Hijaz",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_hijaz",
+      "maqam_name": "maqām ḥijāz",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 100.0,
+      "diarmaqar_cosine": 0.7724,
+      "tet12_cosine": 0.8034,
+      "microtonal_gain_over_12tet": -0.031,
+      "in_scale_energy_ratio": 0.8148,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 854.9,
+          "detected_cents": 814.9,
+          "error_cents": -40.0,
+          "energy": 0.0154
+        }
+      ],
+      "track_id": "081",
+      "manual_maqam": "Hijaz",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_hijaz",
+      "maqam_name": "maqām ḥijāz",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 815.0,
+      "diarmaqar_cosine": 0.5614,
+      "tet12_cosine": 0.4741,
+      "microtonal_gain_over_12tet": 0.0874,
+      "in_scale_energy_ratio": 0.6883,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 854.9,
+          "detected_cents": 874.9,
+          "error_cents": 20.0,
+          "energy": 0.0665
+        }
+      ],
+      "track_id": "082",
+      "manual_maqam": "Hijaz",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_hijaz_kar",
+      "maqam_name": "maqām ḥijāz kār",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 590.0,
+      "diarmaqar_cosine": 0.6602,
+      "tet12_cosine": 0.687,
+      "microtonal_gain_over_12tet": -0.0268,
+      "in_scale_energy_ratio": 0.5584,
+      "neutral_degree_peaks": [],
+      "track_id": "086",
+      "manual_maqam": "Hijaz Kar",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_hijaz_kar",
+      "maqam_name": "maqām ḥijāz kār",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 305.0,
+      "diarmaqar_cosine": 0.6203,
+      "tet12_cosine": 0.6136,
+      "microtonal_gain_over_12tet": 0.0067,
+      "in_scale_energy_ratio": 0.626,
+      "neutral_degree_peaks": [],
+      "track_id": "088",
+      "manual_maqam": "Hijaz Kar",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_bayyat",
+      "maqam_name": "maqām bayyāt",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 200.0,
+      "diarmaqar_cosine": 0.6558,
+      "tet12_cosine": 0.7116,
+      "microtonal_gain_over_12tet": -0.0558,
+      "in_scale_energy_ratio": 0.7408,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 183.0,
+          "error_cents": 30.0,
+          "energy": 0.0482
+        }
+      ],
+      "track_id": "094",
+      "manual_maqam": "Bayati Huwayzawi",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_chahargah",
+      "maqam_name": "maqām chahārgāh",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 490.0,
+      "diarmaqar_cosine": 0.7978,
+      "tet12_cosine": 0.8187,
+      "microtonal_gain_over_12tet": -0.0208,
+      "in_scale_energy_ratio": 0.7236,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 521.5,
+          "detected_cents": 506.5,
+          "error_cents": -15.0,
+          "energy": 0.1558
+        },
+        {
+          "expected_cents": 1058.8,
+          "detected_cents": 1018.8,
+          "error_cents": -40.0,
+          "energy": 0.0095
+        }
+      ],
+      "track_id": "113",
+      "manual_maqam": "Jiharkah",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_chahargah",
+      "maqam_name": "maqām chahārgāh",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 390.0,
+      "diarmaqar_cosine": 0.8136,
+      "tet12_cosine": 0.794,
+      "microtonal_gain_over_12tet": 0.0196,
+      "in_scale_energy_ratio": 0.9208,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 521.5,
+          "detected_cents": 506.5,
+          "error_cents": -15.0,
+          "energy": 0.1156
+        },
+        {
+          "expected_cents": 1058.8,
+          "detected_cents": 1018.8,
+          "error_cents": -40.0,
+          "energy": 0.0197
+        }
+      ],
+      "track_id": "115",
+      "manual_maqam": "Jiharkah",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_kurd",
+      "maqam_name": "maqām kurd",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 595.0,
+      "diarmaqar_cosine": 0.7318,
+      "tet12_cosine": 0.7603,
+      "microtonal_gain_over_12tet": -0.0285,
+      "in_scale_energy_ratio": 0.6306,
+      "neutral_degree_peaks": [],
+      "track_id": "117",
+      "manual_maqam": "Kurd",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_kurd",
+      "maqam_name": "maqām kurd",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 895.0,
+      "diarmaqar_cosine": 0.7668,
+      "tet12_cosine": 0.8168,
+      "microtonal_gain_over_12tet": -0.05,
+      "in_scale_energy_ratio": 0.6309,
+      "neutral_degree_peaks": [],
+      "track_id": "120",
+      "manual_maqam": "Kurd",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_lami",
+      "maqam_name": "maqām lāmī",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 395.0,
+      "diarmaqar_cosine": 0.6685,
+      "tet12_cosine": 0.716,
+      "microtonal_gain_over_12tet": -0.0476,
+      "in_scale_energy_ratio": 0.6447,
+      "neutral_degree_peaks": [],
+      "track_id": "124",
+      "manual_maqam": "Lami",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_lami",
+      "maqam_name": "maqām lāmī",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 800.0,
+      "diarmaqar_cosine": 0.7164,
+      "tet12_cosine": 0.7299,
+      "microtonal_gain_over_12tet": -0.0134,
+      "in_scale_energy_ratio": 0.6831,
+      "neutral_degree_peaks": [],
+      "track_id": "131",
+      "manual_maqam": "Lami",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_nikriz",
+      "maqam_name": "maqām nikrīz",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 0.0,
+      "diarmaqar_cosine": 0.7256,
+      "tet12_cosine": 0.714,
+      "microtonal_gain_over_12tet": 0.0117,
+      "in_scale_energy_ratio": 0.6475,
+      "neutral_degree_peaks": [],
+      "track_id": "136",
+      "manual_maqam": "Nagriz",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_nikriz",
+      "maqam_name": "maqām nikrīz",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 1085.0,
+      "diarmaqar_cosine": 0.6979,
+      "tet12_cosine": 0.6256,
+      "microtonal_gain_over_12tet": 0.0724,
+      "in_scale_energy_ratio": 0.7743,
+      "neutral_degree_peaks": [],
+      "track_id": "142",
+      "manual_maqam": "Nagriz",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_nahawand",
+      "maqam_name": "maqām nahāwand",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 895.0,
+      "diarmaqar_cosine": 0.6589,
+      "tet12_cosine": 0.7215,
+      "microtonal_gain_over_12tet": -0.0626,
+      "in_scale_energy_ratio": 0.7171,
+      "neutral_degree_peaks": [],
+      "track_id": "148",
+      "manual_maqam": "Nahawand",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_nahawand",
+      "maqam_name": "maqām nahāwand",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 400.0,
+      "diarmaqar_cosine": 0.6757,
+      "tet12_cosine": 0.7424,
+      "microtonal_gain_over_12tet": -0.0667,
+      "in_scale_energy_ratio": 0.7382,
+      "neutral_degree_peaks": [],
+      "track_id": "152",
+      "manual_maqam": "Nahawand",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_nawa_athar",
+      "maqam_name": "maqām nawā athar",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 295.0,
+      "diarmaqar_cosine": 0.6022,
+      "tet12_cosine": 0.5931,
+      "microtonal_gain_over_12tet": 0.0091,
+      "in_scale_energy_ratio": 0.5476,
+      "neutral_degree_peaks": [],
+      "track_id": "159",
+      "manual_maqam": "Nawa Athar",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_nawa_athar",
+      "maqam_name": "maqām nawā athar",
+      "is_microtonal": false,
+      "estimated_tonic_cents_from_C": 695.0,
+      "diarmaqar_cosine": 0.6143,
+      "tet12_cosine": 0.6043,
+      "microtonal_gain_over_12tet": 0.01,
+      "in_scale_energy_ratio": 0.6504,
+      "neutral_degree_peaks": [],
+      "track_id": "161",
+      "manual_maqam": "Nawa Athar",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_rast",
+      "maqam_name": "maqām rāst",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 295.0,
+      "diarmaqar_cosine": 0.7413,
+      "tet12_cosine": 0.8116,
+      "microtonal_gain_over_12tet": -0.0703,
+      "in_scale_energy_ratio": 0.6359,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 356.9,
+          "detected_cents": 396.9,
+          "error_cents": 40.0,
+          "energy": 0.0451
+        },
+        {
+          "expected_cents": 1058.8,
+          "detected_cents": 1018.8,
+          "error_cents": -40.0,
+          "energy": 0.0341
+        }
+      ],
+      "track_id": "165",
+      "manual_maqam": "Rast",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_rast",
+      "maqam_name": "maqām rāst",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 95.0,
+      "diarmaqar_cosine": 0.7841,
+      "tet12_cosine": 0.8469,
+      "microtonal_gain_over_12tet": -0.0628,
+      "in_scale_energy_ratio": 0.6332,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 356.9,
+          "detected_cents": 396.9,
+          "error_cents": 40.0,
+          "energy": 0.0923
+        },
+        {
+          "expected_cents": 1058.8,
+          "detected_cents": 1018.8,
+          "error_cents": -40.0,
+          "energy": 0.0507
+        }
+      ],
+      "track_id": "166",
+      "manual_maqam": "Rast",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_rast",
+      "maqam_name": "maqām rāst",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 295.0,
+      "diarmaqar_cosine": 0.732,
+      "tet12_cosine": 0.7123,
+      "microtonal_gain_over_12tet": 0.0197,
+      "in_scale_energy_ratio": 0.6752,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 356.9,
+          "detected_cents": 316.9,
+          "error_cents": -40.0,
+          "energy": 0.0344
+        },
+        {
+          "expected_cents": 1058.8,
+          "detected_cents": 1018.8,
+          "error_cents": -40.0,
+          "energy": 0.0293
+        }
+      ],
+      "track_id": "167",
+      "manual_maqam": "Rast",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_rast",
+      "maqam_name": "maqām rāst",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 190.0,
+      "diarmaqar_cosine": 0.6918,
+      "tet12_cosine": 0.6357,
+      "microtonal_gain_over_12tet": 0.0561,
+      "in_scale_energy_ratio": 0.8464,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 356.9,
+          "detected_cents": 316.9,
+          "error_cents": -40.0,
+          "energy": 0.0322
+        },
+        {
+          "expected_cents": 1058.8,
+          "detected_cents": 1018.8,
+          "error_cents": -40.0,
+          "energy": 0.0994
+        }
+      ],
+      "track_id": "171",
+      "manual_maqam": "Rast",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_rast",
+      "maqam_name": "maqām rāst",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 795.0,
+      "diarmaqar_cosine": 0.7846,
+      "tet12_cosine": 0.9004,
+      "microtonal_gain_over_12tet": -0.1159,
+      "in_scale_energy_ratio": 0.7299,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 356.9,
+          "detected_cents": 396.9,
+          "error_cents": 40.0,
+          "energy": 0.0298
+        },
+        {
+          "expected_cents": 1058.8,
+          "detected_cents": 1018.8,
+          "error_cents": -40.0,
+          "energy": 0.0417
+        }
+      ],
+      "track_id": "172",
+      "manual_maqam": "Rast",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_rast",
+      "maqam_name": "maqām rāst",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 995.0,
+      "diarmaqar_cosine": 0.7703,
+      "tet12_cosine": 0.771,
+      "microtonal_gain_over_12tet": -0.0007,
+      "in_scale_energy_ratio": 0.8028,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 356.9,
+          "detected_cents": 316.9,
+          "error_cents": -40.0,
+          "energy": 0.0232
+        },
+        {
+          "expected_cents": 1058.8,
+          "detected_cents": 1018.8,
+          "error_cents": -40.0,
+          "energy": 0.0149
+        }
+      ],
+      "track_id": "179",
+      "manual_maqam": "Rast",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_rast",
+      "maqam_name": "maqām rāst",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 695.0,
+      "diarmaqar_cosine": 0.7285,
+      "tet12_cosine": 0.7278,
+      "microtonal_gain_over_12tet": 0.0007,
+      "in_scale_energy_ratio": 0.7473,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 356.9,
+          "detected_cents": 316.9,
+          "error_cents": -40.0,
+          "energy": 0.0168
+        },
+        {
+          "expected_cents": 1058.8,
+          "detected_cents": 1018.8,
+          "error_cents": -40.0,
+          "energy": 0.0039
+        }
+      ],
+      "track_id": "180",
+      "manual_maqam": "Rast",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_bayyat",
+      "maqam_name": "maqām bayyāt",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 605.0,
+      "diarmaqar_cosine": 0.6343,
+      "tet12_cosine": 0.6466,
+      "microtonal_gain_over_12tet": -0.0123,
+      "in_scale_energy_ratio": 0.5262,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 188.0,
+          "error_cents": 35.0,
+          "energy": 0.0009
+        }
+      ],
+      "track_id": "188",
+      "manual_maqam": "Rifi",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_bayyat",
+      "maqam_name": "maqām bayyāt",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 500.0,
+      "diarmaqar_cosine": 0.5708,
+      "tet12_cosine": 0.5791,
+      "microtonal_gain_over_12tet": -0.0083,
+      "in_scale_energy_ratio": 0.5843,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 123.0,
+          "error_cents": -30.0,
+          "energy": 0.0087
+        }
+      ],
+      "track_id": "193",
+      "manual_maqam": "Rifi",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_saba",
+      "maqam_name": "maqām ṣabā",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 1195.0,
+      "diarmaqar_cosine": 0.6732,
+      "tet12_cosine": 0.7401,
+      "microtonal_gain_over_12tet": -0.0669,
+      "in_scale_energy_ratio": 0.6484,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 193.0,
+          "error_cents": 40.0,
+          "energy": 0.0309
+        }
+      ],
+      "track_id": "197",
+      "manual_maqam": "Saba",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_saba",
+      "maqam_name": "maqām ṣabā",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 900.0,
+      "diarmaqar_cosine": 0.6491,
+      "tet12_cosine": 0.6955,
+      "microtonal_gain_over_12tet": -0.0464,
+      "in_scale_energy_ratio": 0.604,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 113.0,
+          "error_cents": -40.0,
+          "energy": 0.0389
+        }
+      ],
+      "track_id": "204",
+      "manual_maqam": "Saba",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_saba",
+      "maqam_name": "maqām ṣabā",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 400.0,
+      "diarmaqar_cosine": 0.6062,
+      "tet12_cosine": 0.68,
+      "microtonal_gain_over_12tet": -0.0738,
+      "in_scale_energy_ratio": 0.6261,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 113.0,
+          "error_cents": -40.0,
+          "energy": 0.018
+        }
+      ],
+      "track_id": "205",
+      "manual_maqam": "Saba",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_saba",
+      "maqam_name": "maqām ṣabā",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 500.0,
+      "diarmaqar_cosine": 0.7154,
+      "tet12_cosine": 0.7433,
+      "microtonal_gain_over_12tet": -0.0278,
+      "in_scale_energy_ratio": 0.6114,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 113.0,
+          "error_cents": -40.0,
+          "energy": 0.0506
+        }
+      ],
+      "track_id": "212",
+      "manual_maqam": "Saba",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_segah",
+      "maqam_name": "maqām segāh",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 60.0,
+      "diarmaqar_cosine": 0.6098,
+      "tet12_cosine": 0.0551,
+      "microtonal_gain_over_12tet": 0.5547,
+      "in_scale_energy_ratio": 0.7523,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 141.2,
+          "detected_cents": 146.2,
+          "error_cents": 5.0,
+          "energy": 0.148
+        },
+        {
+          "expected_cents": 345.1,
+          "detected_cents": 345.1,
+          "error_cents": 0.0,
+          "energy": 0.0554
+        },
+        {
+          "expected_cents": 549.0,
+          "detected_cents": 549.0,
+          "error_cents": 0.0,
+          "energy": 0.176
+        },
+        {
+          "expected_cents": 662.7,
+          "detected_cents": 647.7,
+          "error_cents": -15.0,
+          "energy": 0.2533
+        },
+        {
+          "expected_cents": 843.1,
+          "detected_cents": 853.1,
+          "error_cents": 10.0,
+          "energy": 0.1813
+        },
+        {
+          "expected_cents": 1047.0,
+          "detected_cents": 1047.0,
+          "error_cents": 0.0,
+          "energy": 0.0
+        }
+      ],
+      "track_id": "236",
+      "manual_maqam": "Sikah",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_segah",
+      "maqam_name": "maqām segāh",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 1050.0,
+      "diarmaqar_cosine": 0.743,
+      "tet12_cosine": 0.1907,
+      "microtonal_gain_over_12tet": 0.5523,
+      "in_scale_energy_ratio": 0.7421,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 141.2,
+          "detected_cents": 151.2,
+          "error_cents": 10.0,
+          "energy": 0.0646
+        },
+        {
+          "expected_cents": 345.1,
+          "detected_cents": 350.1,
+          "error_cents": 5.0,
+          "energy": 0.159
+        },
+        {
+          "expected_cents": 549.0,
+          "detected_cents": 564.0,
+          "error_cents": 15.0,
+          "energy": 0.0672
+        },
+        {
+          "expected_cents": 662.7,
+          "detected_cents": 652.7,
+          "error_cents": -10.0,
+          "energy": 0.0867
+        },
+        {
+          "expected_cents": 843.1,
+          "detected_cents": 838.1,
+          "error_cents": -5.0,
+          "energy": 0.1658
+        },
+        {
+          "expected_cents": 1047.0,
+          "detected_cents": 1047.0,
+          "error_cents": 0.0,
+          "energy": 0.3002
+        }
+      ],
+      "track_id": "242",
+      "manual_maqam": "Sikah",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_husayni",
+      "maqam_name": "maqām ḥusaynī",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 400.0,
+      "diarmaqar_cosine": 0.7678,
+      "tet12_cosine": 0.7653,
+      "microtonal_gain_over_12tet": 0.0025,
+      "in_scale_energy_ratio": 0.6863,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 143.0,
+          "error_cents": -10.0,
+          "energy": 0.0736
+        },
+        {
+          "expected_cents": 854.9,
+          "detected_cents": 814.9,
+          "error_cents": -40.0,
+          "energy": 0.0077
+        }
+      ],
+      "track_id": "250",
+      "manual_maqam": "Husayni",
+      "is_modulating": false
+    },
+    {
+      "maqam_id": "maqam_husayni",
+      "maqam_name": "maqām ḥusaynī",
+      "is_microtonal": true,
+      "estimated_tonic_cents_from_C": 900.0,
+      "diarmaqar_cosine": 0.788,
+      "tet12_cosine": 0.7936,
+      "microtonal_gain_over_12tet": -0.0057,
+      "in_scale_energy_ratio": 0.7799,
+      "neutral_degree_peaks": [
+        {
+          "expected_cents": 152.9,
+          "detected_cents": 113.0,
+          "error_cents": -40.0,
+          "energy": 0.0123
+        },
+        {
+          "expected_cents": 854.9,
+          "detected_cents": 814.9,
+          "error_cents": -40.0,
+          "energy": 0.0449
+        }
+      ],
+      "track_id": "263",
+      "manual_maqam": "Husayni",
+      "is_modulating": false
+    }
+  ]
+}

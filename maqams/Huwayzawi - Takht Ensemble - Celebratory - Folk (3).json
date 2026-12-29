@@ -1,0 +1,41 @@
+{
+  "maqam": "Huwayzawi",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "A sub-mode rooted in the wetland culture of the Ahwar (Iraqi marshlands). Huwayzawi carries a bright, lifting, communal energy compared to the heavier Bayati. It retains Bayati's earthiness but channels it into festive, outdoor, waterside celebration.",
+  "iqa": "Chobi 4/4 variant",
+  "iqa_description": "A driving, festive rhythmic cycle associated with communal dancing, fishing gatherings, and outdoor celebrations in the southern Iraqi marshlands.",
+  "instruments": [
+    "Duff (frame drum)",
+    "Reed pipes",
+    "Hand clapping",
+    "Vocal chanting"
+  ],
+  "style": "Ahwari folk celebration",
+  "region": "Southern Iraq — Ahwar (Iraqi Marshlands)",
+  "mood": [
+    "Celebratory",
+    "Communal",
+    "Earthy",
+    "Festive"
+  ],
+  "tempo_feel": "Upbeat, driving",
+  "recording_notes": "[Alternate take] Raw field-style recording capturing the communal energy of a marshland fishing celebration. [Alternate take / duplicate file]",
+  "caption": "An authentic Ahwari fishing celebration performed in the Huwayzawi sub-mode. Captures the earthy, festive spirit of Iraq's southern marshlands with driving Chobi percussion, reed pipes, and communal chanting. Ideal for training AI models on Iraqi folk celebration music.",
+  "tags": [
+    "ahwari",
+    "huwayzawi",
+    "bayati-branch",
+    "folk",
+    "celebration",
+    "marshland",
+    "southern-iraq",
+    "instrumental",
+    "chobi",
+    "fishing",
+    "communal",
+    "field-recording"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: festive Ahwari folk style, Huwayzawi maqam training, marshland communal music, Chobi rhythm patterns.",
+  "clip_name": "Huwayzawi - Takht Ensemble - Celebratory - Folk (3)"
+}

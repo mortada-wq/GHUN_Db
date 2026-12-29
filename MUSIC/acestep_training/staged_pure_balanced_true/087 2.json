@@ -1,0 +1,12 @@
+{
+  "audio_path": "087.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Hijaz Kar in Classical form with Muharrer rhythm featuring Joza. Mood: Grand sorrow, Dramatic, Raw beauty, Classical grandeur, Crying majesty. Hijaz Kar Joza (Baghdad) — the Iraqi spike fiddle navigating the grand, operatic landscape of Maqam Hijaz Kar in the Baghdad classical tradition. The Joza's raw, crying tone meets the maqam's dramatic augmented seconds for a combination of intimacy and grandeur unique to Baghdad's musical heritage. Arabic mode: maqām ḥijāz kār (مقام حِجاز كار), family ḥijāz, tonic rāst. Primary jins: jins ḥijāz al-rāst on rāst (I); secondary jins: jins ḥijāz al-nawā on nawā (V). Ghammaz: nawā (V).",
+  "tags": "hijaz-kar, joza, baghdad, grand, dramatic, solo, spike-fiddle, classical, operatic, raw-beauty, baghdad-joza-hijaz-kar, baghdad-classical-joza-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, maqam-hijaz-kar, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "C maqām ḥijāz kār",
+  "duration": 30.0,
+  "maqam": "Hijaz Kar",
+  "diarmaqar_ids": [
+    "maqam_hijaz_kar"
+  ]
+}

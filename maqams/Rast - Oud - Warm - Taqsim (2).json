@@ -1,0 +1,36 @@
+{
+  "maqam": "Rast",
+  "maqam_family": "Rast branch",
+  "maqam_description": "Maqam Rast is the foundational maqam of Arabic-Persian music, built on a balanced scale that produces a warm, dignified, and noble character. It is considered the mother of all maqamat. On the Oud, Rast is at its most expressive — the fretless neck allows full microtonal flexibility and ornamental depth.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered improvisation — the performer shapes the melody without rhythmic constraint, following the emotional arc of the maqam.",
+  "instruments": [
+    "Oud (short-neck lute)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Warm",
+    "Dignified",
+    "Balanced",
+    "Noble"
+  ],
+  "tempo_feel": "Moderate, lyrical",
+  "recording_notes": "Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption": "Maqam Rast - Warm Oud Solo. A Rast maqam performance featuring Oud. Character: warm, dignified. Recorded in solo iraqi maqam improvisation (taqsim) style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "rast",
+    "foundational",
+    "warm",
+    "classical",
+    "oud",
+    "taqsim",
+    "improvisation",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: rast maqam training, oud timbre recognition, solo iraqi maqam improvisation (taqsim), free-rhythm melodic patterns.",
+  "clip_name": "Rast - Oud - Warm - Taqsim (2)"
+}

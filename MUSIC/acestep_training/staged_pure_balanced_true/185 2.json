@@ -1,0 +1,12 @@
+{
+  "audio_path": "185.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Rast in Chalghi form with Jurjina rhythm featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Chalghi Ensemble, Naqqarat. Mood: Warm nobility, Balanced, Celebratory dignity, Classical warmth. Authentic microtonal Arabic quarter-tone intonation. Rast Chalghi Ensemble — the full Baghdad classical ensemble performing in Maqam Rast. The collective warmth of Oud, Santur, Joza, Naqqarat, and Riq gives Rast a stately, noble quality — the balanced maqam elevated by the historical weight of the classical Chalghi tradition. Arabic mode: maqām rāst (مقام راست), family rāst, tonic rāst. Primary jins: jins rāst on rāst (I); secondary jins: jins rāst al-nawā on nawā (V). Ghammaz: nawā (V). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "rast, chalghi, ensemble, baghdad, classical, warm, balanced, noble, oud, santur, joza, naqqarat, riq, rast-chalghi-ensemble-classical, baghdad-classical-chalghi, iqa-jurjina, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-rast, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "C maqām rāst",
+  "duration": 30.0,
+  "maqam": "Rast",
+  "diarmaqar_ids": [
+    "maqam_rast"
+  ]
+}

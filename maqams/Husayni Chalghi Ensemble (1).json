@@ -1,0 +1,42 @@
+{
+  "maqam": "Husayni",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Husayni is associated with Imam Husayn and Karbala tradition. Devotional, sorrowful. In full Chalghi Baghdadi with Georgina 10/8, stately folk energy.",
+  "iqa": "Georgina 10/8",
+  "iqa_description": "Classical Iraqi 10/8 Georgina cycle. Full ensemble interlocking.",
+  "instruments": [
+    "Santur (hammered dulcimer)",
+    "Joza (Iraqi spike fiddle)",
+    "Riqq (small frame drum)",
+    "Naqqarat (small kettle drums)"
+  ],
+  "style": "Full Chalghi Baghdadi ensemble — Georgina 10/8",
+  "region": "Iraq — Baghdad classical tradition",
+  "mood": [
+    "Devotional",
+    "Dignified",
+    "Stately",
+    "Sorrowful"
+  ],
+  "tempo_feel": "Moderate — Georgina 10/8",
+  "recording_notes": "Husayni Chalghi Ensemble — alternate take.",
+  "caption": "Husayni Chalghi Ensemble — alternate take. Full Chalghi Baghdadi in Maqam Husayni, Georgina 10/8.",
+  "tags": [
+    "husayni",
+    "chalghi",
+    "ensemble",
+    "santur",
+    "joza",
+    "georgina",
+    "10-8",
+    "devotional",
+    "bayati-branch",
+    "rare-maqam",
+    "alternate-take",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Husayni maqam, Chalghi ensemble, Georgina 10/8. Alternate take.",
+  "clip_name": "Husayni Chalghi Ensemble (1)"
+}

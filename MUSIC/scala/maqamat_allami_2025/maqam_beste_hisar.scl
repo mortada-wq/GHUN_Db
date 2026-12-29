@@ -1,0 +1,20 @@
+! maqam_beste_hisar.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām beste ḥiṣār (مقام بست حِصار)
+! Family: no jins | Tonic: rāst
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām beste ḥiṣār (rāst) - Allami 2025 - DiArMaqAr
+ 8
+!
+ 111.731285
+ 203.910002
+ 386.313714
+ 498.044999
+ 815.519250
+ 905.865003
+ 1019.558026
+ 2/1

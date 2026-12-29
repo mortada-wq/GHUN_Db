@@ -1,0 +1,2129 @@
+{
+  "schema_version": "iraqi_song_lyrics_alignment_v1",
+  "status": "auto_time_mapped_needs_review",
+  "source_media_file": "Ya Tuyour Al Tayera - Saadoun Jaber - 007.mp3",
+  "track": {
+    "order": "007",
+    "title_english": "Ya Tuyour Al Tayera",
+    "singer_english": "Saadoun Jaber",
+    "title_arabic": "",
+    "singer_arabic": "",
+    "language": "Arabic",
+    "dialect": "Iraqi Arabic",
+    "script_policy": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text.",
+    "copyright_note": "Fill only from an authorized transcription/source or your own transcription from the recording."
+  },
+  "global_musical_metadata": {
+    "bpm": null,
+    "rhythm": "",
+    "maqam_or_key": "",
+    "poetic_meter": "",
+    "ticks_per_beat": 480,
+    "time_signature": "4/4"
+  },
+  "sections": [
+    {
+      "section_id": "section_001",
+      "tag": "[Intro]",
+      "start": "00:00.000",
+      "end": "00:02.400",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_002",
+      "tag": "[Vocal]",
+      "start": "00:02.400",
+      "end": "00:03.800",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_001",
+          "start": "00:02.400",
+          "end": "00:03.800",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "00:02.400",
+              "end": "00:03.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_003",
+      "tag": "[Untranscribed]",
+      "start": "00:03.800",
+      "end": "01:03.360",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_004",
+      "tag": "[Vocal]",
+      "start": "01:03.360",
+      "end": "01:04.760",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_002",
+          "start": "01:03.360",
+          "end": "01:04.760",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "01:03.360",
+              "end": "01:04.760",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_005",
+      "tag": "[Untranscribed]",
+      "start": "01:04.760",
+      "end": "01:29.440",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_006",
+      "tag": "[Vocal]",
+      "start": "01:29.440",
+      "end": "01:30.840",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_003",
+          "start": "01:29.440",
+          "end": "01:30.840",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "01:29.440",
+              "end": "01:30.840",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_007",
+      "tag": "[Untranscribed]",
+      "start": "01:30.840",
+      "end": "02:02.900",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_008",
+      "tag": "[Vocal]",
+      "start": "02:02.900",
+      "end": "02:39.900",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_004",
+          "start": "02:02.900",
+          "end": "02:04.300",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "02:02.900",
+              "end": "02:04.300",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_005",
+          "start": "02:07.600",
+          "end": "02:12.200",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_006",
+          "start": "02:12.200",
+          "end": "02:16.340",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_007",
+          "start": "02:16.340",
+          "end": "02:20.380",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_008",
+          "start": "02:20.380",
+          "end": "02:24.440",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_009",
+          "start": "02:24.440",
+          "end": "02:28.400",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_010",
+          "start": "02:28.400",
+          "end": "02:32.640",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_011",
+          "start": "02:38.500",
+          "end": "02:39.900",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "02:38.500",
+              "end": "02:39.900",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_009",
+      "tag": "[Untranscribed]",
+      "start": "02:39.900",
+      "end": "03:04.300",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_010",
+      "tag": "[Vocal]",
+      "start": "03:04.300",
+      "end": "03:33.040",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_012",
+          "start": "03:04.300",
+          "end": "03:09.440",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_013",
+          "start": "03:09.440",
+          "end": "03:14.880",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_014",
+          "start": "03:14.880",
+          "end": "03:20.460",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_015",
+          "start": "03:20.460",
+          "end": "03:24.840",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_016",
+          "start": "03:24.840",
+          "end": "03:28.980",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_017",
+          "start": "03:28.980",
+          "end": "03:33.040",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        }
+      ]
+    },
+    {
+      "section_id": "section_011",
+      "tag": "[Untranscribed]",
+      "start": "03:33.040",
+      "end": "03:40.680",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_012",
+      "tag": "[Vocal]",
+      "start": "03:40.680",
+      "end": "03:43.480",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_018",
+          "start": "03:40.680",
+          "end": "03:43.480",
+          "lyrics_arabic": "يا طيور",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "03:40.680",
+              "end": "03:42.080",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "طيور",
+              "start": "03:42.080",
+              "end": "03:43.480",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_013",
+      "tag": "[Untranscribed]",
+      "start": "03:43.480",
+      "end": "04:10.380",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_014",
+      "tag": "[Vocal]",
+      "start": "04:10.380",
+      "end": "04:11.780",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_019",
+          "start": "04:10.380",
+          "end": "04:11.780",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "04:10.380",
+              "end": "04:11.780",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_015",
+      "tag": "[Untranscribed]",
+      "start": "04:11.780",
+      "end": "04:37.560",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_016",
+      "tag": "[Vocal]",
+      "start": "04:37.560",
+      "end": "04:38.960",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_020",
+          "start": "04:37.560",
+          "end": "04:38.960",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "04:37.560",
+              "end": "04:38.960",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_017",
+      "tag": "[Untranscribed]",
+      "start": "04:38.960",
+      "end": "05:04.300",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_018",
+      "tag": "[Vocal]",
+      "start": "05:04.300",
+      "end": "05:41.260",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_021",
+          "start": "05:04.300",
+          "end": "05:05.180",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_022",
+          "start": "05:05.180",
+          "end": "05:06.600",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_023",
+          "start": "05:10.640",
+          "end": "05:12.040",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_024",
+          "start": "05:12.040",
+          "end": "05:13.160",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_025",
+          "start": "05:13.160",
+          "end": "05:13.180",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_026",
+          "start": "05:13.180",
+          "end": "05:13.260",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_027",
+          "start": "05:13.260",
+          "end": "05:13.500",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_028",
+          "start": "05:13.500",
+          "end": "05:14.160",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_029",
+          "start": "05:14.160",
+          "end": "05:14.640",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_030",
+          "start": "05:14.640",
+          "end": "05:14.880",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_031",
+          "start": "05:14.880",
+          "end": "05:17.340",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_032",
+          "start": "05:17.340",
+          "end": "05:18.580",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_033",
+          "start": "05:18.580",
+          "end": "05:19.840",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_034",
+          "start": "05:19.840",
+          "end": "05:20.780",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_035",
+          "start": "05:20.780",
+          "end": "05:21.260",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_036",
+          "start": "05:21.260",
+          "end": "05:21.620",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_037",
+          "start": "05:21.620",
+          "end": "05:22.820",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_038",
+          "start": "05:22.820",
+          "end": "05:23.900",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_039",
+          "start": "05:23.900",
+          "end": "05:24.080",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_040",
+          "start": "05:24.080",
+          "end": "05:25.320",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_041",
+          "start": "05:25.320",
+          "end": "05:26.960",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_042",
+          "start": "05:26.960",
+          "end": "05:28.040",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_043",
+          "start": "05:28.040",
+          "end": "05:29.180",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_044",
+          "start": "05:29.180",
+          "end": "05:30.160",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_045",
+          "start": "05:31.760",
+          "end": "05:33.160",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_046",
+          "start": "05:33.160",
+          "end": "05:34.280",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_047",
+          "start": "05:34.300",
+          "end": "05:41.260",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        }
+      ]
+    },
+    {
+      "section_id": "section_019",
+      "tag": "[Untranscribed]",
+      "start": "05:41.260",
+      "end": "06:09.780",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_020",
+      "tag": "[Vocal]",
+      "start": "06:09.780",
+      "end": "06:38.400",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_048",
+          "start": "06:09.780",
+          "end": "06:11.180",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "06:09.780",
+              "end": "06:11.180",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_049",
+          "start": "06:11.260",
+          "end": "06:17.080",
+          "lyrics_arabic": "يسافر بمكتوب بجنح طير",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يسافر",
+              "start": "06:11.260",
+              "end": "06:12.680",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بمكتوب",
+              "start": "06:12.680",
+              "end": "06:15.260",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بجنح",
+              "start": "06:15.260",
+              "end": "06:16.040",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "طير",
+              "start": "06:16.040",
+              "end": "06:17.080",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_050",
+          "start": "06:17.080",
+          "end": "06:19.340",
+          "lyrics_arabic": "يروي الهوى يسافر",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يروي",
+              "start": "06:17.080",
+              "end": "06:17.900",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الهوى",
+              "start": "06:17.900",
+              "end": "06:18.540",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يسافر",
+              "start": "06:18.540",
+              "end": "06:19.340",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_051",
+          "start": "06:19.340",
+          "end": "06:24.700",
+          "lyrics_arabic": "يسافر بمكتوب بجنح طير",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يسافر",
+              "start": "06:19.340",
+              "end": "06:20.820",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بمكتوب",
+              "start": "06:20.820",
+              "end": "06:23.240",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بجنح",
+              "start": "06:23.240",
+              "end": "06:23.920",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "طير",
+              "start": "06:23.920",
+              "end": "06:24.700",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_052",
+          "start": "06:24.700",
+          "end": "06:28.600",
+          "lyrics_arabic": "يروي الها ويسافر",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يروي",
+              "start": "06:24.700",
+              "end": "06:27.140",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الها",
+              "start": "06:27.140",
+              "end": "06:27.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ويسافر",
+              "start": "06:27.500",
+              "end": "06:28.600",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_053",
+          "start": "06:28.600",
+          "end": "06:29.980",
+          "lyrics_arabic": "سافر",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "سافر",
+              "start": "06:28.600",
+              "end": "06:29.980",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_054",
+          "start": "06:29.980",
+          "end": "06:32.440",
+          "lyrics_arabic": "سافر بمكتوب",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "سافر",
+              "start": "06:29.980",
+              "end": "06:31.320",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بمكتوب",
+              "start": "06:31.320",
+              "end": "06:32.440",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_055",
+          "start": "06:32.440",
+          "end": "06:34.180",
+          "lyrics_arabic": "بجنح طير",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "بجنح",
+              "start": "06:32.440",
+              "end": "06:33.140",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "طير",
+              "start": "06:33.140",
+              "end": "06:34.180",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_056",
+          "start": "06:34.700",
+          "end": "06:36.880",
+          "lyrics_arabic": "وبقصيبة تحنت",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وبقصيبة",
+              "start": "06:34.700",
+              "end": "06:36.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تحنت",
+              "start": "06:36.200",
+              "end": "06:36.880",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_057",
+          "start": "06:36.880",
+          "end": "06:38.400",
+          "lyrics_arabic": "بليلة مهر",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "بليلة",
+              "start": "06:36.880",
+              "end": "06:37.800",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مهر",
+              "start": "06:37.800",
+              "end": "06:38.400",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_021",
+      "tag": "[Untranscribed]",
+      "start": "06:38.400",
+      "end": "06:50.840",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_022",
+      "tag": "[Vocal]",
+      "start": "06:50.840",
+      "end": "06:58.320",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_058",
+          "start": "06:50.840",
+          "end": "06:52.240",
+          "lyrics_arabic": "وسلميلي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وسلميلي",
+              "start": "06:50.840",
+              "end": "06:52.240",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_059",
+          "start": "06:52.240",
+          "end": "06:54.300",
+          "lyrics_arabic": "طيور الطايرة",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "طيور",
+              "start": "06:52.240",
+              "end": "06:53.400",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الطايرة",
+              "start": "06:53.400",
+              "end": "06:54.300",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_060",
+          "start": "06:54.700",
+          "end": "06:58.320",
+          "lyrics_arabic": "وسليمي لي يا شمسنا الدائرة",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وسليمي",
+              "start": "06:54.700",
+              "end": "06:55.860",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لي",
+              "start": "06:55.860",
+              "end": "06:56.160",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "06:56.160",
+              "end": "06:56.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "شمسنا",
+              "start": "06:56.600",
+              "end": "06:57.320",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الدائرة",
+              "start": "06:57.320",
+              "end": "06:58.320",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_023",
+      "tag": "[Untranscribed]",
+      "start": "06:58.320",
+      "end": "07:10.040",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_024",
+      "tag": "[Vocal]",
+      "start": "07:10.040",
+      "end": "07:15.180",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_061",
+          "start": "07:10.040",
+          "end": "07:12.840",
+          "lyrics_arabic": "يا طيور",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "07:10.040",
+              "end": "07:11.440",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "طيور",
+              "start": "07:11.440",
+              "end": "07:12.840",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_062",
+          "start": "07:12.840",
+          "end": "07:15.180",
+          "lyrics_arabic": "[غير واضح] طيور الطائرة",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "[غير واضح]",
+              "start": "07:12.840",
+              "end": "07:13.380",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "طيور",
+              "start": "07:13.380",
+              "end": "07:14.120",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الطائرة",
+              "start": "07:14.120",
+              "end": "07:15.180",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_025",
+      "tag": "[Untranscribed]",
+      "start": "07:15.180",
+      "end": "07:27.120",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_026",
+      "tag": "[Vocal]",
+      "start": "07:27.120",
+      "end": "07:28.520",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_063",
+          "start": "07:27.120",
+          "end": "07:28.520",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "07:27.120",
+              "end": "07:28.520",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_027",
+      "tag": "[Untranscribed]",
+      "start": "07:28.520",
+      "end": "08:12.460",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_028",
+      "tag": "[Vocal]",
+      "start": "08:12.460",
+      "end": "08:17.080",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_064",
+          "start": "08:12.460",
+          "end": "08:13.860",
+          "lyrics_arabic": "مبعدين",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مبعدين",
+              "start": "08:12.460",
+              "end": "08:13.860",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_065",
+          "start": "08:14.700",
+          "end": "08:16.380",
+          "lyrics_arabic": "مبعدين",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مبعدين",
+              "start": "08:14.700",
+              "end": "08:16.380",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_066",
+          "start": "08:16.380",
+          "end": "08:17.080",
+          "lyrics_arabic": "مبعدين",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مبعدين",
+              "start": "08:16.380",
+              "end": "08:17.080",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_029",
+      "tag": "[Untranscribed]",
+      "start": "08:17.080",
+      "end": "08:23.220",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_030",
+      "tag": "[Vocal]",
+      "start": "08:23.220",
+      "end": "08:24.620",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_067",
+          "start": "08:23.220",
+          "end": "08:24.620",
+          "lyrics_arabic": "مبعدين",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مبعدين",
+              "start": "08:23.220",
+              "end": "08:24.620",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_031",
+      "tag": "[Untranscribed]",
+      "start": "08:24.620",
+      "end": "08:52.240",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_032",
+      "tag": "[Vocal]",
+      "start": "08:52.240",
+      "end": "10:10.040",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_068",
+          "start": "08:52.240",
+          "end": "08:53.640",
+          "lyrics_arabic": "مبعيدين",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مبعيدين",
+              "start": "08:52.240",
+              "end": "08:53.640",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_069",
+          "start": "08:54.700",
+          "end": "08:58.960",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_070",
+          "start": "08:58.960",
+          "end": "09:04.200",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_071",
+          "start": "09:04.200",
+          "end": "09:09.380",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_072",
+          "start": "09:09.380",
+          "end": "09:14.700",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_073",
+          "start": "09:14.700",
+          "end": "09:18.300",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_074",
+          "start": "09:18.300",
+          "end": "09:22.360",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_075",
+          "start": "09:24.700",
+          "end": "09:30.280",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_076",
+          "start": "09:30.280",
+          "end": "09:38.160",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_077",
+          "start": "09:38.160",
+          "end": "09:46.020",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_078",
+          "start": "09:46.020",
+          "end": "09:54.220",
+          "lyrics_arabic": "[غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": []
+        },
+        {
+          "line_id": "line_079",
+          "start": "09:54.700",
+          "end": "10:10.040",
+          "lyrics_arabic": "أحايا جنت [غير واضح] أحايا ديرت لي أحايا طيبة لي أحايا ريحت لي أحايا جنت لي أحايا",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "أحايا",
+              "start": "09:54.700",
+              "end": "09:55.580",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "جنت",
+              "start": "09:55.580",
+              "end": "09:56.420",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "[غير واضح]",
+              "start": "09:56.420",
+              "end": "09:56.860",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أحايا",
+              "start": "09:56.860",
+              "end": "09:58.340",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ديرت",
+              "start": "09:58.340",
+              "end": "09:59.320",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لي",
+              "start": "09:59.320",
+              "end": "09:59.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أحايا",
+              "start": "09:59.600",
+              "end": "10:00.980",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "طيبة",
+              "start": "10:00.980",
+              "end": "10:01.780",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لي",
+              "start": "10:01.780",
+              "end": "10:02.260",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أحايا",
+              "start": "10:02.260",
+              "end": "10:03.640",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ريحت",
+              "start": "10:03.640",
+              "end": "10:04.460",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لي",
+              "start": "10:04.460",
+              "end": "10:04.960",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أحايا",
+              "start": "10:04.960",
+              "end": "10:06.260",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "جنت",
+              "start": "10:06.260",
+              "end": "10:07.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لي",
+              "start": "10:07.000",
+              "end": "10:07.560",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أحايا",
+              "start": "10:07.560",
+              "end": "10:10.040",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_033",
+      "tag": "[Untranscribed]",
+      "start": "10:10.040",
+      "end": "10:18.870",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    }
+  ],
+  "notes": {
+    "step_1_structural_prosodic_segmentation": "Break the track into explicit sections such as [Intro], [Mawal], [المذهب], [الكوبليه], [Chorus], and [Instrumental]. Add bpm, rhythm, maqam/key, and poetic meter for each section.",
+    "step_2_time_aligned_formatting": "Replace placeholder times with exact MM:SS.ms start/end timestamps at section, line, and word level.",
+    "step_3_phonetic_dialect_normalization": "Keep lyric text in Arabic script. Use Iraqi dialect mappings such as گ or چ only when they match the sung pronunciation.",
+    "step_4_vocal_performance_directives": "Annotate non-lyrical vocal traits such as [Mawal], [Tahrir], [Ad-lib], breath, vocal texture, and energy shifts.",
+    "step_5_grid_validation_daw_export": "After timing is complete, export markers_with_lines.mid or a CSV cue sheet synced to bpm/ticks_per_beat and validate in a DAW.",
+    "audio_alignment": "Offline Whisper draft from the recording. Word and line timings are model estimates; unclear words are flagged, and untranscribed gaps may contain music or missed vocals. Dialect, section labels, full coverage, and beat grid have not been verified."
+  },
+  "daw_export": {
+    "markers_csv_file": "Ya Tuyour Al Tayera - Saadoun Jaber - 007.mp3.markers.csv",
+    "markers_midi_file": "Ya Tuyour Al Tayera - Saadoun Jaber - 007.mp3.markers_with_lines.mid",
+    "validation_status": "not_started"
+  }
+}

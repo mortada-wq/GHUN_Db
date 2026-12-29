@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Southern Iraqi Rifi vocal performance in Tawr Ghafili (طور الغافلي) with microtonal Iraqi Rifi intonation. Accompanied by acoustic Iraqi oud, bowed joza, and breathy nay flute, featuring a resonant Southern Iraqi Rifi vocal delivering emotional Abudhiyya phrasing and tahrir.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 43,
+  "family": "atwar_rifi",
+  "class_id": "tawr_ghafili",
+  "tawr_or_maqam_en": "Tawr Ghafili",
+  "tawr_or_maqam_ar": "طور الغافلي",
+  "poetic_form": "mawwal_rifi",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "youtube_url": "https://www.youtube.com/watch?v=iafQSyx3QtQ",
+  "youtube_title": "‏الفنان عبادي العماري موال ‏الغافلي ‏ ‏بياتي ￼￼￼￼",
+  "slice_window": "35s-73s"
+}

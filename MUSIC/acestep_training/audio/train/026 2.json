@@ -1,0 +1,89 @@
+{
+  "track_id": "026",
+  "split": "train",
+  "audio_path": "audio/train/026.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/026.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Arwah",
+  "maqam_family": "Hijaz_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_rahat_alarwah"
+  ],
+  "iqa": "Wahda",
+  "form": "Classical",
+  "instruments": [
+    "Santur",
+    "Riqq"
+  ],
+  "lead_instrument": "santur",
+  "mood": "Bright, Resonant, Upbeat, Spiritual",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "B maqām rāḥat al-arwāḥ",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Arwah in Classical form with Wahda rhythm featuring Santur, Riqq. Mood: Bright, Resonant, Upbeat, Spiritual. Authentic microtonal Arabic quarter-tone intonation. Arwah - Santur & Riqq - Bright - Classical. Santur and Riqq duet in Maqam Arwah with a driving Wahda 4/4 rhythm at 110 BPM. Bright, resonant tones in the rare Arwah maqam. Arabic mode: maqām rāḥat al-arwāḥ (مقام راحة الأرواح), family rāḥat al-arwāḥ, tonic ʿirāq. Primary jins: jins rāḥat al-arwāḥ on ʿirāq (I); secondary jins: jins ḥijāz on dūgāh (III). Ghammaz: nawā (VI). Microtonal degrees: ʿirāq (B-b2, -47.1c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Arwah in Classical form with Wahda rhythm featuring Santur, Riqq. Mood: Bright, Resonant, Upbeat, Spiritual. Authentic microtonal Arabic quarter-tone intonation. Arwah - Santur & Riqq - Bright - Classical. Santur and Riqq duet in Maqam Arwah with a driving Wahda 4/4 rhythm at 110 BPM. Bright, resonant tones in the rare Arwah maqam.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Arwah in Classical form with Wahda rhythm featuring Santur, Riqq. Mood: Bright, Resonant, Upbeat, Spiritual. Authentic microtonal Arabic quarter-tone intonation. Arwah - Santur & Riqq - Bright - Classical. Santur and Riqq duet in Maqam Arwah with a driving Wahda 4/4 rhythm at 110 BPM. Bright, resonant tones in the rare Arwah maqam. Arabic mode: maqām rāḥat al-arwāḥ (مقام راحة الأرواح), family rāḥat al-arwāḥ, tonic ʿirāq. Primary jins: jins rāḥat al-arwāḥ on ʿirāq (I); secondary jins: jins ḥijāz on dūgāh (III). Ghammaz: nawā (VI). Microtonal degrees: ʿirāq (B-b2, -47.1c).",
+  "tags": "arwah, santur, riqq, wahda, dance, bright, sikah-branch, rare-maqam, iraqi-music, iraqi-classical-maqam-performance, iraq-classical-maqam-tradition, iqa-wahda, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-rahat-alarwah, instrumental",
+  "tags_list": [
+    "arwah",
+    "santur",
+    "riqq",
+    "wahda",
+    "dance",
+    "bright",
+    "sikah-branch",
+    "rare-maqam",
+    "iraqi-music",
+    "iraqi-classical-maqam-performance",
+    "iraq-classical-maqam-tradition",
+    "iqa-wahda",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-rahat-alarwah",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "ʿirāq (B-b2, -47.1c)"
+    ],
+    "primary_jins": [
+      "jins rāḥat al-arwāḥ on ʿirāq (I)"
+    ],
+    "secondary_jins": [
+      "jins ḥijāz on dūgāh (III)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      141.23,
+      345.14,
+      456.88,
+      731.46,
+      843.19,
+      1047.1
+    ],
+    "descending_cents_relative": [
+      1047.1,
+      843.19,
+      731.46,
+      456.88,
+      345.14,
+      141.23,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām rāḥat al-arwāḥ): neutral/quarter-tone degrees ʿirāq (B-b2, -47.1c)",
+    "matched_diarmaqar_ids": [
+      "maqam_rahat_alarwah"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_rahat_alarwah.scl"
+    ]
+  }
+}

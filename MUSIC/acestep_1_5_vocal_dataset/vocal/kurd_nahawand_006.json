@@ -1,0 +1,21 @@
+{
+  "caption": "2019 authentic Iraqi Tarab in Maqam Kurd with microtonal Arabic intonation. Driven by a modern cinematic wahda percussion groove at 65 BPM. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Features a deep, gravelly, resonant Iraqi baritone vocal rich in shajan in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 65,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 22,
+  "maqam": "Kurd",
+  "maqam_bucket": "kurd_nahawand",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 97.3,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "364_Kurd - Yas Khidr - Iraqi Song - اشفنة منكم.mp3",
+  "slice_window_sec": [
+    26.0,
+    48.0
+  ],
+  "notes": "Iraqi colloquial (Yas Khidr - Ashfana Minkum, Voice A). Preserves native Iraqi چ in ذيچ."
+}

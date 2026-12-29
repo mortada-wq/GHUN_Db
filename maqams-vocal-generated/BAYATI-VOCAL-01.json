@@ -1,0 +1,13 @@
+{
+  "maqam": "Bayati",
+  "family_variant": "Bayati",
+  "clip_id": "BAYATI-VOCAL-01",
+  "seed": 9902,
+  "model": "models/lyria-3.5",
+  "prompt": "Generate ONE vocal Arabic maqam clip. Length: 45–130 seconds. Featuring classical Iraqi vocal style (Mawwal) with takht ensemble accompaniment. Emotional depth typical of Bayati. Clear maqam identity, end on tonic/qafla.",
+  "text_notes": "[[Vocal Mawwal Performance]]",
+  "duration_generation_sec": 62.15,
+  "split": "train",
+  "take_group": null,
+  "caption": "Iraqi Maqam Bayati vocal performance (Mawwal) with traditional Takht accompaniment. Haunting atmosphere with clear maqam identity."
+}

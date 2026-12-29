@@ -1,0 +1,39 @@
+{
+  "maqam": "Lami",
+  "maqam_family": "Lami (unique to Iraq)",
+  "maqam_description": "Lami with microtonal enhancement emphasizes the signature quarter-tones and microtonal bends unique to Maqam Lami. These microintervals — impossible to reproduce on equal-tempered Western instruments — are the very soul of what makes Lami sound uniquely and unmistakably Iraqi. Enhanced microtonal treatment exaggerates these bends to maximize the AI model's exposure to these crucial tonal nuances.",
+  "iqa": "Slow Wahda / Free",
+  "iqa_description": "Unhurried rhythm allowing full appreciation of each microtonal inflection.",
+  "instruments": [
+    "Joza",
+    "Oud with microtonal processing",
+    "Nay"
+  ],
+  "style": "Lami longing — microtonal enhanced version",
+  "region": "Iraq — specialized microtonal treatment",
+  "mood": [
+    "Deep longing",
+    "Microtonal ache",
+    "Ancient",
+    "Yearning"
+  ],
+  "tempo_feel": "Slow, contemplative",
+  "recording_notes": "Microtonal enhancement applied to deepen the Lami quarter-tone characteristics for AI training purposes.",
+  "caption": "A Lami longing piece with enhanced microtonal processing — specifically tuned to exaggerate the quarter-tone inflections unique to Maqam Lami. Designed to give AI models maximum exposure to the microtonal DNA of Iraqi music that no Western tuning system can reproduce.",
+  "tags": [
+    "lami",
+    "longing",
+    "microtonal",
+    "quarter-tone",
+    "enhancement",
+    "iraqi-unique",
+    "yearning",
+    "deep",
+    "training-optimized",
+    "joza",
+    "oud"
+  ],
+  "lyrics": "",
+  "training_notes": "Priority training data for microtonal Lami patterns. Use for quarter-tone interval learning, Lami's unique microtonal signature.",
+  "clip_name": "Lami - Joza & Oud with microtonal proce - Deep longing - Taqsim"
+}

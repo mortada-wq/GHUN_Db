@@ -1,0 +1,84 @@
+{
+  "track_id": "116",
+  "split": "train",
+  "audio_path": "audio/train/116.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/116.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Kurd",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_kurd"
+  ],
+  "iqa": "Unspecified",
+  "form": "Classical",
+  "instruments": [
+    "Joza",
+    "Santur"
+  ],
+  "lead_instrument": "joza",
+  "mood": "Introspective, Somber, Contemplative, Earthy",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "D maqām kurd",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Kurd in Classical form featuring Joza, Santur. Mood: Introspective, Somber, Contemplative, Earthy. Authentic Iraqi Kurd - Santur & Joza. A Kurd maqam performance featuring Joza. Character: introspective, somber. Recorded in authentic iraqi kurd maqam — classical style style. Arabic mode: maqām kurd (مقام كُرد), family kurd, tonic dūgāh. Primary jins: jins kurd on dūgāh (I); secondary jins: jins nahāwand al-nawā on nawā (IV). Ghammaz: nawā (IV).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Kurd in Classical form featuring Joza, Santur. Mood: Introspective, Somber, Contemplative, Earthy. Authentic Iraqi Kurd - Santur & Joza. A Kurd maqam performance featuring Joza. Character: introspective, somber. Recorded in authentic iraqi kurd maqam — classical style style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Kurd in Classical form featuring Joza, Santur. Mood: Introspective, Somber, Contemplative, Earthy. Authentic Iraqi Kurd - Santur & Joza. A Kurd maqam performance featuring Joza. Character: introspective, somber. Recorded in authentic iraqi kurd maqam — classical style style. Arabic mode: maqām kurd (مقام كُرد), family kurd, tonic dūgāh. Primary jins: jins kurd on dūgāh (I); secondary jins: jins nahāwand al-nawā on nawā (IV). Ghammaz: nawā (IV).",
+  "tags": "kurd, introspective, phrygian-like, northern-iraqi, joza, santur, authentic, iraqi-music, maqam, authentic-iraqi-kurd-maqam-classical-style, iraq-classical-maqam-tradition, iraqi-maqam, arabic-traditional, maqam-kurd, instrumental",
+  "tags_list": [
+    "kurd",
+    "introspective",
+    "phrygian-like",
+    "northern-iraqi",
+    "joza",
+    "santur",
+    "authentic",
+    "iraqi-music",
+    "maqam",
+    "authentic-iraqi-kurd-maqam-classical-style",
+    "iraq-classical-maqam-tradition",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "maqam-kurd",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": false,
+    "quarter_tone_degrees": [],
+    "primary_jins": [
+      "jins kurd on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins nahāwand al-nawā on nawā (IV)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      111.73,
+      294.13,
+      498.04,
+      701.96,
+      815.65,
+      996.09
+    ],
+    "descending_cents_relative": [
+      996.09,
+      815.65,
+      701.96,
+      498.04,
+      294.13,
+      111.73,
+      0.0
+    ],
+    "summary": "Arabic maqam intonation (maqām kurd) without quarter-tone neutral steps",
+    "matched_diarmaqar_ids": [
+      "maqam_kurd"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_kurd.scl"
+    ]
+  }
+}

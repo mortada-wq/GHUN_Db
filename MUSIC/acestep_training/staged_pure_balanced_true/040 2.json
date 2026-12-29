@@ -1,0 +1,13 @@
+{
+  "audio_path": "040.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Hijaz in Classical form featuring Santur. Mood: Percussive, Shimmering, Technical, Varied character. Authentic microtonal Arabic quarter-tone intonation. Santur Hammering Miniature — a second miniature Santur technique piece. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām ḥijāz (مقام حِجاز). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "santur, hammering, mini, 2, mezrab, technique, shimmering, comparative, hammered-dulcimer, solo, santur-technique-mini-hammering-focus-2, iraq-santur-tradition, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-hijaz, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "Modulating: maqām bayyāt -> maqām ḥijāz",
+  "duration": 30.0,
+  "maqam": "Bayati Hijaz",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_hijaz"
+  ]
+}

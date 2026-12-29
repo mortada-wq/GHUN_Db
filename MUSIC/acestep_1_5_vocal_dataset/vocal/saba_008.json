@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi Iraqi Tarab & Reefi vocal recording in Maqam Saba with microtonal Arabic intonation. Features traditional Iraqi acoustic ensemble (oud, qanun, santur, bowed joza, nay, darbuka, and riq) supporting an emotive Iraqi vocal rich in tahrir ornamentation and shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 34,
+  "maqam": "Saba",
+  "maqam_bucket": "saba",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "Sawt Al Ghareeb - Fouad Salem - 111.mp3",
+  "slice_window_sec": [
+    20.75,
+    55.0
+  ],
+  "notes": "Fuad Salem - Sawt Al-Ghareeb (Saba). Solo vocal with sparse oud; preserved native Iraqi گ in تگول; balanced two lines with no dangling particles."
+}

@@ -1,0 +1,37 @@
+{
+  "maqam": "Nagriz",
+  "maqam_family": "Nawa Athar branch / independent",
+  "maqam_description": "Maqam Nagriz (Niqriz) features a distinctive augmented second between scale degrees 4 and 5. On the Ney, this interval becomes meditative and searching — the long breath phrases of the flute perfectly express the maqam's complex, noble character. No percussion, field recording texture.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered taqsim. Long breath phrases, no percussion. Modal exploration of the augmented second between scale degrees 4 and 5. Field recording quality.",
+  "instruments": [
+    "Ney (end-blown flute)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Meditative",
+    "Searching",
+    "Noble",
+    "Soulful"
+  ],
+  "tempo_feel": "Slow, meditative — free rhythm",
+  "recording_notes": "Ney solo taqsim in Maqam Nagriz. Modal exploration of augmented second (degrees 4-5). No percussion. Field recording quality. (Prompt 1)",
+  "caption": "Nagriz Ney Solo (Prompt 1). Ney solo free taqsim in Maqam Nagriz — exploring the augmented second between scale degrees 4 and 5. Meditative and searching, field recording quality, no percussion. Ideal for training AI on rare Iraqi maqamat and Ney timbral character.",
+  "tags": [
+    "nagriz",
+    "niqriz",
+    "ney",
+    "taqsim",
+    "free-rhythm",
+    "meditative",
+    "searching",
+    "augmented-second",
+    "rare-maqam",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Nagriz maqam training, Ney timbre, free taqsim, augmented-second modal exploration, rare Iraqi maqam.",
+  "clip_name": "Nagriz Ney Solo (Prompt 1)"
+}

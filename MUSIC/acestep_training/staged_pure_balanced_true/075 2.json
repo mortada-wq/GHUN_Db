@@ -1,0 +1,12 @@
+{
+  "audio_path": "075.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Hijaz in Taqsim form with Muharrer rhythm featuring Ney. Mood: Desert vastness, Spiritual, Dramatic, Lonely, Soaring. Authentic microtonal Arabic quarter-tone intonation. A solo desert Ney in Maqam Hijaz from the Nasiriyah tradition. The Ney's breathy, spiritual tone navigates Hijaz's dramatic augmented seconds across vast, free-flowing improvisations — evoking the open Iraqi desert landscape and the solitary traveler's cry. Arabic mode: maqām ḥijāz (مقام حِجاز), family ḥijāz, tonic dūgāh. Primary jins: jins ḥijāz on dūgāh (I); secondary jins: jins rāst al-nawā on nawā (IV). Ghammaz: nawā (IV). Microtonal degrees: awj (B-b3, -47.1c).",
+  "tags": "nasiriyah, ney, desert, hijaz, solo, taqsim, spiritual, breathy, reed-flute, southern-iraq, free-rhythm, dramatic, desert-ney-taqsim-nasiriyah-hijaz, nasiriyah-southern-iraqi-desert, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-hijaz, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ḥijāz",
+  "duration": 30.0,
+  "maqam": "Hijaz",
+  "diarmaqar_ids": [
+    "maqam_hijaz"
+  ]
+}

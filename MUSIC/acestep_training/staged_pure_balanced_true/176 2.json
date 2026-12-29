@@ -1,0 +1,12 @@
+{
+  "audio_path": "176.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Rast in Taqsim form with Muharrer rhythm featuring Oud. Mood: Warm, Dignified, Balanced, Noble. Authentic microtonal Arabic quarter-tone intonation. Maqam Rast - Warm Oud Solo. A Rast maqam performance featuring Oud. Character: warm, dignified. Recorded in solo iraqi maqam improvisation (taqsim) style. Arabic mode: maqām rāst (مقام راست), family rāst, tonic rāst. Primary jins: jins rāst on rāst (I); secondary jins: jins rāst al-nawā on nawā (V). Ghammaz: nawā (V). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "rast, foundational, warm, classical, oud, taqsim, improvisation, iraqi-music, maqam, solo-iraqi-maqam-improvisation-taqsim, iraq-classical-maqam-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-rast, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "C maqām rāst",
+  "duration": 30.0,
+  "maqam": "Rast",
+  "diarmaqar_ids": [
+    "maqam_rast"
+  ]
+}

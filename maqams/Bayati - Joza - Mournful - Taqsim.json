@@ -1,0 +1,38 @@
+{
+  "maqam": "Bayati",
+  "maqam_family": "Bayati",
+  "maqam_description": "Maqam Bayati is the earthy, heavy, melancholic quintessence of Iraqi music. On the Joza (spike fiddle), Bayati takes on its most raw and plaintive character — the instrument's gut strings and open resonance create a sound that bleeds with Shajan (inherent sorrow) and Haneen (deep nostalgia).",
+  "iqa": "Free / Taqsim (unmetered improvisation)",
+  "iqa_description": "A taqsim is a solo instrumental improvisation without fixed rhythm. The musician explores the maqam's emotional landscape freely, moving through its characteristic notes, quarter-tones, and emotional peaks without a drummer.",
+  "instruments": [
+    "Joza (Iraqi spike fiddle) — solo"
+  ],
+  "style": "Solo taqsim — Basra Joza tradition",
+  "region": "Basra — southern Iraq",
+  "mood": [
+    "Mournful",
+    "Deeply sorrowful",
+    "Meditative",
+    "Raw"
+  ],
+  "tempo_feel": "Free, rubato, meditative",
+  "recording_notes": "Solo Joza taqsim in Bayati from the Basra tradition.",
+  "caption": "A solo Joza taqsim in Maqam Bayati from the Basra tradition. The Joza's raw, plaintive gut-string sound navigates the quarter-tones of Bayati with deep Shajan (inherent sorrow). One of the most emotionally authentic sounds in all of Iraqi music.",
+  "tags": [
+    "basra",
+    "joza",
+    "taqsim",
+    "bayati",
+    "solo",
+    "improvisation",
+    "southern-iraq",
+    "sorrow",
+    "haneen",
+    "shajan",
+    "spike-fiddle",
+    "instrumental"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Joza timbre training, Bayati maqam improvisation patterns, solo Iraqi fiddle, taqsim structure.",
+  "clip_name": "Bayati - Joza - Mournful - Taqsim"
+}

@@ -1,0 +1,72 @@
+{
+  "track_id": "061",
+  "split": "train",
+  "audio_path": "audio/train/061.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/061.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Hadidi",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "regional_family_ref",
+  "diarmaqar_ids": [
+    "maqam_bayyat"
+  ],
+  "iqa": "Georgina",
+  "form": "Folk",
+  "instruments": [
+    "Joza"
+  ],
+  "lead_instrument": "joza",
+  "mood": "Bittersweet, Sorrowful, Folk, Dancing",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Iraqi Maqam Hadidi",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Hadidi in Folk form with Georgina rhythm featuring Joza. Mood: Bittersweet, Sorrowful, Folk, Dancing. Authentic microtonal Arabic quarter-tone intonation. Hadidi Joza Georgina. Joza solo in rare Maqam Hadidi, Georgina 10/8. Iraqi regional sub-mode in the Bayati family with microtonal neutral second inflection. Region: Iraq — rural village tradition.",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Hadidi in Folk form with Georgina rhythm featuring Joza. Mood: Bittersweet, Sorrowful, Folk, Dancing. Authentic microtonal Arabic quarter-tone intonation. Hadidi Joza Georgina. Joza solo in rare Maqam Hadidi, Georgina 10/8.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Hadidi in Folk form with Georgina rhythm featuring Joza. Mood: Bittersweet, Sorrowful, Folk, Dancing. Authentic microtonal Arabic quarter-tone intonation. Hadidi Joza Georgina. Joza solo in rare Maqam Hadidi, Georgina 10/8. Iraqi regional sub-mode in the Bayati family with microtonal neutral second inflection. Region: Iraq — rural village tradition.",
+  "tags": "hadidi, joza, georgina, 10-8, folk, bittersweet, bayati-branch, rare-maqam, iraqi-music, solo-iraqi-folk-maqam-georgina-rhythmic-cycle, iraq-rural-village-tradition, iqa-georgina, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-bayyat, instrumental",
+  "tags_list": [
+    "hadidi",
+    "joza",
+    "georgina",
+    "10-8",
+    "folk",
+    "bittersweet",
+    "bayati-branch",
+    "rare-maqam",
+    "iraqi-music",
+    "solo-iraqi-folk-maqam-georgina-rhythmic-cycle",
+    "iraq-rural-village-tradition",
+    "iqa-georgina",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-bayyat",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_family_reference",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)"
+    ],
+    "primary_jins": [
+      "jins bayyāt on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins chahārgāh on chahārgāh (III)"
+    ],
+    "ascending_cents_relative": null,
+    "descending_cents_relative": null,
+    "summary": "Iraqi regional sub-mode in the Bayati family with microtonal neutral second inflection (reference family: maqām bayyāt)",
+    "matched_diarmaqar_ids": [
+      "maqam_bayyat"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_bayyat.scl"
+    ]
+  }
+}

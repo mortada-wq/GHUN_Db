@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi Rifi vocal performance in Tawr Muhamadawi (طور المحمداوي) with microtonal Maysan Iraqi intonation. Features acoustic Iraqi oud, bowed joza, and nay flute accompanying a powerful, soaring Iraqi Rifi tenor vocal delivering heroic and melancholic Abudhiyya and Mawal.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 43,
+  "family": "atwar_rifi",
+  "class_id": "tawr_muhamadawi",
+  "tawr_or_maqam_en": "Tawr Muhamadawi",
+  "tawr_or_maqam_ar": "طور المحمداوي",
+  "poetic_form": "mawwal_rifi",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "youtube_url": "https://www.youtube.com/watch?v=gfUtdz41I9w",
+  "youtube_title": "سيد جليل السيد جبر  -  موال محمداوي",
+  "slice_window": "35s-73s"
+}

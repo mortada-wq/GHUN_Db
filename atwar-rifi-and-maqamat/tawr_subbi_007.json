@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Southern Iraqi Rifi vocal performance in Tawr Subbi (طور الصبي) with raw microtonal Ahwari Iraqi Arabic intonation. Features weeping bowed joza spike-fiddle, breathy nay reed flute, and Iraqi oud accompanying an impassioned Southern Iraqi Rifi vocal delivering sorrowful Abudhiyya and Mawal Rifi rich in tahrir throat trills and piercing shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 43,
+  "family": "atwar_rifi",
+  "class_id": "tawr_subbi",
+  "tawr_or_maqam_en": "Tawr Subbi",
+  "tawr_or_maqam_ar": "طور الصبي",
+  "poetic_form": "abudhiyya",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "youtube_url": "https://www.youtube.com/watch?v=BEv4CxIs8OQ",
+  "youtube_title": "د. فاضل عواد.. طور الصبي.",
+  "slice_window": "35s-73s"
+}

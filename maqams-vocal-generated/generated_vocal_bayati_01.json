@@ -1,0 +1,16 @@
+{
+  "caption": "Iraqi Maqam Bayati, vocal mawwal, emotional delivery, takht accompaniment",
+  "bpm": 70,
+  "keyscale": "Bayati",
+  "timesignature": "4/4",
+  "language": "Arabic",
+  "lyrics": "[Classical Mawwal]",
+  "is_instrumental": false,
+  "custom_tag": "iraqi maqam",
+  "tag_position": "prepend",
+  "flagged_possible_modulation": false,
+  "source_file": "generated_vocal_bayati_01.mp3",
+  "duration": 72.5,
+  "vocal_classification": "Vocal (Mawwal Performance)",
+  "music_type": "Classical Iraqi Maqam Performance"
+}

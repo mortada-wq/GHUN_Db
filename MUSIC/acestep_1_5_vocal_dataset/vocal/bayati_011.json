@@ -1,0 +1,21 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a maqsum percussion groove at 94 BPM. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Features a warm, expressive Baghdadi female alto-mezzo vocal with graceful tarab phrasing in baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 94,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 44,
+  "maqam": "Bayati",
+  "maqam_bucket": "bayati",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "294_Bayati - Amal Khdair - Iraqi Song - أتوبة من المحبة.mp3",
+  "slice_window_sec": [
+    50.0,
+    94.0
+  ],
+  "notes": "Amal Khudair sings both couplets twice followed by repeated 'يعاندني ويگلي' and trailing 'مكتوب مكتوب'. Native Iraqi 'گ' preserved throughout; no gemination on 'ل' in 'الگلب'."
+}

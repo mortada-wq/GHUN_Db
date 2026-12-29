@@ -1,0 +1,21 @@
+{
+  "caption": "1950s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda sayara percussion groove at 102 BPM. Features bowed joza spike-fiddle, breathy nay flute, Iraqi oud, khashaba hand drum, and daf. Features a raw, emotive female contralto vocal steeped in Baghdadi haneen in iraqi baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 102,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 41,
+  "maqam": "Bayati",
+  "maqam_bucket": "bayati",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 86.7,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "334_Bayati - Zuhour Hussein - Iraqi Song - جيت لأهل الهوى.mp3",
+  "slice_window_sec": [
+    64.0,
+    105.0
+  ],
+  "notes": "Actual sung slice is the last verse ('أنسى العذاب...') + chorus refrain, NOT the candidate Verse 1 ('شلون عندي ولف'). Clip starts mid-line at 'أنسى العذاب' and ends mid-repetition at 'جيت يا أهل الهوى أشتكي'. Brief fast archival phrase at ~0:11–0:13 omitted to avoid guessing uncertain syllables."
+}

@@ -1,0 +1,20 @@
+! maqam_dilkesh_huran.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām dilkesh ḥūrān (مقام دِلكِش حوران)
+! Family: ʿirāq | Tonic: ʿirāq
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām dilkesh ḥūrān (ʿirāq) - Allami 2025 - DiArMaqAr
+ 8
+!
+ 141.234051
+ 252.965336
+ 345.144053
+ 498.097144
+ 639.279050
+ 843.189052
+ 1047.099054
+ 2/1

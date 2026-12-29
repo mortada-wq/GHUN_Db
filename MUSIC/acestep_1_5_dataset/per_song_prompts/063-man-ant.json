@@ -1,0 +1,31 @@
+{
+  "caption": "1970s-1980s authentic Iraqi Tarab with authentic Iraqi maqam microtonal intonation. Driven by a traditional Iraqi percussion groove. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Expressive instrumental phrasing rooted in rifi south Iraqi heritage and warm analog studio tone.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "unknown",
+  "duration": 120,
+  "title_ar": "من أنت",
+  "artist_ar": "حسين نعمة",
+  "lyrics_status": "pending_transcription",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s-1980s authentic Iraqi Tarab with authentic Iraqi maqam microtonal intonation. Driven by a traditional Iraqi percussion groove. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Expressive instrumental phrasing rooted in rifi south Iraqi heritage and warm analog studio tone.",
+      "lyrics": "[Instrumental]",
+      "vocal_language": "unknown",
+      "bpm": null,
+      "keyscale": "",
+      "timesignature": "",
+      "duration": 120,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

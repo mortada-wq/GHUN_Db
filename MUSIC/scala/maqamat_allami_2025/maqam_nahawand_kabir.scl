@@ -1,0 +1,20 @@
+! maqam_nahawand_kabir.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām nahāwand kabīr (مقام نَهاوَند كَبير)
+! Family: nahāwand | Tonic: rāst
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām nahāwand kabīr (rāst) - Allami 2025 - DiArMaqAr
+ 8
+!
+ 203.910002
+ 315.641287
+ 498.044999
+ 701.955001
+ 815.519250
+ 905.865003
+ 1109.775004
+ 2/1

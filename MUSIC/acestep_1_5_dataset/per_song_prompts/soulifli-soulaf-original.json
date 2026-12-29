@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a chobi basta percussion groove at 112 BPM. A rapid, staccato acoustic Oud is the star. Sung by a bright, agile female voice in baghdadi Iraqi Arabic with tahrir ornamentation, conveying (coquettish charm and mischief).",
+  "bpm": 112,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 120,
+  "title_ar": "سولفلي سولف",
+  "artist_ar": "أغنية أصلية (Original)",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a chobi basta percussion groove at 112 BPM. A rapid, staccato acoustic Oud is the star. Sung by a bright, agile female voice in baghdadi Iraqi Arabic with tahrir ornamentation, conveying (coquettish charm and mischief).",
+      "lyrics": "[Intro]\n\n[Verse 1]\nسُولِفْلِي سُولَفْ\nيَا مْسُولْفِينَكْ\nسُولْفُوكْ وْسَلَّفْتُونَا وْمِشَوْا\nسَالُوفَة مَسْلُوفَة بْسَلَفْ\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 112,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 120,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

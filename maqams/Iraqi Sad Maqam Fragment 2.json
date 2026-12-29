@@ -1,0 +1,35 @@
+{
+  "maqam": "Saba",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Saba is the maqam of grief and profound sadness in Iraqi music. This second fragment presents another facet of Saba's deep emotional palette — raw, unpolished, and authentically sorrowful.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered fragment. Raw emotional expression without rhythmic constraint.",
+  "instruments": [
+    "Mixed Iraqi ensemble"
+  ],
+  "style": "Iraqi maqam fragment — raw lamentation",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Sorrowful",
+    "Raw",
+    "Sad",
+    "Lamenting"
+  ],
+  "tempo_feel": "Slow, free",
+  "recording_notes": "Short sad maqam fragment. Raw Iraqi maqam expression. Fragment 2.",
+  "caption": "Iraqi Sad Maqam Fragment 2. A second raw, emotional Iraqi maqam fragment in the Saba tradition. Ideal for training AI on emotional maqam expressions and short-form fragments.",
+  "tags": [
+    "saba",
+    "fragment",
+    "sad",
+    "lamentation",
+    "raw",
+    "bayati-branch",
+    "short-form",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Saba/sad maqam training, emotional Iraqi music, short fragment dataset.",
+  "clip_name": "Iraqi Sad Maqam Fragment 2"
+}

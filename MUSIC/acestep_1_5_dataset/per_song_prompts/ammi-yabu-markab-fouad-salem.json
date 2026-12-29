@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a hacha percussion groove at 112 BPM. The Accordion is a massive standout in this arrangement. Sung by a powerful, earthy, and warm baritone in basri Iraqi Arabic with tahrir ornamentation, conveying pure farah (joy), nostalgia, and patriotic excitement.",
+  "bpm": 112,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 318,
+  "title_ar": "عمي يابو مركب",
+  "artist_ar": "فؤاد سالم",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a hacha percussion groove at 112 BPM. The Accordion is a massive standout in this arrangement. Sung by a powerful, earthy, and warm baritone in basri Iraqi Arabic with tahrir ornamentation, conveying pure farah (joy), nostalgia, and patriotic excitement.",
+      "lyrics": "[Intro]\n\n[Verse 1]\nعَمِّي عَمِّي يَابُو مَرْكَبْ .. يَابُو شْرَاعِ الْعَالِي بِالْهَوَى يْرَفْرِفْ\nقَمِيصَكْ .. وَالْهَوَى شْگَدْ عَالِي رَايْحِينْ رَايْحِينْ رَايْحِينْ ..\nنْشُوفْ أَهَلْنَا شْلُونْهُمْ وَاللَّهْ مُشْتَاگِينْ .. مُشْتَاگِينْ نُورَ\nعْيُونْهُمْ عَمِّي ذَاكْ طْوَيْرْ جَنَّة .. جَايْ مِنْ نَخْلَةْ أَهَلْنَا\nإِكْبَرْ إِكْبَرْ يَا وَطَنَّا .. نِحْرِسَكْ يَالْغَالِي\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 112,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "maqam": "Rast",
+  "maqam_family": "Rast branch",
+  "maqam_description": "Maqam Rast in full Chalghi Baghdadi with fast Georgina 10/8. Joyful wedding processional — Baghdad joy at full dynamic.",
+  "iqa": "Georgina 10/8",
+  "iqa_description": "Fast Georgina 10/8. All instruments full dynamic. Wedding processional.",
+  "instruments": [
+    "Santur (hammered dulcimer)",
+    "Joza (Iraqi spike fiddle)",
+    "Riqq (small frame drum)",
+    "Naqqarat (small kettle drums)"
+  ],
+  "style": "Full Chalghi Baghdadi ensemble — wedding processional",
+  "region": "Iraq — Baghdad classical tradition",
+  "mood": [
+    "Joyful",
+    "Celebratory",
+    "Festive",
+    "Grand"
+  ],
+  "tempo_feel": "Fast — Georgina 10/8",
+  "recording_notes": "Rast Chalghi Georgina — alternate take. (Prompt 23)",
+  "caption": "Rast Chalghi Georgina (Prompt 23) — alternate take. Full Chalghi Baghdadi in Maqam Rast, fast Georgina 10/8.",
+  "tags": [
+    "rast",
+    "chalghi",
+    "ensemble",
+    "georgina",
+    "10-8",
+    "wedding",
+    "celebratory",
+    "alternate-take",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Rast, Chalghi ensemble, Georgina 10/8. Alternate take.",
+  "clip_name": "Rast Chalghi Georgina (Prompt 23) (1)"
+}

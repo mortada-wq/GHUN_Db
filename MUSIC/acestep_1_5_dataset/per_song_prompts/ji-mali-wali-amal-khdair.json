@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda iraqiyya percussion groove at 85 BPM. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Features a warm, expressive Baghdadi female alto-mezzo vocal with graceful tarab phrasing in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 85,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 278,
+  "title_ar": "جي مالي والي",
+  "artist_ar": "أمل خضير",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda iraqiyya percussion groove at 85 BPM. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Features a warm, expressive Baghdadi female alto-mezzo vocal with graceful tarab phrasing in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Intro - Full traditional Violin section in unison, backed by]\n\n[Verse 1 - Violins play short, mirroring Lazimat between the vocal phrases, Deliver with deep]\nچِي مَالِي وَالِي .. بُويَة اسْمَ الله\nمِتْعَذْبَة بْدِنْيَايْ .. يَا بَابَة\nچِي مَالِي وَالِي\n\n[Verse 2 - Nay takes a brief secondary counter-melody under the]\nحِلْوِ الْمَعَانِي .. بُويَة اسْمَ الله\nعَلَّمْتَه يِرْمِي سْهَامْ .. يَا بَابَة\nحِلْوِ الْمَعَانِي\n\n[Outro - Maximum vocal]\nعَلَّمْتَه يِرْمِي سْهَامْ .. يَا بَابَة\nبْصَدْرِي رَمَانِي .. بُويَة اسْمَ الله\nبْصَدْرِي رَمَانِي",
+      "vocal_language": "ar",
+      "bpm": 85,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

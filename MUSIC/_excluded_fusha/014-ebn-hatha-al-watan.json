@@ -1,0 +1,40 @@
+{
+  "song_id": "014-ebn-hatha-al-watan",
+  "title_ar": "ابن هذا الوطن",
+  "artist_ar": "شذى حسون",
+  "audio_file": "014-ebn-hatha-al-watan.mp3",
+  "audio_path": "iraqi_authentic_songs/014-ebn-hatha-al-watan.mp3",
+  "duration_sec": 277.48,
+  "sample_rate": 48000,
+  "bit_rate": 192041,
+  "size_bytes": 6660909,
+  "vocal": true,
+  "maqam": "",
+  "iqa": "",
+  "bpm": null,
+  "vocal_ornament": "",
+  "gender": "",
+  "dialect": "",
+  "era": "2010s",
+  "region": "",
+  "caption": "Authentic Iraqi song 'ابن هذا الوطن' by شذى حسون. Era: 2010s.",
+  "tags": "iraqi-music, authentic-iraqi, vocal, 2010s",
+  "tags_list": [
+    "iraqi-music",
+    "authentic-iraqi",
+    "vocal",
+    "2010s"
+  ],
+  "lyrics": "",
+  "source_group": "general_songs_md",
+  "source_file": "014-ebn-hatha-al-watan.md",
+  "source_file_abs": "/Users/mortadagzar/Documents/allsahib/sahib/music bank/general_songs/014-ebn-hatha-al-watan.md",
+  "youtube": {
+    "url": "https://www.youtube.com/watch?v=ZuzGHiLVOAE",
+    "video_title": "",
+    "channel": "",
+    "match_status": "existing_in_md",
+    "confidence": "existing",
+    "notes": "Pre-existing YouTube URL in .md file"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "audio_path": "216.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Saba in Lament form with Muharrer rhythm featuring Santur. Mood: Intense, Heavy, Grief-stricken, Tremolo. Authentic microtonal Arabic quarter-tone intonation. Saba Lament: Santur (Fast). Santur solo lamentation in Maqam Saba at 110 BPM — intense, heavy grief with tremolo technique. Part of a three-tempo series (Ney slow / Joza mid / Santur fast). Arabic mode: maqām ṣabā (مقام صَبا), family ṣabā, tonic dūgāh. Primary jins: jins ṣabā on dūgāh (I). Ghammaz: ḥusaynī (V). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "tags": "saba, santur, lamentation, fast, tremolo, intense, heavy-grief, bayati-branch, iraqi-music, solo-iraqi-maqam-lamentation-intense, iraq-classical-maqam-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-saba, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ṣabā",
+  "duration": 30.0,
+  "maqam": "Saba",
+  "diarmaqar_ids": [
+    "maqam_saba"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a khashaba percussion groove at 115 BPM. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Features an intimate, aching Iraqi tenor vocal steeped in ghurba and poetic melancholy in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 115,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 241,
+  "title_ar": "سبتني الحلوة البنية",
+  "artist_ar": "قحطان العطار",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a khashaba percussion groove at 115 BPM. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Features an intimate, aching Iraqi tenor vocal steeped in ghurba and poetic melancholy in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Intro]\n\n[Chorus - Delivery is rhythmic and]\nسَبَتْنِي الْحِلْوَة لِبْنَيَّة\nوَلا خَلَّتْ عَقِلْ بِيَّة\nحِنِّي يَا حِنِّي عَلَيَّ\nوَرَحْمِ الْعَاشِقِ شْوَيَّة\n\n[Verse 1 - Qanun doubles the vocal melody lightly, Vocal leaps to the upper octave]\nالْقِدَّاحْ وَالْقِدَّاحْ يُذْبَلْ مِنْ تُرِيدِ تْجِيسَهْ\nيَا بَوْسَةِ الْعَرِّيسْ بَأَوَّلْ زَفِّتَهْ لَعَرُوسَهْ\n\n[Verse 2 - Oud takes a slightly more prominent strumming role, Storytelling tone, warm and deeply]\nشِفْتَهْ بِالْغَنَمْ يُوحِي\nأَخَذْ عَقْلِي وَسَلَبْ رُوحِي\nيَا نَسْمِةْ هَوَى رُوحِي\nعَلَيَّ وْلَيَّةْ نِكْفِيَّة\n\n[Outro - Strings play the \"\" melody]",
+      "vocal_language": "ar",
+      "bpm": 115,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

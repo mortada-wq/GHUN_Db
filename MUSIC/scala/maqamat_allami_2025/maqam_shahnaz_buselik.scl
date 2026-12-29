@@ -1,0 +1,22 @@
+! maqam_shahnaz_buselik.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām shahnāz būselīk (مقام شَهناز بوسِليك)
+! Family: ḥijāz | Tonic: dūgāh
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām shahnāz būselīk (dūgāh) - Allami 2025 - DiArMaqAr
+ 10
+!
+ 111.731285
+ 182.403712
+ 294.134997
+ 386.313714
+ 498.044999
+ 701.955001
+ 815.648025
+ 996.089998
+ 1107.821284
+ 2/1

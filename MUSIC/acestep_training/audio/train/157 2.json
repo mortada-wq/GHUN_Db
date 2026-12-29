@@ -1,0 +1,94 @@
+{
+  "track_id": "157",
+  "split": "train",
+  "audio_path": "audio/train/157.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/157.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Nahawand Bayati Rast",
+  "maqam_family": "Nahawand_family",
+  "diarmaqar_match_type": "exact_modulating",
+  "diarmaqar_ids": [
+    "maqam_nahawand",
+    "maqam_bayyat",
+    "maqam_rast"
+  ],
+  "iqa": "Wahda",
+  "form": "Classical",
+  "instruments": [
+    "Qanun",
+    "Oud",
+    "Riqq",
+    "Violin",
+    "Takht Ensemble"
+  ],
+  "lead_instrument": "other",
+  "mood": "Urban nostalgia, Layered echoes, Historical depth, City soul, Reverberant beauty",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Modulating: maqām nahāwand -> maqām bayyāt -> maqām rāst",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Nahawand Bayati Rast in Classical form with Wahda rhythm featuring Qanun, Oud, Riqq, Violin, Takht Ensemble. Mood: Urban nostalgia, Layered echoes, Historical depth, City soul, Reverberant beauty. Authentic microtonal Arabic quarter-tone intonation. Urban Baghdad Echoes — music that captures the reverberant layers of Baghdad's urban musical identity. The echoes of 1940s radio stations, 1960s orchestras, and 1970s Golden Age recordings all layer into a complex portrait of a city whose soul was built in music. Modulating maqam progression: maqām nahāwand (مقام نَهاوَند) -> maqām bayyāt (مقام بَيّات) -> maqām rāst (مقام راست). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Nahawand Bayati Rast in Classical form with Wahda rhythm featuring Qanun, Oud, Riqq, Violin, Takht Ensemble. Mood: Urban nostalgia, Layered echoes, Historical depth, City soul, Reverberant beauty. Authentic microtonal Arabic quarter-tone intonation. Urban Baghdad Echoes — music that captures the reverberant layers of Baghdad's urban musical identity. The echoes of 1940s radio stations, 1960s orchestras, and 1970s Golden Age recordings all layer into a complex portrait of a city whose soul was built in music.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Nahawand Bayati Rast in Classical form with Wahda rhythm featuring Qanun, Oud, Riqq, Violin, Takht Ensemble. Mood: Urban nostalgia, Layered echoes, Historical depth, City soul, Reverberant beauty. Authentic microtonal Arabic quarter-tone intonation. Urban Baghdad Echoes — music that captures the reverberant layers of Baghdad's urban musical identity. The echoes of 1940s radio stations, 1960s orchestras, and 1970s Golden Age recordings all layer into a complex portrait of a city whose soul was built in music. Modulating maqam progression: maqām nahāwand (مقام نَهاوَند) -> maqām bayyāt (مقام بَيّات) -> maqām rāst (مقام راست). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "baghdad, urban, echoes, layered, historical, golden-age, nahawand, bayati, rast, city-soul, reverberant, variant-order-preserved, modern-elements, urban-baghdad-sonic-portrait-echoes, baghdad-urban-historical-landscape, iqa-wahda, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-nahawand, maqam-bayyat, maqam-rast, instrumental",
+  "tags_list": [
+    "baghdad",
+    "urban",
+    "echoes",
+    "layered",
+    "historical",
+    "golden-age",
+    "nahawand",
+    "bayati",
+    "rast",
+    "city-soul",
+    "reverberant",
+    "variant-order-preserved",
+    "modern-elements",
+    "urban-baghdad-sonic-portrait-echoes",
+    "baghdad-urban-historical-landscape",
+    "iqa-wahda",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-modulation",
+    "maqam-nahawand",
+    "maqam-bayyat",
+    "maqam-rast",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)",
+      "awj (B-b3, -47.1c)"
+    ],
+    "primary_jins": [
+      "jins nahāwand on rāst (I)",
+      "jins bayyāt on dūgāh (I)",
+      "jins rāst on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins nawā athar al-chahārgāh on chahārgāh (IV)",
+      "jins chahārgāh on chahārgāh (III)",
+      "jins rāst al-nawā on nawā (V)"
+    ],
+    "ascending_cents_relative": null,
+    "descending_cents_relative": null,
+    "summary": "Modulating maqam sequence (maqām nahāwand -> maqām bayyāt -> maqām rāst) with microtonal quarter-tone degrees (segāh (E-b3, -49.0c), awj (B-b3, -47.1c))",
+    "matched_diarmaqar_ids": [
+      "maqam_nahawand",
+      "maqam_bayyat",
+      "maqam_rast"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_nahawand.scl",
+      "scala/maqamat_allami_2025/maqam_bayyat.scl",
+      "scala/maqamat_allami_2025/maqam_rast.scl"
+    ]
+  }
+}

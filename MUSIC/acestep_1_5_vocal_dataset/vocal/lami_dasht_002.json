@@ -1,0 +1,21 @@
+{
+  "caption": "1950s authentic Iraqi Tarab in Maqam Dasht with microtonal Arabic intonation. Driven by a wahda slow percussion groove at 68 BPM. Features Iraqi Joza (or violin played with a rough, Joza-like knee-bowing technique), Qanun, and a breathy, mournful Nay. Sung by a female, mature, piercing, rich in chest resonance but capable of agonizingly sharp female vocal in baghdadi gilit Iraqi Arabic with shajan_zalagat ornamentation, conveying shajan (absolute sorrow), ghurba (homesickness/alienation).",
+  "bpm": 68,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 44,
+  "maqam": "Dasht",
+  "maqam_bucket": "lami_dasht",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "340_Dasht - Zuhour Hussein - Iraqi Song - غريبة من بعد عينچ يا يمة.mp3",
+  "slice_window_sec": [
+    45.0,
+    89.0
+  ],
+  "notes": "Zuhoor Hussein and male chorus singing 'Ghariba Min Baad Aynich Ya Yumma' (words by Abbas Al-Azzawi, music by Abbas Jamil). Preserves native Iraqi چ in عِينِچ. Case C Iraqi colloquial diacritics with no I'rab endings, tanwin, or word-final sukun."
+}

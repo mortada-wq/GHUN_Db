@@ -1,0 +1,38 @@
+{
+  "maqam": "Iraqi traditional",
+  "maqam_family": "Iraqi folk / traditional",
+  "maqam_description": "A traditional Iraqi folk performance rooted in the rural and street music traditions of Iraq.",
+  "iqa": "Chobi / Hacha rhythm",
+  "iqa_description": "A fast, festive Iraqi rhythmic cycle used in outdoor wedding and street celebrations. Driven by the Zurna and percussion.",
+  "instruments": [
+    "Zurna (double-reed woodwind)",
+    "Khishba (wooden frame drum)"
+  ],
+  "style": "Iraqi street wedding music",
+  "region": "Urban Iraq — Baghdad / southern cities",
+  "mood": [
+    "Raw",
+    "Urban",
+    "Street",
+    "Expressive",
+    "Authentic"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in iraqi street wedding music style.",
+  "caption": "Iraqi Street Wedding - Zurna & Khishba. A Iraqi traditional maqam performance featuring Zurna. Character: raw, urban. Recorded in iraqi street wedding music style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "iraqi-traditional",
+    "zurna",
+    "khishba",
+    "street-music",
+    "urban",
+    "wedding",
+    "celebratory",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: iraqi traditional maqam training, zurna timbre recognition, iraqi street wedding music, Iraqi folk/wedding music.",
+  "clip_name": "Iraqi traditional - Zurna & Khishba - Raw - Street Wedding"
+}

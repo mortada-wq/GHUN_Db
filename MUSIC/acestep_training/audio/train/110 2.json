@@ -1,0 +1,53 @@
+{
+  "track_id": "110",
+  "split": "train",
+  "audio_path": "audio/train/110.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/110.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Iraqi traditional",
+  "maqam_family": "Iraqi_Traditional_family",
+  "diarmaqar_match_type": "folk_or_percussion_only",
+  "diarmaqar_ids": [],
+  "iqa": "Chobi",
+  "form": "Street Wedding",
+  "instruments": [
+    "Khishba",
+    "Zurna"
+  ],
+  "lead_instrument": "other",
+  "mood": "Raw, Urban, Street, Expressive, Authentic",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Iraqi Maqam Iraqi traditional",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental music (Iraqi traditional) in Street Wedding form with Chobi rhythm featuring Khishba, Zurna. Mood: Raw, Urban, Street, Expressive, Authentic. Iraqi Street Wedding - Zurna & Khishba. An Iraqi traditional maqam performance featuring Zurna. Character: raw, urban. Recorded in iraqi street wedding music style. Traditional Iraqi folk/street modal style. Region: Urban Iraq — Baghdad / southern cities.",
+  "caption_concise": "Traditional Iraqi instrumental music (Iraqi traditional) in Street Wedding form with Chobi rhythm featuring Khishba, Zurna. Mood: Raw, Urban, Street, Expressive, Authentic. Iraqi Street Wedding - Zurna & Khishba. An Iraqi traditional maqam performance featuring Zurna. Character: raw, urban. Recorded in iraqi street wedding music style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental music (Iraqi traditional) in Street Wedding form with Chobi rhythm featuring Khishba, Zurna. Mood: Raw, Urban, Street, Expressive, Authentic. Iraqi Street Wedding - Zurna & Khishba. An Iraqi traditional maqam performance featuring Zurna. Character: raw, urban. Recorded in iraqi street wedding music style. Traditional Iraqi folk/street modal style. Region: Urban Iraq — Baghdad / southern cities.",
+  "tags": "iraqi-traditional, zurna, khishba, street-music, urban, wedding, celebratory, iraqi-music, maqam, iraqi-street-wedding-music, urban-iraq-baghdad-southern-cities, iqa-chobi, iraqi-maqam, arabic-traditional, instrumental",
+  "tags_list": [
+    "iraqi-traditional",
+    "zurna",
+    "khishba",
+    "street-music",
+    "urban",
+    "wedding",
+    "celebratory",
+    "iraqi-music",
+    "maqam",
+    "iraqi-street-wedding-music",
+    "urban-iraq-baghdad-southern-cities",
+    "iqa-chobi",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "iraqi_regional_manual",
+    "has_quarter_tones": null,
+    "summary": "Traditional Iraqi folk/street modal style",
+    "matched_diarmaqar_ids": [],
+    "scala_files": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "caption": "1970s Iraqi Classical/Traditional Song in Maqam Kurd with microtonal Arabic intonation. Driven by a Wahda percussion groove at 105 BPM. Features Joza (prominent, often taking the melodic lead, especially in intros and interludes). Sung by a mature male tenor, full chest voice, with occasional slight raspy texture in Gilit Baghdadi Iraqi Arabic with Tahrir ornamentation, conveying predominantly shajan (deep sorrow/longing) and haneen.",
+  "bpm": 105,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 600,
+  "title_ar": "تتنور الأيام",
+  "artist_ar": "قحطان العطار",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s Iraqi Classical/Traditional Song in Maqam Kurd with microtonal Arabic intonation. Driven by a Wahda percussion groove at 105 BPM. Features Joza (prominent, often taking the melodic lead, especially in intros and interludes). Sung by a mature male tenor, full chest voice, with occasional slight raspy texture in Gilit Baghdadi Iraqi Arabic with Tahrir ornamentation, conveying predominantly shajan (deep sorrow/longing) and haneen.",
+      "lyrics": "[Intro - Solo Joza initially, joined by Oud around]\n\n[Verse 1 - Direct, heartfelt]\nتِتْنَوَّرْ الْأَيَّامْ لَمَّا أَشُوفَكْ\nبِظُلْمَةْ وَلِگَيْتَكْ ضَوَّهْ\nيَبُو شْلُونْ أَعُوفَكْ\n\n[Pre-Chorus - Full ensemble, Slightly more Tahrir, vocal delivery is more]\nيَبُو شْلُونْ أَعُوفَكْ\nبِظُلْمَةْ وَلِگَيْتَكْ ضَوَّهْ\n\n[Instrumental Break]\n\n[Verse 2 - Full ensemble, similar to Verse]\nتِتْنَوَّرْ الْأَيَّامْ لَمَّا أَشُوفَكْ\nبِظُلْمَةْ وَلِگَيْتَكْ ضَوَّهْ\nيَبُو شْلُونْ أَعُوفَكْ\n\n[Chorus - Full ensemble, strong presence of Joza and Violin, Powerful, resonant chest]\nأَنْتَ وَسْطْ الْگَلْبْ بَاقِي\nوَأَنَا ذَاكْ الْعِرَاقِي\n\n[Verse - Mawal - Full]\nأَنْتَ وَسْطْ الْگَلْبْ بَاقِي\nوَأَنَا ذَاكْ أَنَا ذَاكْ\nأَنَا ذَاكْ أَنَا ذَاكْ\nأَنَا ذَاكْ الْعِرَاقِي\n\n[Chorus - Full ensemble at maximum intensity, Strongest vocal projection and chest]\nأَنْتَ وَسْطْ الْگَلْبْ بَاقِي\nوَأَنَا ذَاكْ الْعِرَاقِي\n\n[Outro - Joza takes the final melodic lead, accompanied by Oud, Final powerful, resolute]\nإِيشْ مَا يِدُورْ الزَّمَنْ بِيَّا\nأَبْقَى ذَاكْ أَنَا الْعِرَاقِي",
+      "vocal_language": "ar",
+      "bpm": 105,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "Traditional Baghdadi Classical Iraqi Maqam vocal performance in Maqam Mansuri with authentic Iraqi microtonal intonation. Accompanied by acoustic Chalghi Baghdadi ensemble (maqam, maqam mansuri, santur, joza and dumbug, moderate tempo, reflective, expressive). Expressive Iraqi Maqam vocal delivering ornate tahrir melisma and emotional shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 34,
+  "maqam": "Mansuri",
+  "maqam_bucket": "mansuri",
+  "register": "fusha_maqam",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 94.1,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "track_004_clip_01.wav",
+  "slice_window_sec": [
+    35.75,
+    70.25
+  ],
+  "notes": "Classical Arabic Maqam Mansuri vocal clip with opening exclamation and repeated phrase 'شَهْدٌ بِثَغْرِ كَلَام' ending with 'تَبْرُدُ بِهِ كَبِدُ'."
+}

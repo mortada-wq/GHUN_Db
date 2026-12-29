@@ -1,0 +1,168 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Iraqi Maqam Track Index v1.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "golden_id",
+    "rank",
+    "title_ar",
+    "title_en",
+    "artist_ar",
+    "artist_en",
+    "gender",
+    "decade",
+    "dialect",
+    "dialect_subregion",
+    "maqam_hint",
+    "drive_status",
+    "lyrics_status",
+    "local_audio_path"
+  ],
+  "properties": {
+    "golden_id": {
+      "type": "string",
+      "pattern": "^GL-[0-9]{3}$"
+    },
+    "rank": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500
+    },
+    "title_ar": {
+      "type": "string"
+    },
+    "title_en": {
+      "type": "string"
+    },
+    "artist_ar": {
+      "type": "string"
+    },
+    "artist_en": {
+      "type": "string"
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "female",
+        "male",
+        "duet_mf",
+        "ensemble",
+        "chorus",
+        "mixed"
+      ]
+    },
+    "decade": {
+      "type": "string",
+      "enum": [
+        "1970s",
+        "1980s",
+        "1990s"
+      ]
+    },
+    "year_approx": {
+      "type": "integer",
+      "minimum": 1970,
+      "maximum": 1999
+    },
+    "dialect": {
+      "const": "iraqi_arabic"
+    },
+    "dialect_subregion": {
+      "type": "string",
+      "enum": [
+        "baghdadi",
+        "gilit_baghdadi",
+        "rifi_south",
+        "basrawi",
+        "furat_middle",
+        "moslawi",
+        "koistani",
+        "jazrawi"
+      ]
+    },
+    "fusha_excluded": {
+      "const": true
+    },
+    "maqam_hint": {
+      "type": "string",
+      "enum": [
+        "Rast",
+        "Bayati",
+        "Hijaz",
+        "Kurd",
+        "Saba",
+        "Sikah",
+        "Nahawand",
+        "Awj",
+        "Husayni",
+        "Suznak",
+        "Huzam",
+        "Bastanikar",
+        "Uzzal",
+        "Lami",
+        "Awj_Iraqi",
+        "Huzam_Iraqi"
+      ]
+    },
+    "vocal_style": {
+      "type": "string",
+      "description": "legacy single-string; being deprecated"
+    },
+    "standard_tag_schema_status": {
+      "const": "iraqi_song_lyrics_alignment_v1.1"
+    },
+    "drive_status": {
+      "type": "string",
+      "enum": [
+        "on_drive_ready_clean",
+        "on_drive_needs_json_cleanup",
+        "on_drive_needs_lyrics",
+        "on_drive_audio_only_needs_json",
+        "to_source"
+      ]
+    },
+    "has_existing_json": {
+      "type": "boolean"
+    },
+    "lyrics_status": {
+      "type": "string",
+      "enum": [
+        "needs_transcription_and_grid_validation",
+        "lyrics_populated_needs_time_alignment",
+        "transcribed_tashkeel_complete",
+        "populated_clean"
+      ]
+    },
+    "local_audio_path": {
+      "type": "string"
+    },
+    "local_json_path": {
+      "type": "string"
+    },
+    "sample_rate": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "bit_rate": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "duration_sec": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "golden_json_file": {
+      "type": "string"
+    },
+    "golden_json_path": {
+      "type": "string"
+    }
+  }
+}

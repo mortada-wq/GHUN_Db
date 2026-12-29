@@ -1,0 +1,34 @@
+{
+  "maqam": "Saba",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Saba is the maqam of grief and profound sadness in Iraqi music. Its descending intervals and deep microtonal inflections make it the most emotionally heavy maqam, associated with lamentation and loss. On the Oud, Saba is at its most expressive — the fretless neck allows full microtonal flexibility and ornamental depth.",
+  "iqa": "Slow Wahda / Free",
+  "iqa_description": "A slow, meditative 4/4 pulse or entirely free rhythm allowing deep emotional expression.",
+  "instruments": [
+    "Oud (short-neck lute)"
+  ],
+  "style": "Iraqi Saba maqam performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Sorrowful",
+    "Grief-stricken",
+    "Lamenting",
+    "Deep"
+  ],
+  "tempo_feel": "Slow, meditative",
+  "recording_notes": "Recorded in iraqi saba maqam performance style.",
+  "caption": "Maqam Saba - Sorrowful Oud. A Saba maqam performance featuring Oud. Character: sorrowful, grief-stricken. Recorded in iraqi saba maqam performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "saba",
+    "grief",
+    "sorrowful",
+    "lamentation",
+    "oud",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: saba maqam training, oud timbre recognition, iraqi saba maqam performance.",
+  "clip_name": "Saba - Oud - Sorrowful - Taqsim"
+}

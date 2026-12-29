@@ -1,0 +1,148 @@
+# Iraqi Maqam Golden List — Controlled Vocabularies v1.1
+# Schema Version: iraqi_song_lyrics_alignment_v1.1 (Locked 2026-12-25)
+
+schema_version: "iraqi_song_lyrics_alignment_v1.1"
+
+maqam_fine:
+  - Rast
+  - Bayati
+  - Hijaz
+  - Kurd
+  - Saba
+  - Sikah
+  - Nahawand
+  - Awj
+  - Husayni
+  - Suznak
+  - Huzam
+  - Bastanikar
+  - Uzzal
+  - Lami
+  - Awj_Iraqi
+  - Huzam_Iraqi
+
+lahni:
+  - baghdadi
+  - gilit_baghdadi
+  - rifi_south
+  - basrawi
+  - furat_middle
+  - moslawi
+  - koistani
+  - jazrawi
+
+section_tags:
+  - tag: "[المقدمة]"
+    alias_en: "[Intro]"
+    purpose: "opening"
+  - tag: "[الموّال]"
+    alias_en: "[Mawal]"
+    purpose: "free-rhythm prelude (maqam-establishing)"
+  - tag: "[المذهب]"
+    alias_en: "[Chorus]"
+    purpose: "recurring refrain (madhhab)"
+  - tag: "[الكوبليه]"
+    alias_en: "[Verse]"
+    purpose: "stanza (kuplī)"
+  - tag: "[الآلات]"
+    alias_en: "[Instrumental]"
+    purpose: "taqsim / interlude"
+  - tag: "[القرار]"
+    alias_en: "[Bridge]"
+    purpose: "bridge"
+  - tag: "[الخاتمة]"
+    alias_en: "[Outro]"
+    purpose: "closing"
+
+performance_directives:
+  - "[Mawal]"
+  - "[Tahrir]"
+  - "[Takhmis]"
+  - "[Ad-lib]"
+  - "[Layli]"
+  - "[Instrumental]"
+  - "[Breath]"
+  - "[Silence]"
+  - "[Tarab-Crescendo]"
+
+ensemble:
+  - tarab_orchestra
+  - radio_orchestra
+  - studio_small
+  - live_concert
+  - folk_field
+  - cassette_backing
+  - modern_orchestra
+
+texture:
+  - solo_female
+  - solo_male
+  - duet_mf
+  - duet_ff
+  - duet_mm
+  - chorus_lead
+  - ensemble
+
+rhythm:
+  - Maqsum
+  - Wahda
+  - Samai
+  - Chiftetelli
+  - Ayub
+  - Masmudi
+  - Baladi
+  - Yarkah
+  - Dawri
+  - free_rhythm
+
+gender:
+  - female
+  - male
+  - duet_mf
+  - ensemble
+  - chorus
+  - mixed
+
+production_era:
+  - analog_tape_1960s
+  - analog_tape_1970s
+  - analog_tape_1980s
+  - fm_broadcast_1970s
+  - cassette_first_gen_1980s
+  - digital_emerging_1990s
+  - digital_full_1990s
+  - digital_remaster_2000s_plus
+
+audio_quality_fidelity_tier:
+  - studio_master
+  - broadcast
+  - cassette_dub
+  - vinyl_rip
+  - youtube_rip
+  - mp3_192
+  - mp3_320
+
+tashkeel_status:
+  - none
+  - selective
+  - full
+  - scholarly
+
+year_production_confidence:
+  - low
+  - medium
+  - high
+
+vocal_register:
+  - soprano
+  - mezzo
+  - contralto
+  - tenor
+  - baritone
+  - bass
+
+tape_saturation:
+  - none
+  - subtle
+  - moderate
+  - heavy

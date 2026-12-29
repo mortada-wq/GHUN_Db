@@ -1,0 +1,39 @@
+{
+  "song_id": "034-min-zahim-al-layth",
+  "title_ar": "من زاحم الليث",
+  "artist_ar": "ناظم الغزالي",
+  "audio_file": "034-min-zahim-al-layth.mp3",
+  "audio_path": "iraqi_authentic_songs/034-min-zahim-al-layth.mp3",
+  "duration_sec": 776.89,
+  "sample_rate": 48000,
+  "bit_rate": 192014,
+  "size_bytes": 18646893,
+  "vocal": true,
+  "maqam": "",
+  "iqa": "",
+  "bpm": null,
+  "vocal_ornament": "",
+  "gender": "",
+  "dialect": "",
+  "era": "",
+  "region": "",
+  "caption": "Authentic Iraqi song 'من زاحم الليث' by ناظم الغزالي.",
+  "tags": "iraqi-music, authentic-iraqi, vocal",
+  "tags_list": [
+    "iraqi-music",
+    "authentic-iraqi",
+    "vocal"
+  ],
+  "lyrics": "",
+  "source_group": "general_songs_md",
+  "source_file": "034-min-zahim-al-layth.md",
+  "source_file_abs": "/Users/mortadagzar/Documents/allsahib/sahib/music bank/general_songs/034-min-zahim-al-layth.md",
+  "youtube": {
+    "url": "https://www.youtube.com/watch?v=QAifG57-9aw",
+    "video_title": "ناظم الغزالي من زاحم الليث Nathem el Ghazali",
+    "channel": "19sarmad88",
+    "match_status": "verified",
+    "confidence": "high",
+    "notes": ""
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "maqam": "Iraqi traditional",
+  "maqam_family": "Iraqi folk / traditional",
+  "maqam_description": "A traditional Iraqi folk performance rooted in the rural and street music traditions of Iraq.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered improvisation — the performer shapes the melody without rhythmic constraint, following the emotional arc of the maqam.",
+  "instruments": [
+    "Santur (hammered dulcimer)"
+  ],
+  "style": "Iraqi street folk music",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Raw",
+    "Unpolished",
+    "Expressive",
+    "Authentic"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in iraqi street folk music style.",
+  "caption": "Iraqi Street Santur - Raw Solo. A Iraqi traditional maqam performance featuring Santur. Character: raw, unpolished. Recorded in iraqi street folk music style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "iraqi-traditional",
+    "santur",
+    "street-music",
+    "urban",
+    "taqsim",
+    "improvisation",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: iraqi traditional maqam training, santur timbre recognition, iraqi street folk music, free-rhythm melodic patterns, Iraqi folk/wedding music.",
+  "clip_name": "Iraqi traditional - Santur - Raw - Street Folk"
+}

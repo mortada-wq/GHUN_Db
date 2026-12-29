@@ -1,0 +1,21 @@
+{
+  "caption": "1930s-1950s archival Baghdadi Classical Iraqi Maqam recital in Maqam Mansuri with authentic Iraqi microtonal intonation. Accompanied by traditional Chalghi Baghdadi ensemble of hammered santur, weeping bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a commanding classical Iraqi Maqam male tenor-baritone vocal delivering free-rhythm tahrir exposition, soaring meyana high-register climax, and cadential taslim.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 37,
+  "maqam": "Mansuri",
+  "maqam_bucket": "mansuri",
+  "register": "fusha_maqam",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "039_Mansuri - Rashid al-Qundarchi - Classical Maqam - رشيد القندرجي مقام المنصوري ألا فاسقني خمرا Rashid al Qundarchi Maqam Mansuri.mp3",
+  "slice_window_sec": [
+    163.5,
+    200.5
+  ],
+  "notes": "Archival Maqam Mansuri performance by Rashid al-Qundarchi opening with 'Ya Layl' vocalization followed by the traditional Baghdadi rendition of Abu Nuwas's verse from 'ألا فاسقني خمرا'."
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "Traditional Baghdadi Classical Iraqi Maqam vocal performance in Maqam Mansuri with authentic Iraqi microtonal intonation. Accompanied by acoustic Chalghi Baghdadi ensemble (maqam, maqam mansuri, santur, joza and dumbug, moderate tempo, reflective, expressive). Expressive Iraqi Maqam vocal delivering ornate tahrir melisma and emotional shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 37,
+  "maqam": "Mansuri",
+  "maqam_bucket": "mansuri",
+  "register": "fusha_maqam",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "track_072_clip_01.wav",
+  "slice_window_sec": [
+    26.0,
+    62.75
+  ],
+  "notes": "Maqam Mansuri tahrir opening with melismatic 'ah' (00:00-00:16), spoken audience encouragement (00:17-00:19), instrumental prelude (00:20-00:27), then Abu Nuwas's famous opening hemistich sung 00:28-00:36."
+}

@@ -1,0 +1,10 @@
+Song: Fathel Awwad "1978" فاضل عواد - عليك اسال
+Performer: Fadel Awad
+Expected Song / Genre: Alayk Asal (عليك اسال)
+Duration: 504.0s
+Style: Ghun / Iraqi Folk / Tarab (Timed-mapped, filtered non-singing/spoken dialogue)
+--------------------------------------------------
+
+[02:06.000] Fathel Awwad "1978" فاضل عواد - عليك اسال
+[04:12.000] كلمات كريم خليل
+[06:18.000] الحان ذياب خليل

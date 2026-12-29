@@ -1,0 +1,35 @@
+{
+  "maqam": "Rifi",
+  "maqam_family": "Southern Iraqi folk / Bayati-influenced",
+  "maqam_description": "Maqam Rifi is a southern Iraqi rural folk maqam rooted in the tribal traditions of the countryside. It carries a raw, earthen, deeply emotional character that sets it apart from the more polished urban maqamat.",
+  "iqa": "Sama'i Darij 3/4",
+  "iqa_description": "A flowing 3-beat classical Iraqi rhythmic cycle, the most common metered cycle in Iraqi maqam performance.",
+  "instruments": [
+    "Mixed Iraqi ensemble"
+  ],
+  "style": "Iraqi Rifi maqam performance",
+  "region": "Southern Iraq — rural Rifi tribal tradition",
+  "mood": [
+    "Raw",
+    "Earthy",
+    "Soulful",
+    "Rural"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in iraqi rifi maqam performance style.",
+  "caption": "Iraqi Rifi Essence. A Rifi maqam performance featuring Mixed Iraqi ensemble. Character: raw, earthy. Recorded in iraqi rifi maqam performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "rifi",
+    "southern-iraq",
+    "folk",
+    "rural",
+    "tribal",
+    "ensemble",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: rifi maqam training, mixed iraqi ensemble timbre recognition, iraqi rifi maqam performance.",
+  "clip_name": "Rifi - Ensemble - Raw - Classical"
+}

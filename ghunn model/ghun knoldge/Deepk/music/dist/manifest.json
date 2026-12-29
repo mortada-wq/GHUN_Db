@@ -1,0 +1,90 @@
+{
+  "schema": "sha_db.music-pack/1",
+  "builder": "knowledge/music/build_pack.py",
+  "block": "knowledge/music/dist/ghun-knowledge-block.md",
+  "corpus": "knowledge/music/dist/arabic-music.jsonl",
+  "files": [
+    {
+      "path": "knowledge/music/00-essentials.md",
+      "sha256": "405139d11c4b67fd65ec38fa7bad74ac656ac27fc4c046374a71d82ab64f267d",
+      "topic": "essentials",
+      "authority": "verified",
+      "sections": 9
+    },
+    {
+      "path": "knowledge/music/01-arabic-maqam-system.md",
+      "sha256": "4a3f86fc3a3b16d490e50f95809cad9159c54cfeb00bcf728b9c7188395e51e2",
+      "topic": "maqam",
+      "authority": "verified",
+      "sections": 9
+    },
+    {
+      "path": "knowledge/music/02-iqaat-rhythmic-cycles.md",
+      "sha256": "fb0cb874e6c42a2013bdf7f1b439c35b2ef8c5e385d35616200671cdfdab642d",
+      "topic": "iqaa",
+      "authority": "verified",
+      "sections": 7
+    },
+    {
+      "path": "knowledge/music/03-instruments-and-ensembles.md",
+      "sha256": "eb25b9a714277b5f097274d9b0b858c023dc1124a949187fd5a8384aff2e5006",
+      "topic": "instruments",
+      "authority": "verified",
+      "sections": 9
+    },
+    {
+      "path": "knowledge/music/04-forms-and-song-structures.md",
+      "sha256": "0d2340ed40bcdd8e79525b325050e17bac13962aca041c9fb585d8e7d7910638",
+      "topic": "forms",
+      "authority": "verified",
+      "sections": 8
+    },
+    {
+      "path": "knowledge/music/05-iraqi-maqam-deep-dive.md",
+      "sha256": "787313e8e9a32d1298b4504430e03ea7824d7e74021095e5d8ce4fd08f62aec1",
+      "topic": "iraqi-maqam",
+      "authority": "verified",
+      "sections": 11
+    },
+    {
+      "path": "knowledge/music/06-regional-schools-arab-world.md",
+      "sha256": "53563c013341d8d15fa759c00dad6fc2b15903af5dba1e33474a1a8afc0d5754",
+      "topic": "regional-schools",
+      "authority": "curated",
+      "sections": 10
+    },
+    {
+      "path": "knowledge/music/07-vocal-craft-and-tarab.md",
+      "sha256": "50d3aa6e6375c146e75d0f0c1bcc422c1ab2705e37415e2ded5e21cc1731d75b",
+      "topic": "vocal-craft",
+      "authority": "curated",
+      "sections": 9
+    },
+    {
+      "path": "knowledge/music/08-production-mapping.md",
+      "sha256": "c7ed989af499eb6ed829b65a6a0807d2e68717d204339d8f917e321c909e2893",
+      "topic": "production",
+      "authority": "curated",
+      "sections": 7
+    }
+  ],
+  "counts": {
+    "files": 9,
+    "sections": 79,
+    "chars": 35945,
+    "block_chars": 4314,
+    "sources": 21
+  },
+  "topics": [
+    "essentials",
+    "forms",
+    "instruments",
+    "iqaa",
+    "iraqi-maqam",
+    "maqam",
+    "production",
+    "regional-schools",
+    "vocal-craft"
+  ],
+  "tsModule": "knowledge/music/dist/ghun-knowledge.ts"
+}

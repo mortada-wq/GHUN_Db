@@ -1,0 +1,12 @@
+{
+  "audio_path": "207.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Saba in Lament form with Muharrer rhythm featuring Mixed Ensemble. Mood: Sorrowful, Raw, Sad, Lamenting. Authentic microtonal Arabic quarter-tone intonation. Saba - Mixed Ensemble - Sorrowful - Lament. A second raw, emotional Iraqi maqam fragment in the Saba tradition. Arabic mode: maqām ṣabā (مقام صَبا), family ṣabā, tonic dūgāh. Primary jins: jins ṣabā on dūgāh (I). Ghammaz: ḥusaynī (V). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "tags": "saba, fragment, sad, lamentation, raw, bayati-branch, short-form, iraqi-music, iraqi-maqam-fragment-raw-lamentation, iraq-classical-maqam-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-saba, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ṣabā",
+  "duration": 30.0,
+  "maqam": "Saba",
+  "diarmaqar_ids": [
+    "maqam_saba"
+  ]
+}

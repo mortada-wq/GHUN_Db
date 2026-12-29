@@ -1,0 +1,21 @@
+{
+  "caption": "1950s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda sayara percussion groove at 102 BPM. Features bowed joza spike-fiddle, breathy nay flute, Iraqi oud, khashaba hand drum, and daf. Features a raw, emotive female contralto vocal steeped in Baghdadi haneen in iraqi baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 102,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 44,
+  "maqam": "Bayati",
+  "maqam_bucket": "bayati",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "334_Bayati - Zuhour Hussein - Iraqi Song - جيت لأهل الهوى.mp3",
+  "slice_window_sec": [
+    105.0,
+    149.0
+  ],
+  "notes": "Verified directly against audio. Classic Zohour Hussein song 'Jeet li-Ahl al-Hawa' (lyrics by Abd al-Karim al-Allaf, music by Abbas Jamil). Clip starts on the tail of the previous refrain, continues with the choir singing 'انا عدكم دخيل من عذاب الخليل', then Zohour Hussein & choir singing 'آه چم آه' (colloquial Iraqi چَم for كم) and 'لاهل الهوى', and enters the next verse 'شلون عندي ولف لو وله ما يعف'."
+}

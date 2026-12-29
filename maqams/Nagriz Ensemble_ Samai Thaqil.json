@@ -1,0 +1,42 @@
+{
+  "maqam": "Nagriz",
+  "maqam_family": "Nawa Athar branch / independent",
+  "maqam_description": "Maqam Nagriz (Niqriz) is an Iraqi-Persian maqam with a distinctive augmented second between scale degrees 4 and 5, giving it a complex, noble, and searching character. In the full Chalghi Baghdadi ensemble with Sama'i Thaqil 10/8, Nagriz achieves an intricate, classical character — Santur and Joza in detailed interplay.",
+  "iqa": "Sama'i Thaqil 10/8",
+  "iqa_description": "Sama'i Thaqil is a grand 10-beat compound Iraqi rhythmic cycle. At 90 BPM with the full ensemble, it creates intricate rhythmic interplay between all four Chalghi instruments.",
+  "instruments": [
+    "Santur (hammered dulcimer)",
+    "Joza (Iraqi spike fiddle)",
+    "Riqq (small frame drum)",
+    "Naqqarat (small kettle drums)"
+  ],
+  "style": "Full Chalghi Baghdadi ensemble — Sama'i Thaqil",
+  "region": "Iraq — Baghdad classical tradition",
+  "mood": [
+    "Noble",
+    "Complex",
+    "Intricate",
+    "Classical"
+  ],
+  "tempo_feel": "Moderate — Sama'i Thaqil 10/8 at 90 BPM",
+  "recording_notes": "Full Chalghi Baghdadi ensemble in Maqam Nagriz. Sama'i Thaqil 10/8. 90 BPM. Traditional Iraqi style.",
+  "caption": "Nagriz Ensemble: Sama'i Thaqil. Full Chalghi Baghdadi (Santur, Joza, Riqq, Naqqarat) in Maqam Nagriz with Sama'i Thaqil 10/8 at 90 BPM. Intricate interplay between Santur and Joza. Ideal for training AI on rare Iraqi maqamat and classical ensemble performance.",
+  "tags": [
+    "nagriz",
+    "niqriz",
+    "chalghi",
+    "ensemble",
+    "santur",
+    "joza",
+    "samai-thaqil",
+    "10-8",
+    "classical",
+    "intricate",
+    "rare-maqam",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Nagriz maqam training, Chalghi Baghdadi ensemble, Sama'i Thaqil 10/8 rhythm, classical Iraqi intricate ensemble.",
+  "clip_name": "Nagriz Ensemble_ Samai Thaqil"
+}

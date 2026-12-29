@@ -1,0 +1,31 @@
+{
+  "caption": "1970s 1970s Orchestral Tarab / Southern-Flavored Baghdadi Pop in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda percussion groove at 68 BPM. Features Kamandja (Violin) section: Massed, sweeping, employing microtonal slides (glissando) between Bayati intervals. Sung by a warm, resonant tenor-baritone hybrid in gilit baghdadi Iraqi Arabic with tahrir ornamentation, conveying defined entirely by \"ghurba\" (the pain of estrangement/alienation).",
+  "bpm": 68,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 468,
+  "title_ar": "بين عليه الكبر",
+  "artist_ar": "حسين نعمة",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s 1970s Orchestral Tarab / Southern-Flavored Baghdadi Pop in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda percussion groove at 68 BPM. Features Kamandja (Violin) section: Massed, sweeping, employing microtonal slides (glissando) between Bayati intervals. Sung by a warm, resonant tenor-baritone hybrid in gilit baghdadi Iraqi Arabic with tahrir ornamentation, conveying defined entirely by \"ghurba\" (the pain of estrangement/alienation).",
+      "lyrics": "[Intro - Sweeping massed Kamandjas (violins) state the Bayati]\n\n[Verse 1 - Oud strums softly underneath the]\nبَيَّنْ عَلَيَّ الكُبُرْ\nوَالحِيلْ رَاحْ الحِيلْ\nوِبِالغُرْبَة ضَاعْ العُمُرْ\nوِمْسَاهِرِتْ يَا لِيلْ\n\n[Chorus - Full Firqa (orchestra) swells, Volume and chest pressure]\nلَا أَهَلِي وِلَا صُحْبِتِي\nظَلِّيتْ أَنَا بِغُرْبِتِي\nحَقِّي انْصُبْ دَمْعِتِي\nوَاصْرَخْ وَاصِيحْ ايلْوِيلْ\n\n[Outro - Qanun and Kamandja trade the main melodic motif one last]",
+      "vocal_language": "ar",
+      "bpm": 68,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "track_id": "130",
+  "split": "train",
+  "audio_path": "audio/train/130.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/130.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Lami",
+  "maqam_family": "Lami_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_lami"
+  ],
+  "iqa": "Muharrer",
+  "form": "Classical",
+  "instruments": [
+    "Santur"
+  ],
+  "lead_instrument": "santur",
+  "mood": "Shimmering sorrow, Sustained grief, Crystalline, Ancient depth",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "D maqām lāmī",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Lami in Classical form with Muharrer rhythm featuring Santur. Mood: Shimmering sorrow, Sustained grief, Crystalline, Ancient depth. Pure Lami Santur Shimmer — the hammered dulcimer's unique sustaining shimmer applied to Maqam Lami's ancient intervals. Each struck note blooms and slowly fades in Lami's signature sorrowful scale, creating a crystalline, sustained form of Iraqi ancient grief. Arabic mode: maqām lāmī (مقام لامي), family kurd, tonic dūgāh. Primary jins: jins kurd on dūgāh (I); secondary jins: jins ḥijāz kār kurd al-nawā on nawā (IV). Ghammaz: nawā (IV).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Lami in Classical form with Muharrer rhythm featuring Santur. Mood: Shimmering sorrow, Sustained grief, Crystalline, Ancient depth. Pure Lami Santur Shimmer — the hammered dulcimer's unique sustaining shimmer applied to Maqam Lami's ancient intervals. Each struck note blooms and slowly fades in Lami's signature sorrowful scale, creating a crystalline, sustained form of Iraqi ancient grief.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Lami in Classical form with Muharrer rhythm featuring Santur. Mood: Shimmering sorrow, Sustained grief, Crystalline, Ancient depth. Pure Lami Santur Shimmer — the hammered dulcimer's unique sustaining shimmer applied to Maqam Lami's ancient intervals. Each struck note blooms and slowly fades in Lami's signature sorrowful scale, creating a crystalline, sustained form of Iraqi ancient grief. Arabic mode: maqām lāmī (مقام لامي), family kurd, tonic dūgāh. Primary jins: jins kurd on dūgāh (I); secondary jins: jins ḥijāz kār kurd al-nawā on nawā (IV). Ghammaz: nawā (IV).",
+  "tags": "lami, santur, shimmer, pure, hammered-dulcimer, sustain, crystalline, ancient, iraqi-unique, instrumental, santur-shimmer-pure-lami, iraq-santur-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, maqam-lami",
+  "tags_list": [
+    "lami",
+    "santur",
+    "shimmer",
+    "pure",
+    "hammered-dulcimer",
+    "sustain",
+    "crystalline",
+    "ancient",
+    "iraqi-unique",
+    "instrumental",
+    "santur-shimmer-pure-lami",
+    "iraq-santur-tradition",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "maqam-lami"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": false,
+    "quarter_tone_degrees": [],
+    "primary_jins": [
+      "jins kurd on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins ḥijāz kār kurd al-nawā on nawā (IV)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      111.73,
+      294.13,
+      498.04,
+      611.61,
+      815.65,
+      996.09
+    ],
+    "descending_cents_relative": [
+      996.09,
+      815.65,
+      611.61,
+      498.04,
+      294.13,
+      111.73,
+      0.0
+    ],
+    "summary": "Arabic maqam intonation (maqām lāmī) without quarter-tone neutral steps",
+    "matched_diarmaqar_ids": [
+      "maqam_lami"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_lami.scl"
+    ]
+  }
+}

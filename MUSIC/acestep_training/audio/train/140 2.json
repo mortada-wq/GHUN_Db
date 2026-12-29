@@ -1,0 +1,86 @@
+{
+  "track_id": "140",
+  "split": "train",
+  "audio_path": "audio/train/140.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/140.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Nagriz",
+  "maqam_family": "Nawa_Athar_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_nikriz"
+  ],
+  "iqa": "Samai Thaqil",
+  "form": "Classical",
+  "instruments": [
+    "Qanun"
+  ],
+  "lead_instrument": "qanun",
+  "mood": "Classical, Ornate, Noble, Atmospheric",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "C maqām nikrīz",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Nagriz in Classical form with Samai Thaqil rhythm featuring Qanun. Mood: Classical, Ornate, Noble, Atmospheric. Nagriz Qanun Sama'i Thaqil. Qanun solo in rare Maqam Nagriz with Sama'i Thaqil 10/8. Ornate microtonal slides on the raised 4th degree. 1950s Baghdad classical salon atmosphere. Arabic mode: maqām nikrīz (مقام نِكريز), family nikrīz, tonic rāst. Primary jins: jins nikrīz on rāst (I); secondary jins: jins nahāwand al-nawā on nawā (V). Ghammaz: nawā (V).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Nagriz in Classical form with Samai Thaqil rhythm featuring Qanun. Mood: Classical, Ornate, Noble, Atmospheric. Nagriz Qanun Sama'i Thaqil. Qanun solo in rare Maqam Nagriz with Sama'i Thaqil 10/8. Ornate microtonal slides on the raised 4th degree. 1950s Baghdad classical salon atmosphere.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Nagriz in Classical form with Samai Thaqil rhythm featuring Qanun. Mood: Classical, Ornate, Noble, Atmospheric. Nagriz Qanun Sama'i Thaqil. Qanun solo in rare Maqam Nagriz with Sama'i Thaqil 10/8. Ornate microtonal slides on the raised 4th degree. 1950s Baghdad classical salon atmosphere. Arabic mode: maqām nikrīz (مقام نِكريز), family nikrīz, tonic rāst. Primary jins: jins nikrīz on rāst (I); secondary jins: jins nahāwand al-nawā on nawā (V). Ghammaz: nawā (V).",
+  "tags": "nagriz, niqriz, qanun, samai-thaqil, 10-8, classical, 1950s-baghdad, salon, ornate, rare-maqam, iraqi-music, solo-iraqi-classical-maqam-sama-i-thaqil, iraq-baghdad-classical-salon-tradition-1950s-aesthetic, iqa-samai-thaqil, iraqi-maqam, arabic-traditional, maqam-nikriz, instrumental",
+  "tags_list": [
+    "nagriz",
+    "niqriz",
+    "qanun",
+    "samai-thaqil",
+    "10-8",
+    "classical",
+    "1950s-baghdad",
+    "salon",
+    "ornate",
+    "rare-maqam",
+    "iraqi-music",
+    "solo-iraqi-classical-maqam-sama-i-thaqil",
+    "iraq-baghdad-classical-salon-tradition-1950s-aesthetic",
+    "iqa-samai-thaqil",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "maqam-nikriz",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": false,
+    "quarter_tone_degrees": [],
+    "primary_jins": [
+      "jins nikrīz on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins nahāwand al-nawā on nawā (V)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      203.91,
+      315.64,
+      590.22,
+      701.96,
+      905.87,
+      1019.56
+    ],
+    "descending_cents_relative": [
+      1019.56,
+      905.87,
+      701.96,
+      590.22,
+      315.64,
+      203.91,
+      0.0
+    ],
+    "summary": "Arabic maqam intonation (maqām nikrīz) without quarter-tone neutral steps",
+    "matched_diarmaqar_ids": [
+      "maqam_nikriz"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_nikriz.scl"
+    ]
+  }
+}

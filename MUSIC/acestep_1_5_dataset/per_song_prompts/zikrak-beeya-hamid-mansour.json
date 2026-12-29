@@ -1,0 +1,31 @@
+{
+  "caption": "1980s Iraqi Orchestral Pop / Baghdadi Tarab in Maqam Kurd with microtonal Arabic intonation. Driven by a wahda baghdadi percussion groove at 95 BPM. Features Lush section of traditional Kamanjat (Arab violins) playing unison riffs (Lazimat). Sung by a warm, slightly husky, resonant baritone-tenor with high rhythmic agility in gilit baghdadi Iraqi Arabic with tahrir ornamentation, conveying \"haneen\" (deep yearning) and \"tarab\" (musical ecstasy).",
+  "bpm": 95,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 366,
+  "title_ar": "ذكراك بيه",
+  "artist_ar": "حميد منصور",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1980s Iraqi Orchestral Pop / Baghdadi Tarab in Maqam Kurd with microtonal Arabic intonation. Driven by a wahda baghdadi percussion groove at 95 BPM. Features Lush section of traditional Kamanjat (Arab violins) playing unison riffs (Lazimat). Sung by a warm, slightly husky, resonant baritone-tenor with high rhythmic agility in gilit baghdadi Iraqi Arabic with tahrir ornamentation, conveying \"haneen\" (deep yearning) and \"tarab\" (musical ecstasy).",
+      "lyrics": "[Intro]\n\n[Verse 1 - Kamanjat play short, punctuated fills (Lazimat) after \"\" and \"\", Deliver with earnest]\nقُرْبَكْ جَنَّةْ وبُعْدَكْ نَارْ\nأَبْعَدْ عَنَّكْ مُسْتَحِيلْ\nحَقْ گَلْبِي عَلِيكْ يَغَارْ\nمَا عِنْدِي غِيرَكْ بَدِيلْ\n\n[Chorus - Full ensemble swells, Chest-dominant, powerful]\nإِنْتَ حَبِيبِي\nإِنْتَ نَصِيبِي\nيَا حِلِمْ عُمْرِي الجَمِيلْ\n\n[Instrumental Break]\n\n[Verse 2]\nيَا أَغْلَى وأَجْمَلْ مَحْبُوبْ\nيَا شَمْعَةْ تْنَوِّرْ دَرْبِي\nصَدِّگْنِي مِنْكْ مَا أَتُوبْ\nإِنْتَ إِحْسَاسِي وحُبِّي\n\n[Chorus - Kamanjat and Qanun double the vocal melody, Most impassioned]\nإِنْتَ حَبِيبِي\nإِنْتَ نَصِيبِي\nيَا حِلِمْ عُمْرِي الجَمِيلْ",
+      "vocal_language": "ar",
+      "bpm": 95,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "maqam": "Saba",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Saba is the maqam of grief and profound sadness in Iraqi music. Its descending intervals and deep microtonal inflections make it the most emotionally heavy maqam, associated with lamentation and loss. In orchestral form, Saba expands into a grand, cinematic emotional landscape while retaining its essential microtonal character.",
+  "iqa": "Sama'i Thaqil 10/8",
+  "iqa_description": "A grand 10-beat compound Iraqi rhythmic cycle used in orchestral and large-ensemble maqam arrangements.",
+  "instruments": [
+    "Orchestral arrangement (strings, winds, percussion)"
+  ],
+  "style": "Orchestral Iraqi maqam arrangement",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Sorrowful",
+    "Grief-stricken",
+    "Lamenting",
+    "Deep"
+  ],
+  "tempo_feel": "Slow, meditative",
+  "recording_notes": "Recorded in orchestral iraqi maqam arrangement style.",
+  "caption": "Maqam Saba - Orchestral Lament. A Saba maqam performance featuring Orchestral arrangement. Character: sorrowful, grief-stricken. Recorded in orchestral iraqi maqam arrangement style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "saba",
+    "grief",
+    "sorrowful",
+    "lamentation",
+    "orchestral",
+    "symphonic",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: saba maqam training, orchestral arrangement timbre recognition, orchestral iraqi maqam arrangement.",
+  "clip_name": "Saba - Orchestral - Sorrowful - Orchestral"
+}

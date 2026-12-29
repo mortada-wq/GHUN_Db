@@ -1,0 +1,36 @@
+{
+  "maqam": "Bayati / Hijaz",
+  "maqam_family": "Santur — percussion-focus",
+  "maqam_description": "Second miniature Santur hammering piece — potentially in a different maqam or with different hammering patterns than Mini 1. Together, the two minis provide comparative Santur technique data across different melodic contexts.",
+  "iqa": "Hammering rhythm — Santur-driven",
+  "iqa_description": "Santur mezrab rhythm in a different melodic context than Mini 1.",
+  "instruments": [
+    "Santur (hammered dulcimer) — solo, technique focus"
+  ],
+  "style": "Santur technique mini — hammering focus 2",
+  "region": "Iraq — Santur tradition",
+  "mood": [
+    "Percussive",
+    "Shimmering",
+    "Technical",
+    "Varied character"
+  ],
+  "tempo_feel": "Medium to fast, hammering",
+  "recording_notes": "Mini piece focused on Santur hammering technique — format 2, comparative to Mini 1.",
+  "caption": "Santur Hammering Mini 2 — a second miniature Santur technique piece. Pairs with Mini 1 to provide comparative mezrab hammering data across different melodic contexts, expanding the AI model's understanding of Santur's versatile hammering character.",
+  "tags": [
+    "santur",
+    "hammering",
+    "mini",
+    "2",
+    "mezrab",
+    "technique",
+    "shimmering",
+    "comparative",
+    "hammered-dulcimer",
+    "solo"
+  ],
+  "lyrics": "",
+  "training_notes": "Use alongside Mini 1 for: comparative Santur technique, varied hammering patterns, maqam-to-maqam Santur variation.",
+  "clip_name": "Bayati Hijaz - Santur - Percussive - Classical (2)"
+}

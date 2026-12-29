@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic 1970s-1980s Iraqi Tarab vocal track in Maqam Dasht with microtonal Arabic intonation. Driven by a traditional 4/4 Iraqi Wahda percussion groove on darbuka, khashaba, and riq with Iraqi oud, qanun, nay flute, and unison Arabic violins. Features a warm, resonant Iraqi Tarab male vocal in colloquial Gilit Baghdadi dialect with expressive tahrir, captured with warm analog tape saturation.",
+  "bpm": 90,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 37,
+  "maqam": "Dasht",
+  "maqam_bucket": "lami_dasht",
+  "register": "fusha_maqam",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "218_Dasht - Hamid Al-Saadi - Classical Maqam - Maqam Dasht.mp3",
+  "slice_window_sec": [
+    271.5,
+    308.25
+  ],
+  "notes": "Hamed al-Saadi performing Maqam Dasht with Classical Arabic verses from Muhammad Sa'id al-Habbubi (second hemistich repeated once). Note: same vocal recording as lami_dasht_005 (different file encoding/MD5)."
+}

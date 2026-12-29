@@ -1,0 +1,85 @@
+{
+  "track_id": "121",
+  "split": "train",
+  "audio_path": "audio/train/121.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/121.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Lami",
+  "maqam_family": "Lami_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_lami"
+  ],
+  "iqa": "Muharrer",
+  "form": "Taqsim",
+  "instruments": [
+    "Buzuq"
+  ],
+  "lead_instrument": "buzuq",
+  "mood": "Ancient, Plaintive, Penetrating, Sorrowful, Unique",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "D maqām lāmī",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Lami in Taqsim form with Muharrer rhythm featuring Buzuq. Mood: Ancient, Plaintive, Penetrating, Sorrowful, Unique. A solo Buzuq taqsim in Maqam Lami from the Nasiriyah tradition. The long-necked Buzuq's penetrating, nasal string resonance gives Lami's ancient intervals a distinctive quality — a window into the deep southern Iraqi musical soul of one of Iraq's oldest cities. Arabic mode: maqām lāmī (مقام لامي), family kurd, tonic dūgāh. Primary jins: jins kurd on dūgāh (I); secondary jins: jins ḥijāz kār kurd al-nawā on nawā (IV). Ghammaz: nawā (IV).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Lami in Taqsim form with Muharrer rhythm featuring Buzuq. Mood: Ancient, Plaintive, Penetrating, Sorrowful, Unique. A solo Buzuq taqsim in Maqam Lami from the Nasiriyah tradition. The long-necked Buzuq's penetrating, nasal string resonance gives Lami's ancient intervals a distinctive quality — a window into the deep southern Iraqi musical soul of one of Iraq's oldest cities.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Lami in Taqsim form with Muharrer rhythm featuring Buzuq. Mood: Ancient, Plaintive, Penetrating, Sorrowful, Unique. A solo Buzuq taqsim in Maqam Lami from the Nasiriyah tradition. The long-necked Buzuq's penetrating, nasal string resonance gives Lami's ancient intervals a distinctive quality — a window into the deep southern Iraqi musical soul of one of Iraq's oldest cities. Arabic mode: maqām lāmī (مقام لامي), family kurd, tonic dūgāh. Primary jins: jins kurd on dūgāh (I); secondary jins: jins ḥijāz kār kurd al-nawā on nawā (IV). Ghammaz: nawā (IV).",
+  "tags": "nasiriyah, buzuq, lami, solo, taqsim, southern-iraq, ancient, plaintive, iraqi-unique, long-neck-lute, solo-buzuq-taqsim-nasiriyah-tradition, nasiriyah-southern-iraq, iqa-muharrer, iraqi-maqam, arabic-traditional, maqam-lami, instrumental",
+  "tags_list": [
+    "nasiriyah",
+    "buzuq",
+    "lami",
+    "solo",
+    "taqsim",
+    "southern-iraq",
+    "ancient",
+    "plaintive",
+    "iraqi-unique",
+    "long-neck-lute",
+    "solo-buzuq-taqsim-nasiriyah-tradition",
+    "nasiriyah-southern-iraq",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "maqam-lami",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": false,
+    "quarter_tone_degrees": [],
+    "primary_jins": [
+      "jins kurd on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins ḥijāz kār kurd al-nawā on nawā (IV)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      111.73,
+      294.13,
+      498.04,
+      611.61,
+      815.65,
+      996.09
+    ],
+    "descending_cents_relative": [
+      996.09,
+      815.65,
+      611.61,
+      498.04,
+      294.13,
+      111.73,
+      0.0
+    ],
+    "summary": "Arabic maqam intonation (maqām lāmī) without quarter-tone neutral steps",
+    "matched_diarmaqar_ids": [
+      "maqam_lami"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_lami.scl"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "caption": "1940s authentic Iraqi Tarab in Maqam Hujaz with microtonal Arabic intonation. Driven by a wahda percussion groove at 80 BPM. Features Classic Iraqi Takht ensemble. Sung by a female, mature, incredibly resonant and chest-dominant female vocal in baghdadi Iraqi Arabic with tahrir ornamentation, conveying overwhelming shajan and tarab.",
+  "bpm": 80,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 347,
+  "title_ar": "يا حمام النوح",
+  "artist_ar": "سليمة مراد",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1940s authentic Iraqi Tarab in Maqam Hujaz with microtonal Arabic intonation. Driven by a wahda percussion groove at 80 BPM. Features Classic Iraqi Takht ensemble. Sung by a female, mature, incredibly resonant and chest-dominant female vocal in baghdadi Iraqi Arabic with tahrir ornamentation, conveying overwhelming shajan and tarab.",
+      "lyrics": "[Intro]\n\n[Verse 1 - Deliver with profound Tarab and chest-voice]\nيَا حَمَامِ النُّوحْ مَا يَشْفِي الْعَلِيلْ\nلَا شُجُونِي تَزُولْ لَوْ دَمْعِي يَسِيلْ\nبِالسَّهَرْ وَالْقَهَرْ\nيَا حَمَامْ، بِالسَّهَرْ وَالْقَهَرْ\nخَلَّصْتِ الْعُمُرْ مَا نِنَالِ الْمَرَامْ\nيَا حَمَامْ، يَا حَمَامْ\n\n[Instrumental Break - Qanun takes a brief melodic lead, answered by the]\n\n[Verse 2 - Takht ensemble playing in unison with the vocal melody, Lean heavily into the lower]\nيَا حَمَامِ الدُّوحْ مَا يُفِيدِ النَّحِيبْ\nلَا تِخَلِّي غَيَّايْ وَانْطِرْ لِلسَّمِيرْ\nبِالسَّهَرْ وَالْقَهَرْ\nيَا حَمَامْ، بِالسَّهَرْ وَالْقَهَرْ\nخَلَّصْتِ الْعُمُرْ مَا نِنَالِ الْمَرَامْ\nيَا حَمَامْ، يَا حَمَامْ\n\n[Instrumental Break - Joza and Oud interplay, emphasizing the Hujaz augmented]\n\n[Chorus - Full ensemble swells behind the vocal]\nيَا حَمَامْ اَلله يِشْهَدْ وَالْبَشَرْ\nفَرْگَتِ الْمَحْبُوبْ لَحْزَانِي تِزِيدْ\nبِالسَّهَرْ وَالْقَهَرْ\nيَا حَمَامْ، بِالسَّهَرْ وَالْقَهَرْ\nخَلَّصْتِ الْعُمُرْ مَا نِنَالِ الْمَرَامْ\nيَا حَمَامْ، يَا حَمَامْ\n\n[Outro - Joza plays a final mournful cadenza descending to the]",
+      "vocal_language": "ar",
+      "bpm": 80,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

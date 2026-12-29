@@ -1,0 +1,36 @@
+{
+  "maqam": "Saba",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Saba is the maqam of grief and profound sadness in Iraqi music. On the Joza at mid-tempo, the bowed string's expressive slides and crying bow strokes give Saba's lamentation a more flowing, continuous quality — grief that moves rather than stands still.",
+  "iqa": "Mursal (free) — mid-tempo",
+  "iqa_description": "Free lamentation at mid-tempo (85 BPM). The Joza's expressive sliding ornaments create a flowing, melancholic grief — more continuous than the slow Ney version.",
+  "instruments": [
+    "Joza (Iraqi spike fiddle)"
+  ],
+  "style": "Solo Iraqi maqam lamentation",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Melancholic",
+    "Expressive",
+    "Lamenting",
+    "Flowing"
+  ],
+  "tempo_feel": "Mid-tempo — 85 BPM",
+  "recording_notes": "Joza solo lamentation in Maqam Saba. Mid-tempo at 85 BPM. Melancholic, expressive sliding ornamentation.",
+  "caption": "Saba Lament: Joza (Mid-Tempo). Joza solo lamentation in Maqam Saba at 85 BPM. Melancholic, expressive sliding ornamentation — grief in motion. Part of a three-tempo Saba lamentation series (Ney slow / Joza mid / Santur fast).",
+  "tags": [
+    "saba",
+    "joza",
+    "lamentation",
+    "mid-tempo",
+    "melancholic",
+    "expressive",
+    "grief",
+    "bayati-branch",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Saba maqam lamentation at mid-tempo, Joza bowed expression, sliding ornamentation, grief in motion.",
+  "clip_name": "Saba Lament_ Joza (Mid-Tempo)"
+}

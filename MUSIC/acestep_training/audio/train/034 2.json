@@ -1,0 +1,86 @@
+{
+  "track_id": "034",
+  "split": "train",
+  "audio_path": "audio/train/034.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/034.wav",
+  "duration_sec": 29.184,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0024,
+  "maqam": "Bayati",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_bayyat"
+  ],
+  "iqa": "Samai Darij",
+  "form": "Classical",
+  "instruments": [
+    "Qanun"
+  ],
+  "lead_instrument": "qanun",
+  "mood": "Longing, Emotional, Melancholic, Soulful",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "D maqām bayyāt",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati in Classical form with Samai Darij rhythm featuring Qanun. Mood: Longing, Emotional, Melancholic, Soulful. Authentic microtonal Arabic quarter-tone intonation. Iraqi Maqam Bayati - Qanun & Percussion. A Bayati maqam performance featuring Qanun. Character: longing, emotional. Recorded in iraqi bayati maqam performance style. Arabic mode: maqām bayyāt (مقام بَيّات), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins chahārgāh on chahārgāh (III). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Bayati in Classical form with Samai Darij rhythm featuring Qanun. Mood: Longing, Emotional, Melancholic, Soulful. Authentic microtonal Arabic quarter-tone intonation. Iraqi Maqam Bayati - Qanun & Percussion. A Bayati maqam performance featuring Qanun. Character: longing, emotional. Recorded in iraqi bayati maqam performance style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Bayati in Classical form with Samai Darij rhythm featuring Qanun. Mood: Longing, Emotional, Melancholic, Soulful. Authentic microtonal Arabic quarter-tone intonation. Iraqi Maqam Bayati - Qanun & Percussion. A Bayati maqam performance featuring Qanun. Character: longing, emotional. Recorded in iraqi bayati maqam performance style. Arabic mode: maqām bayyāt (مقام بَيّات), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins chahārgāh on chahārgāh (III). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "tags": "bayati, longing, emotional, classical, qanun, iraqi-music, maqam, iraqi-bayati-maqam-performance, iraq-classical-maqam-tradition, iqa-samai-darij, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-bayyat, instrumental",
+  "tags_list": [
+    "bayati",
+    "longing",
+    "emotional",
+    "classical",
+    "qanun",
+    "iraqi-music",
+    "maqam",
+    "iraqi-bayati-maqam-performance",
+    "iraq-classical-maqam-tradition",
+    "iqa-samai-darij",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-bayyat",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)"
+    ],
+    "primary_jins": [
+      "jins bayyāt on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins chahārgāh on chahārgāh (III)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      152.95,
+      294.13,
+      498.04,
+      701.96,
+      815.65,
+      996.09
+    ],
+    "descending_cents_relative": [
+      996.09,
+      815.65,
+      701.96,
+      498.04,
+      294.13,
+      152.95,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām bayyāt): neutral/quarter-tone degrees segāh (E-b3, -49.0c)",
+    "matched_diarmaqar_ids": [
+      "maqam_bayyat"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_bayyat.scl"
+    ]
+  }
+}

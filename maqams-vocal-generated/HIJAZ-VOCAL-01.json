@@ -1,0 +1,13 @@
+{
+  "maqam": "Hijaz",
+  "family_variant": "Hijaz",
+  "clip_id": "HIJAZ-VOCAL-01",
+  "seed": 9903,
+  "model": "models/lyria-3.5",
+  "prompt": "Generate ONE vocal Arabic maqam clip. Length: 45–130 seconds. Classical Iraqi vocal style (Mawwal). Dramatic and emotive Hijaz. Accompanied by takht ensemble. Clear maqam identity, traditional qafla ending.",
+  "text_notes": "[[Vocal Mawwal Performance]]",
+  "duration_generation_sec": 70.45,
+  "split": "train",
+  "take_group": null,
+  "caption": "Iraqi Maqam Hijaz vocal performance (Mawwal) with traditional Takht accompaniment. Intense and dramatic emotional delivery."
+}

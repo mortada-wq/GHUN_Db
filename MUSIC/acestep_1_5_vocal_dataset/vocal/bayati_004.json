@@ -1,0 +1,21 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a iraqi rumba percussion groove at 102 BPM. Features Qanun (providing rippling arpeggios), acoustic Oud, and Nay (playing responsive fills/Lazimat). Sung by a youthful, velvety, lyric tenor in baghdadi Iraqi Arabic with shajan ornamentation, conveying an interplay between \"farah\" (joy/elation) and \"shajan\".",
+  "bpm": 102,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 34,
+  "maqam": "Bayati",
+  "maqam_bucket": "bayati",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "318_Bayati - Qahtan Al-Attar - Iraqi Song - الفرح جنحانه عشرة.mp3",
+  "slice_window_sec": [
+    90.0,
+    124.0
+  ],
+  "notes": "Qahtan Al-Attar (Bayati), Iraqi ammiyya. Candidate lyrics were shifted from bayati_003; actual audio sings 'على جرف الليل الليلة تاني / والهوى المر بي وافي / ومر خيالك چف حرير ذاب على عيوني' with native Iraqi چ."
+}

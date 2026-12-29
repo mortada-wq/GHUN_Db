@@ -1,0 +1,31 @@
+{
+  "caption": "1980s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a chobi percussion groove at 105 BPM. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Features a silky, nostalgic Iraqi tenor-baritone vocal with melodic warmth in iraqi gilit Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 105,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 398,
+  "title_ar": "زغيرون",
+  "artist_ar": "سعدون جابر",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1980s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a chobi percussion groove at 105 BPM. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Features a silky, nostalgic Iraqi tenor-baritone vocal with melodic warmth in iraqi gilit Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Intro]\n\n[Chorus - Strings drop to quiet, sustained drones, Deliver with deep]\nزْغَيْرُونْ يَا بَعْدَ أَهْلَنَا\nوِبْفُرَاگَكْ شْلُونْ\nنِذْرِينْ لَخَيِّطْ عُيُونِي\nلَمَّنْ يِرْجَعُونْ\n\n[Instrumental Break]\n\n[Verse 2 - Phrasing should feel conversational yet]\nوِينِكْ يَمْدَلَّلْ وِينِكْ\nمَا إِلِكْ بِينَا\nيَا بَعْدَ هَلْنَا يَا بَهْ\nصَبْرَكْ عَلِينَا\n\n[Chorus - Full orchestra returns, Maximum vocal weight and]\nيَا رِيتْ بِضْلُوعِي أَضُمَّكْ\nوِبْنُصِّ العُيُونْ\nزْغَيْرُونْ يَا بَعْدَ أَهْلَنَا\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 105,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

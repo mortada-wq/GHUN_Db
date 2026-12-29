@@ -1,0 +1,39 @@
+{
+  "maqam": "Rast",
+  "maqam_family": "Rast branch",
+  "maqam_description": "Maqam Rast is the foundational maqam of Arabic-Persian music, built on a balanced scale that produces a warm, dignified, and noble character. It is considered the mother of all maqamat.",
+  "iqa": "Slow Wahda / Free",
+  "iqa_description": "A slow, meditative 4/4 pulse or entirely free rhythm allowing deep emotional expression.",
+  "instruments": [
+    "Oud (short-neck lute)",
+    "Violin",
+    "Qanun (zither)",
+    "Riq (frame drum)"
+  ],
+  "style": "Iraqi Rast maqam performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Meditative",
+    "Still",
+    "Warm",
+    "Dignified",
+    "Balanced"
+  ],
+  "tempo_feel": "Slow, meditative",
+  "recording_notes": "Recorded in iraqi rast maqam performance style.",
+  "caption": "Iraqi Maqam Rast - Meditative Strings. A Rast maqam performance featuring Oud. Character: meditative, still. Recorded in iraqi rast maqam performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "rast",
+    "foundational",
+    "warm",
+    "classical",
+    "strings",
+    "ensemble",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: rast maqam training, oud timbre recognition, iraqi rast maqam performance.",
+  "clip_name": "Rast - Takht Ensemble - Meditative - Taqsim"
+}

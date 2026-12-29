@@ -1,0 +1,21 @@
+! maqam_rawnaq_nama.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām rawnaq namā (مقام رَونَق نَما)
+! Family: awj ʾārāʾ (al-Shawwā) | Tonic: ʿirāq
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām rawnaq namā (ʿirāq) - Allami 2025 - DiArMaqAr
+ 9
+!
+ 141.234051
+ 456.875338
+ 498.097144
+ 639.279050
+ 731.457767
+ 843.189052
+ 1047.099054
+ 1160.792078
+ 2/1

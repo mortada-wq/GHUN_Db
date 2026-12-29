@@ -1,0 +1,43 @@
+{
+  "maqam": "Arwah",
+  "maqam_family": "Sikah branch",
+  "maqam_description": "Maqam Arwah ('Spirits/Souls') is one of the rarest and most ethereal Iraqi maqamat. In full ensemble context with slow Wahda, it takes on a sacred processional quality — the Joza carries the haunting melody while percussion remains subdued, evoking a ceremonial atmosphere.",
+  "iqa": "Slow Wahda 4/4",
+  "iqa_description": "Slow Wahda 4/4 at low dynamic. Naqqarat and Riqq are subdued, providing a soft pulse beneath the Joza's haunting melodic line — creating a sacred processional feel.",
+  "instruments": [
+    "Santur (hammered dulcimer)",
+    "Joza (Iraqi spike fiddle)",
+    "Riqq (small frame drum)",
+    "Naqqarat (small kettle drums)"
+  ],
+  "style": "Full Chalghi Baghdadi ensemble — sacred processional",
+  "region": "Iraq — Baghdad classical tradition",
+  "mood": [
+    "Sacred",
+    "Processional",
+    "Haunting",
+    "Ceremonial"
+  ],
+  "tempo_feel": "Slow, processional",
+  "recording_notes": "Full Chalghi Baghdadi ensemble in Maqam Arwah. Slow Wahda 4/4. Joza leads the melodic line. Sacred ceremony atmosphere.",
+  "caption": "Arwah: Sacred Processional. Full Chalghi Baghdadi ensemble (Santur, Joza, Riqq, Naqqarat) in Maqam Arwah with a slow Wahda 4/4 pulse. Sacred, processional atmosphere with Joza carrying the haunting melody. Ideal for training AI on rare Iraqi maqam ensemble performance.",
+  "tags": [
+    "arwah",
+    "chalghi",
+    "ensemble",
+    "santur",
+    "joza",
+    "riqq",
+    "naqqarat",
+    "wahda",
+    "sacred",
+    "processional",
+    "sikah-branch",
+    "rare-maqam",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Arwah maqam training, Chalghi Baghdadi ensemble, sacred processional style, slow Wahda rhythmic cycle.",
+  "clip_name": "Arwah_ Sacred Processional (Full Ensemble)"
+}

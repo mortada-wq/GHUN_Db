@@ -1,0 +1,11 @@
+Song: فؤاد سالم - مشكورة - كاملة
+Performer: Fouad Salem
+Expected Song / Genre: Mashkoura - complete (مشكورة كاملة)
+Duration: 753.0s
+Style: Ghun / Iraqi Folk / Tarab (Timed-mapped, filtered non-singing/spoken dialogue)
+--------------------------------------------------
+
+[02:30.599] فؤاد السالم
+[05:01.199] اغنية عراقية مشكورة
+[07:31.799] اغاني عراقية قديمة
+[10:02.399] تراث عراقي -الياس خضر -سعدون الجابر

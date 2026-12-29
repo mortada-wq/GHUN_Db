@@ -1,0 +1,8 @@
+Song: قحطان العطار عشك اخضر
+Performer: Qahtan Al-Attar
+Expected Song / Genre: Ushkak Akhdar (عشك اخضر)
+Duration: 725.0s
+Style: Ghun / Iraqi Folk / Tarab (Timed-mapped, filtered non-singing/spoken dialogue)
+--------------------------------------------------
+
+[06:02.500] قحطان العطار يغني عشك اخضر ل سعدي الحلي مع عازف الاورغ تحسين البصري

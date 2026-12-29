@@ -1,0 +1,21 @@
+{
+  "caption": "1990s Iraqi Orchestral Tarab / Ughniya in Maqam Kurd with microtonal Arabic intonation. Driven by a maqsum iraqi percussion groove at 98 BPM. Features Large, lush string section (Violins, Violas, Cello) playing in unison with rich vibrato. Sung by a robust, highly resonant, slightly raspy dramatic tenor in gilit baghdadi Iraqi Arabic with tahrir_zalagat ornamentation, conveying kibriya' (proud finality) masking deep vulnerability.",
+  "bpm": 98,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 40,
+  "maqam": "Kurd",
+  "maqam_bucket": "kurd_nahawand",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 95.7,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "358_Kurd - Riyadh Ahmed - Iraqi Song - آن الأوان.mp3",
+  "slice_window_sec": [
+    65.0,
+    105.0
+  ],
+  "notes": "Iraqi colloquial (Riyadh Ahmed - An al-Awan). Clip starts on '...صابي' (اعصابي), includes instrumental interlude 00:13-00:33, and cuts off mid-phrase at 00:40 on 'يا دل يريد...'."
+}

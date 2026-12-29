@@ -1,0 +1,2097 @@
+{
+  "schema_version": "iraqi_song_lyrics_alignment_v1",
+  "status": "auto_time_mapped_needs_review",
+  "source_media_file": "Ya Sukkari Ya Asali - Afeefa Iskandar - 003.mp3",
+  "track": {
+    "order": "003",
+    "title_english": "Ya Sukkari Ya Asali",
+    "singer_english": "Afeefa Iskandar",
+    "title_arabic": "",
+    "singer_arabic": "",
+    "language": "Arabic",
+    "dialect": "Iraqi Arabic",
+    "script_policy": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text.",
+    "copyright_note": "Fill only from an authorized transcription/source or your own transcription from the recording."
+  },
+  "global_musical_metadata": {
+    "bpm": null,
+    "rhythm": "",
+    "maqam_or_key": "",
+    "poetic_meter": "",
+    "ticks_per_beat": 480,
+    "time_signature": "4/4"
+  },
+  "sections": [
+    {
+      "section_id": "section_001",
+      "tag": "[Intro]",
+      "start": "00:00.000",
+      "end": "00:28.580",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_002",
+      "tag": "[Vocal]",
+      "start": "00:28.580",
+      "end": "01:27.960",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_001",
+          "start": "00:28.580",
+          "end": "00:34.520",
+          "lyrics_arabic": "يا سكري يا عسلي يا درتي يا ذهبي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "00:28.580",
+              "end": "00:29.260",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سكري",
+              "start": "00:29.260",
+              "end": "00:30.160",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "00:30.160",
+              "end": "00:30.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عسلي",
+              "start": "00:30.700",
+              "end": "00:31.640",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "00:31.640",
+              "end": "00:32.160",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "درتي",
+              "start": "00:32.160",
+              "end": "00:33.060",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "00:33.060",
+              "end": "00:33.640",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذهبي",
+              "start": "00:33.640",
+              "end": "00:34.520",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_002",
+          "start": "00:34.520",
+          "end": "00:40.400",
+          "lyrics_arabic": "[غير واضح] يا ديدتي لا تضغب من غضب",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "[غير واضح]",
+              "start": "00:34.520",
+              "end": "00:35.240",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "00:35.240",
+              "end": "00:36.020",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ديدتي",
+              "start": "00:36.020",
+              "end": "00:37.540",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لا",
+              "start": "00:37.540",
+              "end": "00:38.060",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تضغب",
+              "start": "00:38.060",
+              "end": "00:38.960",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "من",
+              "start": "00:38.960",
+              "end": "00:39.520",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "غضب",
+              "start": "00:39.520",
+              "end": "00:40.400",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_003",
+          "start": "00:40.400",
+          "end": "00:43.360",
+          "lyrics_arabic": "يا سكري يا عسلي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "00:40.400",
+              "end": "00:40.840",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سكري",
+              "start": "00:40.840",
+              "end": "00:42.160",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "00:42.160",
+              "end": "00:42.580",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عسلي",
+              "start": "00:42.580",
+              "end": "00:43.360",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_004",
+          "start": "00:43.360",
+          "end": "00:49.260",
+          "lyrics_arabic": "يا سكري يا عسلي يا درتي يا ذهبي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "00:43.360",
+              "end": "00:43.900",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سكري",
+              "start": "00:43.900",
+              "end": "00:44.960",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "00:44.960",
+              "end": "00:45.400",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عسلي",
+              "start": "00:45.400",
+              "end": "00:46.380",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "00:46.380",
+              "end": "00:46.840",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "درتي",
+              "start": "00:46.840",
+              "end": "00:47.880",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "00:47.880",
+              "end": "00:48.360",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذهبي",
+              "start": "00:48.360",
+              "end": "00:49.260",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_005",
+          "start": "00:49.260",
+          "end": "00:52.240",
+          "lyrics_arabic": "يا سكري يا عزلي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "00:49.260",
+              "end": "00:49.740",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سكري",
+              "start": "00:49.740",
+              "end": "00:50.760",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "00:50.760",
+              "end": "00:51.280",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عزلي",
+              "start": "00:51.280",
+              "end": "00:52.240",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_006",
+          "start": "00:52.240",
+          "end": "00:55.260",
+          "lyrics_arabic": "يا دولتي يا مهبي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "00:52.240",
+              "end": "00:52.740",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "دولتي",
+              "start": "00:52.740",
+              "end": "00:53.760",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "00:53.760",
+              "end": "00:54.340",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مهبي",
+              "start": "00:54.340",
+              "end": "00:55.260",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_007",
+          "start": "00:55.260",
+          "end": "00:58.220",
+          "lyrics_arabic": "لله يا سيدتي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "لله",
+              "start": "00:55.260",
+              "end": "00:56.320",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "00:56.320",
+              "end": "00:56.800",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سيدتي",
+              "start": "00:56.800",
+              "end": "00:58.220",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_008",
+          "start": "00:58.220",
+          "end": "01:01.080",
+          "lyrics_arabic": "لترضبي للغضب",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "لترضبي",
+              "start": "00:58.220",
+              "end": "00:59.800",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "للغضب",
+              "start": "00:59.800",
+              "end": "01:01.080",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_009",
+          "start": "01:01.080",
+          "end": "01:04.180",
+          "lyrics_arabic": "يا سكري يا عزلي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "01:01.080",
+              "end": "01:01.580",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سكري",
+              "start": "01:01.580",
+              "end": "01:02.760",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:02.760",
+              "end": "01:03.300",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عزلي",
+              "start": "01:03.300",
+              "end": "01:04.180",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_010",
+          "start": "01:09.620",
+          "end": "01:13.280",
+          "lyrics_arabic": "فإن عزكم رسولي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "فإن",
+              "start": "01:09.620",
+              "end": "01:11.020",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عزكم",
+              "start": "01:11.020",
+              "end": "01:11.980",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "رسولي",
+              "start": "01:11.980",
+              "end": "01:13.280",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_011",
+          "start": "01:13.280",
+          "end": "01:16.100",
+          "lyrics_arabic": "فاستمعي واقتريني",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "فاستمعي",
+              "start": "01:13.280",
+              "end": "01:14.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "واقتريني",
+              "start": "01:14.700",
+              "end": "01:16.100",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_012",
+          "start": "01:16.100",
+          "end": "01:19.180",
+          "lyrics_arabic": "فإن عزكم رسولي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "فإن",
+              "start": "01:16.100",
+              "end": "01:16.960",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عزكم",
+              "start": "01:16.960",
+              "end": "01:17.920",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "رسولي",
+              "start": "01:17.920",
+              "end": "01:19.180",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_013",
+          "start": "01:19.260",
+          "end": "01:25.220",
+          "lyrics_arabic": "فاستمعي وعمتريبي ان خصياني على ببي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "فاستمعي",
+              "start": "01:19.260",
+              "end": "01:20.740",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وعمتريبي",
+              "start": "01:20.740",
+              "end": "01:22.080",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ان",
+              "start": "01:22.080",
+              "end": "01:22.740",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "خصياني",
+              "start": "01:22.740",
+              "end": "01:24.080",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "على",
+              "start": "01:24.080",
+              "end": "01:24.580",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ببي",
+              "start": "01:24.580",
+              "end": "01:25.220",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_014",
+          "start": "01:25.220",
+          "end": "01:27.960",
+          "lyrics_arabic": "منكم راقب [غير واضح]",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "منكم",
+              "start": "01:25.220",
+              "end": "01:25.920",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "راقب",
+              "start": "01:25.920",
+              "end": "01:26.860",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "[غير واضح]",
+              "start": "01:26.860",
+              "end": "01:27.960",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_003",
+      "tag": "[Untranscribed]",
+      "start": "01:27.960",
+      "end": "01:34.260",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_004",
+      "tag": "[Vocal]",
+      "start": "01:34.260",
+      "end": "02:03.700",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_015",
+          "start": "01:34.260",
+          "end": "01:39.960",
+          "lyrics_arabic": "من الله يا جيدك لك الصابي من مغضي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "من",
+              "start": "01:34.260",
+              "end": "01:34.380",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الله",
+              "start": "01:34.380",
+              "end": "01:34.960",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:34.960",
+              "end": "01:35.440",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "جيدك",
+              "start": "01:35.440",
+              "end": "01:36.740",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لك",
+              "start": "01:36.740",
+              "end": "01:37.580",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الصابي",
+              "start": "01:37.580",
+              "end": "01:38.480",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "من",
+              "start": "01:38.480",
+              "end": "01:38.940",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مغضي",
+              "start": "01:38.940",
+              "end": "01:39.960",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_016",
+          "start": "01:39.960",
+          "end": "01:42.660",
+          "lyrics_arabic": "يا سكري يا عسلي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "01:39.960",
+              "end": "01:40.340",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سكري",
+              "start": "01:40.340",
+              "end": "01:41.560",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:41.560",
+              "end": "01:42.080",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عسلي",
+              "start": "01:42.080",
+              "end": "01:42.660",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_017",
+          "start": "01:42.660",
+          "end": "01:45.760",
+          "lyrics_arabic": "يا سكري يا عسلي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "01:42.660",
+              "end": "01:43.220",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سكري",
+              "start": "01:43.220",
+              "end": "01:44.320",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:44.320",
+              "end": "01:44.800",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عسلي",
+              "start": "01:44.800",
+              "end": "01:45.760",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_018",
+          "start": "01:45.760",
+          "end": "01:54.720",
+          "lyrics_arabic": "يا ذرتي يا ذهبي يا ذكري يا عزلي يا ذرتي يا ذهبي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "01:45.760",
+              "end": "01:46.220",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذرتي",
+              "start": "01:46.220",
+              "end": "01:47.300",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:47.300",
+              "end": "01:47.820",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذهبي",
+              "start": "01:47.820",
+              "end": "01:48.720",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:48.720",
+              "end": "01:49.180",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذكري",
+              "start": "01:49.180",
+              "end": "01:50.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:50.200",
+              "end": "01:50.800",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عزلي",
+              "start": "01:50.800",
+              "end": "01:51.720",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:51.720",
+              "end": "01:52.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذرتي",
+              "start": "01:52.200",
+              "end": "01:53.300",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:53.300",
+              "end": "01:53.780",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذهبي",
+              "start": "01:53.780",
+              "end": "01:54.720",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_019",
+          "start": "01:54.720",
+          "end": "02:03.700",
+          "lyrics_arabic": "لله يا سيدتي لقرقبي من غضبي يا ذكري يا عزلي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "لله",
+              "start": "01:54.720",
+              "end": "01:55.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:55.500",
+              "end": "01:56.220",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سيدتي",
+              "start": "01:56.220",
+              "end": "01:57.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لقرقبي",
+              "start": "01:57.700",
+              "end": "01:59.300",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "من",
+              "start": "01:59.300",
+              "end": "01:59.680",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "غضبي",
+              "start": "01:59.680",
+              "end": "02:00.620",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "02:00.620",
+              "end": "02:01.080",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذكري",
+              "start": "02:01.080",
+              "end": "02:02.280",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "02:02.280",
+              "end": "02:02.840",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عزلي",
+              "start": "02:02.840",
+              "end": "02:03.700",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_005",
+      "tag": "[Untranscribed]",
+      "start": "02:03.700",
+      "end": "02:09.780",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_006",
+      "tag": "[Vocal]",
+      "start": "02:09.780",
+      "end": "04:03.000",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_020",
+          "start": "02:09.780",
+          "end": "02:21.780",
+          "lyrics_arabic": "لتيأتي والطابري لوصلنا والتقيمي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "لتيأتي",
+              "start": "02:09.780",
+              "end": "02:11.180",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "والطابري",
+              "start": "02:11.180",
+              "end": "02:12.580",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لوصلنا",
+              "start": "02:12.580",
+              "end": "02:14.220",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "والتقيمي",
+              "start": "02:14.220",
+              "end": "02:21.780",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_021",
+          "start": "02:21.780",
+          "end": "02:27.560",
+          "lyrics_arabic": "قيادنا الحقوقنا من أفكم من هربي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "قيادنا",
+              "start": "02:21.780",
+              "end": "02:23.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الحقوقنا",
+              "start": "02:23.200",
+              "end": "02:24.720",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "من",
+              "start": "02:24.720",
+              "end": "02:25.300",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أفكم",
+              "start": "02:25.300",
+              "end": "02:26.120",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "من",
+              "start": "02:26.120",
+              "end": "02:26.740",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "هربي",
+              "start": "02:26.740",
+              "end": "02:27.560",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_022",
+          "start": "02:27.560",
+          "end": "02:33.560",
+          "lyrics_arabic": "قيادنا المفوقنا من أفكم من عربي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "قيادنا",
+              "start": "02:27.560",
+              "end": "02:29.140",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "المفوقنا",
+              "start": "02:29.140",
+              "end": "02:30.740",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "من",
+              "start": "02:30.740",
+              "end": "02:31.320",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أفكم",
+              "start": "02:31.320",
+              "end": "02:32.080",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "من",
+              "start": "02:32.080",
+              "end": "02:32.760",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عربي",
+              "start": "02:32.760",
+              "end": "02:33.560",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_023",
+          "start": "02:33.560",
+          "end": "02:39.580",
+          "lyrics_arabic": "والله يا سيدتي لنصابي من أغربي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "والله",
+              "start": "02:33.560",
+              "end": "02:34.440",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "02:34.440",
+              "end": "02:35.100",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سيدتي",
+              "start": "02:35.100",
+              "end": "02:36.560",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لنصابي",
+              "start": "02:36.560",
+              "end": "02:38.240",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "من",
+              "start": "02:38.240",
+              "end": "02:38.720",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أغربي",
+              "start": "02:38.720",
+              "end": "02:39.580",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_024",
+          "start": "02:39.580",
+          "end": "02:45.500",
+          "lyrics_arabic": "ويا سكري يا عسلي يا سكري يا عسلي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "ويا",
+              "start": "02:39.580",
+              "end": "02:40.040",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سكري",
+              "start": "02:40.040",
+              "end": "02:41.260",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "02:41.260",
+              "end": "02:41.780",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عسلي",
+              "start": "02:41.780",
+              "end": "02:42.420",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "02:42.420",
+              "end": "02:43.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سكري",
+              "start": "02:43.000",
+              "end": "02:44.040",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "02:44.040",
+              "end": "02:44.580",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عسلي",
+              "start": "02:44.580",
+              "end": "02:45.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_025",
+          "start": "02:45.500",
+          "end": "02:48.460",
+          "lyrics_arabic": "يا ذرة يا ههبي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "02:45.500",
+              "end": "02:46.040",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذرة",
+              "start": "02:46.040",
+              "end": "02:46.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "02:46.700",
+              "end": "02:47.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ههبي",
+              "start": "02:47.500",
+              "end": "02:48.460",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_026",
+          "start": "02:48.460",
+          "end": "02:54.380",
+          "lyrics_arabic": "يا سكري يا عسلي يا ذرة يا ههبي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "02:48.460",
+              "end": "02:48.920",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سكري",
+              "start": "02:48.920",
+              "end": "02:49.980",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "02:49.980",
+              "end": "02:50.460",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عسلي",
+              "start": "02:50.460",
+              "end": "02:51.400",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "02:51.400",
+              "end": "02:51.920",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ذرة",
+              "start": "02:51.920",
+              "end": "02:52.740",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "02:52.740",
+              "end": "02:53.380",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ههبي",
+              "start": "02:53.380",
+              "end": "02:54.380",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_027",
+          "start": "02:54.380",
+          "end": "03:00.340",
+          "lyrics_arabic": "لله يا سيدتي لقرضني بالغضب",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "لله",
+              "start": "02:54.380",
+              "end": "02:55.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "02:55.500",
+              "end": "02:55.980",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سيدتي",
+              "start": "02:55.980",
+              "end": "02:57.400",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لقرضني",
+              "start": "02:57.400",
+              "end": "02:59.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بالغضب",
+              "start": "02:59.000",
+              "end": "03:00.340",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_028",
+          "start": "03:00.340",
+          "end": "03:03.340",
+          "lyrics_arabic": "[غير واضح] عسلي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "[غير واضح]",
+              "start": "03:00.340",
+              "end": "03:02.020",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عسلي",
+              "start": "03:02.020",
+              "end": "03:03.340",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_029",
+          "start": "03:09.100",
+          "end": "03:15.500",
+          "lyrics_arabic": "مباد هذا الحب لا يسال بي في تعابي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مباد",
+              "start": "03:09.100",
+              "end": "03:10.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "هذا",
+              "start": "03:10.500",
+              "end": "03:11.120",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الحب",
+              "start": "03:11.120",
+              "end": "03:11.960",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لا",
+              "start": "03:11.960",
+              "end": "03:12.420",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يسال",
+              "start": "03:12.420",
+              "end": "03:13.460",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بي",
+              "start": "03:13.460",
+              "end": "03:14.120",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "في",
+              "start": "03:14.120",
+              "end": "03:14.440",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تعابي",
+              "start": "03:14.440",
+              "end": "03:15.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_030",
+          "start": "03:15.500",
+          "end": "03:21.440",
+          "lyrics_arabic": "مبادو هذا المثيل يزال بي في ناعدي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مبادو",
+              "start": "03:15.500",
+              "end": "03:16.680",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "هذا",
+              "start": "03:16.680",
+              "end": "03:17.380",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "المثيل",
+              "start": "03:17.380",
+              "end": "03:18.220",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يزال",
+              "start": "03:18.220",
+              "end": "03:19.420",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بي",
+              "start": "03:19.420",
+              "end": "03:20.160",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "في",
+              "start": "03:20.160",
+              "end": "03:20.460",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ناعدي",
+              "start": "03:20.460",
+              "end": "03:21.440",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_031",
+          "start": "03:21.440",
+          "end": "03:33.200",
+          "lyrics_arabic": "أمتي وأمتي آيماً [غير واضح] في مصربي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "أمتي",
+              "start": "03:21.440",
+              "end": "03:22.340",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وأمتي",
+              "start": "03:22.340",
+              "end": "03:23.260",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "آيماً",
+              "start": "03:23.260",
+              "end": "03:24.740",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "[غير واضح]",
+              "start": "03:24.740",
+              "end": "03:31.740",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "في",
+              "start": "03:31.740",
+              "end": "03:32.360",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مصربي",
+              "start": "03:32.360",
+              "end": "03:33.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_032",
+          "start": "03:33.200",
+          "end": "03:36.040",
+          "lyrics_arabic": "لله يا سيدتي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "لله",
+              "start": "03:33.200",
+              "end": "03:34.260",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "03:34.260",
+              "end": "03:34.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سيدتي",
+              "start": "03:34.700",
+              "end": "03:36.040",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_033",
+          "start": "03:36.040",
+          "end": "03:39.040",
+          "lyrics_arabic": "سنطوري من غربي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "سنطوري",
+              "start": "03:36.040",
+              "end": "03:37.780",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "من",
+              "start": "03:37.780",
+              "end": "03:38.280",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "غربي",
+              "start": "03:38.280",
+              "end": "03:39.040",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_034",
+          "start": "03:39.040",
+          "end": "03:42.020",
+          "lyrics_arabic": "ويا سكري يا عسلي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "ويا",
+              "start": "03:39.040",
+              "end": "03:39.540",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سكري",
+              "start": "03:39.540",
+              "end": "03:40.820",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "03:40.820",
+              "end": "03:41.260",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عسلي",
+              "start": "03:41.260",
+              "end": "03:42.020",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_035",
+          "start": "03:42.020",
+          "end": "03:45.060",
+          "lyrics_arabic": "يا سكري يا عسلي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "03:42.020",
+              "end": "03:42.540",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سكري",
+              "start": "03:42.540",
+              "end": "03:43.620",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "03:43.620",
+              "end": "03:44.060",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عسلي",
+              "start": "03:44.060",
+              "end": "03:45.060",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_036",
+          "start": "03:45.060",
+          "end": "03:48.040",
+          "lyrics_arabic": "يا درتي يا مهبي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "03:45.060",
+              "end": "03:45.520",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "درتي",
+              "start": "03:45.520",
+              "end": "03:46.560",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "03:46.560",
+              "end": "03:47.120",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مهبي",
+              "start": "03:47.120",
+              "end": "03:48.040",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_037",
+          "start": "03:53.680",
+          "end": "03:57.020",
+          "lyrics_arabic": "لله يا سيدتي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "لله",
+              "start": "03:53.680",
+              "end": "03:55.080",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "03:55.080",
+              "end": "03:55.580",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سيدتي",
+              "start": "03:55.580",
+              "end": "03:57.020",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_038",
+          "start": "03:57.020",
+          "end": "03:59.980",
+          "lyrics_arabic": "لا ترضبي بترضبي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "لا",
+              "start": "03:57.020",
+              "end": "03:57.520",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ترضبي",
+              "start": "03:57.520",
+              "end": "03:58.560",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بترضبي",
+              "start": "03:58.560",
+              "end": "03:59.980",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_039",
+          "start": "03:59.980",
+          "end": "04:03.000",
+          "lyrics_arabic": "إذن كري عدلي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "إذن",
+              "start": "03:59.980",
+              "end": "04:00.820",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "كري",
+              "start": "04:00.820",
+              "end": "04:01.620",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عدلي",
+              "start": "04:01.620",
+              "end": "04:03.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_007",
+      "tag": "[Untranscribed]",
+      "start": "04:03.000",
+      "end": "04:03.763",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    }
+  ],
+  "notes": {
+    "step_1_structural_prosodic_segmentation": "Break the track into explicit sections such as [Intro], [Mawal], [المذهب], [الكوبليه], [Chorus], and [Instrumental]. Add bpm, rhythm, maqam/key, and poetic meter for each section.",
+    "step_2_time_aligned_formatting": "Replace placeholder times with exact MM:SS.ms start/end timestamps at section, line, and word level.",
+    "step_3_phonetic_dialect_normalization": "Keep lyric text in Arabic script. Use Iraqi dialect mappings such as گ or چ only when they match the sung pronunciation.",
+    "step_4_vocal_performance_directives": "Annotate non-lyrical vocal traits such as [Mawal], [Tahrir], [Ad-lib], breath, vocal texture, and energy shifts.",
+    "step_5_grid_validation_daw_export": "After timing is complete, export markers_with_lines.mid or a CSV cue sheet synced to bpm/ticks_per_beat and validate in a DAW.",
+    "audio_alignment": "Offline Whisper draft from the recording. Word and line timings are model estimates; unclear words are flagged, and untranscribed gaps may contain music or missed vocals. Dialect, section labels, full coverage, and beat grid have not been verified."
+  },
+  "daw_export": {
+    "markers_csv_file": "Ya Sukkari Ya Asali - Afeefa Iskandar - 003.mp3.markers.csv",
+    "markers_midi_file": "Ya Sukkari Ya Asali - Afeefa Iskandar - 003.mp3.markers_with_lines.mid",
+    "validation_status": "not_started"
+  }
+}

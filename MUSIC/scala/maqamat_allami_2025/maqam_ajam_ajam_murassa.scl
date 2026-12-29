@@ -1,0 +1,22 @@
+! maqam_ajam_ajam_murassa.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām ʿajam/ʿajam muraṣṣaʿ (مقام عَجَم/عَجَم مُرَصَّع)
+! Family: bayyāt | Tonic: dūgāh
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām ʿajam/ʿajam muraṣṣaʿ (dūgāh) - Allami 2025 - DiArMaqAr
+ 10
+!
+ 111.731285
+ 152.953091
+ 294.134997
+ 498.044999
+ 611.609248
+ 701.955001
+ 815.648025
+ 884.358713
+ 996.089998
+ 2/1

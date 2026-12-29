@@ -1,0 +1,39 @@
+{
+  "maqam": "Nahawand",
+  "maqam_family": "Nahawand branch",
+  "maqam_description": "Maqam Nahawand maps closely to the Western natural minor scale, giving it a romantic, accessible, and lyrical quality. It is one of the most beloved maqamat in Iraqi classical and popular music.",
+  "iqa": "Sama'i Darij 3/4",
+  "iqa_description": "A flowing 3-beat classical Iraqi rhythmic cycle used in lyrical ensemble performances.",
+  "instruments": [
+    "Oud (short-neck lute)",
+    "Violin",
+    "Qanun (zither)",
+    "Riq (frame drum)"
+  ],
+  "style": "Iraqi Nahawand maqam performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Lyrical",
+    "Flowing",
+    "Romantic",
+    "Tender",
+    "Melancholic"
+  ],
+  "tempo_feel": "Moderate, lyrical",
+  "recording_notes": "Recorded in iraqi nahawand maqam performance style.",
+  "caption": "Iraqi Maqam Nahawand - Lyrical Strings. A Nahawand maqam performance featuring Oud. Character: lyrical, flowing. Recorded in iraqi nahawand maqam performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "nahawand",
+    "natural-minor",
+    "romantic",
+    "lyrical",
+    "strings",
+    "ensemble",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: nahawand maqam training, oud timbre recognition, iraqi nahawand maqam performance.",
+  "clip_name": "Nahawand - Takht Ensemble - Lyrical - Classical"
+}

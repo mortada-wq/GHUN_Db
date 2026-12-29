@@ -1,0 +1,39 @@
+{
+  "maqam": "Rast",
+  "maqam_family": "Rast branch",
+  "maqam_description": "Maqam Rast is the foundational maqam of Arabic-Persian music, built on a balanced scale that produces a warm, dignified, and noble character. It is considered the mother of all maqamat.",
+  "iqa": "Sama'i Darij 3/4",
+  "iqa_description": "A flowing 3-beat classical Iraqi rhythmic cycle used in ensemble maqam performances.",
+  "instruments": [
+    "Oud (short-neck lute)",
+    "Qanun (zither)",
+    "Riq (frame drum)"
+  ],
+  "style": "Iraqi classical ensemble performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Warm",
+    "Dignified",
+    "Balanced",
+    "Noble"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in iraqi classical ensemble performance style.",
+  "caption": "Maqam Rast - Small Ensemble Vibe. A Rast maqam performance featuring Oud. Character: warm, dignified. Recorded in iraqi classical ensemble performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "rast",
+    "foundational",
+    "warm",
+    "classical",
+    "ensemble",
+    "oud",
+    "qanun",
+    "takht",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: rast maqam training, oud timbre recognition, iraqi classical ensemble performance.",
+  "clip_name": "Rast - Oud & Qanun - Warm - Ensemble"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "Traditional Baghdadi Classical Iraqi Maqam vocal recital in Maqam Saba (مقام الصبا العراقي) with authentic Iraqi microtonal intonation. Accompanied by acoustic Chalghi Baghdadi ensemble (hammered santur, weeping bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq) supporting a commanding Iraqi Maqam vocal delivering free-rhythm tahrir exposition, meyana climax, and traditional basta.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 43,
+  "family": "classical_maqam",
+  "class_id": "maqam_saba",
+  "tawr_or_maqam_en": "Maqam Saba",
+  "tawr_or_maqam_ar": "مقام الصبا العراقي",
+  "poetic_form": "qasida_tahrir",
+  "register": "fusha_maqam",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "youtube_url": "https://www.youtube.com/watch?v=rPuTjkho40s",
+  "youtube_title": "محمد القبانجي - شعر وأبوذية من نغم الصبا",
+  "slice_window": "35s-73s"
+}

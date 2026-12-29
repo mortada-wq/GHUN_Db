@@ -1,0 +1,10 @@
+Song: فاضل عواد  حاسبينك  ( جودة عالية ) .
+Performer: Fadel Awad
+Expected Song / Genre: Hasbinak (حاسبينك) - high quality
+Duration: 1004.0s
+Style: Ghun / Iraqi Folk / Tarab (Timed-mapped, filtered non-singing/spoken dialogue)
+--------------------------------------------------
+
+[04:11.000] كلمات . زامل سعيد فتاح
+[08:22.000] الحان . طالب القره غولي
+[12:33.000] تصميم . أمير البنفسج

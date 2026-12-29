@@ -1,0 +1,19 @@
+! maqam_hijaz_kar_kurd.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām ḥijāz kār kurd (مقام حِجاز كار كُرد)
+! Family: ḥijāz kār kurd | Tonic: rāst
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām ḥijāz kār kurd (rāst) - Allami 2025 - DiArMaqAr
+ 7
+!
+ 111.731285
+ 315.641287
+ 498.044999
+ 701.955001
+ 815.519250
+ 1019.558026
+ 2/1

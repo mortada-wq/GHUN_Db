@@ -1,0 +1,72 @@
+{
+  "track_id": "058",
+  "split": "train",
+  "audio_path": "audio/train/058.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/058.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Dasht",
+  "maqam_family": "Nahawand_family",
+  "diarmaqar_match_type": "regional_family_ref",
+  "diarmaqar_ids": [
+    "maqam_nahawand"
+  ],
+  "iqa": "Muharrer",
+  "form": "Rural Folk",
+  "instruments": [
+    "Ney",
+    "Mixed Ensemble",
+    "Flute"
+  ],
+  "lead_instrument": "other",
+  "mood": "Pastoral, Natural, Spacious, Authentic, Wistful",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Iraqi Maqam Dasht",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Dasht in Rural Folk form with Muharrer rhythm featuring Ney, Mixed Ensemble, Flute. Mood: Pastoral, Natural, Spacious, Authentic, Wistful. A rural field recording of Maqam Dasht — capturing the pastoral maqam in its natural environment. The outdoor acoustic, ambient sounds, and rural performance style give this recording an irreplaceable authenticity that no studio can fully recreate. Iraqi pastoral Maqam Dasht in the Nahawand/minor modal branch. Region: Rural Iraq — field recording.",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Dasht in Rural Folk form with Muharrer rhythm featuring Ney, Mixed Ensemble, Flute. Mood: Pastoral, Natural, Spacious, Authentic, Wistful. A rural field recording of Maqam Dasht — capturing the pastoral maqam in its natural environment. The outdoor acoustic, ambient sounds, and rural performance style give this recording an irreplaceable authenticity that no studio can fully recreate.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Dasht in Rural Folk form with Muharrer rhythm featuring Ney, Mixed Ensemble, Flute. Mood: Pastoral, Natural, Spacious, Authentic, Wistful. A rural field recording of Maqam Dasht — capturing the pastoral maqam in its natural environment. The outdoor acoustic, ambient sounds, and rural performance style give this recording an irreplaceable authenticity that no studio can fully recreate. Iraqi pastoral Maqam Dasht in the Nahawand/minor modal branch. Region: Rural Iraq — field recording.",
+  "tags": "dasht, rural, field-recording, outdoor, pastoral, natural, ambient, authentic, nahawand-branch, ney, flute, rural-field-recording-maqam-dasht, rural-iraq-field-recording, iqa-muharrer, iraqi-maqam, arabic-traditional, maqam-nahawand, instrumental",
+  "tags_list": [
+    "dasht",
+    "rural",
+    "field-recording",
+    "outdoor",
+    "pastoral",
+    "natural",
+    "ambient",
+    "authentic",
+    "nahawand-branch",
+    "ney",
+    "flute",
+    "rural-field-recording-maqam-dasht",
+    "rural-iraq-field-recording",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "maqam-nahawand",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_family_reference",
+    "has_quarter_tones": false,
+    "quarter_tone_degrees": [],
+    "primary_jins": [
+      "jins nahāwand on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins nawā athar al-chahārgāh on chahārgāh (IV)"
+    ],
+    "ascending_cents_relative": null,
+    "descending_cents_relative": null,
+    "summary": "Iraqi pastoral Maqam Dasht in the Nahawand/minor modal branch (reference family: maqām nahāwand)",
+    "matched_diarmaqar_ids": [
+      "maqam_nahawand"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_nahawand.scl"
+    ]
+  }
+}

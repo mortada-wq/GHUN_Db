@@ -1,0 +1,37 @@
+{
+  "maqam": "Arwah",
+  "maqam_family": "Sikah branch",
+  "maqam_description": "Maqam Arwah ('Spirits/Souls') is one of the rarest and most ethereal Iraqi maqamat. Rooted in the Sikah branch, it produces an otherworldly, floating quality. In rhythmic context, Arwah takes on a bright, resonant character while retaining its spiritual essence.",
+  "iqa": "Wahda 4/4",
+  "iqa_description": "Wahda ('One') is a steady 4-beat Iraqi rhythmic cycle. Here it drives an upbeat, bright dance feel at 110 BPM with the Santur and Riqq interlocking.",
+  "instruments": [
+    "Santur (hammered dulcimer)",
+    "Riqq (small frame drum)"
+  ],
+  "style": "Iraqi classical maqam performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Bright",
+    "Resonant",
+    "Upbeat",
+    "Spiritual"
+  ],
+  "tempo_feel": "Upbeat, dancing — 110 BPM",
+  "recording_notes": "Santur and Riqq duet in Maqam Arwah. Wahda 4/4 rhythm at 110 BPM.",
+  "caption": "Arwah Santur Dance. Santur and Riqq duet in Maqam Arwah with a driving Wahda 4/4 rhythm at 110 BPM. Bright, resonant tones in the rare Arwah maqam. Ideal for training AI on rhythmic Iraqi maqam performance.",
+  "tags": [
+    "arwah",
+    "santur",
+    "riqq",
+    "wahda",
+    "dance",
+    "bright",
+    "sikah-branch",
+    "rare-maqam",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Arwah maqam training, Santur timbre, Wahda rhythmic cycle, dance-energy Iraqi maqam.",
+  "clip_name": "Arwah Santur Dance"
+}

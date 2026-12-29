@@ -1,0 +1,86 @@
+{
+  "track_id": "112",
+  "split": "train",
+  "audio_path": "audio/train/112.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/112.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Jiharkah",
+  "maqam_family": "Rast_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_chahargah"
+  ],
+  "iqa": "Samai Darij",
+  "form": "Classical",
+  "instruments": [
+    "Ney"
+  ],
+  "lead_instrument": "ney",
+  "mood": "Gentle, Poetic, Lyrical, Tender",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "F maqām chahārgāh",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Jiharkah in Classical form with Samai Darij rhythm featuring Ney. Mood: Gentle, Poetic, Lyrical, Tender. Authentic microtonal Arabic quarter-tone intonation. Maqam Jiharkah - Ney Ornamentation. A Jiharkah maqam performance featuring Ney. Character: gentle, poetic. Recorded in iraqi jiharkah maqam performance style. Arabic mode: maqām chahārgāh (مقام جَهاركاه), family chahārgāh, tonic chahārgāh. Primary jins: jins chahārgāh on chahārgāh (I); secondary jins: jins rāst al-kurdān on kurdān (V). Ghammaz: chahārgāh (I). Microtonal degrees: buzurk (E-b4, -49.0c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Jiharkah in Classical form with Samai Darij rhythm featuring Ney. Mood: Gentle, Poetic, Lyrical, Tender. Authentic microtonal Arabic quarter-tone intonation. Maqam Jiharkah - Ney Ornamentation. A Jiharkah maqam performance featuring Ney. Character: gentle, poetic. Recorded in iraqi jiharkah maqam performance style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Jiharkah in Classical form with Samai Darij rhythm featuring Ney. Mood: Gentle, Poetic, Lyrical, Tender. Authentic microtonal Arabic quarter-tone intonation. Maqam Jiharkah - Ney Ornamentation. A Jiharkah maqam performance featuring Ney. Character: gentle, poetic. Recorded in iraqi jiharkah maqam performance style. Arabic mode: maqām chahārgāh (مقام جَهاركاه), family chahārgāh, tonic chahārgāh. Primary jins: jins chahārgāh on chahārgāh (I); secondary jins: jins rāst al-kurdān on kurdān (V). Ghammaz: chahārgāh (I). Microtonal degrees: buzurk (E-b4, -49.0c).",
+  "tags": "jiharkah, lyrical, gentle, poetic, ney, iraqi-music, maqam, iraqi-jiharkah-maqam-performance, iraq-classical-maqam-tradition, iqa-samai-darij, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-chahargah, instrumental",
+  "tags_list": [
+    "jiharkah",
+    "lyrical",
+    "gentle",
+    "poetic",
+    "ney",
+    "iraqi-music",
+    "maqam",
+    "iraqi-jiharkah-maqam-performance",
+    "iraq-classical-maqam-tradition",
+    "iqa-samai-darij",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-chahargah",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "buzurk (E-b4, -49.0c)"
+    ],
+    "primary_jins": [
+      "jins chahārgāh on chahārgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins rāst al-kurdān on kurdān (V)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      203.91,
+      407.82,
+      521.51,
+      701.96,
+      905.87,
+      1058.82
+    ],
+    "descending_cents_relative": [
+      1017.6,
+      905.87,
+      701.96,
+      521.51,
+      407.82,
+      203.91,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām chahārgāh): neutral/quarter-tone degrees buzurk (E-b4, -49.0c)",
+    "matched_diarmaqar_ids": [
+      "maqam_chahargah"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_chahargah.scl"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "track_id": "127",
+  "split": "train",
+  "audio_path": "audio/train/127.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/127.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Lami",
+  "maqam_family": "Lami_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_lami"
+  ],
+  "iqa": "Wahda",
+  "form": "Classical",
+  "instruments": [
+    "Joza",
+    "Oud",
+    "Light Percussion"
+  ],
+  "lead_instrument": "joza",
+  "mood": "Yearning, Deep longing, Warm sorrow, Lami character",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "D maqām lāmī",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Lami in Classical form with Wahda rhythm featuring Joza, Oud, Light Percussion. Mood: Yearning, Deep longing, Warm sorrow, Lami character. Take 2 of a Maqam Lami longing performance. Where Lami Lament focuses on grief, Lami Longing channels the maqam's deep character into Shouq (yearning) — a warm, aching desire for something beloved and distant. Arabic mode: maqām lāmī (مقام لامي), family kurd, tonic dūgāh. Primary jins: jins kurd on dūgāh (I); secondary jins: jins ḥijāz kār kurd al-nawā on nawā (IV). Ghammaz: nawā (IV).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Lami in Classical form with Wahda rhythm featuring Joza, Oud, Light Percussion. Mood: Yearning, Deep longing, Warm sorrow, Lami character. Take 2 of a Maqam Lami longing performance. Where Lami Lament focuses on grief, Lami Longing channels the maqam's deep character into Shouq (yearning) — a warm, aching desire for something beloved and distant.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Lami in Classical form with Wahda rhythm featuring Joza, Oud, Light Percussion. Mood: Yearning, Deep longing, Warm sorrow, Lami character. Take 2 of a Maqam Lami longing performance. Where Lami Lament focuses on grief, Lami Longing channels the maqam's deep character into Shouq (yearning) — a warm, aching desire for something beloved and distant. Arabic mode: maqām lāmī (مقام لامي), family kurd, tonic dūgāh. Primary jins: jins kurd on dūgāh (I); secondary jins: jins ḥijāz kār kurd al-nawā on nawā (IV). Ghammaz: nawā (IV).",
+  "tags": "lami, longing, take-2, shouq, yearning, iraqi-unique, warm-sorrow, joza, oud, lami-longing-take-2, iraq, iqa-wahda, iraqi-maqam, arabic-traditional, maqam-lami, instrumental",
+  "tags_list": [
+    "lami",
+    "longing",
+    "take-2",
+    "shouq",
+    "yearning",
+    "iraqi-unique",
+    "warm-sorrow",
+    "joza",
+    "oud",
+    "lami-longing-take-2",
+    "iraq",
+    "iqa-wahda",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "maqam-lami",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": false,
+    "quarter_tone_degrees": [],
+    "primary_jins": [
+      "jins kurd on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins ḥijāz kār kurd al-nawā on nawā (IV)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      111.73,
+      294.13,
+      498.04,
+      611.61,
+      815.65,
+      996.09
+    ],
+    "descending_cents_relative": [
+      996.09,
+      815.65,
+      611.61,
+      498.04,
+      294.13,
+      111.73,
+      0.0
+    ],
+    "summary": "Arabic maqam intonation (maqām lāmī) without quarter-tone neutral steps",
+    "matched_diarmaqar_ids": [
+      "maqam_lami"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_lami.scl"
+    ]
+  }
+}

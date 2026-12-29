@@ -1,0 +1,37 @@
+{
+  "maqam": "Hijaz",
+  "maqam_family": "Hijaz branch",
+  "maqam_description": "Maqam Hijaz is defined by its augmented second interval, producing a dramatic, tense, and spiritually charged character. It is strongly associated with religious chanting and dramatic performance in Iraq. On the Santur (hammered dulcimer), Hijaz resonates with bright, metallic microtones that ring across the classical Iraqi Chalghi tradition.",
+  "iqa": "Hammering rhythm — Santur-driven",
+  "iqa_description": "The Santur hammered dulcimer creates its own driving percussive pulse within a free or lightly metered framework.",
+  "instruments": [
+    "Joza (Iraqi spike fiddle)",
+    "Santur (hammered dulcimer)"
+  ],
+  "style": "Authentic Iraqi Hijaz maqam — classical style",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Dramatic",
+    "Intense",
+    "Spiritual",
+    "Tense"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in authentic iraqi hijaz maqam — classical style style.",
+  "caption": "Authentic Iraqi Hijaz - Joza & Santur. A Hijaz maqam performance featuring Joza. Character: dramatic, intense. Recorded in authentic iraqi hijaz maqam — classical style style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "hijaz",
+    "augmented-second",
+    "dramatic",
+    "spiritual",
+    "joza",
+    "santur",
+    "authentic",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: hijaz maqam training, joza timbre recognition, authentic iraqi hijaz maqam — classical style.",
+  "clip_name": "Hijaz - Joza & Santur - Dramatic - Classical"
+}

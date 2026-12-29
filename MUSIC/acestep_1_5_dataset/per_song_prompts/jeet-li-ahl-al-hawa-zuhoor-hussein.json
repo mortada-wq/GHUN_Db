@@ -1,0 +1,31 @@
+{
+  "caption": "1950s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda sayara percussion groove at 102 BPM. Features bowed joza spike-fiddle, breathy nay flute, Iraqi oud, khashaba hand drum, and daf. Features a raw, emotive female contralto vocal steeped in Baghdadi haneen in iraqi baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 102,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 308,
+  "title_ar": "جيت لأهل الهوى",
+  "artist_ar": "زهور حسين",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1950s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda sayara percussion groove at 102 BPM. Features bowed joza spike-fiddle, breathy nay flute, Iraqi oud, khashaba hand drum, and daf. Features a raw, emotive female contralto vocal steeped in Baghdadi haneen in iraqi baghdadi Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Intro - Full traditional Takht (Qanun, Joza, Oud]\n\n[Chorus - Deliver with deep]\nجِيْت لِأَهْلِ الْهَوَى، أَشْتِكِي مِنِ الْهَوَى\nأَنَا عِشْقُه مْدَاخِلِي، مِنْ عَذَابِ الْخِلِّي\nآه شَمَاتَة، آه شَمَاتَة\nآه هَدَّتْ حِيلِي الْهَوَى\n\n[Verse 1 - Punchy, immediate articulation on the short]\nشْلُونْ عِنْدِي وِلِفْ\nلَوْ وِلَهْ مَا يَعِفْ\nشَرْحِلِي قَلْبِي كَلِفْ\nمَا اِلَه أَبَدًا دِوَى\n\n[Chorus - Maximum vibrato and extended Tahrir on the \"\"]\nآه شَمَاتَة، آه شَمَاتَة\nآه هَدَّتْ حِيلِي الْهَوَى\nجِيْت لِأَهْلِ الْهَوَى، أَشْتِكِي مِنِ الْهَوَى\n\n[Instrumental Break]",
+      "vocal_language": "ar",
+      "bpm": 102,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

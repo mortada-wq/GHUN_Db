@@ -1,0 +1,36 @@
+{
+  "maqam": "Saba",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Saba is the maqam of grief and profound sadness in Iraqi music. Its descending intervals and deep microtonal inflections make it the most emotionally heavy maqam, associated with lamentation and loss. The Qanun's 78 strings render Saba's microtones with crystalline clarity through its adjustable mandal levers.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered improvisation — the performer shapes the melody without rhythmic constraint, following the emotional arc of the maqam.",
+  "instruments": [
+    "Qanun (zither)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Sorrowful",
+    "Grief-stricken",
+    "Lamenting",
+    "Deep"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption": "Maqam Saba - Melancholic Solo Qanun. A Saba maqam performance featuring Qanun. Character: sorrowful, grief-stricken. Recorded in solo iraqi maqam improvisation (taqsim) style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "saba",
+    "grief",
+    "sorrowful",
+    "lamentation",
+    "qanun",
+    "taqsim",
+    "improvisation",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: saba maqam training, qanun timbre recognition, solo iraqi maqam improvisation (taqsim), free-rhythm melodic patterns.",
+  "clip_name": "Saba - Qanun - Sorrowful - Taqsim"
+}

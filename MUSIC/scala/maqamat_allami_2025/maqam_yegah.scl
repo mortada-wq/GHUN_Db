@@ -1,0 +1,21 @@
+! maqam_yegah.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām yegāh (مقام يكاه)
+! Family: yegāh | Tonic: yegāh
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām yegāh (yegāh) - Allami 2025 - DiArMaqAr
+ 9
+!
+ 203.910002
+ 356.810948
+ 498.044999
+ 701.955001
+ 854.908092
+ 884.358713
+ 996.089998
+ 1059.050902
+ 2/1

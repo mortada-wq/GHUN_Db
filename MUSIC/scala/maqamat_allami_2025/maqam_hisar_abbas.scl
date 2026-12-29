@@ -1,0 +1,19 @@
+! maqam_hisar_abbas.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām ḥiṣār (ʿAbbās) (مقام حِصار (عَبّاس))
+! Family: no jins | Tonic: dūgāh
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām ḥiṣār (ʿAbbās) (dūgāh) - Allami 2025 - DiArMaqAr
+ 7
+!
+ 203.910002
+ 294.134997
+ 611.609248
+ 701.955001
+ 815.648025
+ 1107.821284
+ 2/1

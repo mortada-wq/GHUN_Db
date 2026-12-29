@@ -1,0 +1,19 @@
+! maqam_nayruz.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām nayrūz (مقام نَيروز)
+! Family: rāst | Tonic: rāst
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām nayrūz (rāst) - Allami 2025 - DiArMaqAr
+ 7
+!
+ 203.910002
+ 356.863093
+ 498.044999
+ 701.955001
+ 854.942683
+ 1019.558026
+ 2/1

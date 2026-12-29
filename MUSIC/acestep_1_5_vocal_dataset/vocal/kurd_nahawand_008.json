@@ -1,0 +1,21 @@
+{
+  "caption": "1970s Baghdadi Ughniya / Orchestral Tarab in Maqam Kurd with microtonal Arabic intonation. Driven by a wahda percussion groove at 82 BPM. Features Lush orchestral Kamandjat (violins) forming thick harmonic beds. Sung by a husky, resonant, velvet-toned alto in gilit baghdadi Iraqi Arabic with shajan ornamentation, conveying shajan (sweet melancholy) and haneen (nostalgia/longing).",
+  "bpm": 82,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 44,
+  "maqam": "Kurd",
+  "maqam_bucket": "kurd_nahawand",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "346_Kurd - Amal Khdair - Iraqi Song - كريستال.mp3",
+  "slice_window_sec": [
+    40.0,
+    84.0
+  ],
+  "notes": "Iraqi colloquial (Amal Khudair - Cristal / Marni al-Taif). Clip starts mid-word on 'لعيوني' (from بلل عيوني), preserves native Iraqi چ in چانت and گ in الگُذلة, instrumental outro 00:29-00:44."
+}

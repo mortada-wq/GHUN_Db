@@ -1,0 +1,31 @@
+{
+  "caption": "1950s authentic Iraqi Tarab in Maqam Hijaz with microtonal Arabic intonation. Driven by a wahda percussion groove at 75 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features an expressive lyric tenor vocal with classical Baghdadi maqam tahrir in fusha baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 75,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 600,
+  "title_ar": "عيرتني بالشيب",
+  "artist_ar": "ناظم الغزالي",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1950s authentic Iraqi Tarab in Maqam Hijaz with microtonal Arabic intonation. Driven by a wahda percussion groove at 75 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features an expressive lyric tenor vocal with classical Baghdadi maqam tahrir in fusha baghdadi Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Intro]\n\n[Verse 1 - Oud and Santur weave behind the vocals, mirroring the melody, Formal, clear]\nعَيَّرَتْنِي بِالشَّيْبِ وَهُوَ وَقَارُ\nلَيْتَهَا عَيَّرَتْ بِمَا هُوَ عَارُ\n\n[Verse 2]\nإِنْ تَكُنْ شَابَتِ الذَّوَائِبُ مِنِّي\nفَاللَّيَالِي تُزَيِّنُهَا الأَقْمَارُ\n\n[Verse - Mawal - Mawal]\nيَا وَيْل وَيْلِي لَيْلَة\nلَيْلَة لَيْلَة لَيْلَة لَيْلَة لَيْلَة\nدُمُوعِي بْيُوم فَقْدِ الْوِلِفْ لَيْلَة\nوِرِدْت عَيْنِي يُمُرْهَا النُّوم لَيْلَة\nتْعَيِّرْنِي عَجَبْ بِالشِّيْب لَيْلَة\nوَأَخِير ثْنَيْنِنَا نْشِيبْ سَوِيَّة\n\n[Verse - Full Chalghi ensemble returns, Rhythmic, snappy]\nمِيحَانَة مِيحَانَة\nغَابَتْ شَمِسْنَا الْحِلْو مَا جَانَا",
+      "vocal_language": "ar",
+      "bpm": 75,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

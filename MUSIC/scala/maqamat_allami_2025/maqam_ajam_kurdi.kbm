@@ -1,0 +1,17 @@
+! maqam_ajam_kurdi.kbm
+! Keyboard mapping for maqam_ajam_kurdi.scl
+! Size of map (0 = linear 1-to-1 mapping):
+0
+! First MIDI note number to retune:
+0
+! Last MIDI note number to retune:
+127
+! Middle note where scale degree 0 is mapped to:
+50
+! Reference note for which frequency is given:
+50
+! Frequency to tune the above note to (Hz):
+146.666250
+! Scale degree to consider as formal octave:
+8
+! Mapping (empty for linear 1-to-1):

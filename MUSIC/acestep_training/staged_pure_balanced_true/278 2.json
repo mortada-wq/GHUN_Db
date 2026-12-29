@@ -1,0 +1,12 @@
+{
+  "audio_path": "278.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Husayni in Taqsim form with Muharrer rhythm featuring Santur. Mood: Mourning, Sacred, Communal-Sorrow. Authentic microtonal Arabic quarter-tone intonation. Husayni - Santur - Mourning - Taqsim. Solemn Santur invocation drawing upon Maqam Husayni to articulate collective mourning tied to Karbala remembrance rites. Arabic mode: maqām ḥusaynī (مقام حُسَيني), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins bayyāt al-ḥusaynī on ḥusaynī (V). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "husayni, bayati-branch, santur, mourning, karbala, devotional, iraqi-music, maqam, liturgical-solo-lament, iraq-karbala-devotional-practice, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-husayni, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ḥusaynī",
+  "duration": 30.0,
+  "maqam": "Husayni",
+  "diarmaqar_ids": [
+    "maqam_husayni"
+  ]
+}

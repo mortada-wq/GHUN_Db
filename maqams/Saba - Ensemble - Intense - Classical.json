@@ -1,0 +1,35 @@
+{
+  "maqam": "Saba",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Saba is the maqam of grief and profound sadness in Iraqi music. Its descending intervals and deep microtonal inflections make it the most emotionally heavy maqam, associated with lamentation and loss.",
+  "iqa": "Wahda 4/4",
+  "iqa_description": "A strong 4-beat cycle providing a driving, rhythmic foundation for percussive Iraqi maqam performance.",
+  "instruments": [
+    "Mixed Iraqi ensemble"
+  ],
+  "style": "Iraqi Saba maqam performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Intense",
+    "Driving",
+    "Sorrowful",
+    "Grief-stricken",
+    "Lamenting"
+  ],
+  "tempo_feel": "Fast, energetic",
+  "recording_notes": "Recorded in iraqi saba maqam performance style.",
+  "caption": "Iraqi Maqam Saba - Intense Percussion Rhythm. A Saba maqam performance featuring Mixed Iraqi ensemble. Character: intense, driving. Recorded in iraqi saba maqam performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "saba",
+    "grief",
+    "sorrowful",
+    "lamentation",
+    "ensemble",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: saba maqam training, mixed iraqi ensemble timbre recognition, iraqi saba maqam performance.",
+  "clip_name": "Saba - Ensemble - Intense - Classical"
+}

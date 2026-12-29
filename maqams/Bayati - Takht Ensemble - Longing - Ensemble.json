@@ -1,0 +1,39 @@
+{
+  "maqam": "Bayati",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Bayati is built on a lowered second degree that gives it its characteristic longing and emotional depth. It is the most widely performed maqam in Iraq and across the Arab world.",
+  "iqa": "Sama'i Darij 3/4",
+  "iqa_description": "A flowing 3-beat classical Iraqi rhythmic cycle used in ensemble maqam performances.",
+  "instruments": [
+    "Oud (short-neck lute)",
+    "Violin",
+    "Qanun (zither)",
+    "Riq (frame drum)"
+  ],
+  "style": "Iraqi classical ensemble performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Longing",
+    "Emotional",
+    "Melancholic",
+    "Soulful"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in iraqi classical ensemble performance style.",
+  "caption": "Maqam Bayati - Longing String Ensemble. A Bayati maqam performance featuring Oud. Character: longing, emotional. Recorded in iraqi classical ensemble performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "bayati",
+    "longing",
+    "emotional",
+    "classical",
+    "strings",
+    "ensemble",
+    "takht",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: bayati maqam training, oud timbre recognition, iraqi classical ensemble performance.",
+  "clip_name": "Bayati - Takht Ensemble - Longing - Ensemble"
+}

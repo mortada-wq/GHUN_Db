@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a chobi percussion groove at 110 BPM. The Oud is the absolute star of the arrangement. Sung by a brilliant, polished, academic baritone/tenor in baghdadi Iraqi Arabic with tahrir ornamentation, conveying pure farah (joy) and communal celebration.",
+  "bpm": 110,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 400,
+  "title_ar": "هلوا واحنه نهل",
+  "artist_ar": "فاضل عواد",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a chobi percussion groove at 110 BPM. The Oud is the absolute star of the arrangement. Sung by a brilliant, polished, academic baritone/tenor in baghdadi Iraqi Arabic with tahrir ornamentation, conveying pure farah (joy) and communal celebration.",
+      "lyrics": "[Intro]\n\n[Verse 1]\nهَلُّوا وإِحْنَا نْهِلْ .. يَا مَحْلَى لَمَّ الشَّمِلْ يَا مَحْلَى لَمَّ\nالشَّمِلْ عِينِي .. يَا مَحْلَى لَمَّ الشَّمِلْ هَلُّوا وإِحْنَا نْهِلْ .. يَا\nمَحْلَى لَمَّ الشَّمِلْ يَا دِنْيَا خَلِّي أَحْبَابْنَا .. يِضَوُّونْ شَمْعَة\nبِبَابْنَا وِنْفْرَحْ وِنِنْسَى أَحْزَانْنَا هَلُّوا وإِحْنَا نْهِلْ .. يَا\nمَحْلَى لَمَّ الشَّمِلْ\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 110,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

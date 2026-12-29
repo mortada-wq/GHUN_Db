@@ -1,0 +1,12 @@
+{
+  "audio_path": "077.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Hijaz in Orchestral form with Samai Thaqil rhythm featuring Orchestral. Mood: Dramatic, Intense, Spiritual, Tense. Authentic microtonal Arabic quarter-tone intonation. Maqam Hijaz - Orchestral Drama. A Hijaz maqam performance featuring Orchestral arrangement. Character: dramatic, intense. Recorded in orchestral iraqi maqam arrangement style. Arabic mode: maqām ḥijāz (مقام حِجاز), family ḥijāz, tonic dūgāh. Primary jins: jins ḥijāz on dūgāh (I); secondary jins: jins rāst al-nawā on nawā (IV). Ghammaz: nawā (IV). Microtonal degrees: awj (B-b3, -47.1c).",
+  "tags": "hijaz, augmented-second, dramatic, spiritual, orchestral, symphonic, iraqi-music, maqam, orchestral-iraqi-maqam-arrangement, iraq-classical-maqam-tradition, iqa-samai-thaqil, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-hijaz, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ḥijāz",
+  "duration": 30.0,
+  "maqam": "Hijaz",
+  "diarmaqar_ids": [
+    "maqam_hijaz"
+  ]
+}

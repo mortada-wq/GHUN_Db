@@ -1,0 +1,31 @@
+{
+  "caption": "\"A lively 1970s Iraqi Basta rhythm at 118 BPM featuring a bright female vocalist in Maqam Lami. The track combines vibrant Darbuka percussion with metallic Riq accents over a traditional Oud lead and orchestral violin backing. The melody showcases microtonal quarter-tone intervals with expressive vocal ornamentation (Tahrir) that balances playful charm with melancholic depth, characteristic of Baghdad Golden Age television production.\"",
+  "bpm": 118,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 326,
+  "title_ar": "فدوة يا عزيز العين",
+  "artist_ar": "أمل خضير",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "\"A lively 1970s Iraqi Basta rhythm at 118 BPM featuring a bright female vocalist in Maqam Lami. The track combines vibrant Darbuka percussion with metallic Riq accents over a traditional Oud lead and orchestral violin backing. The melody showcases microtonal quarter-tone intervals with expressive vocal ornamentation (Tahrir) that balances playful charm with melancholic depth, characteristic of Baghdad Golden Age television production.\"",
+      "lyrics": "[Intro]\n\n[Verse 1]\nلَوْ كِتْلَكْ حَبِيبِي عَيْنِي فِدْوَة\nوِيَا أَهْل الْحَسَد اِبْتَلِي بَلْوَة\nلَوْ كِتْلَكْ حَبِيبِي عَيْنِي فِدْوَة\nوِيَا أَهْل الْحَسَد اِبْتَلِي بَلْوَة\nوَالله الدُّنْيَا مِن غَيْرَك مِتْسَوَّة\nوَالله الدُّنْيَا مِن غَيْرَك مِتْسَوَّة\nفِدْوَة . فِدْوَة . فِدْوَة\nفِدْوَة يَا عَزِيز الْعَيْن فِدْوَة\n\n[Verse 2]\nشَيْخَلَّص الْمَلَامَة اللَّوْم شَيْفِيد\nحُبَّك الِي يَا مَحْبُوبِي دِيزِيد\nشَيْخَلَّص الْمَلَامَة اللَّوْم شَيْفِيد\nحُبَّك الِي يَا مَحْبُوبِي دِيزِيد\nأَحْنَا بِالْمَحَبَّة الْأَيْد بِالْأَيْد\nأَحْنَا بِالْمَحَبَّة الْأَيْد بِالْأَيْد\nأَيَّام الصَّفَا يَا وَلْفِي حِلْوَة\nفِدْوَة . فِدْوَة . فِدْوَة\nفِدْوَة يَا عَزِيز الْعَيْن فِدْوَة\n\n[Verse 3]\nسَاعَة لَوْ غِبْت يَا وَلْفِي عَنِّي\nشَمْعِي يِنْطَفِي وِيزِيد وِنِّي\nسَاعَة لَوْ غِبْت يَا وَلْفِي عَنِّي\nشَمْعِي يِنْطَفِي وِيزِيد وِنِّي\nبِسِمْك مِن تِجِي أَلْهَث وَ أُغَنِّي\nبِسِمْك مِن تِجِي أَلْهَث وَ أُغَنِّي\nمَيْتِم بِالْقَلْب عَلْهَجْر شِكْوَة\nفِدْوَة فِدْوَة فِدْوَة\nفِدْوَة يَا عَزِيز الْعَيْن فِدْوَة\n\n[Verse 4]\nحُسْنَك مِن يِهِلّ نُورَة عَلِيَّة\nتِحْلَى عِيشْتِي تِصْبَح هَنِيَّة\nحُسْنَك مِن يِهِلّ نُورَة عَلِيَّة\nتِحْلَى عِيشْتِي تِصْبَح هَنِيَّة\nغَيْرَك مَا عَرَفْت مُخْلِص إِلِيَّة\nغَيْرَك مَا عَرَفْت مُخْلِص إِلِيَّة\nذِكْرَك مِن يِجِي لِلْقَلْب سَلْوَى\nفِدْوَة فِدْوَة فِدْوَة\nفِدْوَة يَا عَزِيز الْعَيْن فِدْوَة\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 118,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

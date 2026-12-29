@@ -1,0 +1,88 @@
+{
+  "track_id": "143",
+  "split": "train",
+  "audio_path": "audio/train/143.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/143.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Nahawand",
+  "maqam_family": "Nahawand_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_nahawand"
+  ],
+  "iqa": "Wahda",
+  "form": "Classical",
+  "instruments": [
+    "Santur",
+    "Oud",
+    "Violin",
+    "Georgina",
+    "Percussion"
+  ],
+  "lead_instrument": "other",
+  "mood": "Romantic, Dreamy, Bittersweet, Cinematic, Elegant sorrow",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "C maqām nahāwand",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Nahawand in Classical form with Wahda rhythm featuring Santur, Oud, Violin, Georgina, Percussion. Mood: Romantic, Dreamy, Bittersweet, Cinematic, Elegant sorrow. Take 1 of Maqam Nahawand from the Georgina series. Nahawand is the Iraqi maqam of romance and cinematic nostalgia — its smooth minor scale creates a dreamy, bittersweet elegance that differs from the heavier Iraqi maqamat. Arabic mode: maqām nahāwand (مقام نَهاوَند), family nahāwand, tonic rāst. Primary jins: jins nahāwand on rāst (I); secondary jins: jins nawā athar al-chahārgāh on chahārgāh (IV). Ghammaz: nawā (V).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Nahawand in Classical form with Wahda rhythm featuring Santur, Oud, Violin, Georgina, Percussion. Mood: Romantic, Dreamy, Bittersweet, Cinematic, Elegant sorrow. Take 1 of Maqam Nahawand from the Georgina series. Nahawand is the Iraqi maqam of romance and cinematic nostalgia — its smooth minor scale creates a dreamy, bittersweet elegance that differs from the heavier Iraqi maqamat.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Nahawand in Classical form with Wahda rhythm featuring Santur, Oud, Violin, Georgina, Percussion. Mood: Romantic, Dreamy, Bittersweet, Cinematic, Elegant sorrow. Take 1 of Maqam Nahawand from the Georgina series. Nahawand is the Iraqi maqam of romance and cinematic nostalgia — its smooth minor scale creates a dreamy, bittersweet elegance that differs from the heavier Iraqi maqamat. Arabic mode: maqām nahāwand (مقام نَهاوَند), family nahāwand, tonic rāst. Primary jins: jins nahāwand on rāst (I); secondary jins: jins nawā athar al-chahārgāh on chahārgāh (IV). Ghammaz: nawā (V).",
+  "tags": "nahawand, georgina, take-1, romantic, cinematic, bittersweet, minor, elegant, classical, georgina-series-nahawand-take-1, iraq-romantic-tradition, iqa-wahda, iraqi-maqam, arabic-traditional, maqam-nahawand, instrumental",
+  "tags_list": [
+    "nahawand",
+    "georgina",
+    "take-1",
+    "romantic",
+    "cinematic",
+    "bittersweet",
+    "minor",
+    "elegant",
+    "classical",
+    "georgina-series-nahawand-take-1",
+    "iraq-romantic-tradition",
+    "iqa-wahda",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "maqam-nahawand",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": false,
+    "quarter_tone_degrees": [],
+    "primary_jins": [
+      "jins nahāwand on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins nawā athar al-chahārgāh on chahārgāh (IV)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      203.91,
+      315.64,
+      498.04,
+      701.96,
+      815.52,
+      1088.27
+    ],
+    "descending_cents_relative": [
+      1019.56,
+      815.52,
+      701.96,
+      498.04,
+      315.64,
+      203.91,
+      0.0
+    ],
+    "summary": "Arabic maqam intonation (maqām nahāwand) without quarter-tone neutral steps",
+    "matched_diarmaqar_ids": [
+      "maqam_nahawand"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_nahawand.scl"
+    ]
+  }
+}

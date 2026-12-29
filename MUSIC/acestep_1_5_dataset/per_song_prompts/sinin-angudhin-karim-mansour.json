@@ -1,0 +1,31 @@
+{
+  "caption": "1990s Iraqi Tarab / Authentic Shajan in Maqam Saba with microtonal Arabic intonation. Driven by a wahda iraqi percussion groove at 72 BPM. Features Iraqi Oud (slightly muted, woody tone), Qanun, and Nay (playing breathy, weeping counter-melodies). Sung by a rich, chest-resonant baritone with a slight analog distortion edge at peak volumes in gilit baghdadi Iraqi Arabic with shajan_tahrir ornamentation, conveying overwhelming shajan (deep sorrow), haneen (longing).",
+  "bpm": 72,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 357,
+  "title_ar": "سنين انگضن",
+  "artist_ar": "كريم منصور",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1990s Iraqi Tarab / Authentic Shajan in Maqam Saba with microtonal Arabic intonation. Driven by a wahda iraqi percussion groove at 72 BPM. Features Iraqi Oud (slightly muted, woody tone), Qanun, and Nay (playing breathy, weeping counter-melodies). Sung by a rich, chest-resonant baritone with a slight analog distortion edge at peak volumes in gilit baghdadi Iraqi Arabic with shajan_tahrir ornamentation, conveying overwhelming shajan (deep sorrow), haneen (longing).",
+      "lyrics": "[Intro]\n\n[Verse 1 - Deliver with deep chest]\nسْنِينْ انْگَضَنْ بِالْوَنَّة وَالْآه\nبِالتَّعَبْ وَالْآه\nدَوَّرِي عَلَى التَّفَاهُمْ وِيَّاه\n\n[Pre-Chorus - Full string ensemble]\nوِينْ اِلَّذِي اِتْفَاهَمُوا وِيَّاه\nاِلِّي يْظُنُّونْ اِتْشَابَهْ ظْنُونِي\nيِفْهَمْنِي مِنْ نَظْرَاتْ عْيُونِي\n\n[Verse 2 - Oud takes prominence alongside the vocal, Close-mic, near-whisper transition into full chest]\nعِنْدِي حَبَايِبْ وِينْ مَا اَرُوحْ\nمَحَدْ نِزَلْ عَالْجَرْحْ يَا رُوحْ",
+      "vocal_language": "ar",
+      "bpm": 72,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

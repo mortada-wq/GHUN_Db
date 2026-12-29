@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Southern Iraqi Rifi vocal performance in Tawr Mustatil (طور المستطيل) with microtonal Iraqi Arabic intonation. Features traditional Iraqi oud, weeping violin/joza, and nay flute supporting an expressive Iraqi Rifi master vocal delivering classic Abudhiyya.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 48,
+  "family": "atwar_rifi",
+  "class_id": "tawr_mustatil",
+  "tawr_or_maqam_en": "Tawr Mustatil",
+  "tawr_or_maqam_ar": "طور المستطيل",
+  "poetic_form": "mawwal_rifi",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 97.6,
+  "tashkeel_status": "pending_human_review",
+  "youtube_url": "https://www.youtube.com/watch?v=kh9MJ4RFNbI",
+  "youtube_title": "ماهر احمد طور  المستطيل مع الموهبة كرار نوري",
+  "slice_window": "20s-58s"
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "Traditional Baghdadi Classical Iraqi Maqam vocal performance in Maqam Hijaz with authentic Iraqi microtonal intonation. Accompanied by acoustic Chalghi Baghdadi ensemble (maqam, maqam hijaz, santur, joza and dumbug, moderate tempo, reflective, expressive). Expressive Iraqi Maqam vocal delivering ornate tahrir melisma and emotional shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 34,
+  "maqam": "Hijaz",
+  "maqam_bucket": "hijaz",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "track_059_clip_04.wav",
+  "slice_window_sec": [
+    10.5,
+    44.5
+  ],
+  "notes": "Archival maqam Hijaz track_059_clip_04: instrumental break from 0:00-0:15, then chorus basta entry with repeated 'يا ويلي' refrain; Iraqi colloquial register with no I'rab, tanwin, or word-final sukun."
+}

@@ -1,0 +1,21 @@
+{
+  "caption": "1990s Iraqi Orchestral Pop / Qasa'id (Poetic Ballad) in Maqam Nahawand with microtonal Arabic intonation. Driven by a wahda saghira percussion groove at 78 BPM. Grand Piano (plays the primary arpeggiated intro and accompaniment), full Arabized String Orchestra. Sung by a powerful baritone/tenor blend, heavily resonant chest voice, impeccable diction in iraqi poetic Iraqi Arabic with shajan ornamentation, conveying shajan (profound longing/melancholy), haneen (deep yearning).",
+  "bpm": 78,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 32,
+  "maqam": "Nahawand",
+  "maqam_bucket": "kurd_nahawand",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 96.8,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "368_Nahawand - Kadhem Al-Saher - Iraqi Song - أكون أو لا أكون.mp3",
+  "slice_window_sec": [
+    0.0,
+    32.0
+  ],
+  "notes": "Spoken intro followed by opening sung phrase of 'Akoun aw La Akoun' by Kadhem al-Saher; candidate line 3 ('بين إيدك...') actually appears in kurd_nahawand_002."
+}

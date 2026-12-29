@@ -1,0 +1,21 @@
+{
+  "caption": "1970s 1970s Orchestral Tarab / Southern-Flavored Baghdadi Pop in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda percussion groove at 68 BPM. Features Kamandja (Violin) section: Massed, sweeping, employing microtonal slides (glissando) between Bayati intervals. Sung by a warm, resonant tenor-baritone hybrid in gilit baghdadi Iraqi Arabic with tahrir ornamentation, conveying defined entirely by \"ghurba\" (the pain of estrangement/alienation).",
+  "bpm": 68,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 44,
+  "maqam": "Bayati",
+  "maqam_bucket": "bayati",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 83.9,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "306_Bayati - Hussein Ne'ma - Iraqi Song - بين عليه الكبر.mp3",
+  "slice_window_sec": [
+    45.0,
+    89.0
+  ],
+  "notes": "Spoken producer tag 'صوت الحب يقدم' at 0:05 excluded. Vocalist actually sings 'ومساهري ويا الليل' (not 'ومساهرت يا ليل'). Clip cuts off on the start of the next phrase 'لا هلي ولا' at ~0:42–0:44."
+}

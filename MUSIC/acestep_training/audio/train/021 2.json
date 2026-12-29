@@ -1,0 +1,87 @@
+{
+  "track_id": "021",
+  "split": "train",
+  "audio_path": "audio/train/021.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/021.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Ajam",
+  "maqam_family": "Ajam_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_ajam_ushayran"
+  ],
+  "iqa": "Samai Darij",
+  "form": "Ensemble",
+  "instruments": [
+    "Qanun",
+    "Oud",
+    "Riqq"
+  ],
+  "lead_instrument": "oud",
+  "mood": "Festive, Celebratory, Joyful, Bright",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Bb maqām ʿajam ʿushayrān",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Ajam in Ensemble form with Samai Darij rhythm featuring Qanun, Oud, Riqq. Mood: Festive, Celebratory, Joyful, Bright. Iraqi Maqam Ajam - Festive Ensemble. An Ajam maqam performance featuring Oud. Character: festive, celebratory. Recorded in iraqi classical ensemble performance style. Arabic mode: maqām ʿajam ʿushayrān (مقام عَجَم عُشَيران), family ʿajam ʿushayrān, tonic ʿajam ʿushayrān. Primary jins: jins ʿajam ʿushayrān on ʿajam ʿushayrān (I); secondary jins: jins chahārgāh on chahārgāh (V). Ghammaz: chahārgāh (V).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Ajam in Ensemble form with Samai Darij rhythm featuring Qanun, Oud, Riqq. Mood: Festive, Celebratory, Joyful, Bright. Iraqi Maqam Ajam - Festive Ensemble. An Ajam maqam performance featuring Oud. Character: festive, celebratory. Recorded in iraqi classical ensemble performance style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Ajam in Ensemble form with Samai Darij rhythm featuring Qanun, Oud, Riqq. Mood: Festive, Celebratory, Joyful, Bright. Iraqi Maqam Ajam - Festive Ensemble. An Ajam maqam performance featuring Oud. Character: festive, celebratory. Recorded in iraqi classical ensemble performance style. Arabic mode: maqām ʿajam ʿushayrān (مقام عَجَم عُشَيران), family ʿajam ʿushayrān, tonic ʿajam ʿushayrān. Primary jins: jins ʿajam ʿushayrān on ʿajam ʿushayrān (I); secondary jins: jins chahārgāh on chahārgāh (V). Ghammaz: chahārgāh (V).",
+  "tags": "ajam, major-scale, festive, bright, ensemble, oud, qanun, takht, iraqi-music, maqam, iraqi-classical-ensemble-performance, iraq-classical-maqam-tradition, iqa-samai-darij, iraqi-maqam, arabic-traditional, maqam-ajam-ushayran, instrumental",
+  "tags_list": [
+    "ajam",
+    "major-scale",
+    "festive",
+    "bright",
+    "ensemble",
+    "oud",
+    "qanun",
+    "takht",
+    "iraqi-music",
+    "maqam",
+    "iraqi-classical-ensemble-performance",
+    "iraq-classical-maqam-tradition",
+    "iqa-samai-darij",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "maqam-ajam-ushayran",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": false,
+    "quarter_tone_degrees": [],
+    "primary_jins": [
+      "jins ʿajam ʿushayrān on ʿajam ʿushayrān (I)"
+    ],
+    "secondary_jins": [
+      "jins chahārgāh on chahārgāh (V)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      180.44,
+      384.35,
+      496.08,
+      678.49,
+      882.4,
+      1086.31
+    ],
+    "descending_cents_relative": [
+      1086.31,
+      882.4,
+      678.49,
+      496.08,
+      384.35,
+      180.44,
+      0.0
+    ],
+    "summary": "Arabic maqam intonation (maqām ʿajam ʿushayrān) without quarter-tone neutral steps",
+    "matched_diarmaqar_ids": [
+      "maqam_ajam_ushayran"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_ajam_ushayran.scl"
+    ]
+  }
+}

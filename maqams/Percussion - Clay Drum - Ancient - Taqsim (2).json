@@ -1,0 +1,38 @@
+{
+  "maqam": "N/A (percussion only)",
+  "maqam_family": "Percussion",
+  "maqam_description": "A traditional clay drum (Darbuka/Zir variant) from the Iraqi marshlands, performing in the complex 10/8 rhythmic cycle. The clay drum is the oldest type of drum in Mesopotamia — excavated from ancient Sumerian sites. Its earthy, organic timbre differs from ceramic or metal Darbukas.",
+  "iqa": "10/8 compound cycle",
+  "iqa_description": "A 10/8 compound meter common in classical Iraqi Chalghi and some folk traditions. The asymmetric grouping (typically 3+3+2+2) creates a distinctive swaying, complex groove that challenges and enriches AI rhythm training.",
+  "instruments": [
+    "Clay drum (Zir / Darbuka clay variant)"
+  ],
+  "style": "Marshland percussion — 10/8 solo",
+  "region": "Iraqi Marshlands — percussion tradition",
+  "mood": [
+    "Ancient",
+    "Earthy",
+    "Complex",
+    "Rhythmic"
+  ],
+  "tempo_feel": "Measured, complex, earthy",
+  "recording_notes": "Clay drum solo in 10/8 cycle from the marshland tradition.",
+  "caption": "A traditional marshland clay drum solo performing in the 10/8 compound cycle. The Mesopotamian clay drum's earthy, organic timbre combined with the complex 10/8 asymmetric meter represents some of the most ancient rhythmic traditions in human musical history.",
+  "tags": [
+    "clay-drum",
+    "darbuka",
+    "zir",
+    "10-8",
+    "compound-meter",
+    "percussion",
+    "marshland",
+    "ancient",
+    "mesopotamia",
+    "solo",
+    "rhythmic",
+    "complex"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: 10/8 rhythmic training, clay drum timbre, ancient Mesopotamian percussion, complex Iraqi rhythm cycles.",
+  "clip_name": "Percussion - Clay Drum - Ancient - Taqsim (2)"
+}

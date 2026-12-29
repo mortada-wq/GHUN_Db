@@ -1,0 +1,1011 @@
+{
+  "maqam": {
+    "id": "143",
+    "idName": "maqam_nahawand_murassa_abbas",
+    "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās)",
+    "version": "2026-11-10T19:25:15.000Z",
+    "isBaseForm": true,
+    "formType": "base",
+    "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس)"
+  },
+  "family": {
+    "idName": "nahawand",
+    "displayName": "nahāwand",
+    "displayNameAr": "نَهاوَند"
+  },
+  "tonic": {
+    "idName": "rast",
+    "displayName": "rāst",
+    "displayNameAr": "راست"
+  },
+  "stats": {
+    "numberOfTranspositions": 27,
+    "numberOfPitchClasses": 7,
+    "numberOfMaqamModulations": 0,
+    "numberOfAjnasModulations": 0
+  },
+  "characteristics": {
+    "isOctaveRepeating": true,
+    "hasAsymmetricDescending": true,
+    "hasSuyur": false
+  },
+  "availableTranspositions": [
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_qarar_nim_zirguleh",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-qarār nīm zīrgūleh",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) القَرار نيم زيركولِه",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "qarar_nim_zirguleh",
+        "displayName": "qarār nīm zīrgūleh",
+        "displayNameAr": "قَرار نيم زيركولِه"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_qarar_nim_kurdi_nahawand",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-qarār nīm kurdī/nahāwand",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) القَرار نيم كُردي/نَهاوَند",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "qarar_nim_kurdi_nahawand",
+        "displayName": "qarār nīm kurdī/nahāwand",
+        "displayNameAr": "قَرار نيم كُردي/نَهاوَند"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_qarar_chahargah",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-qarār chahārgāh",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) القَرار جَهاركاه",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "qarar_chahargah",
+        "displayName": "qarār chahārgāh",
+        "displayNameAr": "قَرار جَهاركاه"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_qarar_hijaz",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-qarār ḥijāz",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) القَرار حِجاز",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "qarar_hijaz",
+        "displayName": "qarār ḥijāz",
+        "displayNameAr": "قَرار حِجاز"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_qarar_nim_hisar",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-qarār nīm ḥiṣār",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) القَرار نيم حِصار",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "qarar_nim_hisar",
+        "displayName": "qarār nīm ḥiṣār",
+        "displayNameAr": "قَرار نيم حِصار"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_shuri",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-shūrī",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الشوري",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "shuri",
+        "displayName": "shūrī",
+        "displayNameAr": "شوري"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_nim_ajam_ushayran",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-nīm ʿajam ʿushayrān",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) النيم عَجَم عُشَيران",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "nim_ajam_ushayran",
+        "displayName": "nīm ʿajam ʿushayrān",
+        "displayNameAr": "نيم عَجَم عُشَيران"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_nayruz",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-nayrūz",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) النيروز",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "nayruz",
+        "displayName": "nayrūz",
+        "displayNameAr": "نَيروز"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_nim_kawasht",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-nīm kawasht",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) النيم كَوَشت",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "nim_kawasht",
+        "displayName": "nīm kawasht",
+        "displayNameAr": "نيم كَوَشت"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_nim_zirguleh",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-nīm zīrgūleh",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) النيم زيركولِه",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "nim_zirguleh",
+        "displayName": "nīm zīrgūleh",
+        "displayNameAr": "نيم زيركولِه"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_nim_kurdi_nahawand",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-nīm kurdī/nahāwand",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) النيم كُردي/نَهاوَند",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "nim_kurdi_nahawand",
+        "displayName": "nīm kurdī/nahāwand",
+        "displayNameAr": "نيم كُردي/نَهاوَند"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_chahargah",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-chahārgāh",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الجَهاركاه",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "chahargah",
+        "displayName": "chahārgāh",
+        "displayNameAr": "جَهاركاه"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_hijaz",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-ḥijāz",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الحِجاز",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "hijaz",
+        "displayName": "ḥijāz",
+        "displayNameAr": "حِجاز"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_nim_hisar",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-nīm ḥiṣār",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) النيم حِصار",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "nim_hisar",
+        "displayName": "nīm ḥiṣār",
+        "displayNameAr": "نيم حِصار"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_jawab_shuri",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-jawāb shūrī",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الجواب شوري",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "jawab_shuri",
+        "displayName": "jawāb shūrī",
+        "displayNameAr": "جَواب شوري"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_nim_ajam",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-nīm ʿajam",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) النيم عَجَم",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "nim_ajam",
+        "displayName": "nīm ʿajam",
+        "displayNameAr": "نيم عَجَم"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_jawab_nayruz",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-jawāb nayrūz",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الجواب نَيروز",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "jawab_nayruz",
+        "displayName": "jawāb nayrūz",
+        "displayNameAr": "جَواب نَيروز"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_nim_mahur",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-nīm māhūr",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) النيم ماهور",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "nim_mahur",
+        "displayName": "nīm māhūr",
+        "displayNameAr": "نيم ماهور"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_nim_shahnaz",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-nīm shahnāz",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) النيم شَهناز",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "nim_shahnaz",
+        "displayName": "nīm shahnāz",
+        "displayNameAr": "نيم شَهناز"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_nim_sunbuleh",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-nīm sunbuleh",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) النيم سُنبُله",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "nim_sunbuleh",
+        "displayName": "nīm sunbuleh",
+        "displayNameAr": "نيم سُنبُله"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_mahuran",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-māhūrān",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الماهوران",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "mahuran",
+        "displayName": "māhūrān",
+        "displayNameAr": "ماهوران"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_jawab_hijaz",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-jawāb ḥijāz",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الجواب حِجاز",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "jawab_hijaz",
+        "displayName": "jawāb ḥijāz",
+        "displayNameAr": "جَواب حِجاز"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_jawab_nim_hisar",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-jawāb nīm ḥiṣār",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الجواب نيم حِصار",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "jawab_nim_hisar",
+        "displayName": "jawāb nīm ḥiṣār",
+        "displayNameAr": "جَواب نيم حِصار"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_jawab_jawab_shuri",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-jawāb jawāb shūrī",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الجواب جَواب شوري",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "jawab_jawab_shuri",
+        "displayName": "jawāb jawāb shūrī",
+        "displayNameAr": "جَواب جَواب شوري"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_jawab_nim_ajam",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-jawāb nīm ʿajam",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الجواب نيم عَجَم",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "jawab_nim_ajam",
+        "displayName": "jawāb nīm ʿajam",
+        "displayNameAr": "جَواب نيم عَجَم"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_jawab_jawab_nayruz",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-jawāb jawāb nayrūz",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الجواب جَواب نَيروز",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "jawab_jawab_nayruz",
+        "displayName": "jawāb jawāb nayrūz",
+        "displayNameAr": "جَواب جَواب نَيروز"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_jawab_nim_mahur",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-jawāb nīm māhūr",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الجواب نيم ماهور",
+      "formType": "transposition",
+      "tonic": {
+        "idName": "jawab_nim_mahur",
+        "displayName": "jawāb nīm māhūr",
+        "displayNameAr": "جَواب نيم ماهور"
+      }
+    }
+  ],
+  "availableOctaveRenderings": [
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_qarar_rast",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-qarār rāst",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) القَرار راست",
+      "formType": "octaveRendering",
+      "tonic": {
+        "idName": "qarar_rast",
+        "displayName": "qarār rāst",
+        "displayNameAr": "قَرار راست"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_kurdan",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-kurdān",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الكُردان",
+      "formType": "octaveRendering",
+      "tonic": {
+        "idName": "kurdan",
+        "displayName": "kurdān",
+        "displayNameAr": "كُردان"
+      }
+    },
+    {
+      "idName": "maqam_nahawand_murassa_abbas_al_jawab_kurdan",
+      "displayName": "maqām nahāwand muraṣṣaʿ (ʿAbbās) al-jawāb kurdān",
+      "displayNameAr": "مقام نَهاوَند مُرَصَّع (عَبّاس) الجواب كُردان",
+      "formType": "octaveRendering",
+      "tonic": {
+        "idName": "jawab_kurdan",
+        "displayName": "jawāb kurdān",
+        "displayNameAr": "جَواب كُردان"
+      }
+    }
+  ],
+  "comments": {
+    "english": "This maqām's data is compiled from ʿAbbās (1986:66, 74). He places it in the nahāwand family. He writes that \"it consists of two principal ajnās, the first jins nahāwand on the degree rāst and the second jins ḥijāz on the degree chahārgāh, in the ascent\" (1986:74). In the descent his jins ḥijāz on chahārgāh becomes an ʿiqd (a five-note unit) nikrīz on chahārgāh. The two ajnās share a degree, a conjunct assembly.\n\nHis list of the maqām's ajnās continues with jins ḥijāz on nawā, jins ʿajam on kurdī and jins kurd on dūgāh (1986:74). The tertiary jins degree recorded here is kurdī, the first that sits on an ascending degree, since his jins ḥijāz on nawā lies inside the descending ʿiqd nikrīz.\n\nHis ascending staff names the fifth degree ṣabā, recorded here as tīk ḥijāz/ṣabā (1986:74).\n\nThe degree chahārgāh is assigned here as the ghammāz, the seat of his second principal jins.",
+    "arabic": "جُمعت بيانات هذا المقام من عباس (1986: 66، 74). يضعه في فصيلة النهاوند. ويكتب انه «يتألف من جنسين اساسيين الأول جنس نهاوند على درجة الرست والثاني جنس حجاز على درجة الجهاركاه صعوداً» (1986: 74). وفي الهبوط يصير جنس الحجاز على الجهاركاه عقد نكريز على الجهاركاه. ويشترك الجنسان في درجة، بالجمع المتصل.\n\nوتمضي قائمة اجناس المقام عنده بجنس الحجاز على النوا وجنس العجم على الكردي وجنس الكرد على الدوكاه (1986: 74). والجنس الثالث المثبت هنا على الكردي، اول ما يقع منها على درجة صاعدة، اذ يقع جنس الحجاز على النوا داخل عقد النكريز الهابط.\n\nويسمي مدرجه الصاعد الدرجة الخامسة صبا، وهي المثبتة هنا تيك حجاز/صبا (1986: 74).\n\nواعتُمدت هنا درجة الجهاركاه غمازاً، وهي موضع جنسه الاساسي الثاني."
+  },
+  "sources": [
+    {
+      "sourceId": "abbas_1986",
+      "page": "66/74"
+    }
+  ],
+  "pitchData": {
+    "ascending": [
+      {
+        "pitchClassIndex": 0,
+        "octave": 1,
+        "scaleDegree": "I",
+        "noteName": "rast",
+        "noteNameDisplay": "rāst",
+        "noteNameDisplayAr": "راست",
+        "englishName": "C3",
+        "solfege": "Do3",
+        "abjadName": "",
+        "fraction": "1/1",
+        "cents": 0,
+        "decimalRatio": 1,
+        "stringLength": 1000,
+        "frequency": 130.37,
+        "fretDivision": "0.000",
+        "midiNoteDecimal": 47.94130079118303,
+        "midiNotePlusCentsDeviation": "48 -5.9",
+        "centsDeviation": -5.869920881696821,
+        "ipnReferenceNoteName": "C"
+      },
+      {
+        "pitchClassIndex": 4,
+        "octave": 1,
+        "scaleDegree": "II",
+        "noteName": "dugah",
+        "noteNameDisplay": "dūgāh",
+        "noteNameDisplayAr": "دوكاه",
+        "englishName": "D3",
+        "solfege": "Re3",
+        "abjadName": "",
+        "fraction": "9/8",
+        "cents": 203.91000173077484,
+        "decimalRatio": 1.125,
+        "stringLength": 888.8888888888889,
+        "frequency": 146.66625,
+        "fretDivision": "111.111",
+        "midiNoteDecimal": 49.98040080849078,
+        "midiNotePlusCentsDeviation": "50 -2.0",
+        "centsDeviation": -1.9599191509220146,
+        "ipnReferenceNoteName": "D"
+      },
+      {
+        "pitchClassIndex": 6,
+        "octave": 1,
+        "scaleDegree": "III",
+        "noteName": "kurdi",
+        "noteNameDisplay": "kurdī",
+        "noteNameDisplayAr": "كُردي",
+        "englishName": "Eb3",
+        "solfege": "Mib3",
+        "abjadName": "",
+        "fraction": "6/5",
+        "cents": 315.64128700055255,
+        "decimalRatio": 1.2,
+        "stringLength": 833.3333333333334,
+        "frequency": 156.444,
+        "fretDivision": "166.667",
+        "midiNoteDecimal": 51.09771366118855,
+        "midiNotePlusCentsDeviation": "51 +9.8",
+        "centsDeviation": 9.771366118855235,
+        "ipnReferenceNoteName": "Eb"
+      },
+      {
+        "pitchClassIndex": 10,
+        "octave": 1,
+        "scaleDegree": "IV",
+        "noteName": "chahargah",
+        "noteNameDisplay": "chahārgāh",
+        "noteNameDisplayAr": "جَهاركاه",
+        "englishName": "F3",
+        "solfege": "Fa3",
+        "abjadName": "",
+        "fraction": "4/3",
+        "cents": 498.0449991346125,
+        "decimalRatio": 1.3333333333333333,
+        "stringLength": 750,
+        "frequency": 173.82666666666665,
+        "fretDivision": "250.000",
+        "midiNoteDecimal": 52.92175078252916,
+        "midiNotePlusCentsDeviation": "53 -7.8",
+        "centsDeviation": -7.824921747084253,
+        "ipnReferenceNoteName": "F"
+      },
+      {
+        "pitchClassIndex": 14,
+        "octave": 1,
+        "scaleDegree": "V",
+        "noteName": "tik_hijaz_saba",
+        "noteNameDisplay": "tīk ḥijāz/ṣabā",
+        "noteNameDisplayAr": "تيك حِجاز/صَبا",
+        "englishName": "G-b3",
+        "solfege": "Sol-b3",
+        "abjadName": "",
+        "fraction": "729/512",
+        "cents": 611.7300051923246,
+        "decimalRatio": 1.423828125,
+        "stringLength": 702.3319615912209,
+        "frequency": 185.62447265625002,
+        "fretDivision": "297.668",
+        "midiNoteDecimal": 54.05860084310628,
+        "midiNotePlusCentsDeviation": "55 -94.1",
+        "centsDeviation": -94.13991568937244,
+        "ipnReferenceNoteName": "G"
+      },
+      {
+        "pitchClassIndex": 20,
+        "octave": 1,
+        "scaleDegree": "VI",
+        "noteName": "husayni",
+        "noteNameDisplay": "ḥusaynī",
+        "noteNameDisplayAr": "حُسَيني",
+        "englishName": "A3",
+        "solfege": "La3",
+        "abjadName": "",
+        "fraction": "27/16",
+        "cents": 905.8650025961623,
+        "decimalRatio": 1.6875,
+        "stringLength": 592.5925925925926,
+        "frequency": 219.99937500000001,
+        "fretDivision": "407.407",
+        "midiNoteDecimal": 56.99995081714465,
+        "midiNotePlusCentsDeviation": "57 -0.0",
+        "centsDeviation": -0.004918285534800304,
+        "ipnReferenceNoteName": "A"
+      },
+      {
+        "pitchClassIndex": 23,
+        "octave": 1,
+        "scaleDegree": "VII",
+        "noteName": "ajam",
+        "noteNameDisplay": "ʿajam",
+        "noteNameDisplayAr": "عَجَم",
+        "englishName": "Bb3",
+        "solfege": "Sib3",
+        "abjadName": "",
+        "fraction": "883/490",
+        "cents": 1019.5580263750745,
+        "decimalRatio": 1.8020408163265307,
+        "stringLength": 554.9263873159682,
+        "frequency": 234.93206122448981,
+        "fretDivision": "445.074",
+        "midiNoteDecimal": 58.136881054933774,
+        "midiNotePlusCentsDeviation": "58 +13.7",
+        "centsDeviation": 13.688105493377188,
+        "ipnReferenceNoteName": "Bb"
+      }
+    ],
+    "descending": [
+      {
+        "pitchClassIndex": 27,
+        "octave": 1,
+        "scaleDegree": "VII",
+        "noteName": "mahur",
+        "noteNameDisplay": "māhūr",
+        "noteNameDisplayAr": "ماهور",
+        "englishName": "B3",
+        "solfege": "Si3",
+        "abjadName": "",
+        "fraction": "243/128",
+        "cents": 1109.775004326937,
+        "decimalRatio": 1.8984375,
+        "stringLength": 526.7489711934156,
+        "frequency": 247.499296875,
+        "fretDivision": "473.251",
+        "midiNoteDecimal": 59.0390508344524,
+        "midiNotePlusCentsDeviation": "59 +3.9",
+        "centsDeviation": 3.9050834452397245,
+        "ipnReferenceNoteName": "B"
+      },
+      {
+        "pitchClassIndex": 18,
+        "octave": 1,
+        "scaleDegree": "VI",
+        "noteName": "hisar",
+        "noteNameDisplay": "ḥiṣār",
+        "noteNameDisplayAr": "حِصار",
+        "englishName": "Ab3",
+        "solfege": "Lab3",
+        "abjadName": "",
+        "fraction": "189/118",
+        "cents": 815.5192498310777,
+        "decimalRatio": 1.6016949152542372,
+        "stringLength": 624.3386243386244,
+        "frequency": 208.8129661016949,
+        "fretDivision": "375.661",
+        "midiNoteDecimal": 56.09649328949381,
+        "midiNotePlusCentsDeviation": "56 +9.6",
+        "centsDeviation": 9.649328949380577,
+        "ipnReferenceNoteName": "Ab"
+      },
+      {
+        "pitchClassIndex": 15,
+        "octave": 1,
+        "scaleDegree": "V",
+        "noteName": "nawa",
+        "noteNameDisplay": "nawā",
+        "noteNameDisplayAr": "نوى",
+        "englishName": "G3",
+        "solfege": "Sol3",
+        "abjadName": "",
+        "fraction": "3/2",
+        "cents": 701.9550008653874,
+        "decimalRatio": 1.5,
+        "stringLength": 666.6666666666666,
+        "frequency": 195.555,
+        "fretDivision": "333.333",
+        "midiNoteDecimal": 54.960850799836905,
+        "midiNotePlusCentsDeviation": "55 -3.9",
+        "centsDeviation": -3.9149200163090963,
+        "ipnReferenceNoteName": "G"
+      },
+      {
+        "pitchClassIndex": 10,
+        "octave": 1,
+        "scaleDegree": "IV",
+        "noteName": "chahargah",
+        "noteNameDisplay": "chahārgāh",
+        "noteNameDisplayAr": "جَهاركاه",
+        "englishName": "F3",
+        "solfege": "Fa3",
+        "abjadName": "",
+        "fraction": "4/3",
+        "cents": 498.0449991346125,
+        "decimalRatio": 1.3333333333333333,
+        "stringLength": 750,
+        "frequency": 173.82666666666665,
+        "fretDivision": "250.000",
+        "midiNoteDecimal": 52.92175078252916,
+        "midiNotePlusCentsDeviation": "53 -7.8",
+        "centsDeviation": -7.824921747084253,
+        "ipnReferenceNoteName": "F"
+      },
+      {
+        "pitchClassIndex": 6,
+        "octave": 1,
+        "scaleDegree": "III",
+        "noteName": "kurdi",
+        "noteNameDisplay": "kurdī",
+        "noteNameDisplayAr": "كُردي",
+        "englishName": "Eb3",
+        "solfege": "Mib3",
+        "abjadName": "",
+        "fraction": "6/5",
+        "cents": 315.64128700055255,
+        "decimalRatio": 1.2,
+        "stringLength": 833.3333333333334,
+        "frequency": 156.444,
+        "fretDivision": "166.667",
+        "midiNoteDecimal": 51.09771366118855,
+        "midiNotePlusCentsDeviation": "51 +9.8",
+        "centsDeviation": 9.771366118855235,
+        "ipnReferenceNoteName": "Eb"
+      },
+      {
+        "pitchClassIndex": 4,
+        "octave": 1,
+        "scaleDegree": "II",
+        "noteName": "dugah",
+        "noteNameDisplay": "dūgāh",
+        "noteNameDisplayAr": "دوكاه",
+        "englishName": "D3",
+        "solfege": "Re3",
+        "abjadName": "",
+        "fraction": "9/8",
+        "cents": 203.91000173077484,
+        "decimalRatio": 1.125,
+        "stringLength": 888.8888888888889,
+        "frequency": 146.66625,
+        "fretDivision": "111.111",
+        "midiNoteDecimal": 49.98040080849078,
+        "midiNotePlusCentsDeviation": "50 -2.0",
+        "centsDeviation": -1.9599191509220146,
+        "ipnReferenceNoteName": "D"
+      },
+      {
+        "pitchClassIndex": 0,
+        "octave": 1,
+        "scaleDegree": "I",
+        "noteName": "rast",
+        "noteNameDisplay": "rāst",
+        "noteNameDisplayAr": "راست",
+        "englishName": "C3",
+        "solfege": "Do3",
+        "abjadName": "",
+        "fraction": "1/1",
+        "cents": 0,
+        "decimalRatio": 1,
+        "stringLength": 1000,
+        "frequency": 130.37,
+        "fretDivision": "0.000",
+        "midiNoteDecimal": 47.94130079118303,
+        "midiNotePlusCentsDeviation": "48 -5.9",
+        "centsDeviation": -5.869920881696821,
+        "ipnReferenceNoteName": "C"
+      }
+    ]
+  },
+  "intervals": {
+    "ascending": [
+      {
+        "fraction": "9/8",
+        "cents": 203.91000173077484,
+        "decimalRatio": 1.125,
+        "stringLength": -111.11111111111109,
+        "fretDivision": 111.111
+      },
+      {
+        "fraction": "16/15",
+        "cents": 111.73128526977771,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": -55.55555555555554,
+        "fretDivision": 55.556
+      },
+      {
+        "fraction": "10/9",
+        "cents": 182.40371213405996,
+        "decimalRatio": 1.1111111111111112,
+        "stringLength": -83.33333333333337,
+        "fretDivision": 83.333
+      },
+      {
+        "fraction": "2187/2048",
+        "cents": 113.68500605771209,
+        "decimalRatio": 1.06787109375,
+        "stringLength": -47.668038408779125,
+        "fretDivision": 47.668000000000006
+      },
+      {
+        "fraction": "32/27",
+        "cents": 294.1349974038377,
+        "decimalRatio": 1.1851851851851851,
+        "stringLength": -109.73936899862827,
+        "fretDivision": 109.73899999999998
+      },
+      {
+        "fraction": "7064/6615",
+        "cents": 113.69302377891222,
+        "decimalRatio": 1.0678760393046107,
+        "stringLength": -37.666205276624396,
+        "fretDivision": 37.66700000000003
+      }
+    ],
+    "descending": [
+      {
+        "fraction": "531/448",
+        "cents": 294.2557544958594,
+        "decimalRatio": 1.1852678571428572,
+        "stringLength": -97.58965314520879,
+        "fretDivision": 97.58999999999997
+      },
+      {
+        "fraction": "63/59",
+        "cents": 113.56424896569024,
+        "decimalRatio": 1.0677966101694916,
+        "stringLength": -42.328042328042216,
+        "fretDivision": 42.327999999999975
+      },
+      {
+        "fraction": "9/8",
+        "cents": 203.91000173077492,
+        "decimalRatio": 1.125,
+        "stringLength": -83.33333333333337,
+        "fretDivision": 83.33300000000003
+      },
+      {
+        "fraction": "10/9",
+        "cents": 182.40371213405996,
+        "decimalRatio": 1.1111111111111112,
+        "stringLength": -83.33333333333337,
+        "fretDivision": 83.333
+      },
+      {
+        "fraction": "16/15",
+        "cents": 111.73128526977771,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": -55.55555555555554,
+        "fretDivision": 55.556
+      },
+      {
+        "fraction": "9/8",
+        "cents": 203.91000173077484,
+        "decimalRatio": 1.125,
+        "stringLength": -111.11111111111109,
+        "fretDivision": 111.111
+      }
+    ]
+  },
+  "ajnas": {
+    "ascending": {
+      "rast": [
+        {
+          "id": "6",
+          "idName": "jins_nahawand",
+          "displayName": "jins nahāwand",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس نَهاوَند"
+        }
+      ],
+      "dugah": [
+        {
+          "id": "40",
+          "idName": "jins_bint_abqar_al_dugah",
+          "displayName": "jins bint ʿabqar al-dūgāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس بِنت عَبقَر الدوكاه"
+        }
+      ],
+      "kurdi": [],
+      "chahargah": [],
+      "tik_hijaz_saba": [],
+      "husayni": [
+        {
+          "id": "7",
+          "idName": "jins_kurd_al_husayni",
+          "displayName": "jins kurd al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس كُرد الحُسَيني"
+        }
+      ],
+      "ajam": [
+        {
+          "id": "5",
+          "idName": "jins_ajam_ushayran_al_ajam",
+          "displayName": "jins ʿajam ʿushayrān al-ʿajam",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس عَجَم عُشَيران العَجَم"
+        }
+      ]
+    },
+    "descending": {
+      "mahur": [],
+      "hisar": [],
+      "nawa": [
+        {
+          "id": "48",
+          "idName": "jins_shad_araban_al_nawa",
+          "displayName": "jins shad ʿarabān al-nawā",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس شَد عَرَبان النوى"
+        },
+        {
+          "id": "23",
+          "idName": "jins_hijaz_kar_al_nawa",
+          "displayName": "jins ḥijāz kār al-nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز كار النوى"
+        },
+        {
+          "id": "35",
+          "idName": "jins_suzdal_al_nawa",
+          "displayName": "jins sūzdal al-nawā",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس سوزدَل النوى"
+        }
+      ],
+      "chahargah": [
+        {
+          "id": "1",
+          "idName": "jins_nikriz_alsabbagh_al_chahargah",
+          "displayName": "jins nikrīz (al-Ṣabbāgh) al-chahārgāh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نِكريز (الصَبّاغ) الجَهاركاه"
+        }
+      ],
+      "kurdi": [
+        {
+          "id": "5",
+          "idName": "jins_ajam_ushayran_al_kurdi",
+          "displayName": "jins ʿajam ʿushayrān al-kurdī",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس عَجَم عُشَيران الكُردي"
+        }
+      ],
+      "dugah": [
+        {
+          "id": "7",
+          "idName": "jins_kurd",
+          "displayName": "jins kurd",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس كُرد"
+        }
+      ],
+      "rast": [
+        {
+          "id": "6",
+          "idName": "jins_nahawand",
+          "displayName": "jins nahāwand",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس نَهاوَند"
+        }
+      ]
+    }
+  },
+  "primaryJins": [
+    {
+      "noteName": "rast",
+      "noteNameDisplay": "rāst",
+      "noteNameDisplayAr": "راست",
+      "maqamDegree": "I",
+      "jinsStatus": "matched",
+      "jinsId": "6",
+      "jinsIdName": "jins_nahawand",
+      "jinsDisplayName": "jins nahāwand",
+      "jinsIsBaseForm": true,
+      "jinsFormType": "base",
+      "jinsDisplayNameAr": "جنس نَهاوَند"
+    }
+  ],
+  "primaryJinsDescending": [
+    {
+      "noteName": "rast",
+      "noteNameDisplay": "rāst",
+      "noteNameDisplayAr": "راست",
+      "maqamDegree": "I",
+      "jinsStatus": "matched",
+      "jinsId": "6",
+      "jinsIdName": "jins_nahawand",
+      "jinsDisplayName": "jins nahāwand",
+      "jinsIsBaseForm": true,
+      "jinsFormType": "base",
+      "jinsDisplayNameAr": "جنس نَهاوَند"
+    }
+  ],
+  "secondaryJins": [
+    {
+      "noteName": "chahargah",
+      "noteNameDisplay": "chahārgāh",
+      "noteNameDisplayAr": "جَهاركاه",
+      "maqamDegree": "IV",
+      "jinsStatus": "noMatchingJins",
+      "jinsId": null,
+      "jinsIdName": null,
+      "jinsDisplayName": null,
+      "jinsIsBaseForm": null,
+      "jinsFormType": null,
+      "jinsDisplayNameAr": null
+    }
+  ],
+  "secondaryJinsDescending": [
+    {
+      "noteName": "chahargah",
+      "noteNameDisplay": "chahārgāh",
+      "noteNameDisplayAr": "جَهاركاه",
+      "maqamDegree": "IV",
+      "jinsStatus": "matched",
+      "jinsId": "1",
+      "jinsIdName": "jins_nikriz_alsabbagh_al_chahargah",
+      "jinsDisplayName": "jins nikrīz (al-Ṣabbāgh) al-chahārgāh",
+      "jinsIsBaseForm": false,
+      "jinsFormType": "transposition",
+      "jinsDisplayNameAr": "جنس نِكريز (الصَبّاغ) الجَهاركاه"
+    }
+  ],
+  "tertiaryJins": [
+    {
+      "noteName": "kurdi",
+      "noteNameDisplay": "kurdī",
+      "noteNameDisplayAr": "كُردي",
+      "maqamDegree": "III",
+      "jinsStatus": "noMatchingJins",
+      "jinsId": null,
+      "jinsIdName": null,
+      "jinsDisplayName": null,
+      "jinsIsBaseForm": null,
+      "jinsFormType": null,
+      "jinsDisplayNameAr": null
+    }
+  ],
+  "tertiaryJinsDescending": [
+    {
+      "noteName": "kurdi",
+      "noteNameDisplay": "kurdī",
+      "noteNameDisplayAr": "كُردي",
+      "maqamDegree": "III",
+      "jinsStatus": "matched",
+      "jinsId": "5",
+      "jinsIdName": "jins_ajam_ushayran_al_kurdi",
+      "jinsDisplayName": "jins ʿajam ʿushayrān al-kurdī",
+      "jinsIsBaseForm": false,
+      "jinsFormType": "transposition",
+      "jinsDisplayNameAr": "جنس عَجَم عُشَيران الكُردي"
+    }
+  ],
+  "ghammaz": [
+    {
+      "noteName": "chahargah",
+      "noteNameDisplay": "chahārgāh",
+      "noteNameDisplayAr": "جَهاركاه",
+      "maqamDegree": "IV",
+      "intervalFromTonic": {
+        "cents": 498.0449991346125,
+        "fraction": "4/3",
+        "decimalRatio": 1.3333333333333333
+      }
+    }
+  ],
+  "suyur": [],
+  "modulations": {
+    "maqamat": {
+      "firstDegree": [],
+      "thirdDegree": [],
+      "altThirdDegree": [],
+      "fourthDegree": [],
+      "fifthDegree": [],
+      "sixthDegreeAsc": [],
+      "sixthDegreeDesc": [],
+      "sixthDegreeIfNoThird": [],
+      "noteNameNisfBelowThird": ""
+    },
+    "ajnas": {
+      "firstDegree": [],
+      "thirdDegree": [],
+      "altThirdDegree": [],
+      "fourthDegree": [],
+      "fifthDegree": [],
+      "sixthDegreeAsc": [],
+      "sixthDegreeDesc": [],
+      "sixthDegreeIfNoThird": [],
+      "noteNameNisfBelowThird": ""
+    }
+  }
+}

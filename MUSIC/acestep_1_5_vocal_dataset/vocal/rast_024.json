@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi Iraqi Tarab & Reefi vocal recording in Maqam Rast with microtonal Arabic intonation. Features traditional Iraqi acoustic ensemble (oud, qanun, santur, bowed joza, nay, darbuka, and riq) supporting an emotive Iraqi vocal rich in tahrir ornamentation and shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 33,
+  "maqam": "Rast",
+  "maqam_bucket": "rast",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 98.5,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "Id Wa Ana Aid Dada - Anwar Abdul Wahab - 078.mp3",
+  "slice_window_sec": [
+    60.75,
+    93.75
+  ],
+  "notes": "Clear Iraqi colloquial vocal performance by Anwar Abd al-Wahhab (00:01-00:32). Preserves native Iraqi گ in وگليبي without geminating ل. Canonical southern Iraqi song composed by Muhammad Jawad Amuri."
+}

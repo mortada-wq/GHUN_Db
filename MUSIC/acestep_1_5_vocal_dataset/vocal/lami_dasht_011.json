@@ -1,0 +1,21 @@
+{
+  "caption": "1950s authentic Iraqi Tarab in Maqam Dasht with microtonal Arabic intonation. Driven by a wahda slow percussion groove at 68 BPM. Features Iraqi Joza (or violin played with a rough, Joza-like knee-bowing technique), Qanun, and a breathy, mournful Nay. Sung by a female, mature, piercing, rich in chest resonance but capable of agonizingly sharp female vocal in baghdadi gilit Iraqi Arabic with shajan_zalagat ornamentation, conveying shajan (absolute sorrow), ghurba (homesickness/alienation).",
+  "bpm": 68,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 34,
+  "maqam": "Dasht",
+  "maqam_bucket": "lami_dasht",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "340_Dasht - Zuhour Hussein - Iraqi Song - غريبة من بعد عينچ يا يمة.mp3",
+  "slice_window_sec": [
+    119.0,
+    152.5
+  ],
+  "notes": "Zuhour Hussein 'غريبة من بعد عينچ يا يمة'. Preserved Iraqi گ (گبلي, گعدتي, گلبي) and چ (يالريحتچ, حاچيني)."
+}

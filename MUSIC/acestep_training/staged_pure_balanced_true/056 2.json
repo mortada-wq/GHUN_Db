@@ -1,0 +1,13 @@
+{
+  "audio_path": "056.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Saba in Classical form with Unspecified 4/4 rhythm featuring Ney, Oud, Light Percussion. Mood: Flowing, Natural, Bittersweet, River-themed, Rural peace. Authentic microtonal Arabic quarter-tone intonation. Take 2 of Rifi Waters — a rural Iraqi piece themed on the rivers and wetlands that define the Iraqi landscape. The music flows between Bayati and Saba like water between two banks, evoking the rivers, canals, and reed beds of rural Iraq. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām ṣabā (مقام صَبا). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c).",
+  "tags": "rifi, waters, take-2, bayati, saba, river, flowing, rural, nature, ney, oud, rifi-water-themed-take-2, rural-iraq-river-wetlands, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-saba, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "Modulating: maqām bayyāt -> maqām ṣabā",
+  "duration": 30.0,
+  "maqam": "Bayati Saba",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_saba"
+  ]
+}

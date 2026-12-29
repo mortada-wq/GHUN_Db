@@ -1,0 +1,31 @@
+{
+  "caption": "1930s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a sengin samai thaqil percussion groove at 62 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a soulful classic Baghdadi female alto vocal with delicate microtonal tahrir in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 62,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "duration": 256,
+  "title_ar": "على شواطئ دجلة",
+  "artist_ar": "سليمة مراد",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1930s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a sengin samai thaqil percussion groove at 62 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a soulful classic Baghdadi female alto vocal with delicate microtonal tahrir in gilit baghdadi Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Intro]\n\n[Verse 1 - Joza shadows the vocal line closely, Deliver with authoritative chest]\nعَلَى شَوَاطِي دِجْلَة مُرْ\nيَا مُنْيَتِي وَقْتِ السَّحَرْ\n\n[Chorus - Maximum emotional]\nوَشُوفْ الْفَضِيَّة تِزْهِي بَهَا\nلَيْلَة رَبِيعِيَّة يِضْوِي الْبَدِرْ\n\n[Verse 2]\nشُوفِ السَّفِينَة حَدِّرَتْ\nوِبْمَايْ دِجْلَة شَقِّقَتْ\nوِطْيُورْ دِجْلَة حَلِّقَتْ\nتِشْكِي لِحَبِيبِي مِنِ الْقَهَرْ\n\n[Outro - Joza and Santur take over, playing the main theme one last]",
+      "vocal_language": "ar",
+      "bpm": 62,
+      "keyscale": "",
+      "timesignature": "",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

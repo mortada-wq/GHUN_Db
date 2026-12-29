@@ -1,0 +1,41 @@
+{
+  "maqam": "Bayati / Rast",
+  "maqam_family": "Classical Chalghi",
+  "maqam_description": "A miniature Baghdadi Chalghi piece — shorter, more focused than a full Chalghi performance, designed to capture a complete musical thought within a condensed timeframe. The 'mini' format is excellent for AI training as it provides complete musical phrases without excessive repetition.",
+  "iqa": "Jurjina / Wahda — condensed",
+  "iqa_description": "Full classical Chalghi rhythm in a condensed presentation.",
+  "instruments": [
+    "Oud",
+    "Santur",
+    "Joza",
+    "Naqqarat",
+    "Riq"
+  ],
+  "style": "Baghdad Chalghi mini — format 1",
+  "region": "Baghdad — classical tradition",
+  "mood": [
+    "Classical",
+    "Refined",
+    "Condensed",
+    "Elegant"
+  ],
+  "tempo_feel": "Stately, measured",
+  "recording_notes": "Mini Chalghi piece — compact format 1.",
+  "caption": "Baghdadi Chalghi Mini 1 — a condensed classical Iraqi ensemble piece capturing a complete musical statement in miniature form. The full Chalghi instrumentation delivers classical Iraqi sophistication in a compact format ideal for training.",
+  "tags": [
+    "baghdad",
+    "chalghi",
+    "mini",
+    "1",
+    "classical",
+    "condensed",
+    "ensemble",
+    "oud",
+    "santur",
+    "joza",
+    "naqqarat"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: compact Chalghi phrases, classical Iraqi ensemble training, complete musical thought units.",
+  "clip_name": "Bayati Rast - Takht Ensemble - Classical - Chalghi"
+}

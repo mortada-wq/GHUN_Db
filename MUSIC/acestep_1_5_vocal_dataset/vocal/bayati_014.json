@@ -1,0 +1,21 @@
+{
+  "caption": "1990s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a ruba'i slow percussion groove at 66 BPM. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq. Features a warm, romantic 1980s Iraqi tarab-pop male vocal in gilit southern iraqi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 66,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 40,
+  "maqam": "Bayati",
+  "maqam_bucket": "bayati",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "310_Bayati - Karim Mansour - Iraqi Song - بس تعالوا.mp3",
+  "slice_window_sec": [
+    260.0,
+    300.0
+  ],
+  "notes": "Actual sung lyrics differ from candidate hint (which only matched 'لأن صرتو مستحيل'). Preserves native Iraqi 'گ' in 'أگولن', 'أصدگ', and 'وگعدتو'. Final word cuts off slightly near end of clip."
+}

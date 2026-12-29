@@ -1,0 +1,90 @@
+{
+  "track_id": "028",
+  "split": "train",
+  "audio_path": "audio/train/028.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/028.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Bayati",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_bayyat"
+  ],
+  "iqa": "Muharrer",
+  "form": "Taqsim",
+  "instruments": [
+    "Joza"
+  ],
+  "lead_instrument": "joza",
+  "mood": "Mournful, Deeply sorrowful, Meditative, Raw",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "D maqām bayyāt",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati in Taqsim form with Muharrer rhythm featuring Joza. Mood: Mournful, Deeply sorrowful, Meditative, Raw. Authentic microtonal Arabic quarter-tone intonation. A solo Joza taqsim in Maqam Bayati from the Basra tradition. The Joza's raw, plaintive gut-string sound navigates the quarter-tones of Bayati with deep Shajan (inherent sorrow). One of the most emotionally authentic sounds in all of Iraqi music. Arabic mode: maqām bayyāt (مقام بَيّات), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins chahārgāh on chahārgāh (III). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Bayati in Taqsim form with Muharrer rhythm featuring Joza. Mood: Mournful, Deeply sorrowful, Meditative, Raw. Authentic microtonal Arabic quarter-tone intonation. A solo Joza taqsim in Maqam Bayati from the Basra tradition. The Joza's raw, plaintive gut-string sound navigates the quarter-tones of Bayati with deep Shajan (inherent sorrow). One of the most emotionally authentic sounds in all of Iraqi music.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Bayati in Taqsim form with Muharrer rhythm featuring Joza. Mood: Mournful, Deeply sorrowful, Meditative, Raw. Authentic microtonal Arabic quarter-tone intonation. A solo Joza taqsim in Maqam Bayati from the Basra tradition. The Joza's raw, plaintive gut-string sound navigates the quarter-tones of Bayati with deep Shajan (inherent sorrow). One of the most emotionally authentic sounds in all of Iraqi music. Arabic mode: maqām bayyāt (مقام بَيّات), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins chahārgāh on chahārgāh (III). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "tags": "basra, joza, taqsim, bayati, solo, improvisation, southern-iraq, sorrow, haneen, shajan, spike-fiddle, instrumental, solo-taqsim-basra-joza-tradition, basra-southern-iraq, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-bayyat",
+  "tags_list": [
+    "basra",
+    "joza",
+    "taqsim",
+    "bayati",
+    "solo",
+    "improvisation",
+    "southern-iraq",
+    "sorrow",
+    "haneen",
+    "shajan",
+    "spike-fiddle",
+    "instrumental",
+    "solo-taqsim-basra-joza-tradition",
+    "basra-southern-iraq",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-bayyat"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)"
+    ],
+    "primary_jins": [
+      "jins bayyāt on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins chahārgāh on chahārgāh (III)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      152.95,
+      294.13,
+      498.04,
+      701.96,
+      815.65,
+      996.09
+    ],
+    "descending_cents_relative": [
+      996.09,
+      815.65,
+      701.96,
+      498.04,
+      294.13,
+      152.95,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām bayyāt): neutral/quarter-tone degrees segāh (E-b3, -49.0c)",
+    "matched_diarmaqar_ids": [
+      "maqam_bayyat"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_bayyat.scl"
+    ]
+  }
+}

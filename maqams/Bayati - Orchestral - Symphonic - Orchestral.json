@@ -1,0 +1,36 @@
+{
+  "maqam": "Bayati",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Bayati is built on a lowered second degree that gives it its characteristic longing and emotional depth. It is the most widely performed maqam in Iraq and across the Arab world. In orchestral form, Bayati expands into a grand, cinematic emotional landscape while retaining its essential microtonal character.",
+  "iqa": "Sama'i Thaqil 10/8",
+  "iqa_description": "A grand 10-beat compound Iraqi rhythmic cycle used in orchestral and large-ensemble maqam arrangements.",
+  "instruments": [
+    "Orchestral arrangement (strings, winds, percussion)"
+  ],
+  "style": "Orchestral Iraqi maqam arrangement",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Symphonic",
+    "Grand",
+    "Longing",
+    "Emotional",
+    "Melancholic"
+  ],
+  "tempo_feel": "Moderate to grand",
+  "recording_notes": "Recorded in orchestral iraqi maqam arrangement style.",
+  "caption": "Maqam Bayati - Symphonic Longing. A Bayati maqam performance featuring Orchestral arrangement. Character: symphonic, grand. Recorded in orchestral iraqi maqam arrangement style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "bayati",
+    "longing",
+    "emotional",
+    "classical",
+    "orchestral",
+    "symphonic",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: bayati maqam training, orchestral arrangement timbre recognition, orchestral iraqi maqam arrangement.",
+  "clip_name": "Bayati - Orchestral - Symphonic - Orchestral"
+}

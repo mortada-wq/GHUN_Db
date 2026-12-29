@@ -1,0 +1,17 @@
+! maqam_tarz_jadid.kbm
+! Keyboard mapping for maqam_tarz_jadid.scl
+! Size of map (0 = linear 1-to-1 mapping):
+0
+! First MIDI note number to retune:
+0
+! Last MIDI note number to retune:
+127
+! Middle note where scale degree 0 is mapped to:
+46
+! Reference note for which frequency is given:
+46
+! Frequency to tune the above note to (Hz):
+117.466031
+! Scale degree to consider as formal octave:
+7
+! Mapping (empty for linear 1-to-1):

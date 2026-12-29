@@ -1,0 +1,13 @@
+{
+  "maqam": "Rast",
+  "family_variant": "Rast",
+  "clip_id": "RAST-VOCAL-01",
+  "seed": 9901,
+  "model": "models/lyria-3.5",
+  "prompt": "Generate ONE vocal Arabic maqam clip. Length: 45–130 seconds. Featuring classical Iraqi vocal style with instrumental accompaniment (takht ensemble - oud, qanun, joza, riq, darbuka). Clear maqam identity, traditional qasida/mawwal text delivery. End on tonic/qafla.",
+  "text_notes": "[[Vocal Mawwal Performance]]",
+  "duration_generation_sec": 55.20,
+  "split": "train",
+  "take_group": null,
+  "caption": "Iraqi Maqam Rast vocal performance (Mawwal) with traditional Takht accompaniment. Clear maqam identity with traditional qafla cadence."
+}

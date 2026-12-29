@@ -1,0 +1,37 @@
+{
+  "maqam": "Kurd",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Kurd descends from the Bayati family but with a flatter, more Phrygian-like scale. It carries a deeply introspective, somber, and contemplative character rooted in northern Iraqi musical tradition. On the Santur (hammered dulcimer), Kurd resonates with bright, metallic microtones that ring across the classical Iraqi Chalghi tradition.",
+  "iqa": "Hammering rhythm — Santur-driven",
+  "iqa_description": "The Santur hammered dulcimer creates its own driving percussive pulse within a free or lightly metered framework.",
+  "instruments": [
+    "Joza (Iraqi spike fiddle)",
+    "Santur (hammered dulcimer)"
+  ],
+  "style": "Authentic Iraqi Kurd maqam — classical style",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Introspective",
+    "Somber",
+    "Contemplative",
+    "Earthy"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in authentic iraqi kurd maqam — classical style style.",
+  "caption": "Authentic Iraqi Kurd - Santur & Joza. A Kurd maqam performance featuring Joza. Character: introspective, somber. Recorded in authentic iraqi kurd maqam — classical style style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "kurd",
+    "introspective",
+    "phrygian-like",
+    "northern-iraqi",
+    "joza",
+    "santur",
+    "authentic",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: kurd maqam training, joza timbre recognition, authentic iraqi kurd maqam — classical style.",
+  "clip_name": "Kurd - Joza & Santur - Introspective - Classical"
+}

@@ -1,0 +1,39 @@
+{
+  "maqam": "Ajam",
+  "maqam_family": "Ajam branch",
+  "maqam_description": "Maqam Ajam sits on a near-Western major scale, making it the brightest and most joyful of the Iraqi maqamat. It is the go-to maqam for celebrations, weddings, and festive occasions across Iraq.",
+  "iqa": "Sama'i Darij 3/4",
+  "iqa_description": "A flowing 3-beat classical Iraqi rhythmic cycle used in ensemble maqam performances.",
+  "instruments": [
+    "Oud (short-neck lute)",
+    "Qanun (zither)",
+    "Riq (frame drum)"
+  ],
+  "style": "Iraqi classical ensemble performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Festive",
+    "Celebratory",
+    "Joyful",
+    "Bright"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in iraqi classical ensemble performance style.",
+  "caption": "Iraqi Maqam Ajam - Festive Ensemble. A Ajam maqam performance featuring Oud. Character: festive, celebratory. Recorded in iraqi classical ensemble performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "ajam",
+    "major-scale",
+    "festive",
+    "bright",
+    "ensemble",
+    "oud",
+    "qanun",
+    "takht",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: ajam maqam training, oud timbre recognition, iraqi classical ensemble performance.",
+  "clip_name": "Ajam - Oud & Qanun - Festive - Ensemble (2)"
+}

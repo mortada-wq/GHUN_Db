@@ -1,0 +1,12 @@
+{
+  "audio_path": "275.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Husayni in Duet form with Muharrer rhythm featuring Qanun, Ney. Mood: Layered, Dialogic, Texturally Rich. Authentic microtonal Arabic quarter-tone intonation. Husayni - Qanun & Ney - Layered - Duet. Sophisticated interplay between Qanun and Ney voices navigating Maqam Husayni through spontaneous call-and-response layers. Arabic mode: maqām ḥusaynī (مقام حُسَيني), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins bayyāt al-ḥusaynī on ḥusaynī (V). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "husayni, bayati-branch, qanun, ney, duet, layered, dialogue, iraqi-music, maqam, polyphonic-duet, iraq-classical-maqam-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-husayni, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ḥusaynī",
+  "duration": 30.0,
+  "maqam": "Husayni",
+  "diarmaqar_ids": [
+    "maqam_husayni"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "caption": "1970s Iraqi Folk Tarab / Reefi in Maqam Bayati with microtonal Arabic intonation. Driven by a hecha percussion groove at 95 BPM. Features Joza (Iraqi spike fiddle, driving the melodic sorrow), Oud (providing rhythmic and harmonic anchoring). Sung by a coarse, rustic, powerful tenor with immense chest resonance in iraqi reefi Iraqi Arabic with tahrir ornamentation, conveying shajan (deep sorrow/melancholy), ghurba (alienation/longing).",
+  "bpm": 95,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 239,
+  "title_ar": "يالمنحدر",
+  "artist_ar": "نسيم عودة",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s Iraqi Folk Tarab / Reefi in Maqam Bayati with microtonal Arabic intonation. Driven by a hecha percussion groove at 95 BPM. Features Joza (Iraqi spike fiddle, driving the melodic sorrow), Oud (providing rhythmic and harmonic anchoring). Sung by a coarse, rustic, powerful tenor with immense chest resonance in iraqi reefi Iraqi Arabic with tahrir ornamentation, conveying shajan (deep sorrow/melancholy), ghurba (alienation/longing).",
+      "lyrics": "[Intro - Joza (lead), Qanun]\n\n[Verse 1 - Joza shadows the vocal lines closely (heterophony), Rustic Tarab]\nاِتْمُرْ بِيَّ ويَاخِذْنِي\nهَلا يَالْمِنْحَدِرْ وِيَّاكْ\nچَنَّه مَرْ بِيَّ ويَاخِذْنِي\nتَرَى مَگْدَرْ عَلَى فَرْگَاكْ\nمُوزَة الرِّصِيبَتْنِي\n\n[Verse 2 - Qanun adds rapid descending glissandos between vocal pauses, Increased volume and chest]\nأَهْلِي يَعِزَّتْ بِيدْهَا\nوَأَنَا گَلْبِي أَشْكِي وَاتَعَنَّى\nوِينْ تِتْچِي عَلَى الرُّمْحِينْ\nعَنَّيْنِ الشِّمَاتَة\n\n[Bridge - Joza plays sustained, weeping high notes in the background, Pleading, rhythmic vocal]\nوَبِالْفَزْعَة وِينْ تْرِيدْ\nيَا الْحَادِي مَهَلْتَكْ\nچِلْمَة أَرِيدْ أَحَاچِيهَا\nإِبَلْچِي تِنَدَّى\n\n[Chorus - Full Takht ensemble playing in unison with the vocalist, Maximum]\nوهَمْ بَعَدْ تِنْغَرِّينْ\nمِنْ تِتْعَدِّينْ يَا رُوحِي\nإِي والنَّبِي عادْ لِلسَّاعْ\nذَنِّي چا لِجْرُوحِي\n\n[Outro - Joza and Nay take over the main melody, fading out]",
+      "vocal_language": "ar",
+      "bpm": 95,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

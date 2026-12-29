@@ -1,0 +1,35 @@
+{
+  "maqam": "Iraqi traditional",
+  "maqam_family": "Iraqi folk / traditional",
+  "maqam_description": "A traditional Iraqi folk performance rooted in the rural and street music traditions of Iraq.",
+  "iqa": "Chobi / Hacha rhythm",
+  "iqa_description": "A fast, festive Iraqi rhythmic cycle used in outdoor wedding and street celebrations. Driven by the Zurna and percussion.",
+  "instruments": [
+    "Zurna (double-reed woodwind)",
+    "Darbuka / Tabl (outdoor drum)"
+  ],
+  "style": "Iraqi street party music",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Intense",
+    "Driving",
+    "Expressive",
+    "Authentic"
+  ],
+  "tempo_feel": "Fast, energetic",
+  "recording_notes": "Recorded in iraqi street party music style.",
+  "caption": "Iraqi Street Party - Intense Zurna Energy. A Iraqi traditional maqam performance featuring Zurna. Character: intense, driving. Recorded in iraqi street party music style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "iraqi-traditional",
+    "zurna",
+    "percussion",
+    "street-music",
+    "urban",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: iraqi traditional maqam training, zurna timbre recognition, iraqi street party music, Iraqi folk/wedding music.",
+  "clip_name": "Iraqi traditional - Zurna & Darbuka Tabl - Intense - Street Folk"
+}

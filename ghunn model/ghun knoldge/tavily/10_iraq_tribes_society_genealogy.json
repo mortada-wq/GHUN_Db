@@ -1,0 +1,312 @@
+{
+  "id": "10",
+  "slug": "10_iraq_tribes_society_genealogy",
+  "generated_at": "2026-11-19T09:11:52+00:00",
+  "queries": [
+    {
+      "query": "عشائر العراق عباس العزاوي أربعة أجزاء كتاب pdf مجاني site:archive.org",
+      "raw_count": 12,
+      "kept_unique": 12
+    },
+    {
+      "query": "قبائل العراق أنساب العشائر العراقية الفرات الأوسط المنتفق شمر pdf archive.org OR shamela.ws",
+      "raw_count": 12,
+      "kept_unique": 12
+    },
+    {
+      "query": "Iraq travelogue Arabs Mesopotamia tribes Euphrates Marsh Arabs free book site:archive.org OR site:gutenberg.org OR site:qdl.qa",
+      "raw_count": 12,
+      "kept_unique": 12
+    }
+  ],
+  "results": [
+    {
+      "title": "Return to the Marshes : life with the Marsh Arabs of Iraq : Young, Gavin, 1928-2001 : Free Download, Borrow, and Streaming : Internet Archive",
+      "url": "https://archive.org/details/returntomarshesl0000youn",
+      "norm_url": "https://archive.org/details/returntomarshesl0000youn",
+      "score": 0.98521,
+      "snippet": "Marsh Arabs of Iraq by Young, Gavin, 1928-2001 Publication date 1977 Topics Marshes -- Iraq, Manners and customs, Euphrates River Valley --",
+      "query_index": 3
+    },
+    {
+      "title": "Full text of \"History of the Arabs\"",
+      "url": "https://archive.org/stream/historyofthearabs_201912/History%20of%20the%20Arabs_djvu.txt",
+      "norm_url": "https://archive.org/stream/historyofthearabs_201912/History%20of%20the%20Arabs_djvu.txt",
+      "score": 0.98515,
+      "snippet": "Keep the news in the Wayback Machine. Sign Fight for the Future's letter. ### Internet Archive Audio. #### Featured. #### Top. Search the history of more than 1 trillion. ### Images. ### Software. ### Texts. ### Video. #### Mobile Apps. #### Browser Extensions. #### Archive-It Subscription. ### Save Page Now. Capture a",
+      "query_index": 3
+    },
+    {
+      "title": "Full text of \"Ibn Fadlan And The Land Of Darkness, Arab Travellers In The Far North Penguin Classics Copie\"",
+      "url": "https://archive.org/stream/IbnFadlanAndTheLandOfDarknessArabTravellersInTheFarNorthPenguinClassicsCopie/Ibn%20Fadlan%20and%20the%20Land%20of%20Darkness%2C%20Arab%20Travellers%20in%20the%20Far%20North%20Penguin%20Classics%20-%20Copie_djvu.txt",
+      "norm_url": "https://archive.org/stream/IbnFadlanAndTheLandOfDarknessArabTravellersInTheFarNorthPenguinClassicsCopie/Ibn%20Fadlan%20and%20the%20Land%20of%20Darkness%2C%20Arab%20Travellers%20in%20the%20Far%20North%20Penguin%20Classics%20-%20Copie_djvu.txt",
+      "score": 0.98508,
+      "snippet": "Keep the news in the Wayback Machine. Sign Fight for the Future's letter. ### Internet Archive Audio. #### Featured. #### Top. Search the history of more than 1 trillion. ### Images. ### Software. ### Texts. ### Video. #### Mobile Apps. #### Browser Extensions. #### Archive-It Subscription. ### Save Page Now. Capture a",
+      "query_index": 3
+    },
+    {
+      "title": "The Marsh Arabs",
+      "url": "https://ia600107.us.archive.org/17/items/in.ernet.dli.2015.131858/2015.131858.The-Marsh-Arabs_text.pdf",
+      "norm_url": "https://ia600107.us.archive.org/17/items/in.ernet.dli.2015.131858/2015.131858.The-Marsh-Arabs_text.pdf",
+      "score": 0.98412,
+      "snippet": "Southern Iraq, as m most parts of the Arab world In the Marshes there were few villages that did not boastat least one family descended from the Prophet.",
+      "query_index": 3
+    },
+    {
+      "title": "Marco Polo - THE TRAVELS",
+      "url": "https://dn710705.ca.archive.org/0/items/thetravelsbymarcopolo/The%20Travels%20by%20Marco%20Polo.pdf",
+      "norm_url": "https://dn710705.ca.archive.org/0/items/thetravelsbymarcopolo/The%20Travels%20by%20Marco%20Polo.pdf",
+      "score": 0.98185,
+      "snippet": "Chronology 1254 Marco Polo is born in Venice to merchant Niccolò Polo and his first wife 1256 Hülegü, a grandson of Genghis (or Chinggis) Khan, founds the Mongol state known as the Ilkhanate in Persia 1257 Berke, another of Genghis Khan’s grandsons, becomes khan of the Golden Horde or Western Mongols; a devout Muslim, ",
+      "query_index": 3
+    },
+    {
+      "title": "Full text of \"Youssef M. Choueiri A Companion To The History Of The Middle East\"",
+      "url": "https://archive.org/stream/YoussefM.ChoueiriACompanionToTheHistoryOfTheMiddleEast/Youssef%20M.%20Choueiri%20A%20Companion%20to%20the%20History%20of%20the%20Middle%20East_djvu.txt",
+      "norm_url": "https://archive.org/stream/YoussefM.ChoueiriACompanionToTheHistoryOfTheMiddleEast/Youssef%20M.%20Choueiri%20A%20Companion%20to%20the%20History%20of%20the%20Middle%20East_djvu.txt",
+      "score": 0.98114,
+      "snippet": "Keep the news in the Wayback Machine. Sign Fight for the Future's letter. ### Internet Archive Audio. #### Featured. #### Top. Search the history of more than 1 trillion. ### Images. ### Software. ### Texts. ### Video. #### Mobile Apps. #### Browser Extensions. #### Archive-It Subscription. ### Save Page Now. Capture a",
+      "query_index": 3
+    },
+    {
+      "title": "Full text of \"[ Garth Fowden] Qusayr ' Amra Art And The Umayyad ( Book ZZ.org)\"",
+      "url": "https://archive.org/stream/GarthFowdenQusayrAmraArtAndTheUmayyadBookZZ.org/[Garth_Fowden]_Qusayr__'Amra_Art_and_the_Umayyad_(BookZZ.org)_djvu.txt",
+      "norm_url": "https://archive.org/stream/GarthFowdenQusayrAmraArtAndTheUmayyadBookZZ.org/[Garth_Fowden]_Qusayr__'Amra_Art_and_the_Umayyad_(BookZZ.org)_djvu.txt",
+      "score": 0.97984,
+      "snippet": "Keep the news in the Wayback Machine. Sign Fight for the Future's letter. ### Internet Archive Audio. #### Featured. #### Top. Search the history of more than 1 trillion. ### Images. ### Software. ### Texts. ### Video. #### Mobile Apps. #### Browser Extensions. #### Archive-It Subscription. ### Save Page Now. Capture a",
+      "query_index": 3
+    },
+    {
+      "title": "Return to the Marshes : life with the Marsh Arabs of Iraq : Young ...",
+      "url": "https://archive.org/details/returntomarshesl0000youn_o8x4",
+      "norm_url": "https://archive.org/details/returntomarshesl0000youn_o8x4",
+      "score": 0.97703,
+      "snippet": "Return to the Marshes : life with the Marsh Arabs of Iraq ; Publication date: 1977 ; Topics: Young, Gavin, 1928-2001, Marshes -- Iraq, Euphrates",
+      "query_index": 3
+    },
+    {
+      "title": "The Rehla of Ibn Battuta",
+      "url": "https://dn710101.ca.archive.org/0/items/TheRehlaOfIbnBattuta/231448482-The-Rehla-of-Ibn-Battuta_text.pdf",
+      "norm_url": "https://dn710101.ca.archive.org/0/items/TheRehlaOfIbnBattuta/231448482-The-Rehla-of-Ibn-Battuta_text.pdf",
+      "score": 0.97646,
+      "snippet": "v =b = fc o =t £ = z f = Sh = f (3 = q a = d = k 3 =dh J = i > = r r = m j = z = n J = zh i = W, V o» = s t = h (jw = sh f I u» =9 - y PREFACE Of all the Arab geographers and historians, I have had from my school days a special liking for Ibn Battufca, partly because of his extremely interesting personality and versati",
+      "query_index": 3
+    },
+    {
+      "title": "Restoration of Al-Sanaf Marsh under Various Operation Conditions",
+      "url": "https://scholar.archive.org/work/5bb6etgq3jdk7ew5n2ypwemija/access/wayback/http://www.jeeng.net/pdf-113038-43775?filename=Restoration+of+Al-Sanaf.pdf",
+      "norm_url": "https://scholar.archive.org/work/5bb6etgq3jdk7ew5n2ypwemija/access/wayback/http://www.jeeng.net/pdf-113038-43775?filename=Restoration+of+Al-Sanaf.pdf",
+      "score": 0.97376,
+      "snippet": "The marshlands of Iraq are located in the southern part at the confluence of Euphrates and Tigris rivers. They cover an area of about 15000–20000 km2(Yasir,",
+      "query_index": 3
+    },
+    {
+      "title": "Full text of \"Atlas Of The Islamic Conquests\"",
+      "url": "https://archive.org/stream/atlasoftheislamicconquest_201909/Atlas%20of%20the%20Islamic%20conquest_djvu.txt",
+      "norm_url": "https://archive.org/stream/atlasoftheislamicconquest_201909/Atlas%20of%20the%20Islamic%20conquest_djvu.txt",
+      "score": 0.96884,
+      "snippet": "Keep the news in the Wayback Machine. Sign Fight for the Future's letter. ### Internet Archive Audio. #### Featured. #### Top. Search the history of more than 1 trillion. ### Images. ### Software. ### Texts. ### Video. #### Mobile Apps. #### Browser Extensions. #### Archive-It Subscription. ### Save Page Now. Capture a",
+      "query_index": 3
+    },
+    {
+      "title": "Marsh Arabs - Archive",
+      "url": "https://ia800903.us.archive.org/23/items/in.ernet.dli.2015.119964/2015.119964.The-Marsh-Arabs.pdf",
+      "norm_url": "https://ia800903.us.archive.org/23/items/in.ernet.dli.2015.119964/2015.119964.The-Marsh-Arabs.pdf",
+      "score": 0.96774,
+      "snippet": "The old channel between Suq ash Shuyukh and Quena is still known as the Euphrates, but in fact the water in it has escaped from the right bank of the Tigris.",
+      "query_index": 3
+    },
+    {
+      "title": "عشائر العراق : العراق : Free Download, Borrow, and Streaming",
+      "url": "https://archive.org/details/1_20221126_20221126_1007",
+      "norm_url": "https://archive.org/details/1_20221126_20221126_1007",
+      "score": 0.6576484,
+      "snippet": "عشائر العراق · كتاب موسوعة عشائر العراق · المؤلف عباس العزاوي · 4 مجلدات نسخة قديمة · مَكْتَبَةُ عُلُومِ النَّسَبِ · اَللَّهُمَّ صَلِّ عَلَى",
+      "query_index": 1
+    },
+    {
+      "title": "عشائر العراق - e14d5729326f46b987c3eae6391d9748.pdf",
+      "url": "https://shamela.org/pdf/e14d5729326f46b987c3eae6391d9748",
+      "norm_url": "https://shamela.org/pdf/e14d5729326f46b987c3eae6391d9748",
+      "score": 0.5210142,
+      "snippet": "8 - الجمع والتقسيم. القبائل البدوية. قبائل شمر. 1 - أصل شمر. 2 - بيت الرياسة) الجرباء - آل محمد (. 3 - عمود نسبهم. 1 - محمد. 2 - سالم. 3 - مانع. 4 - مشعل. 5 -",
+      "query_index": 2
+    },
+    {
+      "title": "Full text of \"معجم العشائر الفراتية\" - Internet Archive",
+      "url": "https://archive.org/stream/20200116_20200116_0607/%D9%85%D8%B9%D8%AC%D9%85%20%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A6%D8%B1%20%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9_djvu.txt",
+      "norm_url": "https://archive.org/stream/20200116_20200116_0607/%D9%85%D8%B9%D8%AC%D9%85%20%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A6%D8%B1%20%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9_djvu.txt",
+      "score": 0.49584204,
+      "snippet": "( عشائر العراق 14/ 57 ) * الشاوية : من قبائل الفرات الأوسط . تسكن شرقى الفرات . ( معجم قبائل العرب ؟/ 015 ) * الشايع : فرع من البو بحر بالعراق . ( عشائر",
+      "query_index": 2
+    },
+    {
+      "title": "Full text of \"عشائر الرقة والجزيرة\" - Internet Archive",
+      "url": "https://archive.org/stream/20211102_20211102_1529/%D8%B9%D8%B4%D8%A7%D8%A6%D8%B1%20%D8%A7%D9%84%D8%B1%D9%82%D8%A9%20%D9%88%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_djvu.txt",
+      "norm_url": "https://archive.org/stream/20211102_20211102_1529/%D8%B9%D8%B4%D8%A7%D8%A6%D8%B1%20%D8%A7%D9%84%D8%B1%D9%82%D8%A9%20%D9%88%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_djvu.txt",
+      "score": 0.49403793,
+      "snippet": "... كتاب موجه إلى حمد العباس باشا. لإعطاء الرقفيب مرتضى خمس عشرة دابة لنقل ... 4) عشائر العراق ج١‏ ص8١‏ عباس العزاوي. ه) المصدر السابق ج١‏ ص78 ١‏ عباس",
+      "query_index": 1
+    },
+    {
+      "title": "موسوعة تاريخ العراق بين أحتلالين : Free Download, Borrow, and ...",
+      "url": "https://archive.org/details/history-1_202106",
+      "norm_url": "https://archive.org/details/history-1_202106",
+      "score": 0.48539388,
+      "snippet": "history _ موسوعة عشائر العراق ج 1 عباس العزاوي.pdf download. 14.8M. history _ موسوعة عشائر العراق ج 2 عباس العزاوي.pdf download. 13.9M. history",
+      "query_index": 1
+    },
+    {
+      "title": "إمارة المنتفق - ويكيبيديا",
+      "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%85%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%81%D9%82",
+      "norm_url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%85%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%81%D9%82",
+      "score": 0.47924474,
+      "snippet": "## أثلاث اتحاد قبائل المنتفق [عدل | عدل المصدر] اتحاد قبائل المنتفق هو أكبر اتحاد للقبائل والعشائر مختلفة الأصول شهده العراق والصحراء الممتدة في شمال الجزيرة العربية تاريخيا وتحت مشيخة شيخ مشايخ فعلي من أسرة واحدة هي أسرة آل سعدون التي كانت تعرف سابقا بـ آل شبيب، وهو اتحاد شمل معظم القبائل والعشائر في جنوب ووسط العراق،",
+      "query_index": 2
+    },
+    {
+      "title": "موسوعة عشائر العراق : عباس العزاوي : Free Download, Borrow, and Streaming : Internet Archive",
+      "url": "https://archive.org/details/1_20200803_20200803_1431",
+      "norm_url": "https://archive.org/details/1_20200803_20200803_1431",
+      "score": 0.47164914,
+      "snippet": "# DOWNLOAD OPTIONS For users with print-disabilities # IN COLLECTIONS Uploaded by مَكْتَبَةُ عُلُومِ النَّسَبِ on August 3, 2020 # SIMILAR ITEMS (based on metadata) [...] Keep the news in the Wayback Machine. Sign Fight for the Future's letter. ### Internet Archive Audio #### Featured #### Top ### Images #### Featured ",
+      "query_index": 1
+    },
+    {
+      "title": "ص58 - كتاب عشائر العراق - قبائل شمر الطائية - المكتبة الشاملة",
+      "url": "https://shamela.ws/book/498/58",
+      "norm_url": "https://shamela.ws/book/498/58",
+      "score": 0.44818476,
+      "snippet": "[٢ - القبائل الطائية] والقبائل الطائية من شمر ترجع في الأصل الى قبيلة طيء واتصالها بعيد جداً ومنها ما تمت رأساً الى شمر ومنها الى الطائية، وقد أوضحنا العلاقة فيما سبق ولكن كل قبيلة منها احتفظت بأسماء وانفصلت بهذه التسمية الخاصة عما تمت اليه. والمعروف ان الكثير من هذه الطوائف والفروع أو الأفخاذ الجديدة اشتهرت بأسماء جدي",
+      "query_index": 2
+    },
+    {
+      "title": "سلسلة القبائل العربية في العراق : قبيلة شمر الطائية — صفحة 36",
+      "url": "https://ablibrary.net/book_content/b/14910/36?lang=en",
+      "norm_url": "https://ablibrary.net/book_content/b/14910/36?lang=en",
+      "score": 0.43512127,
+      "snippet": "( المصدر السابق : 1 / 157 ) ثم اشتركت شمَّر سنة 1201 في جيش ثويني السعدون زعيم قبيلة المنتفق الذي قصد نجدا لمحاربة الوهابيين ، فحرر قرية التنومة قرب القصيم",
+      "query_index": 2
+    },
+    {
+      "title": "ص206 - كتاب عشائر العراق - المراجع - المكتبة الشاملة",
+      "url": "https://shamela.ws/book/498/206",
+      "norm_url": "https://shamela.ws/book/498/206",
+      "score": 0.43074587,
+      "snippet": "١٢ - عامان في الفرات الاوسط. للسيد عبد الجبار فارس. طبع في مطبعة الراعي في النجف سنة ١٣٥٣هـ. وفي هذا الكتاب مشاهدات كثيرة. وعلاقته مشهودة. فهو مرجع مهم في تدوين أحوال العشائر. ١٣ - نجد. للاستاذ السيد محمود شكري الآلوسي. طبع سنة ١٣٤٣هـ في المطبعة السلفية في القاهرة. وفيه بيان عشائر نجد وهي ذات علاقة مكينة بعشائرنا الا أ",
+      "query_index": 2
+    },
+    {
+      "title": "قبيلة شمر: هل هي من نجد أم العراق؟ أصل القبيلة وأفخاذها - TikTok",
+      "url": "https://www.tiktok.com/@a_do5y/video/7378867754666839297?lang=en",
+      "norm_url": "https://tiktok.com/@a_do5y/video/7378867754666839297?lang=en",
+      "score": 0.4291303,
+      "snippet": "هذا السؤال يظهر كثيرًا في البحث عن أصل القبيلة، وأين يقع جبل شمر، وعدد أفرادها في العراق، وأيضًا أفخاذ عشيرة شمر. ... المنتفق. في البداية،",
+      "query_index": 2
+    },
+    {
+      "title": "History موسوعة عشائر العراق ج 1 عباس العزاوي : Free Download, Borrow, and Streaming : Internet Archive",
+      "url": "https://archive.org/details/history-1_20200608",
+      "norm_url": "https://archive.org/details/history-1_20200608",
+      "score": 0.4257246,
+      "snippet": "#### Archive-It Subscription ### Save Page Now Capture a web page as it appears now for use as a trusted citation in the future. Please enter a valid web address # History موسوعة عشائر العراق ج 1 عباس العزاوي ## Bookreader Item Preview # Share or Embed This Item # Flag this item for # History موسوعة عشائر العراق ج 1 عب",
+      "query_index": 1
+    },
+    {
+      "title": "History موسوعة عشائر العراق ج 3 عباس العزاوي : Free Download, Borrow, and Streaming : Internet Archive",
+      "url": "https://archive.org/details/history-3_20200608",
+      "norm_url": "https://archive.org/details/history-3_20200608",
+      "score": 0.4247102,
+      "snippet": "1,620 Views 4 Favorites # DOWNLOAD OPTIONS For users with print-disabilities # IN COLLECTIONS Uploaded by muhammad\\_elhilaly on June 8, 2020 # SIMILAR ITEMS (based on metadata) [...] Keep the news in the Wayback Machine. Sign Fight for the Future's letter. ### Internet Archive Audio #### Featured #### Top ### Images ##",
+      "query_index": 1
+    },
+    {
+      "title": "من أسباب مجئ قبيلة شمر من نجد الى العراق وبالتحديد في الجزيرة ومنطقة ...",
+      "url": "https://www.facebook.com/100063506179061/posts/%D9%85%D9%86-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D9%85%D8%AC%D8%A6-%D9%82%D8%A8%D9%8A%D9%84%D8%A9-%D8%B4%D9%85%D8%B1-%D9%85%D9%86-%D9%86%D8%AC%D8%AF-%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D8%A8%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D9%88%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%B3%D9%86%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D9%82%D8%B5%D8%A9/723913183068881",
+      "norm_url": "https://facebook.com/100063506179061/posts/%D9%85%D9%86-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D9%85%D8%AC%D8%A6-%D9%82%D8%A8%D9%8A%D9%84%D8%A9-%D8%B4%D9%85%D8%B1-%D9%85%D9%86-%D9%86%D8%AC%D8%AF-%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D8%A8%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D9%88%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%B3%D9%86%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D9%82%D8%B5%D8%A9/723913183068881",
+      "score": 0.4195885,
+      "snippet": "... المنتفق والسويطات وشامت للجربا يوم سمعت حدانا وتسمع صهيل الخيل وكثر ... وثانيا عبور شمر للعراق معروفه اسبابه وموثق بقصايد وادله . واللي",
+      "query_index": 2
+    },
+    {
+      "title": "‏- عام 1183هجري ‏⁧‫#شمر‬⁩ ⁧‫#العبيد‬ ... - Facebook",
+      "url": "https://www.facebook.com/alobaidei/posts/-%D8%B9%D8%A7%D9%85-1183%D9%87%D8%AC%D8%B1%D9%8A%D8%B4%D9%85%D8%B1-%D8%A7%D9%84%D8%B9%D8%A8%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%81%D9%82-%D8%B2%D8%A8%D9%8A%D8%AF-%EF%B8%8F-%D9%88%D8%AB%D9%8A%D9%82%D8%A9-%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-%D9%88%D8%AA%D9%86%D8%B4%D8%B1-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%85%D9%86-%D9%88%D8%A7%D9%84%D9%8A-/1426436185718794",
+      "norm_url": "https://facebook.com/alobaidei/posts/-%D8%B9%D8%A7%D9%85-1183%D9%87%D8%AC%D8%B1%D9%8A%D8%B4%D9%85%D8%B1-%D8%A7%D9%84%D8%B9%D8%A8%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%81%D9%82-%D8%B2%D8%A8%D9%8A%D8%AF-%EF%B8%8F-%D9%88%D8%AB%D9%8A%D9%82%D8%A9-%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-%D9%88%D8%AA%D9%86%D8%B4%D8%B1-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%85%D9%86-%D9%88%D8%A7%D9%84%D9%8A-/1426436185718794",
+      "score": 0.416856,
+      "snippet": "\" حينما كان والي بغداد في البصرة منشغلاً بتأديب عشيرة المنتفق التي تمرّدت، أقدمت عدة عشائر متحالفة هي: زبيد، شمر، آل بو هيازع، بني جميل، آل مجمع",
+      "query_index": 2
+    },
+    {
+      "title": "موسوعة تاريخ العراق بين إحتلالين 8 أجزاء : Maktbty",
+      "url": "https://archive.org/details/01-1_20200816_202008",
+      "norm_url": "https://archive.org/details/01-1_20200816_202008",
+      "score": 0.40981114,
+      "snippet": "01- موسوعة تاريخ العراق بين إحتلالين ج1 - عباس العزاوي.pdf download. 22.6M. 02- موسوعة تاريخ العراق بين إحتلالين ج2 - عباس العزاوي.pdf download.",
+      "query_index": 1
+    },
+    {
+      "title": "د. عبد الله الزوبعي الشمري on X: \"المنتفق من أقدم قبائل الخليج، ولهم حكم شرق الجزيرة، وليسوا طارئين على المنطقة، ولكن بعد سقوط إمارة السعدون سقط اسم المنتفق، وأبناء الإمارة يدفعون الثمن، ففي الداخل العراقي يعيشون حالةً مزريةً، وإيران حولت بعضهم إلى طائفيين وفي الخليج يعاملون أسوأ معاملة وأبناء السع… / X",
+      "url": "https://x.com/JAlArb/status/1735773756922929388",
+      "norm_url": "https://x.com/JAlArb/status/1735773756922929388",
+      "score": 0.40898472,
+      "snippet": "د. عبد الله الزوبعي الشمري@JAlArb Dec 15, 2023 أكبر خطأ أضرّ قبائل المنتفق في الخليج تخليهم عن اسم #المنتفق، وانتسابهم إلى قبائل مثل عنزة وشمر والظفير وبني خالد، وقد ثبت جينيًّا بألا علاقة لهم بهذه القبائل، وأيضًا تاريخيًّا ثابت ذلك، وقد كان الأولى لهم أن يتمسكوا باسم المنتفق، ويسجلوا في إثباتاتهم الشخصية: المنتفقي. 9:",
+      "query_index": 2
+    },
+    {
+      "title": "Full text of \"الحياة الاجتماعية في لواء البصرة\" - Internet Archive",
+      "url": "https://archive.org/stream/20211208_20211208_1458/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9%20%D9%81%D9%8A%20%D9%84%D9%88%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9_djvu.txt",
+      "norm_url": "https://archive.org/stream/20211208_20211208_1458/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9%20%D9%81%D9%8A%20%D9%84%D9%88%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9_djvu.txt",
+      "score": 0.38087407,
+      "snippet": "51 عبد الراحد؛ تحفة» جك ررقة 7378, 014 عباس العزاوي» عشاتر العراق» 5ج مطيعة بغداد بغداد 151517 ج؟ع ملم ؛»؛ سيشار اليه؛ العزاري» عشائر: عبد القادر باش » مع",
+      "query_index": 1
+    },
+    {
+      "title": "قبيلة المنتفق.. الأصول والتاريخ - YouTube",
+      "url": "https://www.youtube.com/watch?v=BKZEjf0_LfE",
+      "norm_url": "https://youtube.com/watch?v=BKZEjf0_LfE",
+      "score": 0.37341872,
+      "snippet": "This content isn't available. #قبيلة_المنتفق. قبيلة المنتفق.. ... هجرة القبائل من الجزيرة الى العراق شمر عنزه ساعده ظفير مطير / الدكتور علي ابو",
+      "query_index": 2
+    },
+    {
+      "title": "History موسوعة عشائر العراق ج 2 عباس العزاوي - Internet Archive",
+      "url": "https://archive.org/details/history-2_20200608",
+      "norm_url": "https://archive.org/details/history-2_20200608",
+      "score": 0.35970145,
+      "snippet": "History موسوعة عشائر العراق ج 2 عباس العزاوي. Topics: موسوعة; Collection: booksbylanguage_arabic; booksbylanguage; Language: Arabic",
+      "query_index": 1
+    },
+    {
+      "title": "Full text of \"0360 Pdf Z كتاب العرب وتركيا تحديات الحاضر ورهانات ...",
+      "url": "https://archive.org/stream/0360-pdf-z/0360%20%20%20pdf%20%20z%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%20%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7%20-%20%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AD%D8%A7%D8%B6%D8%B1%20%D9%88%D8%B1%D9%87%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%20-%20%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9%20%D9%85%D8%A4%D9%84%D9%81%D9%8A%D9%86_djvu.txt",
+      "norm_url": "https://archive.org/stream/0360-pdf-z/0360%20%20%20pdf%20%20z%20%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%20%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7%20-%20%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AD%D8%A7%D8%B6%D8%B1%20%D9%88%D8%B1%D9%87%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%20-%20%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9%20%D9%85%D8%A4%D9%84%D9%81%D9%8A%D9%86_djvu.txt",
+      "score": 0.34466398,
+      "snippet": ")١95١‏ ص ۲۲۲؛ عباس العزاوي› تاريخ العراق بين احتلالين (بغداد: مطبعة بغداد» 965١)غ‏ ج 8 ص 1۱ وألبرت منتشاشفيلي » العراق تحت الانتداب البريطاني› ترجمة هاشم",
+      "query_index": 1
+    },
+    {
+      "title": "Aqidah 12220 المؤرخ عباس العزاوي وجهوده في دراسة تاريخ العقيدة والفرق : Free Download, Borrow, and Streaming : Internet Archive",
+      "url": "https://archive.org/details/aqidah-12220",
+      "norm_url": "https://archive.org/details/aqidah-12220",
+      "score": 0.30766997,
+      "snippet": "## plus-circle Add Review comment Reviews 3,002 Views 1 Favorite # DOWNLOAD OPTIONS For users with print-disabilities # IN COLLECTIONS Uploaded by Abdoumbia22 on August 8, 2023 # SIMILAR ITEMS (based on metadata) [...] Keep the news in the Wayback Machine. Sign Fight for the Future's letter. ### Internet Archive Audio ",
+      "query_index": 1
+    },
+    {
+      "title": "ص304 - كتاب عشائر العراق - المكتبة الشاملة",
+      "url": "https://shamela.ws/book/498/304",
+      "norm_url": "https://shamela.ws/book/498/304",
+      "score": 0.30756596,
+      "snippet": "(١) من افاضل الرجال وملاك في بغداد وفي لواء ديالى والصديق الاستاذ احمد نيازي تزوج ابنته. (١) ذكرهم بأسم بني عمرو وآل عمارة ص١٥٥. (١) قلب الفرات",
+      "query_index": 2
+    },
+    {
+      "title": "تاريخ الأدب العربي في العراق 941 هـ 1335 هـ ج 2 عباس العزاوي",
+      "url": "https://archive.org/details/amnma",
+      "norm_url": "https://archive.org/details/amnma",
+      "score": 0.3051794,
+      "snippet": "تاريخ الأدب العربي في العراق 941 هـ - 1335 هـ ج2 عباس العزاوي.",
+      "query_index": 1
+    }
+  ]
+}

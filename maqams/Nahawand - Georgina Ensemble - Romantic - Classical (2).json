@@ -1,0 +1,34 @@
+{
+  "maqam": "Nahawand",
+  "maqam_family": "Nahawand",
+  "maqam_description": "Take 2 of the Nahawand Georgina — a refined iteration potentially differing in arrangement, dynamics, or ornamentation from Take 1. Maqam Nahawand retains its romantic, cinematic quality across both takes.",
+  "iqa": "Slow Wahda / romantic 4/4",
+  "iqa_description": "Same smooth 4/4 framework as Take 1, with potential variations in feel or tempo.",
+  "instruments": [
+    "Georgina ensemble — Violin, Oud, Santur, Percussion"
+  ],
+  "style": "Georgina series — Nahawand (Take 2)",
+  "region": "Iraq — romantic tradition",
+  "mood": [
+    "Romantic",
+    "Dreamy",
+    "Bittersweet",
+    "Refined"
+  ],
+  "tempo_feel": "Flowing, romantic",
+  "recording_notes": "Georgina series Take 2 — refined Nahawand performance.",
+  "caption": "Take 2 of Maqam Nahawand from the Georgina series — a refined performance of this romantic, dreamy maqam. Provides the AI model with a second iteration of Nahawand's characteristic emotional landscape.",
+  "tags": [
+    "nahawand",
+    "georgina",
+    "take-2",
+    "romantic",
+    "cinematic",
+    "bittersweet",
+    "refined",
+    "classical"
+  ],
+  "lyrics": "",
+  "training_notes": "Use alongside Take 1 for: comparative Nahawand training, performance variation data.",
+  "clip_name": "Nahawand - Georgina Ensemble - Romantic - Classical (2)"
+}

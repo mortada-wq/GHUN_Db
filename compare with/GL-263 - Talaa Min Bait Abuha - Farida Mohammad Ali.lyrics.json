@@ -1,0 +1,184 @@
+{
+  "schema_version": "iraqi_song_lyrics_alignment_v1",
+  "status": "needs_transcription_and_grid_validation",
+  "source_media_file": "Talaa Min Bait Abuha - Farida Mohammad Ali - 263.mp3",
+  "track": {
+    "golden_id": "GL-263",
+    "order": "263",
+    "title_english": "Talaa Min Bait Abuha",
+    "singer_english": "Farida Mohammad Ali",
+    "title_arabic": "طالعة من بيت أبوها",
+    "singer_arabic": "فريدة محمد علي",
+    "gender": "female",
+    "era": "1990s",
+    "year_approx": 1991,
+    "ensemble": "studio_small",
+    "texture": "solo_female",
+    "language": "Arabic",
+    "dialect": "Iraqi Arabic",
+    "dialect_subregion": "baghdadi",
+    "fusha_excluded": true,
+    "repertoire_notes": "Female Iraqi Maqam & Baghdadi Pesteh heritage performance.",
+    "drive_status": "to_source",
+    "local_audio_path": null,
+    "audio_fingerprint": {
+      "sample_rate": null,
+      "bit_rate": null,
+      "duration_sec": null,
+      "channels": null,
+      "codec": null
+    },
+    "script_policy": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text.",
+    "copyright_note": "Fill only from an authorized transcription/source or your own transcription from the recording."
+  },
+  "global_musical_metadata": {
+    "bpm": null,
+    "rhythm": "",
+    "maqam_or_key": "Hijaz",
+    "poetic_meter": "",
+    "ticks_per_beat": 480,
+    "time_signature": "4/4"
+  },
+  "sections": [
+    {
+      "section_id": "intro_001",
+      "tag": "[المقدمة]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Intro",
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "Hijaz",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "mawal_001",
+      "tag": "[الموّال]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Mawal",
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "Hijaz",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Mawal]",
+          "[Tahrir]",
+          "[Breath]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_001",
+          "start": "00:00.000",
+          "end": "00:00.000",
+          "lyrics_arabic": "",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "Keep Iraqi pronunciation; use گ/چ where heard; add selective tashkeel only where pronunciation is ambiguous.",
+          "performance": {
+            "vocal_texture": "solo_female",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "",
+              "start": "00:00.000",
+              "end": "00:00.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "madhab_001",
+      "tag": "[المذهب]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Chorus",
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "Hijaz",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Ad-lib]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "kupli_001",
+      "tag": "[الكوبليه]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Verse",
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "Hijaz",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Tahrir]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "instrumental_001",
+      "tag": "[الآلات]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Instrumental",
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "Hijaz",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "outro_001",
+      "tag": "[الخاتمة]",
+      "start": "00:00.000",
+      "end": "00:00.000",
+      "metadata": {
+        "section_type_en": "Outro",
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "Hijaz",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    }
+  ],
+  "notes": {
+    "step_1_structural_prosodic_segmentation": "Break the track into explicit sections such as [Intro], [Mawal], [المذهب], [الكوبليه], [Chorus], and [Instrumental]. Add bpm, rhythm, maqam/key, and poetic meter for each section.",
+    "step_2_time_aligned_formatting": "Replace placeholder times with exact MM:SS.ms start/end timestamps at section, line, and word level.",
+    "step_3_phonetic_dialect_normalization": "Keep lyric text in Arabic script. Use Iraqi dialect mappings such as گ or چ only when they match the sung pronunciation.",
+    "step_4_vocal_performance_directives": "Annotate non-lyrical vocal traits such as [Mawal], [Tahrir], [Ad-lib], breath, vocal texture, and energy shifts.",
+    "step_5_grid_validation_daw_export": "After timing is complete, export markers_with_lines.mid or a CSV cue sheet synced to bpm/ticks_per_beat and validate in a DAW."
+  },
+  "daw_export": {
+    "markers_csv_file": "Talaa Min Bait Abuha - Farida Mohammad Ali - 263.mp3.markers.csv",
+    "markers_midi_file": "Talaa Min Bait Abuha - Farida Mohammad Ali - 263.mp3.markers_with_lines.mid",
+    "validation_status": "not_started"
+  },
+  "vocab_version": "1.0"
+}

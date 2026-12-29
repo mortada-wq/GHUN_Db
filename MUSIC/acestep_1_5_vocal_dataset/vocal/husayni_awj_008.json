@@ -1,0 +1,21 @@
+{
+  "caption": "1930s-1950s archival Baghdadi Classical Iraqi Maqam recital in Maqam Arwah with authentic Iraqi microtonal intonation. Accompanied by traditional Chalghi Baghdadi ensemble of hammered santur, weeping bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a commanding classical Iraqi Maqam male tenor-baritone vocal delivering free-rhythm tahrir exposition, soaring meyana high-register climax, and cadential taslim.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 34,
+  "maqam": "Arwah",
+  "maqam_bucket": "husayni_awj",
+  "register": "fusha_maqam",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "002_Arwah - Sayyid Jamil al-Adhami - Classical Maqam - Maqam Arwah سيد جميل الاعظمي مقام الارواح.mp3",
+  "slice_window_sec": [
+    336.5,
+    371.0
+  ],
+  "notes": "Classical Arabic Maqam Arwah sung by Sayyid Jamil al-Adhami. Clear qaṣīda lines followed by traditional layālī vocalization leading into the basta."
+}

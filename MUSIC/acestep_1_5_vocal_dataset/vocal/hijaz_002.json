@@ -1,0 +1,21 @@
+{
+  "caption": "Traditional Baghdadi Classical Iraqi Maqam vocal performance in Maqam Hijaz with authentic Iraqi microtonal intonation. Accompanied by acoustic Chalghi Baghdadi ensemble (maqam, maqam hijaz, santur, joza and dumbug, moderate tempo, reflective, expressive). Expressive Iraqi Maqam vocal delivering ornate tahrir melisma and emotional shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 35,
+  "maqam": "Hijaz",
+  "maqam_bucket": "hijaz",
+  "register": "fusha_maqam",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "track_059_clip_02.wav",
+  "slice_window_sec": [
+    37.75,
+    72.75
+  ],
+  "notes": "Classical Iraqi maqam Hijaz tahrir on verses attributed to Imam al-Shafi'i, blending 'إذا لم يكن صفو الوداد طبيعة' with 'فلا خير في خل يجيء تكلفا', followed by three sustained vocalized 'يا ياه' melismas."
+}

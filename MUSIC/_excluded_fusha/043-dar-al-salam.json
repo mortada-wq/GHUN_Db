@@ -1,0 +1,40 @@
+{
+  "song_id": "043-dar-al-salam",
+  "title_ar": "دار السلام",
+  "artist_ar": "نصير شمة لطيفة",
+  "audio_file": "043-dar-al-salam.mp3",
+  "audio_path": "iraqi_authentic_songs/043-dar-al-salam.mp3",
+  "duration_sec": 472.78,
+  "sample_rate": 48000,
+  "bit_rate": 192027,
+  "size_bytes": 11348397,
+  "vocal": true,
+  "maqam": "",
+  "iqa": "",
+  "bpm": null,
+  "vocal_ornament": "",
+  "gender": "",
+  "dialect": "",
+  "era": "2008",
+  "region": "",
+  "caption": "Authentic Iraqi song 'دار السلام' by نصير شمة لطيفة. Era: 2008.",
+  "tags": "iraqi-music, authentic-iraqi, vocal, 2008",
+  "tags_list": [
+    "iraqi-music",
+    "authentic-iraqi",
+    "vocal",
+    "2008"
+  ],
+  "lyrics": "",
+  "source_group": "general_songs_md",
+  "source_file": "043-dar-al-salam.md",
+  "source_file_abs": "/Users/mortadagzar/Documents/allsahib/sahib/music bank/general_songs/043-dar-al-salam.md",
+  "youtube": {
+    "url": "https://www.youtube.com/watch?v=5WFMsTxZIs4",
+    "video_title": "لطيفة ونصير شمه / سلام على دار السلام",
+    "channel": "Latifa",
+    "match_status": "verified",
+    "confidence": "high",
+    "notes": "Official Latifa channel upload with Naseer Shamma."
+  }
+}

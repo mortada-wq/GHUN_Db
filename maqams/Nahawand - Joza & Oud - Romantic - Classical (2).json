@@ -1,0 +1,37 @@
+{
+  "maqam": "Nahawand",
+  "maqam_family": "Nahawand branch",
+  "maqam_description": "Maqam Nahawand maps closely to the Western natural minor scale, giving it a romantic, accessible, and lyrical quality. It is one of the most beloved maqamat in Iraqi classical and popular music. Played on the Joza (Iraqi spike fiddle), Nahawand takes on a raw, nasal, deeply personal character unique to classical Iraqi bowed-string performance.",
+  "iqa": "Sama'i Darij 3/4",
+  "iqa_description": "A flowing 3-beat classical Iraqi rhythmic cycle, the most common metered cycle in Iraqi maqam performance.",
+  "instruments": [
+    "Joza (Iraqi spike fiddle)",
+    "Oud (short-neck lute)"
+  ],
+  "style": "Authentic Iraqi Nahawand maqam — classical style",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Romantic",
+    "Lyrical",
+    "Tender",
+    "Melancholic"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in authentic iraqi nahawand maqam — classical style style.",
+  "caption": "Authentic Iraqi Nahawand - Joza & Oud. A Nahawand maqam performance featuring Joza. Character: romantic, lyrical. Recorded in authentic iraqi nahawand maqam — classical style style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "nahawand",
+    "natural-minor",
+    "romantic",
+    "lyrical",
+    "joza",
+    "oud",
+    "authentic",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: nahawand maqam training, joza timbre recognition, authentic iraqi nahawand maqam — classical style.",
+  "clip_name": "Nahawand - Joza & Oud - Romantic - Classical (2)"
+}

@@ -1,0 +1,19 @@
+! maqam_nawa_athar.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām nawā athar (مقام نوى أثَر)
+! Family: nawā athar | Tonic: rāst
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām nawā athar (rāst) - Allami 2025 - DiArMaqAr
+ 7
+!
+ 203.910002
+ 315.641287
+ 590.223716
+ 701.955001
+ 815.519250
+ 1088.268715
+ 2/1

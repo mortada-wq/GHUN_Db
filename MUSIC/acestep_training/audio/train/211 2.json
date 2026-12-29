@@ -1,0 +1,85 @@
+{
+  "track_id": "211",
+  "split": "train",
+  "audio_path": "audio/train/211.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/211.wav",
+  "duration_sec": 17.565333,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Saba",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_saba"
+  ],
+  "iqa": "Samai Thaqil",
+  "form": "Orchestral",
+  "instruments": [
+    "Orchestral"
+  ],
+  "lead_instrument": "other",
+  "mood": "Sorrowful, Grief-stricken, Lamenting, Deep",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "D maqām ṣabā",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Saba in Orchestral form with Samai Thaqil rhythm featuring Orchestral. Mood: Sorrowful, Grief-stricken, Lamenting, Deep. Authentic microtonal Arabic quarter-tone intonation. Maqam Saba - Orchestral Lament. A Saba maqam performance featuring Orchestral arrangement. Character: sorrowful, grief-stricken. Recorded in orchestral iraqi maqam arrangement style. Arabic mode: maqām ṣabā (مقام صَبا), family ṣabā, tonic dūgāh. Primary jins: jins ṣabā on dūgāh (I). Ghammaz: ḥusaynī (V). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Saba in Orchestral form with Samai Thaqil rhythm featuring Orchestral. Mood: Sorrowful, Grief-stricken, Lamenting, Deep. Authentic microtonal Arabic quarter-tone intonation. Maqam Saba - Orchestral Lament. A Saba maqam performance featuring Orchestral arrangement. Character: sorrowful, grief-stricken. Recorded in orchestral iraqi maqam arrangement style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Saba in Orchestral form with Samai Thaqil rhythm featuring Orchestral. Mood: Sorrowful, Grief-stricken, Lamenting, Deep. Authentic microtonal Arabic quarter-tone intonation. Maqam Saba - Orchestral Lament. A Saba maqam performance featuring Orchestral arrangement. Character: sorrowful, grief-stricken. Recorded in orchestral iraqi maqam arrangement style. Arabic mode: maqām ṣabā (مقام صَبا), family ṣabā, tonic dūgāh. Primary jins: jins ṣabā on dūgāh (I). Ghammaz: ḥusaynī (V). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "tags": "saba, grief, sorrowful, lamentation, orchestral, symphonic, iraqi-music, maqam, orchestral-iraqi-maqam-arrangement, iraq-classical-maqam-tradition, iqa-samai-thaqil, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-saba, instrumental",
+  "tags_list": [
+    "saba",
+    "grief",
+    "sorrowful",
+    "lamentation",
+    "orchestral",
+    "symphonic",
+    "iraqi-music",
+    "maqam",
+    "orchestral-iraqi-maqam-arrangement",
+    "iraq-classical-maqam-tradition",
+    "iqa-samai-thaqil",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-saba",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)"
+    ],
+    "primary_jins": [
+      "jins ṣabā on dūgāh (I)"
+    ],
+    "secondary_jins": [],
+    "ascending_cents_relative": [
+      0.0,
+      152.95,
+      294.13,
+      386.31,
+      701.96,
+      815.65,
+      996.09
+    ],
+    "descending_cents_relative": [
+      996.09,
+      815.65,
+      701.96,
+      386.31,
+      294.13,
+      152.95,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām ṣabā): neutral/quarter-tone degrees segāh (E-b3, -49.0c)",
+    "matched_diarmaqar_ids": [
+      "maqam_saba"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_saba.scl"
+    ]
+  }
+}

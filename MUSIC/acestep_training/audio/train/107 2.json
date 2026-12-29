@@ -1,0 +1,52 @@
+{
+  "track_id": "107",
+  "split": "train",
+  "audio_path": "audio/train/107.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/107.wav",
+  "duration_sec": 29.501333,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Iraqi traditional",
+  "maqam_family": "Iraqi_Traditional_family",
+  "diarmaqar_match_type": "folk_or_percussion_only",
+  "diarmaqar_ids": [],
+  "iqa": "Chobi",
+  "form": "Wedding Dance",
+  "instruments": [
+    "Tabla",
+    "Darbuka",
+    "Zurna"
+  ],
+  "lead_instrument": "other",
+  "mood": "Festive, Communal, Loud, Expressive, Authentic",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Iraqi Maqam Iraqi traditional",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental music (Iraqi traditional) in Wedding Dance form with Chobi rhythm featuring Tabla, Darbuka, Zurna. Mood: Festive, Communal, Loud, Expressive, Authentic. Iraqi Wedding Dance - Fast Zurna Pulse. An Iraqi traditional maqam performance featuring Zurna. Character: festive, communal. Recorded in iraqi wedding dance music style. Traditional Iraqi folk/street modal style. Region: Iraq — classical maqam tradition.",
+  "caption_concise": "Traditional Iraqi instrumental music (Iraqi traditional) in Wedding Dance form with Chobi rhythm featuring Tabla, Darbuka, Zurna. Mood: Festive, Communal, Loud, Expressive, Authentic. Iraqi Wedding Dance - Fast Zurna Pulse. An Iraqi traditional maqam performance featuring Zurna. Character: festive, communal. Recorded in iraqi wedding dance music style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental music (Iraqi traditional) in Wedding Dance form with Chobi rhythm featuring Tabla, Darbuka, Zurna. Mood: Festive, Communal, Loud, Expressive, Authentic. Iraqi Wedding Dance - Fast Zurna Pulse. An Iraqi traditional maqam performance featuring Zurna. Character: festive, communal. Recorded in iraqi wedding dance music style. Traditional Iraqi folk/street modal style. Region: Iraq — classical maqam tradition.",
+  "tags": "iraqi-traditional, zurna, percussion, wedding, celebratory, iraqi-music, maqam, iraqi-wedding-dance-music, iraq-classical-maqam-tradition, iqa-chobi, iraqi-maqam, arabic-traditional, instrumental",
+  "tags_list": [
+    "iraqi-traditional",
+    "zurna",
+    "percussion",
+    "wedding",
+    "celebratory",
+    "iraqi-music",
+    "maqam",
+    "iraqi-wedding-dance-music",
+    "iraq-classical-maqam-tradition",
+    "iqa-chobi",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "iraqi_regional_manual",
+    "has_quarter_tones": null,
+    "summary": "Traditional Iraqi folk/street modal style",
+    "matched_diarmaqar_ids": [],
+    "scala_files": []
+  }
+}

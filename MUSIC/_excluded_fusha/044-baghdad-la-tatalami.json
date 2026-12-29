@@ -1,0 +1,40 @@
+{
+  "song_id": "044-baghdad-la-tatalami",
+  "title_ar": "بغداد لا تتألمي",
+  "artist_ar": "كاظم الساهر والمجموعة",
+  "audio_file": "044-baghdad-la-tatalami.mp3",
+  "audio_path": "iraqi_authentic_songs/044-baghdad-la-tatalami.mp3",
+  "duration_sec": 251.08,
+  "sample_rate": 44100,
+  "bit_rate": 192052,
+  "size_bytes": 6027496,
+  "vocal": true,
+  "maqam": "",
+  "iqa": "",
+  "bpm": null,
+  "vocal_ornament": "",
+  "gender": "",
+  "dialect": "",
+  "era": "2009",
+  "region": "",
+  "caption": "Authentic Iraqi song 'بغداد لا تتألمي' by كاظم الساهر والمجموعة. Era: 2009.",
+  "tags": "iraqi-music, authentic-iraqi, vocal, 2009",
+  "tags_list": [
+    "iraqi-music",
+    "authentic-iraqi",
+    "vocal",
+    "2009"
+  ],
+  "lyrics": "",
+  "source_group": "general_songs_md",
+  "source_file": "044-baghdad-la-tatalami.md",
+  "source_file_abs": "/Users/mortadagzar/Documents/allsahib/sahib/music bank/general_songs/044-baghdad-la-tatalami.md",
+  "youtube": {
+    "url": "https://www.youtube.com/watch?v=1HWlyBB-_Vo",
+    "video_title": "",
+    "channel": "",
+    "match_status": "existing_in_md",
+    "confidence": "existing",
+    "notes": "Pre-existing YouTube URL in .md file"
+  }
+}

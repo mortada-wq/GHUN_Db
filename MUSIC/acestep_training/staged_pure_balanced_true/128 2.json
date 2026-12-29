@@ -1,0 +1,12 @@
+{
+  "audio_path": "128.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Lami in Taqsim form with Muharrer rhythm featuring Rabab. Mood: Ancient, Primordial, Raw, Deeply sorrowful, Ancestral. A solo Rabab (ancient two-string spike fiddle) in Maqam Lami from the Nasiriyah tradition. The Rabab's primordial, raw sound on the uniquely Iraqi Maqam Lami creates a direct sonic connection to Mesopotamia's ancient musical past — perhaps the oldest sound combination in Iraqi music. Arabic mode: maqām lāmī (مقام لامي), family kurd, tonic dūgāh. Primary jins: jins kurd on dūgāh (I); secondary jins: jins ḥijāz kār kurd al-nawā on nawā (IV). Ghammaz: nawā (IV).",
+  "tags": "nasiriyah, rabab, lami, ancient, primordial, two-string, spike-fiddle, solo, raw, iraqi-unique, mesopotamia, ancient-rabab-solo-lami-nasiriyah, nasiriyah-southern-iraq, iqa-muharrer, iraqi-maqam, arabic-traditional, maqam-lami, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām lāmī",
+  "duration": 30.0,
+  "maqam": "Lami",
+  "diarmaqar_ids": [
+    "maqam_lami"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "maqam": "Iraqi traditional",
+  "maqam_family": "Iraqi folk / traditional",
+  "maqam_description": "A traditional Iraqi folk performance rooted in the rural and street music traditions of Iraq.",
+  "iqa": "Sama'i Darij 3/4",
+  "iqa_description": "A flowing 3-beat classical Iraqi rhythmic cycle, the most common metered cycle in Iraqi maqam performance.",
+  "instruments": [
+    "Khishba (wooden frame drum)",
+    "Darbuka (goblet drum)"
+  ],
+  "style": "Rural Iraqi folk music",
+  "region": "Rural Iraq — countryside tradition",
+  "mood": [
+    "Expressive",
+    "Authentic"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in rural iraqi folk music style.",
+  "caption": "Rural Maqam Vibe. A Iraqi traditional maqam performance featuring Khishba. Character: expressive, authentic. Recorded in rural iraqi folk music style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "iraqi-traditional",
+    "khishba",
+    "percussion",
+    "rural",
+    "folk",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: iraqi traditional maqam training, khishba timbre recognition, rural iraqi folk music.",
+  "clip_name": "Iraqi traditional - Khishba & Darbuka - Expressive - Rural Folk"
+}

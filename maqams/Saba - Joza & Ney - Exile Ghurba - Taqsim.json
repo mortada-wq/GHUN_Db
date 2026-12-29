@@ -1,0 +1,39 @@
+{
+  "maqam": "Saba",
+  "maqam_family": "Saba",
+  "maqam_description": "Maqam Saba combined with the Ghurba (exile/alienation) emotional theme, with enhanced microtonal processing. Saba's cluster of tight, painful intervals is already the most microtonal-intensive of the main Iraqi maqamat. Enhancing these microtones maximizes the AI model's exposure to Saba's signature emotional DNA — the intervals that make Saba uniquely devastating.",
+  "iqa": "Slow Wahda / Free",
+  "iqa_description": "The pace of exile — slow, heavy, inexorable.",
+  "instruments": [
+    "Joza",
+    "Ney",
+    "Oud — with microtonal processing"
+  ],
+  "style": "Saba Ghurba — enhanced microtonal version",
+  "region": "Iraq — exile/diaspora emotion",
+  "mood": [
+    "Exile (Ghurba)",
+    "Devastating",
+    "Microtonal ache",
+    "Alienation",
+    "Deep grief"
+  ],
+  "tempo_feel": "Slow, heavy with exile",
+  "recording_notes": "Microtonal enhancement applied to Saba Ghurba for AI training optimization.",
+  "caption": "Saba Ghurba with enhanced microtones — combining Maqam Saba's devastating grief with the exile theme of Ghurba, processed to maximize the AI model's exposure to Saba's signature microtonal intervals that make this maqam the most painful in Arabic music.",
+  "tags": [
+    "saba",
+    "ghurba",
+    "exile",
+    "enhanced",
+    "microtonal",
+    "quarter-tone",
+    "devastating",
+    "grief",
+    "alienation",
+    "training-optimized"
+  ],
+  "lyrics": "",
+  "training_notes": "Priority training data for Saba microtonal intervals. Use for: Saba emotional depth, Ghurba exile themes, quarter-tone training.",
+  "clip_name": "Saba - Joza & Ney - Exile Ghurba - Taqsim"
+}

@@ -1,0 +1,81 @@
+{
+  "track_id": "056",
+  "split": "train",
+  "audio_path": "audio/train/056.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/056.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Bayati Saba",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "exact_modulating",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_saba"
+  ],
+  "iqa": "Unspecified 4/4",
+  "form": "Classical",
+  "instruments": [
+    "Ney",
+    "Oud",
+    "Light Percussion"
+  ],
+  "lead_instrument": "ney",
+  "mood": "Flowing, Natural, Bittersweet, River-themed, Rural peace",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Modulating: maqām bayyāt -> maqām ṣabā",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Saba in Classical form with Unspecified 4/4 rhythm featuring Ney, Oud, Light Percussion. Mood: Flowing, Natural, Bittersweet, River-themed, Rural peace. Authentic microtonal Arabic quarter-tone intonation. Take 2 of Rifi Waters — a rural Iraqi piece themed on the rivers and wetlands that define the Iraqi landscape. The music flows between Bayati and Saba like water between two banks, evoking the rivers, canals, and reed beds of rural Iraq. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām ṣabā (مقام صَبا). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Bayati Saba in Classical form with Unspecified 4/4 rhythm featuring Ney, Oud, Light Percussion. Mood: Flowing, Natural, Bittersweet, River-themed, Rural peace. Authentic microtonal Arabic quarter-tone intonation. Take 2 of Rifi Waters — a rural Iraqi piece themed on the rivers and wetlands that define the Iraqi landscape. The music flows between Bayati and Saba like water between two banks, evoking the rivers, canals, and reed beds of rural Iraq.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Bayati Saba in Classical form with Unspecified 4/4 rhythm featuring Ney, Oud, Light Percussion. Mood: Flowing, Natural, Bittersweet, River-themed, Rural peace. Authentic microtonal Arabic quarter-tone intonation. Take 2 of Rifi Waters — a rural Iraqi piece themed on the rivers and wetlands that define the Iraqi landscape. The music flows between Bayati and Saba like water between two banks, evoking the rivers, canals, and reed beds of rural Iraq. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām ṣabā (مقام صَبا). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c).",
+  "tags": "rifi, waters, take-2, bayati, saba, river, flowing, rural, nature, ney, oud, rifi-water-themed-take-2, rural-iraq-river-wetlands, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-saba, instrumental",
+  "tags_list": [
+    "rifi",
+    "waters",
+    "take-2",
+    "bayati",
+    "saba",
+    "river",
+    "flowing",
+    "rural",
+    "nature",
+    "ney",
+    "oud",
+    "rifi-water-themed-take-2",
+    "rural-iraq-river-wetlands",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-modulation",
+    "maqam-bayyat",
+    "maqam-saba",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)"
+    ],
+    "primary_jins": [
+      "jins bayyāt on dūgāh (I)",
+      "jins ṣabā on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins chahārgāh on chahārgāh (III)"
+    ],
+    "ascending_cents_relative": null,
+    "descending_cents_relative": null,
+    "summary": "Modulating maqam sequence (maqām bayyāt -> maqām ṣabā) with microtonal quarter-tone degrees (segāh (E-b3, -49.0c))",
+    "matched_diarmaqar_ids": [
+      "maqam_bayyat",
+      "maqam_saba"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_bayyat.scl",
+      "scala/maqamat_allami_2025/maqam_saba.scl"
+    ]
+  }
+}

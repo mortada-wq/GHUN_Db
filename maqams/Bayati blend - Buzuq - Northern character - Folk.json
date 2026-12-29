@@ -1,0 +1,36 @@
+{
+  "maqam": "Bayati / Kurdish maqam variants",
+  "maqam_family": "Bayati / Northern variants",
+  "maqam_description": "The Buzuq (long-necked lute) from the Kirkuk tradition — representing northern Iraq's distinct musical character. Kirkuk is a cultural crossroads city where Arab, Kurdish, and Turkmen traditions intersect. The Kirkuk Buzuq carries a slightly different character than the southern Buzuq — the northern influence gives it a more open, plateau-like melodic movement.",
+  "iqa": "Northern folk rhythm / Dabke variant",
+  "iqa_description": "Northern Iraqi rhythmic patterns influenced by Kurdish and Turkmen traditions — different from the southern Chobi or Wahda.",
+  "instruments": [
+    "Buzuq (long-necked lute) — solo or primary"
+  ],
+  "style": "Kirkuk Buzuq — northern Iraqi folk",
+  "region": "Kirkuk — northern Iraq (cultural crossroads)",
+  "mood": [
+    "Northern character",
+    "Open",
+    "Plateau",
+    "Multi-cultural",
+    "Folk"
+  ],
+  "tempo_feel": "Medium, open, northern folk",
+  "recording_notes": "Buzuq from the Kirkuk northern Iraqi tradition.",
+  "caption": "Kirkuk Buzuq (North) — the long-necked lute from Iraq's northern cultural crossroads city of Kirkuk, where Arab, Kurdish, and Turkmen musical traditions intersect. The Kirkuk Buzuq's character has an open, plateau quality distinct from southern Iraqi instruments.",
+  "tags": [
+    "kirkuk",
+    "buzuq",
+    "north",
+    "northern-iraq",
+    "folk",
+    "kurdish-influence",
+    "crossroads",
+    "long-neck-lute",
+    "multicultural"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: northern Iraqi regional style, Buzuq timbre, Kirkuk multicultural music, non-southern Iraqi tradition.",
+  "clip_name": "Bayati blend - Buzuq - Northern character - Folk"
+}

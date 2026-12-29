@@ -1,0 +1,19 @@
+! maqam_segah_alsabbagh.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām segāh (al-Ṣabbāgh) (مقام سيكاه (الصَبّاغ))
+! Family: segāh (al-Ḥilū) | Tonic: segāh
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām segāh (al-Ṣabbāgh) (segāh) - Allami 2025 - DiArMaqAr
+ 7
+!
+ 141.181906
+ 345.091908
+ 549.001910
+ 701.902856
+ 843.136907
+ 1047.046909
+ 2/1

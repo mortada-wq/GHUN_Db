@@ -1,0 +1,31 @@
+{
+  "caption": "1970s Iraqi Ughniya / Tarab-Basta in Maqam Bayati with microtonal Arabic intonation. Driven by a iraqi bamb percussion groove at 90 BPM. Features Large 1970s String Section (Violins/Kamanjat playing en masse with rich portamento), Qanun (plucked zither). Sung by an extremely resonant, thick, baritone/tenor chest voice in gilit baghdadi Iraqi Arabic with shajan_tahrir ornamentation, conveying overwhelming shajan (sorrow), haneen (yearning).",
+  "bpm": 90,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 476,
+  "title_ar": "تايبين",
+  "artist_ar": "ياس خضر",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s Iraqi Ughniya / Tarab-Basta in Maqam Bayati with microtonal Arabic intonation. Driven by a iraqi bamb percussion groove at 90 BPM. Features Large 1970s String Section (Violins/Kamanjat playing en masse with rich portamento), Qanun (plucked zither). Sung by an extremely resonant, thick, baritone/tenor chest voice in gilit baghdadi Iraqi Arabic with shajan_tahrir ornamentation, conveying overwhelming shajan (sorrow), haneen (yearning).",
+      "lyrics": "[Intro - Deep 1970s analog string ensemble (Violins), Qanun, and Oud, Deliver with deep chest resonance]\nتَايبِينْ وِلِلْمَحَبَّة مَا يْرَجِّعْنَا الْحَنِينْ\nغَلْطَة وِدْفَعْنَا ثَمَنْهَا أَجْمَلْ أَيَّامْ السِّنِينْ\n\n[Pre-Chorus - Qanun flourishes between]\nغَلْطَة مَرَّتْ وِنْتِهَتْ\nشَمْعَة الْعِشْرَة طْفَتْ\nوَالذَّنِبْ هُوَ ذَنِبْكُم\n\n[Chorus - Full orchestral hit mirroring the vocal melody, Full Tarab]\nتَايبِينْ لَا نَمُرْ مَرَّة بْدَرُبْكُمْ\nوَحَالْفِينْ مَا نِرِيدْ بْيُومْ نَرِدْ لِحُبْكُمْ",
+      "vocal_language": "ar",
+      "bpm": 90,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

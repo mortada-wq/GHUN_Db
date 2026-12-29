@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi vocal performance in Tawr Huwayzawi (طور ومقام الحويزاوي) with microtonal Southern Iraqi intonation. Features Iraqi oud, joza, santur, and nay accompanying an impassioned Iraqi vocal rich in melismatic tahrir and haneen.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 43,
+  "family": "atwar_rifi",
+  "class_id": "tawr_huwayzawi",
+  "tawr_or_maqam_en": "Tawr Huwayzawi",
+  "tawr_or_maqam_ar": "طور الحويزاوي",
+  "poetic_form": "qasida_tahrir",
+  "register": "fusha_maqam",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "youtube_url": "https://www.youtube.com/watch?v=CELuwJa5utU",
+  "youtube_title": "الحافظ خليل اسماعيل  رحمه الله تلاوة ابداعية بمقام الحويزاوي والنهاوند وطور الشجي",
+  "slice_window": "35s-73s"
+}

@@ -1,0 +1,20 @@
+! maqam_bestenegar_abbas.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām bestenegār (ʿAbbās) (مقام بِستِنِكار (عَبّاس))
+! Family: ʿirāq | Tonic: ʿirāq
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām bestenegār (ʿAbbās) (ʿirāq) - Allami 2025 - DiArMaqAr
+ 8
+!
+ 141.234051
+ 345.144053
+ 498.097144
+ 639.279050
+ 731.457767
+ 752.964056
+ 1047.099054
+ 2/1

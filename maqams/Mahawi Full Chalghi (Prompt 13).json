@@ -1,0 +1,43 @@
+{
+  "maqam": "Mahawi",
+  "maqam_family": "Iraqi folk / Rast branch",
+  "maqam_description": "Maqam Mahawi is a lively, folk-influenced Iraqi maqam with a bright, rustic character associated with outdoor village celebrations. In full Chalghi Baghdadi ensemble with Georgina 10/8, it becomes a driving village dance — interlocking Riqq and Naqqarat patterns with Santur ornaments over the groove.",
+  "iqa": "Georgina 10/8",
+  "iqa_description": "Georgina (Jurjina) 10/8 compound cycle. Lively village dance energy — interlocking Riqq and Naqqarat patterns with Santur ornamentation over the 10/8 groove.",
+  "instruments": [
+    "Santur (hammered dulcimer)",
+    "Joza (Iraqi spike fiddle)",
+    "Riqq (small frame drum)",
+    "Naqqarat (small kettle drums)"
+  ],
+  "style": "Full Chalghi Baghdadi ensemble — village dance",
+  "region": "Iraq — rural village tradition",
+  "mood": [
+    "Lively",
+    "Festive",
+    "Rustic",
+    "Communal"
+  ],
+  "tempo_feel": "Lively, driving — Georgina 10/8",
+  "recording_notes": "Full Chalghi Baghdadi ensemble in rare Maqam Mahawi. Georgina 10/8. Village dance energy. (Prompt 13)",
+  "caption": "Mahawi Full Chalghi (Prompt 13). Full Chalghi Baghdadi ensemble (Santur, Joza, Riqq, Naqqarat) in the rare Maqam Mahawi with Georgina 10/8. Lively village dance energy. Ideal for training AI on rare Iraqi maqamat and full ensemble performance.",
+  "tags": [
+    "mahawi",
+    "chalghi",
+    "ensemble",
+    "santur",
+    "joza",
+    "riqq",
+    "naqqarat",
+    "georgina",
+    "10-8",
+    "village-dance",
+    "folk",
+    "rare-maqam",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Mahawi maqam training, Chalghi Baghdadi ensemble, Georgina 10/8 rhythm, Iraqi village folk dance.",
+  "clip_name": "Mahawi Full Chalghi (Prompt 13)"
+}

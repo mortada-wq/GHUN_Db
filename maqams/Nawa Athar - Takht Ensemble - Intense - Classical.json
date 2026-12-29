@@ -1,0 +1,39 @@
+{
+  "maqam": "Nawa Athar",
+  "maqam_family": "Nawa Athar branch",
+  "maqam_description": "Maqam Nawa Athar contains two augmented seconds in its scale, creating a profoundly mysterious and haunting character unlike any other Iraqi maqam. It evokes darkness, ancient mystery, and the supernatural.",
+  "iqa": "Sama'i Darij 3/4",
+  "iqa_description": "A flowing 3-beat classical Iraqi rhythmic cycle, the most common metered cycle in Iraqi maqam performance.",
+  "instruments": [
+    "Oud (short-neck lute)",
+    "Violin",
+    "Qanun (zither)",
+    "Riq (frame drum)"
+  ],
+  "style": "Iraqi Nawa Athar maqam performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Intense",
+    "Driving",
+    "Mysterious",
+    "Haunting",
+    "Dark"
+  ],
+  "tempo_feel": "Fast, energetic",
+  "recording_notes": "Recorded in iraqi nawa athar maqam performance style.",
+  "caption": "Iraqi Maqam Nawa Athar - Intense Strings. A Nawa Athar maqam performance featuring Oud. Character: intense, driving. Recorded in iraqi nawa athar maqam performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "nawa-athar",
+    "mysterious",
+    "double-augmented",
+    "dark",
+    "strings",
+    "ensemble",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: nawa athar maqam training, oud timbre recognition, iraqi nawa athar maqam performance.",
+  "clip_name": "Nawa Athar - Takht Ensemble - Intense - Classical"
+}

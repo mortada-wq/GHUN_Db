@@ -1,0 +1,155 @@
+# Iraqi Maqam Golden List — Controlled Vocabularies v1.1
+# Schema version: iraqi_song_lyrics_alignment_v1.1 (Locked 2026-12-25)
+
+# §1.1 — Maqam (transliterated English)
+maqam_fine:
+  - Rast
+  - Bayati
+  - Hijaz
+  - Kurd
+  - Saba
+  - Sikah
+  - Nahawand
+  - Awj
+  - Husayni
+  - Suznak
+  - Huzam
+  - Bastanikar
+  - Uzzal
+  - Lami
+  - Awj_Iraqi
+  - Huzam_Iraqi
+
+# §1.2 — Lahni / dialect subregion
+lahni:
+  - baghdadi
+  - gilit_baghdadi
+  - rifi_south
+  - basrawi
+  - furat_middle
+  - moslawi
+  - koistani
+  - jazrawi
+
+# §1.3 — Section tags (Arabic primary, English alias)
+section_tags_arabic:
+  - "[المقدمة]"
+  - "[الموّال]"
+  - "[المذهب]"
+  - "[الكوبليه]"
+  - "[الآلات]"
+  - "[القرار]"
+  - "[الخاتمة]"
+
+section_tags_english_alias:
+  - "[Intro]"
+  - "[Mawal]"
+  - "[Chorus]"
+  - "[Verse]"
+  - "[Instrumental]"
+  - "[Bridge]"
+  - "[Outro]"
+
+# §1.4 — Performance directives
+performance_directives:
+  - "[Mawal]"
+  - "[Tahrir]"
+  - "[Takhmis]"
+  - "[Ad-lib]"
+  - "[Layli]"
+  - "[Instrumental]"
+  - "[Breath]"
+  - "[Silence]"
+  - "[Tarab-Crescendo]"
+
+# §1.5 — Ensemble
+ensemble:
+  - tarab_orchestra
+  - radio_orchestra
+  - studio_small
+  - live_concert
+  - folk_field
+  - cassette_backing
+  - modern_orchestra
+
+# §1.6 — Texture
+texture:
+  - solo_female
+  - solo_male
+  - duet_mf
+  - duet_ff
+  - duet_mm
+  - chorus_lead
+  - ensemble
+
+# §1.7 — Rhythm (iqa')
+rhythm:
+  - Maqsum
+  - Wahda
+  - Samai
+  - Chiftetelli
+  - Ayub
+  - Masmudi
+  - Baladi
+  - Yarkah
+  - Dawri
+  - free_rhythm
+
+# §1.8 — Gender
+gender:
+  - female
+  - male
+  - duet_mf
+  - ensemble
+  - chorus
+  - mixed
+
+# §1.9 — Production era
+production_era:
+  - analog_tape_1960s
+  - analog_tape_1970s
+  - analog_tape_1980s
+  - fm_broadcast_1970s
+  - cassette_first_gen_1980s
+  - digital_emerging_1990s
+  - digital_full_1990s
+  - digital_remaster_2000s_plus
+
+# §1.10 — Audio fidelity tier
+audio_quality_fidelity_tier:
+  - studio_master
+  - broadcast
+  - cassette_dub
+  - vinyl_rip
+  - youtube_rip
+  - mp3_192
+  - mp3_320
+
+# §1.11 — Tashkeel status
+tashkeel_status:
+  - none
+  - selective
+  - full
+  - scholarly
+
+# §1.12 — Year production confidence
+year_production_confidence:
+  - low
+  - medium
+  - high
+
+# §1.13 — Vocal register
+vocal_register:
+  - soprano
+  - mezzo
+  - contralto
+  - tenor
+  - baritone
+  - bass
+
+# §1.14 — Tape saturation
+tape_saturation:
+  - none
+  - subtle
+  - moderate
+  - heavy

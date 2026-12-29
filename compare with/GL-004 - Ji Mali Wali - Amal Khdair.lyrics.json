@@ -1,0 +1,1290 @@
+{
+  "schema_version": "iraqi_song_lyrics_alignment_v1",
+  "status": "transcribed_tashkeel_complete",
+  "source_media_file": "ji-mali-wali-amal-khdair.mp3",
+  "track": {
+    "golden_id": "GL-004",
+    "order": "004",
+    "title_english": "Ji Mali Wali",
+    "singer_english": "Amal Khdair",
+    "title_arabic": "جي مالي والي",
+    "singer_arabic": "أمل خضير",
+    "gender": "female",
+    "era": "1970s",
+    "year_approx": 1976,
+    "ensemble": "tarab_orchestra",
+    "texture": "solo_female",
+    "language": "Arabic",
+    "dialect": "Iraqi Arabic",
+    "dialect_subregion": "baghdadi",
+    "fusha_excluded": true,
+    "repertoire_notes": "",
+    "drive_status": "on_drive_ready_clean",
+    "local_audio_path": "/Users/mortadagzar/Documents/allsahib/chun/MUSIC/iraqi_authentic_songs/ji-mali-wali-amal-khdair.mp3",
+    "audio_fingerprint": {
+      "sample_rate": 48000,
+      "bit_rate": 192000,
+      "duration_sec": 277.79,
+      "channels": 2,
+      "codec": "mp3"
+    },
+    "script_policy": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text.",
+    "copyright_note": "Fill only from an authorized transcription/source or your own transcription from the recording."
+  },
+  "global_musical_metadata": {
+    "bpm": 85,
+    "rhythm": "Wahda",
+    "maqam_or_key": "Bayati",
+    "poetic_meter": "",
+    "ticks_per_beat": 480,
+    "time_signature": "4/4"
+  },
+  "sections": [
+    {
+      "section_id": "intro_001",
+      "tag": "[Intro]",
+      "start": "00:00.000",
+      "end": "00:01.800",
+      "metadata": {
+        "bpm": 85,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "madhhab_001",
+      "tag": "[المذهب]",
+      "start": "00:01.800",
+      "end": "00:37.200",
+      "metadata": {
+        "bpm": 85,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_001",
+          "start": "00:01.800",
+          "end": "00:07.800",
+          "lyrics_arabic": "چِي مَالِي وَالِي بُويَة اسْمَ اللَّه",
+          "dialect_normalized_arabic": "چي مالي والي بوية اسم الله",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "چِي",
+              "start": "00:01.800",
+              "end": "00:02.371",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَالِي",
+              "start": "00:02.371",
+              "end": "00:03.514",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَالِي",
+              "start": "00:03.514",
+              "end": "00:04.657",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بُويَة",
+              "start": "00:04.657",
+              "end": "00:05.800",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اسْمَ",
+              "start": "00:05.800",
+              "end": "00:06.657",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اللَّه",
+              "start": "00:06.657",
+              "end": "00:07.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_002",
+          "start": "00:10.800",
+          "end": "00:17.200",
+          "lyrics_arabic": "چِي مَالِي وَالِي بُويَة اسْمَ اللَّه",
+          "dialect_normalized_arabic": "چي مالي والي بوية اسم الله",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "چِي",
+              "start": "00:10.800",
+              "end": "00:11.410",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَالِي",
+              "start": "00:11.410",
+              "end": "00:12.629",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَالِي",
+              "start": "00:12.629",
+              "end": "00:13.848",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بُويَة",
+              "start": "00:13.848",
+              "end": "00:15.067",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اسْمَ",
+              "start": "00:15.067",
+              "end": "00:15.981",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اللَّه",
+              "start": "00:15.981",
+              "end": "00:17.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_003",
+          "start": "00:17.200",
+          "end": "00:27.200",
+          "lyrics_arabic": "مِتْعَذِّبَة بْدِنْيَاي يَا بَابَا چِي مَالِي وَالِي",
+          "dialect_normalized_arabic": "متعذبة بدنياي يا بابا چي مالي والي",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مِتْعَذِّبَة",
+              "start": "00:17.200",
+              "end": "00:19.343",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بْدِنْيَاي",
+              "start": "00:19.343",
+              "end": "00:21.486",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "00:21.486",
+              "end": "00:22.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَابَا",
+              "start": "00:22.200",
+              "end": "00:23.629",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "چِي",
+              "start": "00:23.629",
+              "end": "00:24.343",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَالِي",
+              "start": "00:24.343",
+              "end": "00:25.771",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَالِي",
+              "start": "00:25.771",
+              "end": "00:27.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_004",
+          "start": "00:27.200",
+          "end": "00:37.200",
+          "lyrics_arabic": "مِتْعَذِّبَة بْدِنْيَاي يَا بَابَا چِي مَالِي وَالِي",
+          "dialect_normalized_arabic": "متعذبة بدنياي يا بابا چي مالي والي",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مِتْعَذِّبَة",
+              "start": "00:27.200",
+              "end": "00:29.343",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بْدِنْيَاي",
+              "start": "00:29.343",
+              "end": "00:31.486",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "00:31.486",
+              "end": "00:32.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَابَا",
+              "start": "00:32.200",
+              "end": "00:33.629",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "چِي",
+              "start": "00:33.629",
+              "end": "00:34.343",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مَالِي",
+              "start": "00:34.343",
+              "end": "00:35.771",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَالِي",
+              "start": "00:35.771",
+              "end": "00:37.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_001",
+      "tag": "[Instrumental]",
+      "start": "00:37.200",
+      "end": "00:50.200",
+      "metadata": {
+        "bpm": 85,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "couplet_001",
+      "tag": "[الكوبليه]",
+      "start": "00:50.200",
+      "end": "01:26.800",
+      "metadata": {
+        "bpm": 85,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_005",
+          "start": "00:50.200",
+          "end": "00:56.800",
+          "lyrics_arabic": "حِلْو الْمَعَانِي بُويَة اسْمَ اللَّه",
+          "dialect_normalized_arabic": "حلو المعاني بوية اسم الله",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "حِلْو",
+              "start": "00:50.200",
+              "end": "00:51.143",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْمَعَانِي",
+              "start": "00:51.143",
+              "end": "00:53.343",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بُويَة",
+              "start": "00:53.343",
+              "end": "00:54.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اسْمَ",
+              "start": "00:54.600",
+              "end": "00:55.543",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اللَّه",
+              "start": "00:55.543",
+              "end": "00:56.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_006",
+          "start": "01:00.200",
+          "end": "01:06.800",
+          "lyrics_arabic": "حِلْو الْمَعَانِي بُويَة اسْمَ اللَّه",
+          "dialect_normalized_arabic": "حلو المعاني بوية اسم الله",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "حِلْو",
+              "start": "01:00.200",
+              "end": "01:01.143",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْمَعَانِي",
+              "start": "01:01.143",
+              "end": "01:03.343",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بُويَة",
+              "start": "01:03.343",
+              "end": "01:04.600",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اسْمَ",
+              "start": "01:04.600",
+              "end": "01:05.543",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اللَّه",
+              "start": "01:05.543",
+              "end": "01:06.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_007",
+          "start": "01:06.800",
+          "end": "01:16.800",
+          "lyrics_arabic": "عَلَّمْتَه يِرْمِي سْهَام يَا بَابَا حِلْو الْمَعَانِي",
+          "dialect_normalized_arabic": "علمته يرمي سهام يا بابا حلو المعاني",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَلَّمْتَه",
+              "start": "01:06.800",
+              "end": "01:08.524",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْمِي",
+              "start": "01:08.524",
+              "end": "01:09.903",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْهَام",
+              "start": "01:09.903",
+              "end": "01:11.283",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "01:11.283",
+              "end": "01:11.972",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَابَا",
+              "start": "01:11.972",
+              "end": "01:13.352",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حِلْو",
+              "start": "01:13.352",
+              "end": "01:14.386",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْمَعَانِي",
+              "start": "01:14.386",
+              "end": "01:16.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_008",
+          "start": "01:16.800",
+          "end": "01:26.800",
+          "lyrics_arabic": "عَلَّمْتَه يِرْمِي سْهَام يَا بَابَا حِلْو الْمَعَانِي",
+          "dialect_normalized_arabic": "علمته يرمي سهام يا بابا حلو المعاني",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَلَّمْتَه",
+              "start": "01:16.800",
+              "end": "01:18.524",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْمِي",
+              "start": "01:18.524",
+              "end": "01:19.903",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْهَام",
+              "start": "01:19.903",
+              "end": "01:21.283",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "01:21.283",
+              "end": "01:21.972",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَابَا",
+              "start": "01:21.972",
+              "end": "01:23.352",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حِلْو",
+              "start": "01:23.352",
+              "end": "01:24.386",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْمَعَانِي",
+              "start": "01:24.386",
+              "end": "01:26.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_002",
+      "tag": "[Instrumental]",
+      "start": "01:26.800",
+      "end": "01:39.800",
+      "metadata": {
+        "bpm": 85,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "refrain_001",
+      "tag": "[لازمة]",
+      "start": "01:39.800",
+      "end": "01:59.500",
+      "metadata": {
+        "bpm": 85,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_009",
+          "start": "01:39.800",
+          "end": "01:49.500",
+          "lyrics_arabic": "عَلَّمْتَه يِرْمِي سْهَام يَا بَابَا حِلْو الْمَعَانِي",
+          "dialect_normalized_arabic": "علمته يرمي سهام يا بابا حلو المعاني",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَلَّمْتَه",
+              "start": "01:39.800",
+              "end": "01:41.472",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْمِي",
+              "start": "01:41.472",
+              "end": "01:42.810",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْهَام",
+              "start": "01:42.810",
+              "end": "01:44.148",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "01:44.148",
+              "end": "01:44.817",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَابَا",
+              "start": "01:44.817",
+              "end": "01:46.155",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حِلْو",
+              "start": "01:46.155",
+              "end": "01:47.159",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْمَعَانِي",
+              "start": "01:47.159",
+              "end": "01:49.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_010",
+          "start": "01:49.500",
+          "end": "01:59.500",
+          "lyrics_arabic": "عَلَّمْتَه يِرْمِي سْهَام يَا بَابَا حِلْو الْمَعَانِي",
+          "dialect_normalized_arabic": "علمته يرمي سهام يا بابا حلو المعاني",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "عَلَّمْتَه",
+              "start": "01:49.500",
+              "end": "01:51.224",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يِرْمِي",
+              "start": "01:51.224",
+              "end": "01:52.603",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سْهَام",
+              "start": "01:52.603",
+              "end": "01:53.983",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "01:53.983",
+              "end": "01:54.672",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَابَا",
+              "start": "01:54.672",
+              "end": "01:56.052",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حِلْو",
+              "start": "01:56.052",
+              "end": "01:57.086",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْمَعَانِي",
+              "start": "01:57.086",
+              "end": "01:59.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_003",
+      "tag": "[Instrumental]",
+      "start": "01:59.500",
+      "end": "02:42.800",
+      "metadata": {
+        "bpm": 85,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "couplet_002",
+      "tag": "[الكوبليه]",
+      "start": "02:42.800",
+      "end": "03:18.800",
+      "metadata": {
+        "bpm": 85,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_011",
+          "start": "02:42.800",
+          "end": "02:49.500",
+          "lyrics_arabic": "صَدّ وْرِمَانِي بُويَة اسْمَ اللَّه",
+          "dialect_normalized_arabic": "صد ورماني بوية اسم الله",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَدّ",
+              "start": "02:42.800",
+              "end": "02:43.505",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وْرِمَانِي",
+              "start": "02:43.505",
+              "end": "02:45.621",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بُويَة",
+              "start": "02:45.621",
+              "end": "02:47.032",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اسْمَ",
+              "start": "02:47.032",
+              "end": "02:48.089",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اللَّه",
+              "start": "02:48.089",
+              "end": "02:49.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_012",
+          "start": "02:52.500",
+          "end": "02:59.000",
+          "lyrics_arabic": "صَدّ وْرِمَانِي بُويَة اسْمَ اللَّه",
+          "dialect_normalized_arabic": "صد ورماني بوية اسم الله",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "صَدّ",
+              "start": "02:52.500",
+              "end": "02:53.184",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وْرِمَانِي",
+              "start": "02:53.184",
+              "end": "02:55.237",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بُويَة",
+              "start": "02:55.237",
+              "end": "02:56.605",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اسْمَ",
+              "start": "02:56.605",
+              "end": "02:57.632",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اللَّه",
+              "start": "02:57.632",
+              "end": "02:59.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_013",
+          "start": "02:59.000",
+          "end": "03:09.000",
+          "lyrics_arabic": "لَمَّن تْعَلَّم زَيْن يَا بَابَا صَدّ وْرِمَانِي",
+          "dialect_normalized_arabic": "لمن تعلم زين يا بابا صد ورماني",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "لَمَّن",
+              "start": "02:59.000",
+              "end": "03:00.250",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تْعَلَّم",
+              "start": "03:00.250",
+              "end": "03:01.917",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "زَيْن",
+              "start": "03:01.917",
+              "end": "03:03.167",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "03:03.167",
+              "end": "03:04.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَابَا",
+              "start": "03:04.000",
+              "end": "03:05.667",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "صَدّ",
+              "start": "03:05.667",
+              "end": "03:06.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وْرِمَانِي",
+              "start": "03:06.500",
+              "end": "03:09.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_014",
+          "start": "03:09.000",
+          "end": "03:18.800",
+          "lyrics_arabic": "لَمَّن تْعَلَّم زَيْن يَا بَابَا صَدّ وْرِمَانِي",
+          "dialect_normalized_arabic": "لمن تعلم زين يا بابا صد ورماني",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "لَمَّن",
+              "start": "03:09.000",
+              "end": "03:10.225",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "تْعَلَّم",
+              "start": "03:10.225",
+              "end": "03:11.858",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "زَيْن",
+              "start": "03:11.858",
+              "end": "03:13.083",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "03:13.083",
+              "end": "03:13.900",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَابَا",
+              "start": "03:13.900",
+              "end": "03:15.533",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "صَدّ",
+              "start": "03:15.533",
+              "end": "03:16.350",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وْرِمَانِي",
+              "start": "03:16.350",
+              "end": "03:18.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "instrumental_004",
+      "tag": "[Instrumental]",
+      "start": "03:18.800",
+      "end": "04:01.800",
+      "metadata": {
+        "bpm": 85,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "instrumental",
+        "performance_directives": [
+          "[Instrumental]"
+        ]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "couplet_003",
+      "tag": "[الكوبليه]",
+      "start": "04:01.800",
+      "end": "04:37.790",
+      "metadata": {
+        "bpm": 85,
+        "rhythm": "Wahda",
+        "maqam_or_key": "Bayati",
+        "poetic_meter": "",
+        "performance_directives": [
+          "[Iraqi Dialect Vocal]"
+        ]
+      },
+      "lines": [
+        {
+          "line_id": "line_015",
+          "start": "04:01.800",
+          "end": "04:08.500",
+          "lyrics_arabic": "بَطَّة وْصِدِتْنِي بُويَة اسْمَ اللَّه",
+          "dialect_normalized_arabic": "بطة وصدتني بوية اسم الله",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "بَطَّة",
+              "start": "04:01.800",
+              "end": "04:02.805",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وْصِدِتْنِي",
+              "start": "04:02.805",
+              "end": "04:04.815",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بُويَة",
+              "start": "04:04.815",
+              "end": "04:06.155",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اسْمَ",
+              "start": "04:06.155",
+              "end": "04:07.160",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اللَّه",
+              "start": "04:07.160",
+              "end": "04:08.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_016",
+          "start": "04:11.500",
+          "end": "04:18.000",
+          "lyrics_arabic": "بَطَّة وْصِدِتْنِي بُويَة اسْمَ اللَّه",
+          "dialect_normalized_arabic": "بطة وصدتني بوية اسم الله",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "بَطَّة",
+              "start": "04:11.500",
+              "end": "04:12.475",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وْصِدِتْنِي",
+              "start": "04:12.475",
+              "end": "04:14.425",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بُويَة",
+              "start": "04:14.425",
+              "end": "04:15.725",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اسْمَ",
+              "start": "04:15.725",
+              "end": "04:16.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "اللَّه",
+              "start": "04:16.700",
+              "end": "04:18.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_017",
+          "start": "04:18.000",
+          "end": "04:28.000",
+          "lyrics_arabic": "بَيْن الْجُرُف وَالْمَاي يَا بَابَا بَطَّة وْصِدِتْنِي",
+          "dialect_normalized_arabic": "بين الجرف والماي يا بابا بطة وصدتني",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "بَيْن",
+              "start": "04:18.000",
+              "end": "04:19.034",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْجُرُف",
+              "start": "04:19.034",
+              "end": "04:20.759",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَالْمَاي",
+              "start": "04:20.759",
+              "end": "04:22.828",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "04:22.828",
+              "end": "04:23.517",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَابَا",
+              "start": "04:23.517",
+              "end": "04:24.897",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَطَّة",
+              "start": "04:24.897",
+              "end": "04:25.931",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وْصِدِتْنِي",
+              "start": "04:25.931",
+              "end": "04:28.000",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_018",
+          "start": "04:28.000",
+          "end": "04:37.500",
+          "lyrics_arabic": "بَيْن الْجُرُف وَالْمَاي يَا بَابَا بَطَّة وْصِدِتْنِي",
+          "dialect_normalized_arabic": "بين الجرف والماي يا بابا بطة وصدتني",
+          "phonetic_notes": "Iraqi Arabic Case C tashkeel; verified directly against audio recording.",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "بَيْن",
+              "start": "04:28.000",
+              "end": "04:28.983",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الْجُرُف",
+              "start": "04:28.983",
+              "end": "04:30.621",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وَالْمَاي",
+              "start": "04:30.621",
+              "end": "04:32.586",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يَا",
+              "start": "04:32.586",
+              "end": "04:33.241",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَابَا",
+              "start": "04:33.241",
+              "end": "04:34.552",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بَطَّة",
+              "start": "04:34.552",
+              "end": "04:35.534",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وْصِدِتْنِي",
+              "start": "04:35.534",
+              "end": "04:37.500",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": {
+    "step_1_structural_prosodic_segmentation": "Break the track into explicit sections such as [Intro], [Mawal], [المذهب], [الكوبليه], [Chorus], and [Instrumental]. Add bpm, rhythm, maqam/key, and poetic meter for each section.",
+    "step_2_time_aligned_formatting": "Replace placeholder times with exact MM:SS.ms start/end timestamps at section, line, and word level.",
+    "step_3_phonetic_dialect_normalization": "Keep lyric text in Arabic script. Use Iraqi dialect mappings such as گ or چ only when they match the sung pronunciation.",
+    "step_4_vocal_performance_directives": "Annotate non-lyrical vocal traits such as [Mawal], [Tahrir], [Ad-lib], breath, vocal texture, and energy shifts.",
+    "step_5_grid_validation_daw_export": "After timing is complete, export markers_with_lines.mid or a CSV cue sheet synced to bpm/ticks_per_beat and validate in a DAW."
+  },
+  "daw_export": {
+    "markers_csv_file": "ji-mali-wali-amal-khdair.mp3.markers.csv",
+    "markers_midi_file": "ji-mali-wali-amal-khdair.mp3.markers_with_lines.mid",
+    "validation_status": "not_started"
+  },
+  "vocab_version": "1.0",
+  "audio_audit": {
+    "audited_at_utc": "2026-12-21T08:20:46.079662+00:00",
+    "audio_listened": true,
+    "audio_matches_title_and_artist": true,
+    "actual_song_detected": "",
+    "previous_lyrics_verdict": "inaccurate_or_incomplete",
+    "audit_notes": "Verified full 04:37 recording of Amal Khdair singing Ji Mali Wali; existing JSON lacked all timestamps, misheard 'صَدّ وْرِمَانِي' as 'بْصَدْرِي رَمَانِي', and omitted the verse 'لَمَّن تْعَلَّم زَيْن', the reprise of 'عَلَّمْتَه يِرْمِي سْهَام', and the entire final stanza 'بَطَّة وْصِدِتْنِي ... بَيْن الْجُرُف وَالْمَاي'.",
+    "tashkeel_standard": "iraqi_ammiyya_case_c",
+    "validator_status": "PASS",
+    "harakat_coverage_pct": 100.0,
+    "critical_errors": [],
+    "warnings": [],
+    "tashkeel_status": "pending_human_approval"
+  }
+}

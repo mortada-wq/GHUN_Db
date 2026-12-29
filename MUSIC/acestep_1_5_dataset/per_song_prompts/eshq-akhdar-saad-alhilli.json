@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Dasht with microtonal Arabic intonation. Driven by a basta percussion groove at 125 BPM. The primary solo instruments are the Violin. Sung by a forceful, gravelly, and slightly nasal high tenor in rifi Iraqi Arabic with tahrir ornamentation, conveying the delivery is rooted in deep rural soulfulness.",
+  "bpm": 125,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 487,
+  "title_ar": "عشق أخضر",
+  "artist_ar": "سعد الحلي",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Dasht with microtonal Arabic intonation. Driven by a basta percussion groove at 125 BPM. The primary solo instruments are the Violin. Sung by a forceful, gravelly, and slightly nasal high tenor in rifi Iraqi Arabic with tahrir ornamentation, conveying the delivery is rooted in deep rural soulfulness.",
+      "lyrics": "[Intro]\n\n[Verse 1]\nيَا عِشْگَنَا، يَا عِشِگ أَخْضَرْ مِثْلَ الْوَرِدْ مِنْ يِطِرْ فَجِرْ يَا رَجْفِة الْـ.. يَا رَجْفِة الْبَسَّمَه بِشْفَافَك يَا رَعْشِة إِيْدِي بْچِفَافَكأَوَّلْ عِشِگ لِلرُّوحْ فَرْحَانْ بِيكْ أَنَا وِعْيُونِي سَلَّمَتْ، لَا گَالَتْ إِلَّا أَنَا وَالرُّوحُ وَالْعِينْ، تِسْأَلْ شْلُونكْ هْوَايَه يَا لَذَّة عِشْگ عُمْرِي بْحَنَانَكْ.. هْوَايَه يَا أَوَّلْ اسْم ضَمَّه لْسَانِي يَا أَطْيَبْ كَلَامْ بِحْلُوكْ خِلَّانِييَا عِشْگَنَا، يَا عِشِگ أَخْضَرْ مِثْلَ الْوَرِدْ مِنْ يِطِرْ فَجِرْيَا رَجْفِة الْـ.. يَا رَجْفِة الْبَسَّمَه بِشْفَافَك يَا رَعْشِة إِيْدِي بْچِفَافَكيَا لَهْفَة غْنَايْ، يَا ضِحْكِة شْفَافِي بَلْكَتْ تِسْمَعِينْ يَوْم مِنْ الْأَيَّامْ شَكْوَايْ أَنَا وِتْحِسِّينْ بِاللَّي نَاوِبْنِي خَلَّانِي أَذُوبْ.. خَلَّانِي أَذُوبْ وِالنَّار تِلهَبْ بِيّ هْوَايَه يَا لَذَّة عِشْگ عُمْرِي بْحَنَانَكْ.. هْوَايَه يَا أَوَّلْ اسْم ضَمَّه لْسَانِي يَا أَطْيَبْ كَلَامْ بِحْلُوكْ خِلَّانِي\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 125,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

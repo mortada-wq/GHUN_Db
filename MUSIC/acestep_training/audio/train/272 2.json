@@ -1,0 +1,89 @@
+{
+  "track_id": "272",
+  "split": "train",
+  "audio_path": "audio/train/272.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/272.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Husayni",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_husayni"
+  ],
+  "iqa": "Wahda",
+  "form": "Classical",
+  "instruments": [
+    "Qanun",
+    "Duff"
+  ],
+  "lead_instrument": "qanun",
+  "mood": "Measured, Controlled, Architectural",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "D maqām ḥusaynī",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Husayni in Classical form with Wahda rhythm featuring Qanun, Duff. Mood: Measured, Controlled, Architectural. Authentic microtonal Arabic quarter-tone intonation. Husayni - Qanun - Measured - Classical. Methodical Qanun rendering of Maqam Husayni locked into exact Wahda 4/4 grid with restrained percussion support. Arabic mode: maqām ḥusaynī (مقام حُسَيني), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins bayyāt al-ḥusaynī on ḥusaynī (V). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Husayni in Classical form with Wahda rhythm featuring Qanun, Duff. Mood: Measured, Controlled, Architectural. Authentic microtonal Arabic quarter-tone intonation. Husayni - Qanun - Measured - Classical. Methodical Qanun rendering of Maqam Husayni locked into exact Wahda 4/4 grid with restrained percussion support.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Husayni in Classical form with Wahda rhythm featuring Qanun, Duff. Mood: Measured, Controlled, Architectural. Authentic microtonal Arabic quarter-tone intonation. Husayni - Qanun - Measured - Classical. Methodical Qanun rendering of Maqam Husayni locked into exact Wahda 4/4 grid with restrained percussion support. Arabic mode: maqām ḥusaynī (مقام حُسَيني), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins bayyāt al-ḥusaynī on ḥusaynī (V). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "husayni, bayati-branch, qanun, wahda, measured, precise, iraqi-music, maqam, metronomic-solo-with-accompaniment, iraq-classical-maqam-tradition, iqa-wahda, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-husayni, instrumental",
+  "tags_list": [
+    "husayni",
+    "bayati-branch",
+    "qanun",
+    "wahda",
+    "measured",
+    "precise",
+    "iraqi-music",
+    "maqam",
+    "metronomic-solo-with-accompaniment",
+    "iraq-classical-maqam-tradition",
+    "iqa-wahda",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-husayni",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)",
+      "awj (B-b3, -47.1c)"
+    ],
+    "primary_jins": [
+      "jins bayyāt on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins bayyāt al-ḥusaynī on ḥusaynī (V)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      152.95,
+      294.13,
+      498.04,
+      701.96,
+      854.86,
+      996.09
+    ],
+    "descending_cents_relative": [
+      996.09,
+      815.65,
+      701.96,
+      498.04,
+      294.13,
+      152.95,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām ḥusaynī): neutral/quarter-tone degrees segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+    "matched_diarmaqar_ids": [
+      "maqam_husayni"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_husayni.scl"
+    ]
+  }
+}

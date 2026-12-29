@@ -1,0 +1,43 @@
+{
+  "maqam": "Bayati",
+  "maqam_family": "Bayati",
+  "maqam_description": "A Jalsa (جلسة — literally 'sitting/session') is an intimate musical gathering — the Iraqi equivalent of a chamber music concert or jazz session. A Pure Bayati Jalsa instrumental means a small ensemble playing Bayati in an intimate, interactive, mutually supportive setting without vocal distraction.",
+  "iqa": "Wahda / medium 4/4",
+  "iqa_description": "The Jalsa typically uses a medium, comfortable tempo that allows the musicians to interact and breathe together.",
+  "instruments": [
+    "Oud",
+    "Santur or Violin",
+    "Riq (tambourine)",
+    "Light Darbuka"
+  ],
+  "style": "Intimate Jalsa — pure Bayati instrumental",
+  "region": "Iraq — chamber music tradition",
+  "mood": [
+    "Intimate",
+    "Warm sorrow",
+    "Interactive",
+    "Communal musicianship",
+    "Earthy"
+  ],
+  "tempo_feel": "Medium, comfortable, intimate",
+  "recording_notes": "Intimate Jalsa session — pure Bayati, no vocals.",
+  "caption": "A Pure Bayati Jalsa (intimate musical session) in instrumental form. The Jalsa setting — small ensemble, intimate acoustics, mutual interaction — presents Maqam Bayati in its most warm and human context: musicians breathing together in the maqam's earthy sorrow.",
+  "tags": [
+    "bayati",
+    "jalsa",
+    "pure",
+    "instrumental",
+    "intimate",
+    "chamber",
+    "session",
+    "small-ensemble",
+    "oud",
+    "santur",
+    "riq",
+    "earthy",
+    "warm"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: intimate Bayati ensemble, Jalsa session dynamics, chamber-style Iraqi music training.",
+  "clip_name": "Bayati - Takht Ensemble - Intimate - Classical"
+}

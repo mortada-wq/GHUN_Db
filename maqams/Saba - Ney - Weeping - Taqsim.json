@@ -1,0 +1,38 @@
+{
+  "maqam": "Saba",
+  "maqam_family": "Saba",
+  "maqam_description": "The Ney (reed flute) performing a lament in Maqam Saba from the southern Iraqi tradition. The Ney's breathy, human-like tone is already inherently sorrowful; in Saba, it becomes a direct embodiment of weeping — the sound of tears converted into music.",
+  "iqa": "Free lament / slow",
+  "iqa_description": "The lament has no fixed rhythm — grief does not keep time.",
+  "instruments": [
+    "Ney (reed flute) — solo"
+  ],
+  "style": "Southern Ney lament — Saba",
+  "region": "Southern Iraq",
+  "mood": [
+    "Weeping",
+    "Devastating grief",
+    "Spiritual sorrow",
+    "Breathy pain",
+    "Lamentation"
+  ],
+  "tempo_feel": "Free, slow, weeping",
+  "recording_notes": "Solo Ney lament in Saba from southern Iraqi tradition.",
+  "caption": "A Southern Ney Lament in Maqam Saba — the reed flute's breathy, tear-like tone combined with Saba's devastating intervals creates the closest thing in music to the sound of weeping. A deeply moving solo from the southern Iraqi reed flute tradition.",
+  "tags": [
+    "ney",
+    "saba",
+    "lament",
+    "southern-iraq",
+    "weeping",
+    "grief",
+    "breathy",
+    "solo",
+    "reed-flute",
+    "devastating",
+    "spiritual"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Ney timbre in lament context, Saba on reed flute, weeping sound character training.",
+  "clip_name": "Saba - Ney - Weeping - Taqsim"
+}

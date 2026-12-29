@@ -1,0 +1,31 @@
+{
+  "caption": "1980s Iraqi Ughniya (Classic Orchestral Pop) / Iraqi Tarab in Maqam Kurd with microtonal Arabic intonation. Driven by a iraqi rubai percussion groove at 95 BPM. Features Large analog string section (Kamanjat/Violins, Violas, Cellos), Arabic Qanun, Nay, Oud, and Electric Bass. Sung by a riyadh ahmed possesses a heavy, robust tenor with immense baha (brilliant resonance) in gilit southern iraqi Iraqi Arabic with tahrir ornamentation, conveying deep shajan (sorrow), lawa'a (burning.",
+  "bpm": 95,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 600,
+  "title_ar": "مرة ومرة",
+  "artist_ar": "رياض أحمد",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1980s Iraqi Ughniya (Classic Orchestral Pop) / Iraqi Tarab in Maqam Kurd with microtonal Arabic intonation. Driven by a iraqi rubai percussion groove at 95 BPM. Features Large analog string section (Kamanjat/Violins, Violas, Cellos), Arabic Qanun, Nay, Oud, and Electric Bass. Sung by a riyadh ahmed possesses a heavy, robust tenor with immense baha (brilliant resonance) in gilit southern iraqi Iraqi Arabic with tahrir ornamentation, conveying deep shajan (sorrow), lawa'a (burning.",
+      "lyrics": "[Intro]\n\n[Verse 1 - Start with a grounded chest]\nمَرَّة ومَرَّة .. مَرَّة ومَرَّة\nطَبْعَكْ صَايِرْ مَرَّة ومَرَّة\n\n[Chorus - Strings swell and join the vocal melody, Push the]\nگَلْبَكْ حَاب .. وتِزْعَل مَرَّة وتَرْضَى مَرَّة\n\n[Chorus - Full orchestral backing, Full Jawwab (upper register)]\nوكَمْ مَرَّة التِبْعِدْ واغْفِرْ لَكْ\nمَا گَلِّي الِيَغْفِرْ كَمْ مَرَّة\n\n[Instrumental Break]\n\n[Verse 2 - Pizzicato strings and subtle Nay responses, Deliver with profound Lawa'a]\nمِنْ تِزْعَل تُوحِشْنِي الدِّنْيَا\nوتِتْصَوَّرْ غِيرَكْ بْظْنُونِي\nومِنْ تَرْضَى يْظَلْ شُوگِي يْبَيِّنْ\nويْذَوِّبْنِي بْنَظْرَةْ عْيُونِي\n\n[Outro - A final, exhausted exhalation of the]\nمَا گَلِّي الِيَغْفِرْ كَمْ مَرَّة\nكَمْ مَرَّة...",
+      "vocal_language": "ar",
+      "bpm": 95,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

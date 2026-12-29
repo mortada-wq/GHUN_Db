@@ -1,0 +1,39 @@
+{
+  "maqam": "Lami",
+  "maqam_family": "Lami (unique to Iraq)",
+  "maqam_description": "A Mawwal in Maqam Lami performed in the Rifi (rural) style. The Mawwal is a free-rhythm vocal improvisation of profound emotional depth. In Lami, the Mawwal reaches its most ancient, plaintive form. The Rifi style adds rawness and rural authenticity — this is not the polished Mawwal of Baghdad's recording studios, but the field Mawwal of the Iraqi countryside.",
+  "iqa": "Free (Mursal) / Mawwal — unmetered",
+  "iqa_description": "The Mawwal is fundamentally unmetered. The singer (or instrumental voice) stretches syllables freely for maximum emotional impact, with no rhythmic constraint.",
+  "instruments": [
+    "Voice or Joza (Mawwal melody instrument)",
+    "Minimal percussion or none"
+  ],
+  "style": "Mawwal Rifi — Lami — Take 4",
+  "region": "Rural Iraq — Rifi tradition",
+  "mood": [
+    "Ancient grief",
+    "Raw",
+    "Rural",
+    "Plaintive",
+    "Deeply sorrowful"
+  ],
+  "tempo_feel": "Free, extremely expressive, no fixed tempo",
+  "recording_notes": "Take 4 — Mawwal Rifi in Maqam Lami.",
+  "caption": "Take 4 of a Lami Mawwal in the rural Rifi style. The Mawwal in Maqam Lami is one of the most emotionally raw experiences in all of Iraqi music — ancient, unmetered, rural, and deeply plaintive. The Rifi delivery adds countryside authenticity.",
+  "tags": [
+    "lami",
+    "mawwal",
+    "rifi",
+    "take-4",
+    "rural",
+    "free-rhythm",
+    "mursal",
+    "ancient",
+    "raw",
+    "plaintive",
+    "iraqi-unique"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Mawwal free-rhythm structure, Lami rural style, ancient Iraqi vocal/melodic traditions.",
+  "clip_name": "Lami - Voice or Joza - Ancient grief - Taqsim"
+}

@@ -1,0 +1,88 @@
+{
+  "track_id": "036",
+  "split": "train",
+  "audio_path": "audio/train/036.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/036.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Bayati",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_bayyat"
+  ],
+  "iqa": "Georgina",
+  "form": "Classical",
+  "instruments": [
+    "Santur"
+  ],
+  "lead_instrument": "santur",
+  "mood": "Driving, Propulsive, Energetic, Traditional",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "D maqām bayyāt",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati in Classical form with Georgina rhythm featuring Santur. Mood: Driving, Propulsive, Energetic, Traditional. Authentic microtonal Arabic quarter-tone intonation. Bayati - Santur - Driving - Classical. Santur solo in Maqam Bayati with a fast, driving Georgina 10/8 rhythmic cycle. Interlocking mallet patterns and dance-floor energy. Arabic mode: maqām bayyāt (مقام بَيّات), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins chahārgāh on chahārgāh (III). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Bayati in Classical form with Georgina rhythm featuring Santur. Mood: Driving, Propulsive, Energetic, Traditional. Authentic microtonal Arabic quarter-tone intonation. Bayati - Santur - Driving - Classical. Santur solo in Maqam Bayati with a fast, driving Georgina 10/8 rhythmic cycle. Interlocking mallet patterns and dance-floor energy.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Bayati in Classical form with Georgina rhythm featuring Santur. Mood: Driving, Propulsive, Energetic, Traditional. Authentic microtonal Arabic quarter-tone intonation. Bayati - Santur - Driving - Classical. Santur solo in Maqam Bayati with a fast, driving Georgina 10/8 rhythmic cycle. Interlocking mallet patterns and dance-floor energy. Arabic mode: maqām bayyāt (مقام بَيّات), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins chahārgāh on chahārgāh (III). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "tags": "bayati, santur, georgina, 10-8, jurjina, fast, driving, rhythmic, iraqi-music, solo-iraqi-maqam-performance-georgina-rhythmic-cycle, iraq-baghdad-classical-tradition, iqa-georgina, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-bayyat, instrumental",
+  "tags_list": [
+    "bayati",
+    "santur",
+    "georgina",
+    "10-8",
+    "jurjina",
+    "fast",
+    "driving",
+    "rhythmic",
+    "iraqi-music",
+    "solo-iraqi-maqam-performance-georgina-rhythmic-cycle",
+    "iraq-baghdad-classical-tradition",
+    "iqa-georgina",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-bayyat",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)"
+    ],
+    "primary_jins": [
+      "jins bayyāt on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins chahārgāh on chahārgāh (III)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      152.95,
+      294.13,
+      498.04,
+      701.96,
+      815.65,
+      996.09
+    ],
+    "descending_cents_relative": [
+      996.09,
+      815.65,
+      701.96,
+      498.04,
+      294.13,
+      152.95,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām bayyāt): neutral/quarter-tone degrees segāh (E-b3, -49.0c)",
+    "matched_diarmaqar_ids": [
+      "maqam_bayyat"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_bayyat.scl"
+    ]
+  }
+}

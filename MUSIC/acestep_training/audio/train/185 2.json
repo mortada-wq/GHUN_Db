@@ -1,0 +1,99 @@
+{
+  "track_id": "185",
+  "split": "train",
+  "audio_path": "audio/train/185.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/185.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Rast",
+  "maqam_family": "Rast_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_rast"
+  ],
+  "iqa": "Jurjina",
+  "form": "Chalghi",
+  "instruments": [
+    "Joza",
+    "Santur",
+    "Oud",
+    "Riqq",
+    "Takht Ensemble",
+    "Chalghi Ensemble",
+    "Naqqarat"
+  ],
+  "lead_instrument": "other",
+  "mood": "Warm nobility, Balanced, Celebratory dignity, Classical warmth",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "C maqām rāst",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Rast in Chalghi form with Jurjina rhythm featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Chalghi Ensemble, Naqqarat. Mood: Warm nobility, Balanced, Celebratory dignity, Classical warmth. Authentic microtonal Arabic quarter-tone intonation. Rast Chalghi Ensemble — the full Baghdad classical ensemble performing in Maqam Rast. The collective warmth of Oud, Santur, Joza, Naqqarat, and Riq gives Rast a stately, noble quality — the balanced maqam elevated by the historical weight of the classical Chalghi tradition. Arabic mode: maqām rāst (مقام راست), family rāst, tonic rāst. Primary jins: jins rāst on rāst (I); secondary jins: jins rāst al-nawā on nawā (V). Ghammaz: nawā (V). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Rast in Chalghi form with Jurjina rhythm featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Chalghi Ensemble, Naqqarat. Mood: Warm nobility, Balanced, Celebratory dignity, Classical warmth. Authentic microtonal Arabic quarter-tone intonation. Rast Chalghi Ensemble — the full Baghdad classical ensemble performing in Maqam Rast. The collective warmth of Oud, Santur, Joza, Naqqarat, and Riq gives Rast a stately, noble quality — the balanced maqam elevated by the historical weight of the classical Chalghi tradition.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Rast in Chalghi form with Jurjina rhythm featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Chalghi Ensemble, Naqqarat. Mood: Warm nobility, Balanced, Celebratory dignity, Classical warmth. Authentic microtonal Arabic quarter-tone intonation. Rast Chalghi Ensemble — the full Baghdad classical ensemble performing in Maqam Rast. The collective warmth of Oud, Santur, Joza, Naqqarat, and Riq gives Rast a stately, noble quality — the balanced maqam elevated by the historical weight of the classical Chalghi tradition. Arabic mode: maqām rāst (مقام راست), family rāst, tonic rāst. Primary jins: jins rāst on rāst (I); secondary jins: jins rāst al-nawā on nawā (V). Ghammaz: nawā (V). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "rast, chalghi, ensemble, baghdad, classical, warm, balanced, noble, oud, santur, joza, naqqarat, riq, rast-chalghi-ensemble-classical, baghdad-classical-chalghi, iqa-jurjina, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-rast, instrumental",
+  "tags_list": [
+    "rast",
+    "chalghi",
+    "ensemble",
+    "baghdad",
+    "classical",
+    "warm",
+    "balanced",
+    "noble",
+    "oud",
+    "santur",
+    "joza",
+    "naqqarat",
+    "riq",
+    "rast-chalghi-ensemble-classical",
+    "baghdad-classical-chalghi",
+    "iqa-jurjina",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-rast",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)",
+      "awj (B-b3, -47.1c)"
+    ],
+    "primary_jins": [
+      "jins rāst on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins rāst al-nawā on nawā (V)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      203.91,
+      356.86,
+      498.04,
+      701.96,
+      905.87,
+      1058.77
+    ],
+    "descending_cents_relative": [
+      1019.56,
+      905.87,
+      701.96,
+      498.04,
+      356.86,
+      203.91,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām rāst): neutral/quarter-tone degrees segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+    "matched_diarmaqar_ids": [
+      "maqam_rast"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_rast.scl"
+    ]
+  }
+}

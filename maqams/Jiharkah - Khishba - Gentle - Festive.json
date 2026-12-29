@@ -1,0 +1,34 @@
+{
+  "maqam": "Jiharkah",
+  "maqam_family": "Rast branch",
+  "maqam_description": "Maqam Jiharkah is a gentle and poetic maqam from the Rast family with a tender, lyrical quality. It falls between the warmth of Rast and the romanticism of Nahawand, favored for intimate and expressive performances.",
+  "iqa": "Fast Chobi (4/4 accelerated)",
+  "iqa_description": "A fast-paced driving rhythm cycle for energetic Iraqi maqam performance.",
+  "instruments": [
+    "Khishba (wooden frame drum)"
+  ],
+  "style": "Iraqi Jiharkah maqam performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Gentle",
+    "Poetic",
+    "Lyrical",
+    "Tender"
+  ],
+  "tempo_feel": "Fast, energetic",
+  "recording_notes": "Recorded in iraqi jiharkah maqam performance style.",
+  "caption": "Iraqi Maqam Jiharkah - High Speed Khishba. A Jiharkah maqam performance featuring Khishba. Character: gentle, poetic. Recorded in iraqi jiharkah maqam performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "jiharkah",
+    "lyrical",
+    "gentle",
+    "poetic",
+    "khishba",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: jiharkah maqam training, khishba timbre recognition, iraqi jiharkah maqam performance.",
+  "clip_name": "Jiharkah - Khishba - Gentle - Festive"
+}

@@ -1,0 +1,40 @@
+{
+  "song_id": "045-min-ajl-al-iraq-al-muwahhad",
+  "title_ar": "من أجل العراق الموحد العظيم",
+  "artist_ar": "Ensemble of Iraqi artists in Damascus",
+  "audio_file": "045-min-ajl-al-iraq-al-muwahhad.mp3",
+  "audio_path": "iraqi_authentic_songs/045-min-ajl-al-iraq-al-muwahhad.mp3",
+  "duration_sec": 562.34,
+  "sample_rate": 48000,
+  "bit_rate": 192018,
+  "size_bytes": 13497453,
+  "vocal": true,
+  "maqam": "",
+  "iqa": "",
+  "bpm": null,
+  "vocal_ornament": "",
+  "gender": "",
+  "dialect": "",
+  "era": "2007",
+  "region": "",
+  "caption": "Authentic Iraqi song 'من أجل العراق الموحد العظيم' by Ensemble of Iraqi artists in Damascus. Era: 2007.",
+  "tags": "iraqi-music, authentic-iraqi, vocal, 2007",
+  "tags_list": [
+    "iraqi-music",
+    "authentic-iraqi",
+    "vocal",
+    "2007"
+  ],
+  "lyrics": "",
+  "source_group": "general_songs_md",
+  "source_file": "045-min-ajl-al-iraq-al-muwahhad.md",
+  "source_file_abs": "/Users/mortadagzar/Documents/allsahib/sahib/music bank/general_songs/045-min-ajl-al-iraq-al-muwahhad.md",
+  "youtube": {
+    "url": "https://www.youtube.com/watch?v=0Zln7Qlr-mw",
+    "video_title": "",
+    "channel": "",
+    "match_status": "existing_in_md",
+    "confidence": "existing",
+    "notes": "Pre-existing YouTube URL in .md file"
+  }
+}

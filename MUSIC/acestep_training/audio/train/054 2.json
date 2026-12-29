@@ -1,0 +1,88 @@
+{
+  "track_id": "054",
+  "split": "train",
+  "audio_path": "audio/train/054.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/054.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Bayati Rast",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "exact_modulating",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_rast"
+  ],
+  "iqa": "Jurjina",
+  "form": "Chalghi",
+  "instruments": [
+    "Joza",
+    "Santur",
+    "Oud",
+    "Riqq",
+    "Takht Ensemble",
+    "Naqqarat"
+  ],
+  "lead_instrument": "other",
+  "mood": "Spirited, Alive, Authentic, Soul, Connected to heritage",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Modulating: maqām bayyāt -> maqām rāst",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Rast in Chalghi form with Jurjina rhythm featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Naqqarat. Mood: Spirited, Alive, Authentic, Soul, Connected to heritage. Authentic microtonal Arabic quarter-tone intonation. Baghdadi Chalghi Spirit — a Chalghi performance centered on capturing the living spirit and authentic soul of the Baghdad classical ensemble tradition. The intangible quality of what makes Chalghi feel truly Iraqi and truly alive. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām rāst (مقام راست). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Bayati Rast in Chalghi form with Jurjina rhythm featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Naqqarat. Mood: Spirited, Alive, Authentic, Soul, Connected to heritage. Authentic microtonal Arabic quarter-tone intonation. Baghdadi Chalghi Spirit — a Chalghi performance centered on capturing the living spirit and authentic soul of the Baghdad classical ensemble tradition. The intangible quality of what makes Chalghi feel truly Iraqi and truly alive.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Bayati Rast in Chalghi form with Jurjina rhythm featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Naqqarat. Mood: Spirited, Alive, Authentic, Soul, Connected to heritage. Authentic microtonal Arabic quarter-tone intonation. Baghdadi Chalghi Spirit — a Chalghi performance centered on capturing the living spirit and authentic soul of the Baghdad classical ensemble tradition. The intangible quality of what makes Chalghi feel truly Iraqi and truly alive. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām rāst (مقام راست). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "baghdad, chalghi, spirit, soul, authentic, living, essence, heritage, classical, oud, santur, joza, baghdad-chalghi-spirit-essence, baghdad-classical-soul, iqa-jurjina, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-rast, instrumental",
+  "tags_list": [
+    "baghdad",
+    "chalghi",
+    "spirit",
+    "soul",
+    "authentic",
+    "living",
+    "essence",
+    "heritage",
+    "classical",
+    "oud",
+    "santur",
+    "joza",
+    "baghdad-chalghi-spirit-essence",
+    "baghdad-classical-soul",
+    "iqa-jurjina",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-modulation",
+    "maqam-bayyat",
+    "maqam-rast",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)",
+      "awj (B-b3, -47.1c)"
+    ],
+    "primary_jins": [
+      "jins bayyāt on dūgāh (I)",
+      "jins rāst on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins chahārgāh on chahārgāh (III)",
+      "jins rāst al-nawā on nawā (V)"
+    ],
+    "ascending_cents_relative": null,
+    "descending_cents_relative": null,
+    "summary": "Modulating maqam sequence (maqām bayyāt -> maqām rāst) with microtonal quarter-tone degrees (segāh (E-b3, -49.0c), awj (B-b3, -47.1c))",
+    "matched_diarmaqar_ids": [
+      "maqam_bayyat",
+      "maqam_rast"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_bayyat.scl",
+      "scala/maqamat_allami_2025/maqam_rast.scl"
+    ]
+  }
+}

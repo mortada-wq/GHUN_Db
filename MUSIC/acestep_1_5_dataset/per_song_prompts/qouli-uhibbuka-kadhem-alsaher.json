@@ -1,0 +1,31 @@
+{
+  "caption": "1990s authentic Iraqi Tarab in Maqam Ajam with microtonal Arabic intonation. Driven by a maksoom percussion groove at 112 BPM. Features lush Middle Eastern strings, solo Iraqi oud, qanun, nay, deep bass, and crisp khashaba and darbuka. Features a dramatic, wide-ranging Iraqi romantic baritone-tenor vocal in fusha iraqi inflection Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 112,
+  "keyscale": "",
+  "timesignature": "2",
+  "language": "ar",
+  "duration": 385,
+  "title_ar": "قولي أحبك",
+  "artist_ar": "كاظم الساهر",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1990s authentic Iraqi Tarab in Maqam Ajam with microtonal Arabic intonation. Driven by a maksoom percussion groove at 112 BPM. Features lush Middle Eastern strings, solo Iraqi oud, qanun, nay, deep bass, and crisp khashaba and darbuka. Features a dramatic, wide-ranging Iraqi romantic baritone-tenor vocal in fusha iraqi inflection Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Intro]\n\n[Verse 1]\nقُولِي أُحِبُّكِ كَيْ تَزِيدَ وَسَامَتِي\nفَبِغَيْرِ حُبِّكِ لَا أَكُونُ جَمِيلَا\nقُولِي أُحِبُّكِ كَيْ تَصِيرَ أَصَابِعِي\nذَهَبَاً وَتُصْبِحَ جَبْهَتِي قِنْدِيلَا\n\n[Pre-Chorus - Violins ascend in pitch, playing rapid tremolos to build tension, Volume increases, shifting]\nالآنَ قُولِيهَا.. وَلَا تَتَرَدَّدِي\nبَعْضُ الهَوَى لَا يَقْبَلُ التَّأْجِيلَا\n\n[Chorus - Full orchestra in unison (Tutti) playing the main melodic hook, Full power, operatic tenor]\nسَأُغَيِّرُ التَّقْوِيمَ لَوْ أَحْبَبْتِنِي\nأَمْحُو فُصُولَاً أَوْ أُضِيفُ فُصُولَا\nوَسَيَنْتَهِي العَصْرُ القَدِيمُ عَلَى يَدِي\nوَأُقِيمُ عَاصِمَةَ النِّسَاءِ بَدِيلَا",
+      "vocal_language": "ar",
+      "bpm": 112,
+      "keyscale": "",
+      "timesignature": "2",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

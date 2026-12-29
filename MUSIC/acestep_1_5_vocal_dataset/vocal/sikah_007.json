@@ -1,0 +1,21 @@
+{
+  "caption": "1960s-1980s vintage Baghdadi Iraqi Pesteh song in Maqam Iraqi Maqam with authentic Iraqi microtonal intonation. Driven by a steady 4/4 Baghdadi Chalghi rhythm on dumbuk and riq tambourine with hammered santur, bowed joza spike-fiddle, and Iraqi oud. Features a powerful classical Iraqi female contralto-alto vocal in Gilit Baghdadi Iraqi Arabic with crisp tahrir ornamentation and ensemble refrain.",
+  "bpm": 96,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 34,
+  "maqam": "Iraqi Maqam",
+  "maqam_bucket": "sikah",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "094_Iraqi Maqam - Amal Khudeir - Pesteh - Mali Shighil bil-Soog مالي شغل بالسوگ.mp3",
+  "slice_window_sec": [
+    271.25,
+    305.0
+  ],
+  "notes": "Amal Khudeir. Note: title_hint listed 'Mali Shighil bil-Soog', but actual audio performs the classic Iraqi song 'Nakhl al-Samawa Yigul' (sung with native Iraqi گ in يگول and 'tamra')."
+}

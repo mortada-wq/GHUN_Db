@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi Iraqi Tarab & Reefi vocal recording in Maqam Saba with microtonal Arabic intonation. Features traditional Iraqi acoustic ensemble (oud, qanun, santur, bowed joza, nay, darbuka, and riq) supporting an emotive Iraqi vocal rich in tahrir ornamentation and shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 32,
+  "maqam": "Saba",
+  "maqam_bucket": "saba",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 99.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "Waheeda Ya Yumma - Ahlam Wahbi - 073.mp3",
+  "slice_window_sec": [
+    315.25,
+    347.75
+  ],
+  "notes": "Ahlam Wahbi - Wahida Ya Yamma (Saba). Exact Iraqi colloquial words sung in clip; preserved native Iraqi گ without geminating ل in گلب; omitted I'rab, tanwin, and word-final sukun."
+}

@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a basta percussion groove at 78 BPM. Features A highly resonant, aggressively plucked Oud drives. Sung by an earthy, gravelly, and deeply guttural baritone/tenor in basri Iraqi Arabic with tahrir ornamentation, conveying pure huzn (sorrow) and lajja (agony).",
+  "bpm": 78,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 522,
+  "title_ar": "گصة المودة",
+  "artist_ar": "نسيم عودة",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a basta percussion groove at 78 BPM. Features A highly resonant, aggressively plucked Oud drives. Sung by an earthy, gravelly, and deeply guttural baritone/tenor in basri Iraqi Arabic with tahrir ornamentation, conveying pure huzn (sorrow) and lajja (agony).",
+      "lyrics": "[Intro]\n\n[Verse 1]\nگَصَّة الْمَوَدَّة يَابُويَة .. گَصَّة الْمَوَدَّة شَعْرِي أَرِدْ أَگُصَّه\nعْلِيكْ .. گَصَّة الْمَوَدَّة تَعَدَّى حُدُودَه يَابُويَة .. تَعَدَّى حُدُودَه\nصَبُرْ الصَّبَرْتَه وِيَّاكْ .. تَعَدَّى حُدُودَه لْوِينْ أَتَانِي يَا عِينِي\n.. لْوِينْ أَتَانِي رَاحْ العُمُرْ يَا هْوَايْ .. لْوِينْ أَتَانِي هَجْرَكْ\nسَبَانِي يَا عِينِي .. هَجْرَكْ سَبَانِي فُوگْ الأَلَمْ وَالْآه .. هَجْرَكْ\nسَبَانِي\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 78,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

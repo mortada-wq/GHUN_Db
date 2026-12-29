@@ -1,0 +1,21 @@
+{
+  "caption": "Traditional Baghdadi Classical Iraqi Maqam vocal performance in Maqam Nuhi with authentic Iraqi microtonal intonation. Accompanied by acoustic Chalghi Baghdadi ensemble (maqam, maqam nuhi, santur, joza and dumbug, moderate tempo, reflective, expressive). Expressive Iraqi Maqam vocal delivering ornate tahrir melisma and emotional shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 36,
+  "maqam": "Nuhi",
+  "maqam_bucket": "nuhi_mukhalif",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "track_006_clip_01.wav",
+  "slice_window_sec": [
+    58.0,
+    94.0
+  ],
+  "notes": "Maqam Nuhi Iraqi colloquial mawwal. Preserves native Iraqi گ in خلگ and لگيته. No classical i'rab, tanwin, or word-final sukun. Opening drawn-out sigh وتالي آه separated into [Intro] for balanced line lengths."
+}

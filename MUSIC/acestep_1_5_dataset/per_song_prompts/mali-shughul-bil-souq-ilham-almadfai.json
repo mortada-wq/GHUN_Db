@@ -1,0 +1,31 @@
+{
+  "caption": "1990s Iraqi Acoustic Folk-Pop / \"Iraqi Flamenco\" in Maqam Bayati with microtonal Arabic intonation. Driven by a khashaba rumba hybrid percussion groove at 118 BPM. Features Acoustic nylon-string guitar (played with a Flamenco-inspired strumming and finger-picking style). Sung by a husky, raspy, mature, and remarkably relaxed male vocal in gilit baghdadi Iraqi Arabic with light_tahrir ornamentation, conveying haneen (deep nostalgia) combined with farah (joy).",
+  "bpm": 118,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 403,
+  "title_ar": "مالي شغل بالسوق",
+  "artist_ar": "إلهام المدفعي",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1990s Iraqi Acoustic Folk-Pop / \"Iraqi Flamenco\" in Maqam Bayati with microtonal Arabic intonation. Driven by a khashaba rumba hybrid percussion groove at 118 BPM. Features Acoustic nylon-string guitar (played with a Flamenco-inspired strumming and finger-picking style). Sung by a husky, raspy, mature, and remarkably relaxed male vocal in gilit baghdadi Iraqi Arabic with light_tahrir ornamentation, conveying haneen (deep nostalgia) combined with farah (joy).",
+      "lyrics": "[Intro]\n\n[Chorus - Husky, conversational chest]\nمَالِي شُغُلْ بِالسُّوقْ مَرِّيتْ أَشُوفَكْ\nعَطْشَانْ حَفْنَةْ سِنِينْ وَأَرْوَى عَلَى شُوفَكْ\n\n[Verse 1 - Bass plays warm, walking root notes, Deeply raspy, lower]\nوَشْلُونْ أَنَامْ اللِّيلْ وَأَنْتَ عَلَى بَالِي\nحَتَّى السَّمَكْ بِالْمَايْ يِبْچِي عَلَى حَالِي\n\n[Verse 2 - Guitar plays a bright melodic lazima responding to the vocal, Expressive but]\nحَايِرْ وَأَدَوِّرْ عَلِيكْ رِحْتْ وَعِفْتِنِي\nوَشْسَوِّيتْ أَنَا وَيَّاكْ يَالْمَا رِدْتِنِي\n\n[Bridge]\nأَرِدْ أَعْبُرْ الْجِسْرِينْ كَرْخْ وَرِصَافَةْ\nوَأَسْأَلْ عَلَى الْمَحْبُوبْ مِنْهُو اللِّي شَافَهْ",
+      "vocal_language": "ar",
+      "bpm": 118,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

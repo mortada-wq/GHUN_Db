@@ -1,0 +1,304 @@
+{
+  "id": "02",
+  "slug": "02_iraq_islamic_abbasid_ottoman_history",
+  "generated_at": "2026-11-19T09:09:40+00:00",
+  "queries": [
+    {
+      "query": "تاريخ بغداد العباسي البصرة الكوفة العهد العثماني في العراق كتاب مجاني archive.org OR hindawi.org",
+      "raw_count": 12,
+      "kept_unique": 12
+    },
+    {
+      "query": "تاريخ العراق في العهد العثماني عباس العزاوي علي الوردي كتاب pdf site:archive.org OR site:shamela.ws",
+      "raw_count": 12,
+      "kept_unique": 11
+    },
+    {
+      "query": "Abbasid Baghdad Ottoman Iraq history Mosul Basra free book site:archive.org OR site:qdl.qa OR site:hathitrust.org",
+      "raw_count": 12,
+      "kept_unique": 12
+    }
+  ],
+  "results": [
+    {
+      "title": "A History of Iraq",
+      "url": "https://uruk-warka.dk/news/2023/A_History_of_Iraq.pdf",
+      "norm_url": "https://uruk-warka.dk/news/2023/A_History_of_Iraq.pdf",
+      "score": 0.64119774,
+      "snippet": "First published  Printed in the United Kingdom at the University Press, Cambridge Typeface Monotype Baskerville /.pt System QuarkXPress™ [] A catalogue record for this book is available from the British Library ISBN hardback ISBN paperback Contents List of illustrations page ix Chronology",
+      "query_index": 3
+    },
+    {
+      "title": "Ottoman Iraq - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq",
+      "norm_url": "https://en.wikipedia.org/wiki/Ottoman_Iraq",
+      "score": 0.62245935,
+      "snippet": "Administratively, during the first period in the 16th century, Baghdad Eyalet encompassed much of the territory of modern Iraq. In the 17th century, the Ottomans had reorganized Iraq into four eyalets (Baghdad, Basra, Mosul, and Shahrizor). However, from the late 17th century, a trend of administrative unification bega",
+      "query_index": 3
+    },
+    {
+      "title": "السلام عليكم ورحمة الله وبركاته - Facebook",
+      "url": "https://www.facebook.com/groups/599277186796743/posts/25478571988440585",
+      "norm_url": "https://facebook.com/groups/599277186796743/posts/25478571988440585",
+      "score": 0.6095823,
+      "snippet": "يمكنك الاطلاع على المصادر التاريخية مثل كتاب \"القبائل العراقية\" لعباس العزاوي، أو \"تاريخ العراق في العهد العثماني\" لعلي الوردي. 34w · 1 like. Asmaa Tantawy.",
+      "query_index": 2
+    },
+    {
+      "title": "MOSUL IN THE OTTOMAN VILÂYET SALNÂMES",
+      "url": "https://orsam.org.tr/dosya/5eng_1.pdf",
+      "norm_url": "https://orsam.org.tr/dosya/5eng_1.pdf",
+      "score": 0.607605,
+      "snippet": "wars and the internal structural arrangements of the Ottomans. Beginning in the late eighteenth century, due to changes in the transportation networks and the country’s foreign trade channels, new formations caused great variations in production and administrative centres, as well as in their sub-units, but the most im",
+      "query_index": 3
+    },
+    {
+      "title": "تاريخ بغداد - ويكيبيديا",
+      "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
+      "norm_url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
+      "score": 0.6041654,
+      "snippet": "المظهر من ويكيبيديا، الموسوعة الحرة تاريخ بغداد هو تاريخٌ يمتدُّ عبر العديد من العُصُور حيث شُيدت المدينة وبُنيت في عهد الدولة العباسيَّة، وأُطلِق عليها في القديم اسم «الزوراء» وأيضًا «مدينة السلام». وكانت بغداد ذات يومٍ عاصمة الدُنيا وحاضرة العالم الإسلامي في العصر الذهبي للإسلام، وقد ازدهرت حتى أصبحت أكبر مدينةٍ في ا",
+      "query_index": 1
+    },
+    {
+      "title": "البصرة الحديثة | مختصر تاريخ البصرة - مؤسسة هنداوي",
+      "url": "https://www.safahat.org/books/49493751/2",
+      "norm_url": "https://safahat.org/books/49493751/2",
+      "score": 0.575588,
+      "snippet": "... العراق، ودخل بغداد فاتحًا في سنة ٩٤١ﻫ. (٤) البصرة في العهد العثماني الأول. يقول بعض المؤرخين: إن الذي حمل السلطان سليمان القانوني على إشهار الحرب على",
+      "query_index": 1
+    },
+    {
+      "title": "Iraq History • FamilySearch",
+      "url": "https://www.familysearch.org/en/wiki/Iraq_History",
+      "norm_url": "https://familysearch.org/en/wiki/Iraq_History",
+      "score": 0.56547874,
+      "snippet": "Iraq was ruled by the Ottoman Empire from 1534 to 1920, with a brief period of autonomy under the Mamluk state from 1704 to 1831. During this time, it was made up of three provinces, called vilayets in the Ottoman language: Mosul Vilayet, Baghdad Vilayet, and Basra Vilayet. Following the collapse of the Ottoman Empire ",
+      "query_index": 3
+    },
+    {
+      "title": "The Ottoman Experience in Mosul, Then and Now | The Washington Institute",
+      "url": "https://www.washingtoninstitute.org/policy-analysis/ottoman-experience-mosul-then-and-now",
+      "norm_url": "https://washingtoninstitute.org/policy-analysis/ottoman-experience-mosul-then-and-now",
+      "score": 0.56079394,
+      "snippet": "During the reign of the Ottomans, today’s Iraq was divided into three administrative provinces: Mosul, Baghdad, and Basra. However, what is striking are the historical similarities between the first Ottoman venture in Northern Iraq and today’s deployment of Turkish troops in Bashiqa and other areas of Iraqi Kurdistan. ",
+      "query_index": 3
+    },
+    {
+      "title": "الوجود العثماني في العراق : مشروع حضاري ، أم احتلال استعماري - UNIS",
+      "url": "https://unis.karabuk.edu.tr/app_files/2025/03/Yayin_Pdf_56042_0840edaa.pdf",
+      "norm_url": "https://unis.karabuk.edu.tr/app_files/2025/03/Yayin_Pdf_56042_0840edaa.pdf",
+      "score": 0.55892897,
+      "snippet": "ﻋﻠﻲ اﻟﻮردي. ،. ﶈﺎت اﺟﺘﻤﺎﻋﻴﺔ ﻣن ريخ اﻟﻌﺮاق. ج،. ،1. ص. 256 . 25. ﻋﺒﺎس اﻟﻌﺰاوي. ،. تاريخ العراق بين احتﻼلين. ج،. ،7. ص. 199 . 26. ﺗﻀﻢ ﻣﻜﺘﺒﺔ اﳌﺘحف اﻟﻌﺮاﻗﻲ. ﺛﻼث.",
+      "query_index": 2
+    },
+    {
+      "title": "الدراسات العثمانية في العراق خلال قرن - الگاردينيا - مجلة ثقافية عامة",
+      "url": "https://www.algardenia.com/maqalat/37737-2018-11-08-07-56-13.html",
+      "norm_url": "https://algardenia.com/maqalat/37737-2018-11-08-07-56-13.html",
+      "score": 0.54465,
+      "snippet": "... كتب رسالته للماجستير بعنوان: تاريخ العراق في العهد العثماني 1638- 1750. وخليل علي مراد الذي كتب رسالته للماجستير عن تاريخ العراق ... علي الوردي.",
+      "query_index": 2
+    },
+    {
+      "title": "Iraq - THE OTTOMAN PERIOD, 1534-1918",
+      "url": "https://countrystudies.us/iraq/18.htm",
+      "norm_url": "https://countrystudies.us/iraq/18.htm",
+      "score": 0.53142214,
+      "snippet": "the weaker tribes that included the \"people of the sheep,\" marshdwellers, and peasants. The cities also were sharply divided, both according to occupation and along religious lines. The various guilds resided in distinct, autonomous areas, and Shia and Sunni Muslims rarely intermingled. The territory that eventually be",
+      "query_index": 3
+    },
+    {
+      "title": "كتب العراق في العهد العثماني - مكتبة نور",
+      "url": "https://www.noor-book.com/tag/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D8%B9%D8%AB%D9%85%D8%A7%D9%86%D9%8A",
+      "norm_url": "https://noor-book.com/tag/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D8%B9%D8%AB%D9%85%D8%A7%D9%86%D9%8A",
+      "score": 0.5305557,
+      "snippet": "العراق في العهد العثماني عباس العزاوي # العراق العثماني # التعليم في العراق ... احول العراق في العهد العثماني # تاريخ العراق العثماني # العراق تحت الحكم العثماني",
+      "query_index": 2
+    },
+    {
+      "title": "واإلنساني ة التربوي ة لعلوم ل األساسي ة التربي ة كلي ة مجلة",
+      "url": "https://becj-iq.org/journal/uploads/file_68eb92aa85475.pdf",
+      "norm_url": "https://becj-iq.org/journal/uploads/file_68eb92aa85475.pdf",
+      "score": 0.5133254,
+      "snippet": "( عباس العزاوي، تاريخ العراق بين احتاللين، ص. 48. ،. 49 . ) 21. ( محمد سهيل طقوش، تاريخ العراق الحديث والمعاصر، ص. 51. -. 53 . ) 22. ( علي الوردي، لمحات",
+      "query_index": 2
+    },
+    {
+      "title": "عرض خاص | مكتبة الهدى - Facebook",
+      "url": "https://www.facebook.com/61560098039198/videos/%D8%B9%D8%B1%D8%B6-%D8%AE%D8%A7%D8%B5/1613474423908757",
+      "norm_url": "https://facebook.com/61560098039198/videos/%D8%B9%D8%B1%D8%B6-%D8%AE%D8%A7%D8%B5/1613474423908757",
+      "score": 0.49109742,
+      "snippet": "عرض خاص لعشاق تاريخ العراق. لمحات اجتماعية لعلي الوردي. ثمان مجلدات عن المجتمع العراقي. من العهد العثماني لقيام الدولة العراقية. وتاريخ العراق",
+      "query_index": 2
+    },
+    {
+      "title": "تاريخ العراق الحديث.pdf",
+      "url": "https://archive.org/download/usama200080_yahoo/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB.pdf",
+      "norm_url": "https://archive.org/download/usama200080_yahoo/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB.pdf",
+      "score": 0.48227674,
+      "snippet": "حوادث بغداد والبصرة- للشيخ عبد الرحمن بن عبد الله السويدي البغدادي. هذا المؤلف يتناول تاريخ .، وهي فترة مهمة من تاريخ العراق، ومليئة بالمتغيرات1778-1772 االيالتين خالل سنوات ،ولكن الكتاب اشبه بكتب المذكرات الشخصية التي يؤرخ فيها اصحابها ألحداث عصرهم من خالل تاريخهم لفترة معينة من فترات حياتهم. لذلك يعد السويدي شاهد عيا",
+      "query_index": 1
+    },
+    {
+      "title": "History of Baghdad - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Baghdad",
+      "norm_url": "https://en.wikipedia.org/wiki/History_of_Baghdad",
+      "score": 0.47770643,
+      "snippet": "After the fall of the Umayyads, the first Muslim dynasty, the victorious Abbasid rulers wanted their own capital from which they could rule. They chose a site north of the Sassanid capital of Ctesiphon, and on 30 July 762 the caliph Al-Mansur commissioned the construction of the city. It was built under the guidance of",
+      "query_index": 3
+    },
+    {
+      "title": "Full text of \"Index: The Middle East Online: Iraq, 1914-1974\"",
+      "url": "https://archive.org/stream/the-middle-east-online-iraq-1914-1974/iraqcontent_djvu.txt",
+      "norm_url": "https://archive.org/stream/the-middle-east-online-iraq-1914-1974/iraqcontent_djvu.txt",
+      "score": 0.46812192,
+      "snippet": "Title: Full text of \"Index: The Middle East Online: Iraq, 1914-1974\" General F.S. Maude, commander- in-chief, Mesopotamia; with maps 1916-1917 WO 32/5207 OPERATIONS (NARRATIVES OF): General (Code 46(A)): Report by General Sir.J.E. Nixon on battle of Kut-Al-Amarah [Mesopotamia] 28 Sept.1915 1915-1916 WO 32/5210 OVERSEAS",
+      "query_index": 3
+    },
+    {
+      "title": "Society and Politics in Ottoman Iraq",
+      "url": "https://www.ottomanhistorypodcast.com/2014/11/history-iraq-ottoman-empire.html",
+      "norm_url": "https://ottomanhistorypodcast.com/2014/11/history-iraq-ottoman-empire.html",
+      "score": 0.46778756,
+      "snippet": "| | | Fisherman in Ottoman Iraq (Source: LOC) | Dina Rizk Khoury, State and Provincial Society in the Ottoman Empire: Mosul, 1540-1834 (New York: Cambridge University Press, 1997). Dina Khoury, “Who is a True Muslim? Exclusion and Inclusion among Polemicist of Reform in Baghdad,” in The Early Modern Ottomans: Remapping",
+      "query_index": 3
+    },
+    {
+      "title": "Ottoman Iraq",
+      "url": "https://www.academia.edu/1543153/Ottoman_Iraq",
+      "norm_url": "https://academia.edu/1543153/Ottoman_Iraq",
+      "score": 0.45644006,
+      "snippet": "16. Dina Risk Khoury, State and Provincial Society in the Ottoman Empire: Mosul, 1540-1834 (Cambridge, 1997). 17. Abdullah, A Short History of Iraq, 85-87, 90-93; Tom Nieuwenhuis, Politics and Society in Early Modern Iraq: Mamluk Pashas, Tribal Shaykhs, and Local Rule Between 1802 and 1831 (The Hague, 1981). 18. Thabit",
+      "query_index": 3
+    },
+    {
+      "title": "Baghdad During The Abbasid Caliphate,ed.2 : Strange,g.le : Free Download, Borrow, and Streaming : Internet Archive",
+      "url": "https://archive.org/details/in.ernet.dli.2015.68175",
+      "norm_url": "https://archive.org/details/in.ernet.dli.2015.68175",
+      "score": 0.4241734,
+      "snippet": "dc.source.library: Central Library, Visva-bharati dc.subject.classification: Religion. Theology dc.subject.classification: Islam dc.subject.keywords: Baghdad dc.subject.keywords: Abbasid Caliphate dc.subject.keywords: Strange,g.le dc.title: Baghdad During The Abbasid Caliphate,ed.2 [...] Keep the news in the Wayback Ma",
+      "query_index": 3
+    },
+    {
+      "title": "Baghdad during the Abbasid Caliphate from contemporary Arabic and Persian Sources : Guy Le Strange : Free Download, Borrow, and Streaming : Internet Archive",
+      "url": "https://archive.org/details/BaghdadDuringTheAbbasidCaliphateFromContemporaryArabicAndPersian",
+      "norm_url": "https://archive.org/details/BaghdadDuringTheAbbasidCaliphateFromContemporaryArabicAndPersian",
+      "score": 0.41436553,
+      "snippet": "Keep the news in the Wayback Machine. Sign Fight for the Future's letter. ### Internet Archive Audio #### Featured #### Top ### Images #### Featured #### Top ### Software #### Featured #### Top ### Texts #### Featured #### Top ### Video #### Featured #### Top Search the history of more than 1 trillion web pages. #### M",
+      "query_index": 3
+    },
+    {
+      "title": "الواليات العراقية العثمانية - المركز العربي للأبحاث ودراسة السياسات",
+      "url": "https://www.dohainstitute.org/ar/Lists/ACRPS-PDFDocumentLibrary/books-content/the-ottoman-provinces-of-iraq.pdf",
+      "norm_url": "https://dohainstitute.org/ar/Lists/ACRPS-PDFDocumentLibrary/books-content/the-ottoman-provinces-of-iraq.pdf",
+      "score": 0.41347715,
+      "snippet": "سليم آغا1 232 \b . انشغال والي بغداد داود باشا بقمع حركات التمرد2 . هيمنة العشائر على أرجاء البصرة وتأسيس مدينة المحمرة3 232 \b على أيدي عشيرة كعب 233 \b . تقرير والي بغداد علي رضا باشا عن األوضاع في البصرة4 234 \b . فصل البصرة عن والية بغداد5 237 \b مالمح تاريخها- )الفصل الرابع: والية شهرزول (شهرزور ا : توطيد الحكم العثمان",
+      "query_index": 1
+    },
+    {
+      "title": "الإدارة العثمانية في ولاية بغداد: من عهد الوالي مدحت باشا إلى نهاية الحكم ...",
+      "url": "https://archive.org/details/osmanli.irak",
+      "norm_url": "https://archive.org/details/osmanli.irak",
+      "score": 0.3562227,
+      "snippet": "الإدارة العثمانية في ولاية بغداد: من عهد الوالي مدحت باشا إلى نهاية الحكم العثماني ١٨٦٩ - ١٩١٧ م ; Language: Arabic ; Item Size: 192.8M ; المؤلف · د",
+      "query_index": 1
+    },
+    {
+      "title": "تاريخ العراق الحديث (1258 - 1918م) | PDF",
+      "url": "https://www.scribd.com/document/685127112/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB-1258-1918%D9%85",
+      "norm_url": "https://scribd.com/document/685127112/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB-1258-1918%D9%85",
+      "score": 0.34986588,
+      "snippet": "Scribd # تاريخ العراق الحديث (1258 - 1918م) تناول المستند تاريخ العراق الحديث منذ غزو المغول عام 1258م حتى نهاية الحكم العثماني عام 1918م. تضمن سبعة فصول تطرق فيها للغزو المغولي والحكم الإيلخاني ثم الحكم الجلائري والعثماني الأول والثاني وفترة حكم الأسر المحلية والعهد العثماني الأخير. # تاريخ العراق الحديث (1258 - 1918م",
+      "query_index": 2
+    },
+    {
+      "title": "مختصر تاريخ البصرة - مؤسسة هنداوي",
+      "url": "https://downloads.hindawi.org/books/49493751.pdf",
+      "norm_url": "https://downloads.hindawi.org/books/49493751.pdf",
+      "score": 0.31205547,
+      "snippet": "ﻋﲆ اﻟﻌﺮاق، ودﺧﻞ ﺑﻐﺪاد ﻓﺎﺗﺤًﺎ ﰲ ﺳﻨﺔ ٩٤١ﻫ. ) اﻟﺒﴫة ﰲ اﻟﻌﻬﺪ اﻟﻌﺜﻤﺎﻧﻲ اﻷول4(. ﻳﻘﻮل ﺑﻌﺾ املﺆرﺧني: إن اﻟﺬي ﺣﻤﻞ اﻟﺴﻠﻄﺎن ﺳﻠﻴﻤﺎن اﻟﻘﺎﻧﻮﻧﻲ ﻋﲆ إﺷﻬﺎر اﻟﺤﺮب ﻋﲆ. اﻟﺼﻔﻮﻳني",
+      "query_index": 1
+    },
+    {
+      "title": "مذكرة ماستر - University of Biskra Repository",
+      "url": "http://archives.univ-biskra.dz/bitstream/123456789/13454/1/%D9%85%D9%86%D9%8A%D8%B1%D8%A9%20%D9%87%D9%8A%D9%91%D8%B4%D8%B1.pdf",
+      "norm_url": "http://archives.univ-biskra.dz/bitstream/123456789/13454/1/%D9%85%D9%86%D9%8A%D8%B1%D8%A9%20%D9%87%D9%8A%D9%91%D8%B4%D8%B1.pdf",
+      "score": 0.2635994,
+      "snippet": "صرة لتاريخ العراق الحديث وكتب بوجهة نظره األجنبية عن ما قام به ... تاريخ الصحافة واإلعالم في العراق منذ العهد العثماني وحتى حرب الخليج الثانية.",
+      "query_index": 2
+    },
+    {
+      "title": "From the Abbasid Era to the Ottoman Empire of the Twentieth Century",
+      "url": "https://www.researchgate.net/publication/300077329_The_Changing_Map_of_the_Islamic_World_From_the_Abbasid_Era_to_the_Ottoman_Empire_of_the_Twentieth_Century",
+      "norm_url": "https://researchgate.net/publication/300077329_The_Changing_Map_of_the_Islamic_World_From_the_Abbasid_Era_to_the_Ottoman_Empire_of_the_Twentieth_Century",
+      "score": 0.25423113,
+      "snippet": "Throughout all of this turbulence, the Abbasid's capital city of Baghdad became the center of science, culture, philosophy, and invention. In time, Baghdad also",
+      "query_index": 1
+    },
+    {
+      "title": "The Baghdad That Was: Using Primary Sources to Teach ...",
+      "url": "https://www.socialstudies.org/system/files/publications/articles/se_730115.pdf",
+      "norm_url": "https://socialstudies.org/system/files/publications/articles/se_730115.pdf",
+      "score": 0.22303842,
+      "snippet": "2. Compare Baghdad in the year 1000 C.E. to a European city in terms of its size, amenities, wealth and scholarship. Then teach about the origins of the European Renaissance and its sources in both the Muslim and Greco-Roman past. 3. Role-play a meeting of scholars at the Bayt al-Hikmah, the House of Wisdom. Ask studen",
+      "query_index": 1
+    },
+    {
+      "title": "The History Behind Baghdad's Oldest University; Al Mustansiriya",
+      "url": "https://scoopempire.com/the-history-behind-baghdads-oldest-university-al-mustansiriya",
+      "norm_url": "https://scoopempire.com/the-history-behind-baghdads-oldest-university-al-mustansiriya",
+      "score": 0.21076629,
+      "snippet": "The 800 year s old architectural masterpiece, Al Mustansiriya, is Baghdad's oldest university. It was built between 1227 and 1234, by Abbasid",
+      "query_index": 1
+    },
+    {
+      "title": "PDF - مجلة العلوم الإنسانية والطبيعية",
+      "url": "https://www.hnjournal.net/volume7/issue4/7-4-16.pdf",
+      "norm_url": "https://hnjournal.net/volume7/issue4/7-4-16.pdf",
+      "score": 0.20657375,
+      "snippet": "الذين تولوا حكم العر عانى العر، ية كز ينة المر ال للخز ئيسية جمع االمو ة مهمتهم الر عبر سياسات جائر، ائح الشعب ائب متعددة على كافة شر ضت ضر وفر ، الصحة دي في الخدمات العامة واالقتصاد و غم من الواقع المتر على الر( 2 ) ، الي من الو ولم تتبنى خطوات االصالح إال في ز ( مدحت باشا1869 – 1872 )م، ة نسبيا اذ شهدت مدة حكمه القصي",
+      "query_index": 2
+    },
+    {
+      "title": "Chapter Twenty-one Abbasid Civilization and the Culture of Islam",
+      "url": "https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/1281/2014/01/Chapter-TwentyTwo.-Abbasid-Civilization-and-the-Culture-of-Islam.pdf",
+      "norm_url": "https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/1281/2014/01/Chapter-TwentyTwo.-Abbasid-Civilization-and-the-Culture-of-Islam.pdf",
+      "score": 0.20593424,
+      "snippet": "the long east-west corridor, were matched at the calif‟s court by a remarkable advance in ideas and abstract reasoning. Here the stimuli came in large part from the translation of Indian, Persian and especially Greek “wisdom” into Arabic. The first translations from Greek into Arabic were made for the Umayyad califs, b",
+      "query_index": 1
+    },
+    {
+      "title": "Abbasid Caliphate - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
+      "norm_url": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
+      "score": 0.20307462,
+      "snippet": "The Abbasid Revolution had its origins and first successes in the easterly region of Khurasan, far from the Syrian center of Umayyad influence. The Abbasids first centered their government in Kufa, Iraq, but in 762 the second caliph al-Mansur founded the city of Baghdad and made it the capital. Baghdad became a center ",
+      "query_index": 1
+    },
+    {
+      "title": "باشوية بغداد ومرتكزات نظام الادارة العثماني : 1831-1869",
+      "url": "https://jcoart.uobaghdad.edu.iq/index.php/2075-3047/article/view/1506",
+      "norm_url": "https://jcoart.uobaghdad.edu.iq/index.php/2075-3047/article/view/1506",
+      "score": 0.20275873,
+      "snippet": "لقد تناول بحثنا الموسوم بــ (باشوية بغداد ومرتكزات نظام الادارة العثماني1831-1869) ﺟﻣﻠﺔ ﻣن اﻟوﻗﺎﺋﻊ واﻟﺣوادث اﻟﺗﺎرﯾﺧﯾﺔ ذات المنطلقات الادارية والاجتماعية",
+      "query_index": 1
+    },
+    {
+      "title": "Historical dictionary of Iraq : Ghareeb, Edmund",
+      "url": "https://archive.org/details/historicaldictio0000ghar",
+      "norm_url": "https://archive.org/details/historicaldictio0000ghar",
+      "score": 0.11047116,
+      "snippet": "... history of ancient Mesopotamia to the Abbasid Empire to present-day Iraq. Included are a historical overview; a country profile; a review of",
+      "query_index": 2
+    },
+    {
+      "title": "Iraq : a history : Robertson, John (John F.), author",
+      "url": "https://archive.org/details/iraqhistory0000robe",
+      "norm_url": "https://archive.org/details/iraqhistory0000robe",
+      "score": 0.07765744,
+      "snippet": "The Abbasid Caliphate : Iraq as the center of Islamic civilization -- Abbasid decline : Iraq drifts away from center stage -- 6. Iraq in the",
+      "query_index": 2
+    }
+  ]
+}

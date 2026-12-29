@@ -1,0 +1,44 @@
+{
+  "maqam": "Lami",
+  "maqam_family": "Lami (unique to Iraq)",
+  "maqam_description": "Maqam Lami performed by the full Baghdad Chalghi ensemble — this is exceptionally rare. Lami is rarely performed by the full classical ensemble; it is more often a solo or small-group maqam. A Pure Lami Chalghi ensemble recording is significant musicological data showing Lami in its most orchestrated form.",
+  "iqa": "Chalghi classical cycle — Jurjina / Wahda",
+  "iqa_description": "The full Chalghi's Naqqarat kettledrums anchor the classical rhythmic cycle while all ensemble instruments explore Lami's unique intervals together.",
+  "instruments": [
+    "Oud",
+    "Santur",
+    "Joza",
+    "Naqqarat",
+    "Riq",
+    "Qanun (possibly)"
+  ],
+  "style": "Full Baghdad Chalghi — Maqam Lami",
+  "region": "Baghdad — classical Chalghi tradition",
+  "mood": [
+    "Rare beauty",
+    "Orchestrated ancient grief",
+    "Dignified",
+    "Classical gravitas"
+  ],
+  "tempo_feel": "Stately, classical",
+  "recording_notes": "Full Chalghi ensemble in pure Maqam Lami — rare recording.",
+  "caption": "A rare full Baghdad Chalghi ensemble performance in Pure Maqam Lami. The unique Iraqi maqam rarely receives full orchestral treatment — this recording combines the ancient Lami scale with the classical Chalghi ensemble's collective weight, creating an exceptionally rich musical statement.",
+  "tags": [
+    "lami",
+    "chalghi",
+    "ensemble",
+    "pure",
+    "baghdad",
+    "classical",
+    "rare",
+    "orchestral",
+    "oud",
+    "santur",
+    "joza",
+    "naqqarat",
+    "iraqi-unique"
+  ],
+  "lyrics": "",
+  "training_notes": "Priority training data. Use for: Lami ensemble texture, full Chalghi in rare maqam, orchestrated ancient Iraqi sound.",
+  "clip_name": "Lami - Takht Ensemble - Rare beauty - Chalghi"
+}

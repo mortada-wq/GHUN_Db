@@ -1,0 +1,38 @@
+{
+  "maqam": "Iraqi traditional",
+  "maqam_family": "Iraqi folk / traditional",
+  "maqam_description": "A traditional Iraqi folk performance rooted in the rural and street music traditions of Iraq.",
+  "iqa": "Jurjina / Wahda — Chalghi classical",
+  "iqa_description": "The Jurjina (6/8) and Wahda (4/4) cycles used in classical Iraqi Takht and Chalghi ensemble performance.",
+  "instruments": [
+    "Oud (short-neck lute)",
+    "Qanun (zither)",
+    "Ney (end-blown flute)",
+    "Violin",
+    "Riq (small frame drum)"
+  ],
+  "style": "Iraqi street folk music",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Raw",
+    "Unpolished",
+    "Expressive",
+    "Authentic"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in iraqi street folk music style.",
+  "caption": "Iraqi Street Maqam - Raw Takht Vibe. A Iraqi traditional maqam performance featuring Oud. Character: raw, unpolished. Recorded in iraqi street folk music style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "iraqi-traditional",
+    "takht",
+    "ensemble",
+    "street-music",
+    "urban",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: iraqi traditional maqam training, oud timbre recognition, iraqi street folk music, Iraqi folk/wedding music.",
+  "clip_name": "Iraqi traditional - Takht Ensemble - Raw - Street Folk"
+}

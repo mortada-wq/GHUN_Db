@@ -1,0 +1,38 @@
+{
+  "maqam": "Nagriz",
+  "maqam_family": "Nawa Athar branch / independent",
+  "maqam_description": "Maqam Nagriz (Niqriz) has a distinctive raised 4th degree that creates its signature augmented second. On the Qanun with Sama'i Thaqil 10/8, this creates ornate plucked phrases with microtonal slides — a classical salon atmosphere evoking 1950s Baghdad.",
+  "iqa": "Sama'i Thaqil 10/8",
+  "iqa_description": "Sama'i Thaqil 10/8 provides a stately, classical salon frame. The Qanun's ornate phrases with microtonal slides on the raised 4th degree evoke 1950s Baghdad recording aesthetic.",
+  "instruments": [
+    "Qanun (zither)"
+  ],
+  "style": "Solo Iraqi classical maqam — Sama'i Thaqil",
+  "region": "Iraq — Baghdad classical salon tradition, 1950s aesthetic",
+  "mood": [
+    "Classical",
+    "Ornate",
+    "Noble",
+    "Atmospheric"
+  ],
+  "tempo_feel": "Moderate — Sama'i Thaqil 10/8, 1950s salon",
+  "recording_notes": "Qanun solo in Maqam Nagriz. Sama'i Thaqil 10/8. Ornate microtonal slides on raised 4th degree. 1950s Baghdad salon aesthetic. (Prompt 3)",
+  "caption": "Nagriz Qanun Sama'i Thaqil (Prompt 3). Qanun solo in rare Maqam Nagriz with Sama'i Thaqil 10/8. Ornate microtonal slides on the raised 4th degree. 1950s Baghdad classical salon atmosphere.",
+  "tags": [
+    "nagriz",
+    "niqriz",
+    "qanun",
+    "samai-thaqil",
+    "10-8",
+    "classical",
+    "1950s-baghdad",
+    "salon",
+    "ornate",
+    "rare-maqam",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Nagriz maqam training, Qanun microtonal ornaments, Sama'i Thaqil 10/8, classical Baghdad salon aesthetic.",
+  "clip_name": "Nagriz Qanun Samai Thaqil (Prompt 3)"
+}

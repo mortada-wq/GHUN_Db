@@ -1,0 +1,20 @@
+! maqam_athar_kurd.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām athar kurd (مقام أثَر كُرد)
+! Family: no jins | Tonic: rāst
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām athar kurd (rāst) - Allami 2025 - DiArMaqAr
+ 8
+!
+ 111.731285
+ 315.641287
+ 590.223716
+ 701.955001
+ 815.519250
+ 1019.558026
+ 1109.775004
+ 2/1

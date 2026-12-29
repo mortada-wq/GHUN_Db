@@ -1,0 +1,31 @@
+{
+  "caption": "1940s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda percussion groove at 88 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a soulful classic Baghdadi female alto vocal with delicate microtonal tahrir in baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 88,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 287,
+  "title_ar": "يا الماشي",
+  "artist_ar": "سليمة مراد",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1940s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda percussion groove at 88 BPM. Features santur hammered dulcimer, bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a soulful classic Baghdadi female alto vocal with delicate microtonal tahrir in baghdadi Iraqi Arabic, rich in shajan and haneen.",
+      "lyrics": "[Intro]\n\n[Verse 1 - Grounded chest]\nيَلْ مَاشِي الله وْيَاكْ لِحْچَاتِي اتْعَنَّى\nاسْمَعْ كَلَامِي وْرُوحْ صَوْبِ التِّتْمَنَّى\nتِدْرِي بْخَبَرْنَا... بِيكْ انْجَبَرْنَا\nگَلْبَكْ نَفَرْنَا ... وَلَا رَحَمْنَا\nيَامَا لَيَالِي بْشَوْقْ حُبَّكْ سَهَرْنَا\n\n[Verse 2 - Joza shadows the vocal melody closely]\nأَنَا الَّذِي بْهَوَاكْ رُوحِي تِلَافَتْهَا\nشِنْهُو السَّبَبْ صَدِّيتْ عَنْهَا وْعِفَتْهَا\nتِدْرِي بْخَبَرْنَا... بِيكْ انْجَبَرْنَا\nگَلْبَكْ نَفَرْنَا ... وَلَا رَحَمْنَا\nيَامَا لَيَالِي بْشَوْقْ حُبَّكْ سَهَرْنَا\n\n[Verse 3 - Santur plays rapid octave embellishments during pauses, Project heavily from the]\nغَيْرَكْ فَلَا حَبِّيتْ يَلْ مَا تِحِبْنِي\nمَحَاسِبِي بْهَالْحَالْ يَسْمَرْ تِذِبْنِي\nتِدْرِي بْخَبَرْنَا... بِيكْ انْجَبَرْنَا\nگَلْبَكْ نَفَرْنَا ... وَلَا رَحَمْنَا\nيَامَا لَيَالِي بْشَوْقْ حُبَّكْ سَهَرْنَا\n\n[Chorus - Maximum]\nأَصْبَحْ جِلِدْ وِعْظَامْ يَاتَارِكْ جِسْمِي\nذَارِ الْبِچَا وِالنَّوْحْ يَا تَارِفْ سَهْمِي\nتِدْرِي بْخَبَرْنَا... بِيكْ انْجَبَرْنَا\nگَلْبَكْ نَفَرْنَا ... وَلَا رَحَمْنَا\nيَامَا لَيَالِي بْشَوْقْ حُبَّكْ سَهَرْنَا",
+      "vocal_language": "ar",
+      "bpm": 88,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

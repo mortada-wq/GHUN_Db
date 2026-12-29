@@ -1,0 +1,87 @@
+{
+  "track_id": "126",
+  "split": "train",
+  "audio_path": "audio/train/126.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/126.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Lami",
+  "maqam_family": "Lami_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_lami"
+  ],
+  "iqa": "Unspecified",
+  "form": "Classical",
+  "instruments": [
+    "Joza",
+    "Oud"
+  ],
+  "lead_instrument": "joza",
+  "mood": "Sorrowful beauty, Grieving river, Ancient loss, Crying Joza, Twilight grief",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "D maqām lāmī",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Lami in Classical form featuring Joza, Oud. Mood: Sorrowful beauty, Grieving river, Ancient loss, Crying Joza, Twilight grief. The Sorrowful Joza Edit of The Tigris at Twilight — the Joza's crying, raw tone brings Maqam Lami's deepest grief to the Tigris twilight scene. The river carries not only golden light but the accumulated sorrows of centuries, and the Joza gives voice to everything Iraq has lost along its ancient banks. Arabic mode: maqām lāmī (مقام لامي), family kurd, tonic dūgāh. Primary jins: jins kurd on dūgāh (I); secondary jins: jins ḥijāz kār kurd al-nawā on nawā (IV). Ghammaz: nawā (IV).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Lami in Classical form featuring Joza, Oud. Mood: Sorrowful beauty, Grieving river, Ancient loss, Crying Joza, Twilight grief. The Sorrowful Joza Edit of The Tigris at Twilight — the Joza's crying, raw tone brings Maqam Lami's deepest grief to the Tigris twilight scene. The river carries not only golden light but the accumulated sorrows of centuries, and the Joza gives voice to everything Iraq has lost along its ancient banks.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Lami in Classical form featuring Joza, Oud. Mood: Sorrowful beauty, Grieving river, Ancient loss, Crying Joza, Twilight grief. The Sorrowful Joza Edit of The Tigris at Twilight — the Joza's crying, raw tone brings Maqam Lami's deepest grief to the Tigris twilight scene. The river carries not only golden light but the accumulated sorrows of centuries, and the Joza gives voice to everything Iraq has lost along its ancient banks. Arabic mode: maqām lāmī (مقام لامي), family kurd, tonic dūgāh. Primary jins: jins kurd on dūgāh (I); secondary jins: jins ḥijāz kār kurd al-nawā on nawā (IV). Ghammaz: nawā (IV).",
+  "tags": "tigris, twilight, lami, joza, sorrowful, edit, baghdad, river, grief, crying, ancient-loss, iraqi-unique, tigris-twilight-joza-sorrowful-edit, baghdad-the-tigris-river, iraqi-maqam, arabic-traditional, maqam-lami, instrumental",
+  "tags_list": [
+    "tigris",
+    "twilight",
+    "lami",
+    "joza",
+    "sorrowful",
+    "edit",
+    "baghdad",
+    "river",
+    "grief",
+    "crying",
+    "ancient-loss",
+    "iraqi-unique",
+    "tigris-twilight-joza-sorrowful-edit",
+    "baghdad-the-tigris-river",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "maqam-lami",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": false,
+    "quarter_tone_degrees": [],
+    "primary_jins": [
+      "jins kurd on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins ḥijāz kār kurd al-nawā on nawā (IV)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      111.73,
+      294.13,
+      498.04,
+      611.61,
+      815.65,
+      996.09
+    ],
+    "descending_cents_relative": [
+      996.09,
+      815.65,
+      611.61,
+      498.04,
+      294.13,
+      111.73,
+      0.0
+    ],
+    "summary": "Arabic maqam intonation (maqām lāmī) without quarter-tone neutral steps",
+    "matched_diarmaqar_ids": [
+      "maqam_lami"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_lami.scl"
+    ]
+  }
+}

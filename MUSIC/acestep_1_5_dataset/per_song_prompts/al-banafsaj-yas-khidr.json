@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Kurd with microtonal Arabic intonation. Driven by a wahda percussion groove at 80 BPM. Features The Nay (reed flute) acts as the weeping counter-voice to Khidr, playing breathtaking, breathy solos. Sung by a deep, resonant baritone with a legendary, gravelly rasp (baha) in baghdadi Iraqi Arabic with tahrir ornamentation, conveying intense shajan (sorrow/melancholy) and deep tarab.",
+  "bpm": 80,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 600,
+  "title_ar": "البنفسج",
+  "artist_ar": "ياس خضر",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Kurd with microtonal Arabic intonation. Driven by a wahda percussion groove at 80 BPM. Features The Nay (reed flute) acts as the weeping counter-voice to Khidr, playing breathtaking, breathy solos. Sung by a deep, resonant baritone with a legendary, gravelly rasp (baha) in baghdadi Iraqi Arabic with tahrir ornamentation, conveying intense shajan (sorrow/melancholy) and deep tarab.",
+      "lyrics": "[Intro]\n\n[Verse 1]\nيا طَعْم .. يا ليلَة مِنْ ليْلِ البَنَفْسَجْيا حِلِم .. يا مامِشْ بْمامِشْطَبِعْ گَلْبي مِنْ طِباعَكْ ذَهَبْتِرْخَصْ وَأغَلّيكْ وَأحِبَّكْأنا مِتْعَوِّدْ عَلَيكْ هْوايْيا سولَةْ سَكِتّييا طَواريكْ مِنْ الظُّلْمَة تِجينيچانَتْ ثْيابي عَلَيّ غُرْبَة گَبِلْ جَيَّتَكْومِسْتاحِشْ مِنْ عْيونيوَلَمَّتْني وعلى المامِشْ عَلَّمَتْنيأنا حَبّني الهَوى وگَبْلَكْ ذَوَّبَنيشْلونْ أوْصْفَكْ وإنتَ كَهْرَبْوآنا جَمْرَةْ عَيني دَمْعَتْ ليلْ ظَلْمَةشْلونْ أوْصْفَكْ وإنتَ دَفْتَر وآنا چِلْمَةيالّلي ما جاسَكْ فُگُرْ بالليلْ .. ما جاسَكْ سَهَرْيالّلي بينْ حْواجْبَكْ غَفْوَةْ نَهَرْيالّلي جَرّيتْ السَّما بْعينَكْخافْ أفَزِّزْها واگُلَّكْ أنا أحِبَّكْمامِشْ بْمامِشْ ولِلْمامِشْيا ميزانِ الذَّهَبْ وتْغُشْ وأحِبَّكْوَرْداگ فَرّنْ حُسْنَكْ يا بَنَفْسَجْوإنتَ وَحْدَكْ دَوَّخَتْنيوعلى حُبَّكْ أنا حَبّيتِ الّذي بْحُبْهُم لِمَتْنييا طَعْم يا ليلَة مِنْ ليْلِ البَنَفْسَجْيا عِذِرْ عِذْرينْ يا شِنْهي وأحِبَّكْ\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 80,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

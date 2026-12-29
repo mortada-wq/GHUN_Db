@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Southern Iraqi Rifi vocal performance in Tawr Shatrawi (طور الشطراوي) with lyrical microtonal Shatra Iraqi intonation. Features Iraqi oud, bowed joza, nay flute, and gentle rural rhythm supporting a warm, sorrowful Iraqi Rifi vocal rich in shajan and delicate tahrir.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 43,
+  "family": "atwar_rifi",
+  "class_id": "tawr_shatrawi",
+  "tawr_or_maqam_en": "Tawr Shatrawi",
+  "tawr_or_maqam_ar": "طور الشطراوي",
+  "poetic_form": "qasida_tahrir",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "youtube_url": "https://www.youtube.com/watch?v=D8_ZfVzvyec",
+  "youtube_title": "سعدي البياتي - طور الشطراوي",
+  "slice_window": "35s-73s"
+}

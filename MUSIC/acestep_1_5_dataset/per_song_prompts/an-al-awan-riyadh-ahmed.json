@@ -1,0 +1,31 @@
+{
+  "caption": "1990s Iraqi Orchestral Tarab / Ughniya in Maqam Kurd with microtonal Arabic intonation. Driven by a maqsum iraqi percussion groove at 98 BPM. Features Large, lush string section (Violins, Violas, Cello) playing in unison with rich vibrato. Sung by a robust, highly resonant, slightly raspy dramatic tenor in gilit baghdadi Iraqi Arabic with tahrir_zalagat ornamentation, conveying kibriya' (proud finality) masking deep vulnerability.",
+  "bpm": 98,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 246,
+  "title_ar": "آن الأوان",
+  "artist_ar": "رياض أحمد",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1990s Iraqi Orchestral Tarab / Ughniya in Maqam Kurd with microtonal Arabic intonation. Driven by a maqsum iraqi percussion groove at 98 BPM. Features Large, lush string section (Violins, Violas, Cello) playing in unison with rich vibrato. Sung by a robust, highly resonant, slightly raspy dramatic tenor in gilit baghdadi Iraqi Arabic with tahrir_zalagat ornamentation, conveying kibriya' (proud finality) masking deep vulnerability.",
+      "lyrics": "[Intro - Full string section sweeps in with the primary]\n\n[Verse 1 - Start in the lower chest]\nآنْ الأَوَانْ وَمَا بَقَى رَجَا\nمَا تْغِرْنِي لَوْ نِزْلَتْ الدَّمْعَة\n\n[Chorus - Belted full chest]\nيِكْفِينِي صَابِرْ تِعْبَتْ أَعْصَابِي\nوَالسَّهَرْ لَيْلِي يْدِقْ بَابِي\n\n[Chorus - Deliver with a sense of bitter Kibriya']\nذَاكَ الطَّبِعْ مَا يِتْغَيَّرْ بْطَبْعَهْ",
+      "vocal_language": "ar",
+      "bpm": 98,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

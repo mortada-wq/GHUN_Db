@@ -1,0 +1,12 @@
+{
+  "audio_path": "245.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Husayni in Classical form with Wahda rhythm featuring Qanun, Ney, Oud, Riqq. Mood: Warm, Expansive, Lyrical, Contemplative. Authentic microtonal Arabic quarter-tone intonation. Husayni - Ensemble - Warm - Classical. Traditional Iraqi ensemble performing Maqam Husayni over a steady Wahda 4/4 rhythm. Arabic mode: maqām ḥusaynī (مقام حُسَيني), family bayyāt, tonic dūgāh. Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins bayyāt al-ḥusaynī on ḥusaynī (V). Ghammaz: nawā (IV). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "husayni, bayati-branch, ensemble, wahda, oud, ney, qanun, iraqi-music, maqam, iraqi-classical-maqam-performance, iraq-classical-maqam-tradition, iqa-wahda, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-husayni, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ḥusaynī",
+  "duration": 30.0,
+  "maqam": "Husayni",
+  "diarmaqar_ids": [
+    "maqam_husayni"
+  ]
+}

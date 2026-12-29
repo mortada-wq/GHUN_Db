@@ -1,0 +1,80 @@
+{
+  "track_id": "027",
+  "split": "train",
+  "audio_path": "audio/train/027.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/027.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Bayati Kurd",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "exact_modulating",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_kurd"
+  ],
+  "iqa": "Dabke",
+  "form": "Folk",
+  "instruments": [
+    "Buzuq"
+  ],
+  "lead_instrument": "buzuq",
+  "mood": "Northern character, Open, Plateau, Multi-cultural, Folk",
+  "vocal": false,
+  "vocal_like_instrumental": true,
+  "keyscale": "Modulating: maqām bayyāt -> maqām kurd",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Kurd in Folk form with Dabke rhythm featuring Buzuq. Mood: Northern character, Open, Plateau, Multi-cultural, Folk. Authentic microtonal Arabic quarter-tone intonation. Kirkuk Buzuq (North) — the long-necked lute from Iraq's northern cultural crossroads city of Kirkuk, where Arab, Kurdish, and Turkmen musical traditions intersect. The Kirkuk Buzuq's character has an open, plateau quality distinct from southern Iraqi instruments. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām kurd (مقام كُرد). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Bayati Kurd in Folk form with Dabke rhythm featuring Buzuq. Mood: Northern character, Open, Plateau, Multi-cultural, Folk. Authentic microtonal Arabic quarter-tone intonation. Kirkuk Buzuq (North) — the long-necked lute from Iraq's northern cultural crossroads city of Kirkuk, where Arab, Kurdish, and Turkmen musical traditions intersect. The Kirkuk Buzuq's character has an open, plateau quality distinct from southern Iraqi instruments.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Bayati Kurd in Folk form with Dabke rhythm featuring Buzuq. Mood: Northern character, Open, Plateau, Multi-cultural, Folk. Authentic microtonal Arabic quarter-tone intonation. Kirkuk Buzuq (North) — the long-necked lute from Iraq's northern cultural crossroads city of Kirkuk, where Arab, Kurdish, and Turkmen musical traditions intersect. The Kirkuk Buzuq's character has an open, plateau quality distinct from southern Iraqi instruments. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām kurd (مقام كُرد). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c).",
+  "tags": "kirkuk, buzuq, north, northern-iraq, folk, kurdish-influence, crossroads, long-neck-lute, multicultural, kirkuk-buzuq-northern-iraqi-folk, kirkuk-northern-iraq-cultural-crossroads, vocal-like-instrumental, iqa-dabke, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-kurd, instrumental",
+  "tags_list": [
+    "kirkuk",
+    "buzuq",
+    "north",
+    "northern-iraq",
+    "folk",
+    "kurdish-influence",
+    "crossroads",
+    "long-neck-lute",
+    "multicultural",
+    "kirkuk-buzuq-northern-iraqi-folk",
+    "kirkuk-northern-iraq-cultural-crossroads",
+    "vocal-like-instrumental",
+    "iqa-dabke",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-modulation",
+    "maqam-bayyat",
+    "maqam-kurd",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)"
+    ],
+    "primary_jins": [
+      "jins bayyāt on dūgāh (I)",
+      "jins kurd on dūgāh (I)"
+    ],
+    "secondary_jins": [
+      "jins chahārgāh on chahārgāh (III)",
+      "jins nahāwand al-nawā on nawā (IV)"
+    ],
+    "ascending_cents_relative": null,
+    "descending_cents_relative": null,
+    "summary": "Modulating maqam sequence (maqām bayyāt -> maqām kurd) with microtonal quarter-tone degrees (segāh (E-b3, -49.0c))",
+    "matched_diarmaqar_ids": [
+      "maqam_bayyat",
+      "maqam_kurd"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_bayyat.scl",
+      "scala/maqamat_allami_2025/maqam_kurd.scl"
+    ]
+  }
+}

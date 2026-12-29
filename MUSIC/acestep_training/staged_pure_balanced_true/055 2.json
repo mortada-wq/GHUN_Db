@@ -1,0 +1,14 @@
+{
+  "audio_path": "055.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Bayati Rast Nahawand in Classical form featuring Santur. Mood: Complex, Layered, Urban, Multi-faceted, Baghdad. Authentic microtonal Arabic quarter-tone intonation. Santur Textures of Baghdad — the hammered dulcimer used as a textural instrument to paint a musical portrait of Baghdad's complex, layered character. The Santur's shimmering sustain, dynamic range, and melodic versatility mirror the ancient capital's simultaneous ancient depth and urban sophistication. Modulating maqam progression: maqām bayyāt (مقام بَيّات) -> maqām rāst (مقام راست) -> maqām nahāwand (مقام نَهاوَند). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "santur, textures, baghdad, urban, portrait, layered, complex, shimmering, dynamic, hammered-dulcimer, santur-textural-exploration-baghdad-portrait, baghdad-urban-sonic-portrait, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-bayyat, maqam-rast, maqam-nahawand, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "Modulating: maqām bayyāt -> maqām rāst -> maqām nahāwand",
+  "duration": 30.0,
+  "maqam": "Bayati Rast Nahawand",
+  "diarmaqar_ids": [
+    "maqam_bayyat",
+    "maqam_rast",
+    "maqam_nahawand"
+  ]
+}

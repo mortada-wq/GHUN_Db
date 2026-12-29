@@ -1,0 +1,36 @@
+{
+  "maqam": "Sikah",
+  "maqam_family": "Sikah branch",
+  "maqam_description": "Maqam Sikah begins on a microtonal third degree and produces an ethereal, floating, spiritual character. It is the maqam most associated with Sufi music, mysticism, and spiritual transcendence in Iraq. On the Ney, Sikah breathes with an ancient, airy quality — the flute's natural overtones amplify its spiritual character.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered improvisation — the performer shapes the melody without rhythmic constraint, following the emotional arc of the maqam.",
+  "instruments": [
+    "Ney (end-blown flute)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Spiritual",
+    "Ethereal",
+    "Mystical",
+    "Transcendent"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption": "Maqam Sikah - Spiritual Ney Solo. A Sikah maqam performance featuring Ney. Character: spiritual, ethereal. Recorded in solo iraqi maqam improvisation (taqsim) style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "sikah",
+    "spiritual",
+    "ethereal",
+    "mystical",
+    "ney",
+    "taqsim",
+    "improvisation",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: sikah maqam training, ney timbre recognition, solo iraqi maqam improvisation (taqsim), free-rhythm melodic patterns.",
+  "clip_name": "Sikah - Ney - Spiritual - Taqsim"
+}

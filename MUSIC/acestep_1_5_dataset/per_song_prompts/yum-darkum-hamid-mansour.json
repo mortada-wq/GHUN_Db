@@ -1,0 +1,31 @@
+{
+  "caption": "1980s Iraqi Ughniya / Modernised Basta (Baghdadi-Southern Fusion) in Maqam Bayati with microtonal Arabic intonation. Driven by a iraqi maqsum percussion groove at 88 BPM. Features Qanun, Nay, Oud, and a full string section (Violins/Cellos) played in the characteristic monophonic/heterophonic Arab. Sung by a warm, resonant tenor with slight chest-voice grain in gilit baghdadi Iraqi Arabic with tahrir ornamentation, conveying haneen (profound longing), shajan (melancholy).",
+  "bpm": 88,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 600,
+  "title_ar": "يم داركم",
+  "artist_ar": "حميد منصور",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1980s Iraqi Ughniya / Modernised Basta (Baghdadi-Southern Fusion) in Maqam Bayati with microtonal Arabic intonation. Driven by a iraqi maqsum percussion groove at 88 BPM. Features Qanun, Nay, Oud, and a full string section (Violins/Cellos) played in the characteristic monophonic/heterophonic Arab. Sung by a warm, resonant tenor with slight chest-voice grain in gilit baghdadi Iraqi Arabic with tahrir ornamentation, conveying haneen (profound longing), shajan (melancholy).",
+      "lyrics": "[Intro]\n\n[Verse 1 - Qanun accents the spaces between vocal phrases, Sung with \"Hasra\" (a deep]\nيَمْ دَارْكُمْ\nصُدْفَةْ وَخَذْنِي الدَّرْبْ مِنْ يَمْ دَارْكُمْ\nوَالْتَمَّتْ بْرُوحِي الْمَحَنَّةْ وَاشْتَهَيْتْ أَخْبَارْكُمْ\n\n[Pre-Chorus - String section plays a counter-melody underneath the vocal, Introduce subtle Iraqi Tahrir]\nمَا تْذَكَّرِتْ عَايِفْكُمْ وَعِفْتُونِي\nرَدْ مِنْ جَدِيدْ الشَّوْقْ بَيْنَ عْيُونِي\n\n[Chorus - Maximum chest]\nوَلَوْ مَا أَحِسْ عَبْرَتْ عِتِبْ بَدَّارْكُمْ\nوَالْتَمَّتْ بْرُوحِي الْمَحَنَّةْ وَاشْتَهَيْتْ أَخْبَارْكُمْ\n\n[Verse 2 - Nay returns for a brief mournful fill before the vocal starts, Intimate and defeated]\nقِلْتْ انْتَهَتْ قِصَّتْهَا وَيَّانَا\nلَا وَصِلْ لَا ذِكْرَى يَا...\nوَلَا طَيْفْكُمْ يِتْوَسَّدْ جْفُونِي\nمَا تْذَكَّرِتْ عَايِفْكُمْ وَعِفْتُونِي",
+      "vocal_language": "ar",
+      "bpm": 88,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

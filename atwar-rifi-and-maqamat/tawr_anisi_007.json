@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Southern Iraqi Rifi vocal performance in Tawr Anisi (طور العنيسي) with microtonal Dhi Qar Iraqi Arabic intonation. Features traditional Iraqi oud, weeping joza, nay flute, and subtle rural percussion supporting an expressive Iraqi Rifi vocal singing classic Abudhiyya with authentic Southern Iraqi tahrir ornamentation.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 43,
+  "family": "atwar_rifi",
+  "class_id": "tawr_anisi",
+  "tawr_or_maqam_en": "Tawr Anisi",
+  "tawr_or_maqam_ar": "طور العنيسي",
+  "poetic_form": "mawwal_rifi",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "youtube_url": "https://www.youtube.com/watch?v=buN7caCQbYo",
+  "youtube_title": "فرج وخاب طور عنيسي مع بستت حاجيني الهجع",
+  "slice_window": "35s-73s"
+}

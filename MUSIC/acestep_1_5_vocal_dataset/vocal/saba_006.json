@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi Iraqi Tarab & Reefi vocal recording in Maqam Saba with microtonal Arabic intonation. Features traditional Iraqi acoustic ensemble (oud, qanun, santur, bowed joza, nay, darbuka, and riq) supporting an emotive Iraqi vocal rich in tahrir ornamentation and shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 34,
+  "maqam": "Saba",
+  "maqam_bucket": "saba",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 98.7,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "Al Rouh Mihtara Wal Damaa Yijara - Maida Nuzhat - 037.mp3",
+  "slice_window_sec": [
+    171.0,
+    205.25
+  ],
+  "notes": "Ma'ida Nazhat - Al-Rooh Muhtara (Saba). Clear Iraqi colloquial singing; preserved native Iraqi گ in الگلب and گضى without geminating ل in گلب; omitted I'rab, tanwin, and word-final sukun."
+}

@@ -1,0 +1,35 @@
+{
+  "maqam": "Iraqi traditional",
+  "maqam_family": "Iraqi folk / traditional",
+  "maqam_description": "Hacha is not a maqam but an Iraqi rhythmic/folk style — an aggressive, syncopated percussion-driven street music tradition rooted in urban Iraqi communities.",
+  "iqa": "Hacha",
+  "iqa_description": "The Hacha is an aggressive, syncopated Iraqi street rhythmic cycle driven by the Khishba wooden drum. It is associated with raw urban folk and street energy.",
+  "instruments": [
+    "Khishba (wooden frame drum)"
+  ],
+  "style": "Iraqi Hacha street/folk rhythm",
+  "region": "Urban Iraq — Baghdad / southern cities",
+  "mood": [
+    "Raw",
+    "Unpolished",
+    "Expressive",
+    "Authentic"
+  ],
+  "tempo_feel": "Fast, energetic",
+  "recording_notes": "Recorded in iraqi hacha street/folk rhythm style.",
+  "caption": "Iraqi Street Hacha - Raw Khishba Pulse. A Iraqi traditional maqam performance featuring Khishba. Character: raw, unpolished. Recorded in iraqi hacha street/folk rhythm style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "iraqi-traditional",
+    "khishba",
+    "street-music",
+    "urban",
+    "hacha",
+    "folk-rhythm",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: iraqi traditional maqam training, khishba timbre recognition, iraqi hacha street/folk rhythm, Hacha rhythmic pattern recognition, Iraqi folk/wedding music.",
+  "clip_name": "Iraqi traditional - Khishba - Raw - Hacha (2)"
+}

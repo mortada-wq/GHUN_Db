@@ -1,0 +1,21 @@
+{
+  "caption": "1960s authentic Iraqi Tarab in Maqam Husayni with microtonal Arabic intonation. Driven by a Wahda percussion groove at 110 BPM. Features bowed joza spike-fiddle, breathy nay flute, Iraqi oud, khashaba hand drum, and daf. Features a raw, emotive female contralto vocal steeped in Baghdadi haneen in Gilit Baghdadi Iraqi Arabic, rich in shajan and haneen.",
+  "bpm": 110,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 32,
+  "maqam": "Husayni",
+  "maqam_bucket": "husayni_awj",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "345_Husayni - Zuhour Hussein - Iraqi Song - تفرحون أفرحلكم.mp3",
+  "slice_window_sec": [
+    393.0,
+    425.0
+  ],
+  "notes": "Clear Zuhoor Hussein recording (Verse 2 of 'Tifrahoun Afrahilkum'). Fixed major candidate ASR hallucinations ('خطوت مناجير نجل عيني', 'بجزائي'). Note: the brief phrase right after 'على الله وعليا' is partially covered by the string/chorus attack; 'هجرتوني لأجل عين الأعادي' and 'نسيتوني جزائي لأجل صبري ووفائي' are completely clear."
+}

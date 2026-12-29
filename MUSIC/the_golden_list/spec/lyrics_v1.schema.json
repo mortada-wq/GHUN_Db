@@ -1,0 +1,288 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://allsahib.local/schemas/iraqi_song_lyrics_alignment_v1.schema.json",
+  "title": "Iraqi Song Lyrics & Maqam Alignment Schema v1 (Controlled Vocabulary v1.0)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "vocab_version",
+    "status",
+    "source_media_file",
+    "track",
+    "global_musical_metadata",
+    "sections",
+    "notes",
+    "daw_export"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "iraqi_song_lyrics_alignment_v1"
+    },
+    "vocab_version": {
+      "const": "1.0"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "transcribed_tashkeel_complete",
+        "lyrics_populated_needs_time_alignment",
+        "auto_time_mapped_needs_review",
+        "needs_transcription_and_grid_validation"
+      ]
+    },
+    "source_media_file": {
+      "type": "string",
+      "minLength": 1
+    },
+    "track": {
+      "type": "object",
+      "required": [
+        "golden_id",
+        "order",
+        "title_english",
+        "singer_english",
+        "title_arabic",
+        "singer_arabic",
+        "gender",
+        "era",
+        "year_approx",
+        "ensemble",
+        "texture",
+        "language",
+        "dialect",
+        "dialect_subregion",
+        "fusha_excluded",
+        "drive_status",
+        "script_policy",
+        "copyright_note"
+      ],
+      "properties": {
+        "golden_id": { "type": "string", "pattern": "^GL-[0-9]{3}$" },
+        "order": { "type": "string", "pattern": "^[0-9]{3}$" },
+        "title_english": { "type": "string", "minLength": 1 },
+        "singer_english": { "type": "string", "minLength": 1 },
+        "title_arabic": { "type": "string", "minLength": 1 },
+        "singer_arabic": { "type": "string", "minLength": 1 },
+        "gender": {
+          "type": "string",
+          "enum": ["female", "male", "duet_mf", "ensemble", "chorus"]
+        },
+        "era": {
+          "type": "string",
+          "enum": ["1970s", "1980s", "1990s"]
+        },
+        "year_approx": {
+          "type": "integer",
+          "minimum": 1970,
+          "maximum": 1999
+        },
+        "ensemble": {
+          "type": "string",
+          "enum": [
+            "tarab_orchestra",
+            "radio_orchestra",
+            "studio_small",
+            "live_concert",
+            "folk_field"
+          ]
+        },
+        "texture": {
+          "type": "string",
+          "enum": ["solo_female", "solo_male", "duet_mf", "chorus_lead"]
+        },
+        "language": { "const": "Arabic" },
+        "dialect": { "const": "Iraqi Arabic" },
+        "dialect_subregion": {
+          "type": "string",
+          "enum": [
+            "baghdadi",
+            "rifi_south",
+            "basrawi",
+            "furat_middle",
+            "moslawi",
+            "koistani",
+            "jazrawi",
+            "gilit_baghdadi"
+          ]
+        },
+        "fusha_excluded": { "const": true },
+        "repertoire_notes": { "type": "string" },
+        "drive_status": {
+          "type": "string",
+          "enum": [
+            "on_drive_ready_clean",
+            "on_drive_needs_json_cleanup",
+            "on_drive_needs_lyrics",
+            "on_drive_audio_only_needs_json",
+            "to_source"
+          ]
+        },
+        "local_audio_path": { "type": ["string", "null"] },
+        "audio_fingerprint": {
+          "type": "object",
+          "properties": {
+            "sample_rate": { "type": ["integer", "null"] },
+            "bit_rate": { "type": ["integer", "null"] },
+            "duration_sec": { "type": ["number", "null"] },
+            "channels": { "type": ["integer", "null"] },
+            "codec": { "type": ["string", "null"] }
+          }
+        },
+        "script_policy": { "type": "string" },
+        "copyright_note": { "type": "string" }
+      }
+    },
+    "global_musical_metadata": {
+      "type": "object",
+      "required": ["bpm", "rhythm", "maqam_or_key", "poetic_meter", "ticks_per_beat", "time_signature"],
+      "properties": {
+        "bpm": { "type": ["number", "null"] },
+        "rhythm": {
+          "type": "string",
+          "enum": [
+            "",
+            "Maqsum",
+            "Wahda",
+            "Samai",
+            "Chiftetelli",
+            "Ayub",
+            "Masmudi",
+            "Baladi",
+            "Yarkah",
+            "Dawri"
+          ]
+        },
+        "maqam_or_key": {
+          "type": "string",
+          "enum": [
+            "Rast",
+            "Bayati",
+            "Hijaz",
+            "Kurd",
+            "Saba",
+            "Sikah",
+            "Nahawand",
+            "Ajam",
+            "Awj",
+            "Husayni",
+            "Suznak",
+            "Huzam",
+            "Bastanikar",
+            "Uzzal",
+            "Lami",
+            "Dasht",
+            "Mansuri",
+            "Nawa",
+            "Hijaz_Kar"
+          ]
+        },
+        "poetic_meter": { "type": "string" },
+        "ticks_per_beat": { "type": "integer", "minimum": 1 },
+        "time_signature": { "type": "string", "minLength": 1 }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["section_id", "tag", "start", "end", "metadata", "lines"],
+        "properties": {
+          "section_id": { "type": "string", "minLength": 1 },
+          "tag": {
+            "type": "string",
+            "enum": [
+              "[المقدمة]",
+              "[الموّال]",
+              "[المذهب]",
+              "[الكوبليه]",
+              "[الآلات]",
+              "[القرار]",
+              "[الخاتمة]"
+            ]
+          },
+          "start": { "type": "string", "pattern": "^[0-9]{2}:[0-9]{2}\\.[0-9]{3}$" },
+          "end": { "type": "string", "pattern": "^[0-9]{2}:[0-9]{2}\\.[0-9]{3}$" },
+          "metadata": {
+            "type": "object",
+            "required": ["section_type_en", "bpm", "rhythm", "maqam_or_key", "poetic_meter", "performance_directives"],
+            "properties": {
+              "section_type_en": {
+                "type": "string",
+                "enum": ["Intro", "Mawal", "Chorus", "Verse", "Instrumental", "Bridge", "Outro"]
+              },
+              "bpm": { "type": ["number", "null"] },
+              "rhythm": { "type": "string" },
+              "maqam_or_key": { "type": "string" },
+              "poetic_meter": { "type": "string" },
+              "performance_directives": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "[Mawal]",
+                    "[Tahrir]",
+                    "[Takhmis]",
+                    "[Ad-lib]",
+                    "[Layli]",
+                    "[Instrumental]",
+                    "[Breath]",
+                    "[Silence]",
+                    "[Tarab-Crescendo]"
+                  ]
+                }
+              }
+            }
+          },
+          "lines": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["line_id", "start", "end", "lyrics_arabic", "dialect_normalized_arabic", "phonetic_notes", "performance", "words"],
+              "properties": {
+                "line_id": { "type": "string", "minLength": 1 },
+                "start": { "type": "string", "pattern": "^[0-9]{2}:[0-9]{2}\\.[0-9]{3}$" },
+                "end": { "type": "string", "pattern": "^[0-9]{2}:[0-9]{2}\\.[0-9]{3}$" },
+                "lyrics_arabic": { "type": "string", "pattern": "^[^A-Za-z]*$" },
+                "dialect_normalized_arabic": { "type": "string", "pattern": "^[^A-Za-z]*$" },
+                "phonetic_notes": { "type": "string" },
+                "performance": {
+                  "type": "object",
+                  "properties": {
+                    "vocal_texture": { "type": "string" },
+                    "energy": { "type": "string" },
+                    "ornaments": { "type": "array", "items": { "type": "string" } }
+                  }
+                },
+                "words": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["word", "start", "end", "beat", "syllables"],
+                    "properties": {
+                      "word": { "type": "string" },
+                      "start": { "type": "string", "pattern": "^[0-9]{2}:[0-9]{2}\\.[0-9]{3}$" },
+                      "end": { "type": "string", "pattern": "^[0-9]{2}:[0-9]{2}\\.[0-9]{3}$" },
+                      "beat": { "type": ["number", "null"] },
+                      "syllables": { "type": "array", "items": { "type": "string" } }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "notes": { "type": "object" },
+    "daw_export": {
+      "type": "object",
+      "required": ["markers_csv_file", "markers_midi_file", "validation_status"],
+      "properties": {
+        "markers_csv_file": { "type": "string" },
+        "markers_midi_file": { "type": "string" },
+        "validation_status": { "type": "string" }
+      }
+    }
+  }
+}

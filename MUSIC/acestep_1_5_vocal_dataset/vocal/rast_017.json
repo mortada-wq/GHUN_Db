@@ -1,0 +1,21 @@
+{
+  "caption": "1960s-1980s vintage Baghdadi Classical Iraqi Maqam recital in Maqam Rast with authentic Iraqi microtonal intonation. Accompanied by traditional Chalghi Baghdadi ensemble of hammered santur, weeping bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a commanding classical Iraqi Maqam male tenor-baritone vocal delivering free-rhythm tahrir exposition, soaring meyana high-register climax, and cadential taslim.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 34,
+  "maqam": "Rast",
+  "maqam_bucket": "rast",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "065_Rast - Abdul Jabbar al-Abbasi - Classical Maqam - عبد الجبار العباسي مقام شرقي رست بنية ويا بنية.mp3",
+  "slice_window_sec": [
+    434.5,
+    468.25
+  ],
+  "notes": "Iraqi maqam Sharqi Rast tahrir vocalization by Abdul Jabbar al-Abbasi featuring repeated 'يا يابا' melismas."
+}

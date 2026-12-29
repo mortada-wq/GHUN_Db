@@ -1,0 +1,36 @@
+{
+  "maqam": "Ajam",
+  "maqam_family": "Ajam branch",
+  "maqam_description": "Maqam Ajam sits on a near-Western major scale, making it the brightest and most joyful of the Iraqi maqamat. It is the go-to maqam for celebrations, weddings, and festive occasions across Iraq. The Qanun's 78 strings render Ajam's microtones with crystalline clarity through its adjustable mandal levers.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered improvisation — the performer shapes the melody without rhythmic constraint, following the emotional arc of the maqam.",
+  "instruments": [
+    "Qanun (zither)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Festive",
+    "Celebratory",
+    "Joyful",
+    "Bright"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption": "Maqam Ajam - Joyful Qanun Taqsim. A Ajam maqam performance featuring Qanun. Character: festive, celebratory. Recorded in solo iraqi maqam improvisation (taqsim) style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "ajam",
+    "major-scale",
+    "festive",
+    "bright",
+    "qanun",
+    "taqsim",
+    "improvisation",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: ajam maqam training, qanun timbre recognition, solo iraqi maqam improvisation (taqsim), free-rhythm melodic patterns.",
+  "clip_name": "Ajam - Qanun - Festive - Taqsim"
+}

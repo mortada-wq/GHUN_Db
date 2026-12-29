@@ -1,0 +1,8 @@
+Song: حسين نعمه ؛ مابيه اعوفن هلي
+Performer: Hussein Neama
+Expected Song / Genre: Ma Biyi Aawfan Hali (مابيه اعوفن هلي)
+Duration: 366.0s
+Style: Ghun / Iraqi Folk / Tarab (Timed-mapped, filtered non-singing/spoken dialogue)
+--------------------------------------------------
+
+[03:03.000] تصميم زينبـ

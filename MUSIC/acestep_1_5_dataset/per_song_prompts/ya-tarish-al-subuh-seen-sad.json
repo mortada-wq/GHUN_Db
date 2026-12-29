@@ -1,0 +1,31 @@
+{
+  "caption": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a basta percussion groove at 96 BPM. The Oud is the singer's conversation partner. Sung by a seen sad's voice is a warm, resonant male tenor in baghdadi southern Iraqi Arabic with light_tahrir ornamentation, conveying (polite, dignified longing).",
+  "bpm": 96,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 120,
+  "title_ar": "يا طارش الصبح",
+  "artist_ar": "سين صاد",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s authentic Iraqi Tarab in Maqam Bayati with microtonal Arabic intonation. Driven by a basta percussion groove at 96 BPM. The Oud is the singer's conversation partner. Sung by a seen sad's voice is a warm, resonant male tenor in baghdadi southern Iraqi Arabic with light_tahrir ornamentation, conveying (polite, dignified longing).",
+      "lyrics": "[Intro]\n\n[Verse 1]\nالمطلع :\n\n[Chorus]\nيَا طَارِشْ يَا رِيحِ الصُّبُحْ .. وَدِّيلَهْ سَلَامْ\nگُلَّهْ الْبَابْ بَعْدَهْ مَفْتُوحْ .. مِنْ سْنِينْ وِاعْوَامْ\nيَا طَارِشْ يَا رِيحِ الصُّبُحْ .. وَدِّيلَهْ سَلَامْ\n\n[Verse 2]\nالكوبليه الأول:\n\n[Verse 3]\nعَ الشَّطِّ أَگْعُدْ كُلْ عَشِيَّة .. وِالْمَيْ يِحَاچِينِي\nيِسْأَلْنِي النَّخَلْ عَنْ غَالِيَّه .. وِالْحَچِي يِبَچِّينِي\n\n[Verse 4]\nالرَّدَّة :\n\n[Verse 5]\nوِيَّاكْ .. وِيَّاكْ .. گَلُبِي سَافَرْ وِيَّاكْ\nلَوْ غَابَتْ ضِوَّةْ گُمَرْنَا .. عِينِي مَا تِنْسَاكْ\n\n[Verse 6]\nالكوبليه الثاني:\n\n[Verse 7]\nأَعِدْ لَيَالِيَّ عَ أصَابِيعِي .. وِاللَّيْلْ مَا يِنْگِضِي\nوَأَگُولْ يُمْكِنْ بَاچِرْ يِرْجَعْ .. وِالشَّوگْ مَا يِرْتِضِي\n\n[Verse 8]\nالرَّدَّة (تعاد):\n\n[Verse 9]\nوِيَّاكْ .. وِيَّاكْ .. گَلُبِي سَافَرْ وِيَّاكْ\nلَوْ غَابَتْ ضِوَّةْ گُمَرْنَا .. عِينِي مَا تِنْسَاكْ\n\n[Verse 10]\nالكوبليه الثالث (الختام):\n\n[Verse 11]\nيَا رِيحْ لَا تِرْجَعْ بِدُونَهْ .. خُذْنِي وِيَّاكْ\nوِلَوْ عَالْبِعِيدْ يِطُولْ دَرْبَكْ .. گَلُبِي هُوَ مَرْسَاكْ\n\n[Verse 12]\n(ثم سكتة إيقاعية — ويعود المطلع والرَّدَّة بصوت الجوقة كاملة مع السفگة)\n\n[Outro]",
+      "vocal_language": "ar",
+      "bpm": 96,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 120,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

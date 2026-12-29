@@ -1,0 +1,36 @@
+{
+  "maqam": "Bayati",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Bayati is the most fundamental Iraqi maqam, built on a lowered second degree giving it its characteristic longing and emotional depth. In the Georgina 10/8 rhythmic cycle, Bayati becomes fast and propulsive — the Santur mallets create interlocking rhythmic-melodic patterns that drive the dance floor energy.",
+  "iqa": "Georgina 10/8",
+  "iqa_description": "Georgina (Jurjina) is a classical Iraqi 10/8 compound rhythmic cycle associated with the Chalghi Baghdad tradition. Here it is fast and driving, creating interlocking rhythmic-melodic Santur patterns.",
+  "instruments": [
+    "Santur (hammered dulcimer)"
+  ],
+  "style": "Solo Iraqi maqam performance — Georgina rhythmic cycle",
+  "region": "Iraq — Baghdad classical tradition",
+  "mood": [
+    "Driving",
+    "Propulsive",
+    "Energetic",
+    "Traditional"
+  ],
+  "tempo_feel": "Fast and driving — Georgina 10/8",
+  "recording_notes": "Bayati Santur solo in Georgina 10/8 rhythmic cycle. Fast, dance-floor energy. (Prompt 38)",
+  "caption": "Bayati Santur Georgina (Prompt 38). Santur solo in Maqam Bayati with a fast, driving Georgina 10/8 rhythmic cycle. Interlocking mallet patterns and dance-floor energy. Ideal for training AI on Bayati maqam and Georgina rhythmic cycle.",
+  "tags": [
+    "bayati",
+    "santur",
+    "georgina",
+    "10-8",
+    "jurjina",
+    "fast",
+    "driving",
+    "rhythmic",
+    "iraqi-music",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Bayati maqam training, Santur timbre, Georgina 10/8 rhythmic cycle, fast propulsive Iraqi maqam.",
+  "clip_name": "Bayati Santur Georgina (Prompt 38)"
+}

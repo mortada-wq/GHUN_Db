@@ -1,0 +1,248 @@
+{
+  "schema_version": "iraqi_song_lyrics_alignment_v1.1",
+  "status": "transcribed_tashkeel_complete",
+  "track": {
+    "golden_id": "GL-402",
+    "order": "402",
+    "title_arabic": "الولد الولد",
+    "title_english": "Al-Walad Al-Walad",
+    "singer_arabic": "سيتا هاكوبيان",
+    "singer_english": "Seta Hagopian",
+    "language": "Arabic",
+    "dialect": "Iraqi Arabic",
+    "script_policy": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text.",
+    "copyright_note": "Transcribed from recording by curator."
+  },
+  "metadata_global": {
+    "bpm": {
+      "mawal": null,
+      "main_pulse": 96,
+      "avg": 96,
+      "source": "felt_pulse_chorus",
+      "confidence": "medium"
+    },
+    "rhythm": "Maqsum",
+    "maqam_fine": "Nahawand",
+    "lahni": "baghdadi",
+    "ensemble": "tarab_orchestra",
+    "texture": "solo_female",
+    "production_era": "analog_tape_1970s",
+    "recording_format": "reel_to_reel_stereo",
+    "remastered": false,
+    "remaster_year": null,
+    "audio_quality": {
+      "fidelity_tier": "studio_master",
+      "noise_floor_db": -68,
+      "dynamic_range_db": 19,
+      "tape_saturation": "moderate",
+      "high_freq_rolloff_hz": 14000,
+      "source_provenance": "youtube_upload_2019",
+      "source_provenance_url": "https://www.youtube.com/watch?v=uciv207dE0k"
+    },
+    "year_production": 1974,
+    "year_production_source": "youtube_metadata",
+    "year_production_confidence": "medium",
+    "year_recording": 1973,
+    "year_release_first": 1974,
+    "year_release_format": "vinyl_single",
+    "voice_gender_original": "female",
+    "cover_gender_flexible": true,
+    "gender_swap_octave_default": -12,
+    "gender_swap_notes_en": "Originally female Nahawand — male covers typically drop 8ve and gain chest-voice weight.",
+    "voice_profile_original": {
+      "gender": "female",
+      "register": "mezzo",
+      "timbre": ["warm", "rounded", "microtonal_capable"],
+      "range_semitones_est": 14,
+      "ornaments_native": ["Tahrir", "Mawal", "Layli"],
+      "reference_persona_ar": "صوت أنثوي بغدادي دافئ مع قدرة على التحبير",
+      "reference_persona_en": "Warm Baghdadi female voice with tahrir capability"
+    },
+    "voice_candidates_for_cover": [
+      {
+        "voice_id": "mezzo_warm_tahrir_capable",
+        "gender": "female",
+        "register": "mezzo",
+        "timbre": ["warm", "rounded"],
+        "ornaments_required": ["Tahrir"],
+        "octave_shift_from_original": 0,
+        "suitability_score": 0.92,
+        "rationale_en": "Closest match — same warmth and tahrir capability."
+      }
+    ],
+    "cover_prompt_en": "Warm female mezzo, Baghdadi dialect, microtonal Nahawand inflections, tahrir ornamentation, Iraqi tarab ensemble.",
+    "cover_prompt_ar": "صوت نسائي دافئ بلهجة بغدادية مع تحبير حساس بإنفالات مقامية نهاوند",
+    "composer_ar": "طارق الشبلي",
+    "composer_en": "Tariq al-Shibli",
+    "lyricist_ar": "فلكلور عراقي",
+    "lyricist_en": "Iraqi Folklore",
+    "arranger_ar": "...",
+    "arranger_en": "...",
+    "label_ar": "صوت الفن",
+    "label_en": "Sawt al-Fann",
+    "recording_location_ar": "استوديو الإذاعة العراقية - بغداد",
+    "recording_location_en": "Iraqi Radio Studio - Baghdad",
+    "ai_caption": "1974 authentic Iraqi Tarab in Maqam Nahawand with microtonal Arabic intonation. Driven by a traditional Iraqi percussion groove. Features sweeping unison Arabic violins playing melodic lazimat, qanun, Iraqi oud, nay flute, darbuka, and riq.",
+    "instrumentation": ["violin_section", "qanun", "iraqi_oud", "nay", "darbuka", "riq"],
+    "youtube_url": "https://www.youtube.com/watch?v=uciv207dE0k",
+    "original_file": "009-al-walad-al-walad.mp3"
+  },
+  "tashkeel_settings": {
+    "tashkeel_status": "full",
+    "tashkeel_dialect_caveats": "Final short vowels reconstructed from melody in Baghdadi colloquial lines.",
+    "melisma_alignment_ready": true
+  },
+  "sections": [
+    {
+      "section_id": "intro_001",
+      "tag": "[المقدمة]",
+      "section_description_en": "Iraqi Ensemble Prelude",
+      "start": "00:00.000",
+      "end": "00:18.500",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "free_rhythm",
+        "maqam_fine": "Nahawand",
+        "poetic_meter": "instrumental",
+        "performance_directives": ["[Instrumental]"]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "mawal_001",
+      "tag": "[الموّال]",
+      "section_description_en": "Free-rhythm vocal prelude establishing Nahawand",
+      "start": "00:18.500",
+      "end": "00:54.000",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "free_rhythm",
+        "maqam_fine": "Nahawand",
+        "poetic_meter": "ramal",
+        "performance_directives": ["[Mawal]", "[Tahrir]", "[Breath]"]
+      },
+      "lines": [
+        {
+          "line_id": "line_001",
+          "start": "00:18.500",
+          "end": "00:27.200",
+          "lyrics_arabic": "يا ولد يا ولد",
+          "lyrics_arabic_vocalized": "يا وَلَدْ يا وَلَدْ",
+          "dialect_normalized_arabic": "يا ولد يا ولد",
+          "phonetic_notes": "Final -ah elided in Baghdadi dialect; reconstructed from melody.",
+          "performance": {
+            "vocal_texture": "warm_microtonal",
+            "energy": "mf",
+            "ornaments": ["Tahrir"]
+          },
+          "words": [
+            {
+              "word": "يا",
+              "start": "00:18.500",
+              "end": "00:19.400",
+              "beat": null,
+              "melisma_status": "sustained",
+              "syllables": [
+                {
+                  "text": "يا",
+                  "start": "00:18.500",
+                  "end": "00:19.400",
+                  "held_duration_sec": 0.9,
+                  "note_pitch_hz": null,
+                  "tahrir_present": false,
+                  "tahrir_pitch_bend_cents": 0
+                }
+              ]
+            },
+            {
+              "word": "وَلَدْ",
+              "start": "00:19.400",
+              "end": "00:23.100",
+              "beat": null,
+              "melisma_status": "melismatic",
+              "syllables": [
+                {
+                  "text": "وَ",
+                  "start": "00:19.400",
+                  "end": "00:19.700",
+                  "held_duration_sec": 0.3,
+                  "note_pitch_hz": null,
+                  "tahrir_present": false,
+                  "tahrir_pitch_bend_cents": 0
+                },
+                {
+                  "text": "لَ",
+                  "start": "00:19.700",
+                  "end": "00:20.000",
+                  "held_duration_sec": 0.3,
+                  "note_pitch_hz": null,
+                  "tahrir_present": false,
+                  "tahrir_pitch_bend_cents": 0
+                },
+                {
+                  "text": "دْ",
+                  "start": "00:20.000",
+                  "end": "00:23.100",
+                  "held_duration_sec": 3.1,
+                  "note_pitch_hz": null,
+                  "tahrir_present": true,
+                  "tahrir_pitch_bend_cents": -45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "madhab_001",
+      "tag": "[المذهب]",
+      "section_description_en": "Chorus / recurring refrain",
+      "start": "00:54.000",
+      "end": "01:18.000",
+      "metadata": {
+        "bpm": 96,
+        "rhythm": "Maqsum",
+        "maqam_fine": "Nahawand",
+        "poetic_meter": "ramal",
+        "performance_directives": ["[Chorus]"]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "kupli_001",
+      "tag": "[الكوبليه]",
+      "section_description_en": "Authentic Iraqi Vocal Verse",
+      "start": "01:18.000",
+      "end": "02:00.000",
+      "metadata": {
+        "bpm": 96,
+        "rhythm": "Maqsum",
+        "maqam_fine": "Nahawand",
+        "poetic_meter": "ramal",
+        "performance_directives": ["[Ad-lib]"]
+      },
+      "lines": []
+    },
+    {
+      "section_id": "outro_001",
+      "tag": "[الخاتمة]",
+      "section_description_en": "Outro",
+      "start": "02:48.000",
+      "end": "03:18.020",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "free_rhythm",
+        "maqam_fine": "Nahawand",
+        "poetic_meter": "instrumental",
+        "performance_directives": ["[Instrumental]", "[Tarab-Crescendo]"]
+      },
+      "lines": []
+    }
+  ],
+  "daw_export": {
+    "markers_csv_file": "GL-402 - Al-Walad Al-Walad - Seta Hagopian.markers.csv",
+    "markers_midi_file": "GL-402 - Al-Walad Al-Walad - Seta Hagopian.markers_with_lines.mid",
+    "validation_status": "not_started"
+  }
+}

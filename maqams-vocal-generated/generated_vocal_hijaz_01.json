@@ -1,0 +1,16 @@
+{
+  "caption": "Iraqi Maqam Hijaz, vocal mawwal, intense, traditional ensemble",
+  "bpm": 72,
+  "keyscale": "Hijaz",
+  "timesignature": "Free Meter",
+  "language": "Arabic",
+  "lyrics": "[Classical Mawwal]",
+  "is_instrumental": false,
+  "custom_tag": "iraqi maqam",
+  "tag_position": "prepend",
+  "flagged_possible_modulation": false,
+  "source_file": "generated_vocal_hijaz_01.mp3",
+  "duration": 58.0,
+  "vocal_classification": "Vocal (Mawwal Performance)",
+  "music_type": "Classical Iraqi Maqam Performance"
+}

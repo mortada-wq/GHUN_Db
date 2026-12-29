@@ -1,0 +1,24 @@
+! maqam_sunbula_nahawand.scl
+!
+! Source: Digital Arabic Maqam Archive (DiArMaqAr) - https://diarmaqar.net
+! Maqam: maqām sunbula nahāwand (مقام سُنبُلَ نَهاوَند)
+! Family: nahāwand | Tonic: rāst
+! Tuning system: Allami (2025) al-Sabbagh with al-Shawwa's 28-Tones (start: rast)
+! Includes both ascending and descending pitch classes modulo octave.
+! License: CC-BY-NC-SA 4.0
+!
+maqām sunbula nahāwand (rāst) - Allami 2025 - DiArMaqAr
+ 12
+!
+ 111.731285
+ 203.910002
+ 315.641287
+ 386.313714
+ 498.044999
+ 568.717426
+ 701.955001
+ 815.519250
+ 905.865003
+ 1019.558026
+ 1088.268715
+ 2/1

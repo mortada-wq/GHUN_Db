@@ -1,0 +1,34 @@
+{
+  "maqam": "Sikah",
+  "maqam_family": "Sikah branch",
+  "maqam_description": "Maqam Sikah begins on a microtonal third degree and produces an ethereal, floating, spiritual character. It is the maqam most associated with Sufi music, mysticism, and spiritual transcendence in Iraq. The Qanun's 78 strings render Sikah's microtones with crystalline clarity through its adjustable mandal levers.",
+  "iqa": "Sama'i Darij 3/4",
+  "iqa_description": "A flowing 3-beat classical Iraqi rhythmic cycle, the most common metered cycle in Iraqi maqam performance.",
+  "instruments": [
+    "Qanun (zither)"
+  ],
+  "style": "Iraqi Sikah maqam performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Spiritual",
+    "Ethereal",
+    "Mystical",
+    "Transcendent"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in iraqi sikah maqam performance style.",
+  "caption": "Iraqi Maqam Sikah - Traditional Qanun. A Sikah maqam performance featuring Qanun. Character: spiritual, ethereal. Recorded in iraqi sikah maqam performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "sikah",
+    "spiritual",
+    "ethereal",
+    "mystical",
+    "qanun",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: sikah maqam training, qanun timbre recognition, iraqi sikah maqam performance.",
+  "clip_name": "Sikah - Qanun - Spiritual - Classical"
+}

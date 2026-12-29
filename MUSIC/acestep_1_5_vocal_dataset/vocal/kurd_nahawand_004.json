@@ -1,0 +1,21 @@
+{
+  "caption": "2020s Iraqi Latmiya / Hussaini Elegy (Shor/Latm Style) in Maqam Kurd with microtonal Arabic intonation. Driven by a latm 4 4 percussion groove at 70 BPM. Features Vocal-dominant (solo Radood + male crowd choir). Sung by a gritty, intensely passionate, and raw male vocal in iraqi southern Iraqi Arabic with shajan_radood ornamentation, conveying deep shajan (sorrow), bukaa (weeping), and haneen (longing).",
+  "bpm": 70,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 44,
+  "maqam": "Kurd",
+  "maqam_bucket": "kurd_nahawand",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 97.4,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "349_Kurd - Fouad Salem - Iraqi Song - علمتني شلون أحب.mp3",
+  "slice_window_sec": [
+    70.0,
+    114.0
+  ],
+  "notes": "Audio does NOT match candidate metadata ('allamatni-shlon-fouad-salem'); continuation of the same Iraqi mawwal with oud taqsim (00:05-00:31). Preserves native Iraqi گ in 'وتنگط' and 'وألگى'."
+}

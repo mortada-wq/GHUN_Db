@@ -1,0 +1,85 @@
+{
+  "track_id": "087",
+  "split": "train",
+  "audio_path": "audio/train/087.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/087.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Hijaz Kar",
+  "maqam_family": "Hijaz_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_hijaz_kar"
+  ],
+  "iqa": "Muharrer",
+  "form": "Classical",
+  "instruments": [
+    "Joza"
+  ],
+  "lead_instrument": "joza",
+  "mood": "Grand sorrow, Dramatic, Raw beauty, Classical grandeur, Crying majesty",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "C maqām ḥijāz kār",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Hijaz Kar in Classical form with Muharrer rhythm featuring Joza. Mood: Grand sorrow, Dramatic, Raw beauty, Classical grandeur, Crying majesty. Hijaz Kar Joza (Baghdad) — the Iraqi spike fiddle navigating the grand, operatic landscape of Maqam Hijaz Kar in the Baghdad classical tradition. The Joza's raw, crying tone meets the maqam's dramatic augmented seconds for a combination of intimacy and grandeur unique to Baghdad's musical heritage. Arabic mode: maqām ḥijāz kār (مقام حِجاز كار), family ḥijāz, tonic rāst. Primary jins: jins ḥijāz al-rāst on rāst (I); secondary jins: jins ḥijāz al-nawā on nawā (V). Ghammaz: nawā (V).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Hijaz Kar in Classical form with Muharrer rhythm featuring Joza. Mood: Grand sorrow, Dramatic, Raw beauty, Classical grandeur, Crying majesty. Hijaz Kar Joza (Baghdad) — the Iraqi spike fiddle navigating the grand, operatic landscape of Maqam Hijaz Kar in the Baghdad classical tradition. The Joza's raw, crying tone meets the maqam's dramatic augmented seconds for a combination of intimacy and grandeur unique to Baghdad's musical heritage.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Hijaz Kar in Classical form with Muharrer rhythm featuring Joza. Mood: Grand sorrow, Dramatic, Raw beauty, Classical grandeur, Crying majesty. Hijaz Kar Joza (Baghdad) — the Iraqi spike fiddle navigating the grand, operatic landscape of Maqam Hijaz Kar in the Baghdad classical tradition. The Joza's raw, crying tone meets the maqam's dramatic augmented seconds for a combination of intimacy and grandeur unique to Baghdad's musical heritage. Arabic mode: maqām ḥijāz kār (مقام حِجاز كار), family ḥijāz, tonic rāst. Primary jins: jins ḥijāz al-rāst on rāst (I); secondary jins: jins ḥijāz al-nawā on nawā (V). Ghammaz: nawā (V).",
+  "tags": "hijaz-kar, joza, baghdad, grand, dramatic, solo, spike-fiddle, classical, operatic, raw-beauty, baghdad-joza-hijaz-kar, baghdad-classical-joza-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, maqam-hijaz-kar, instrumental",
+  "tags_list": [
+    "hijaz-kar",
+    "joza",
+    "baghdad",
+    "grand",
+    "dramatic",
+    "solo",
+    "spike-fiddle",
+    "classical",
+    "operatic",
+    "raw-beauty",
+    "baghdad-joza-hijaz-kar",
+    "baghdad-classical-joza-tradition",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "maqam-hijaz-kar",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": false,
+    "quarter_tone_degrees": [],
+    "primary_jins": [
+      "jins ḥijāz al-rāst on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins ḥijāz al-nawā on nawā (V)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      111.73,
+      386.31,
+      498.04,
+      701.96,
+      815.52,
+      1088.27
+    ],
+    "descending_cents_relative": [
+      1088.27,
+      815.52,
+      701.96,
+      498.04,
+      386.31,
+      111.73,
+      0.0
+    ],
+    "summary": "Arabic maqam intonation (maqām ḥijāz kār) without quarter-tone neutral steps",
+    "matched_diarmaqar_ids": [
+      "maqam_hijaz_kar"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_hijaz_kar.scl"
+    ]
+  }
+}

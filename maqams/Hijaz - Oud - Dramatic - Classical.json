@@ -1,0 +1,34 @@
+{
+  "maqam": "Hijaz",
+  "maqam_family": "Hijaz branch",
+  "maqam_description": "Maqam Hijaz is defined by its augmented second interval, producing a dramatic, tense, and spiritually charged character. It is strongly associated with religious chanting and dramatic performance in Iraq. On the Oud, Hijaz is at its most expressive — the fretless neck allows full microtonal flexibility and ornamental depth.",
+  "iqa": "Sama'i Darij 3/4",
+  "iqa_description": "A flowing 3-beat classical Iraqi rhythmic cycle, the most common metered cycle in Iraqi maqam performance.",
+  "instruments": [
+    "Oud (short-neck lute)"
+  ],
+  "style": "Iraqi Hijaz maqam performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Dramatic",
+    "Intense",
+    "Spiritual",
+    "Tense"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in iraqi hijaz maqam performance style.",
+  "caption": "Maqam Hijaz - Dramatic Oud. A Hijaz maqam performance featuring Oud. Character: dramatic, intense. Recorded in iraqi hijaz maqam performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "hijaz",
+    "augmented-second",
+    "dramatic",
+    "spiritual",
+    "oud",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: hijaz maqam training, oud timbre recognition, iraqi hijaz maqam performance.",
+  "clip_name": "Hijaz - Oud - Dramatic - Classical"
+}

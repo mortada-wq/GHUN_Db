@@ -1,0 +1,40 @@
+{
+  "maqam": "Bayati",
+  "maqam_family": "Bayati",
+  "maqam_description": "The Zurna playing Bayati in a street context creates one of the most visceral, raw sounds in Iraqi folk music. The Zurna's piercing, outdoor-projection double-reed sound cuts through ambient noise, while Bayati's earthy microtones give it a deeply southern Iraqi character.",
+  "iqa": "Street folk / Chobi variant",
+  "iqa_description": "An outdoor, street-performance rhythmic pattern — loose, communal, and energetic. The Zurna is traditionally played outdoors and does not require complex rhythmic precision.",
+  "instruments": [
+    "Zurna (double-reed woodwind)",
+    "Darbuka or Tabl (outdoor drum)"
+  ],
+  "style": "Street folk performance — Basra",
+  "region": "Basra — southern Iraqi port city",
+  "mood": [
+    "Raw",
+    "Festive",
+    "Communal",
+    "Loud",
+    "Outdoor"
+  ],
+  "tempo_feel": "Driving, street-dance tempo",
+  "recording_notes": "Street-style Zurna performance in Bayati from Basra.",
+  "caption": "A Basra street Zurna performance in Maqam Bayati. The piercing double-reed Zurna projects the earthy Bayati microtones in a raw, outdoor folk style — evoking the markets, processions, and street celebrations of southern Iraq.",
+  "tags": [
+    "basra",
+    "zurna",
+    "street",
+    "folk",
+    "bayati",
+    "outdoor",
+    "double-reed",
+    "southern-iraq",
+    "communal",
+    "raw",
+    "festive",
+    "darbuka"
+  ],
+  "lyrics": "",
+  "training_notes": "Use for: Zurna timbre, street folk style, Bayati outdoor performance, Basra regional character.",
+  "clip_name": "Bayati - Zurna & Darbuka or Tabl - Raw - Street Folk"
+}

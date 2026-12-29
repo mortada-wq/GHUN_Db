@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi Iraqi Tarab & Reefi vocal recording in Maqam Saba with microtonal Arabic intonation. Features traditional Iraqi acoustic ensemble (oud, qanun, santur, bowed joza, nay, darbuka, and riq) supporting an emotive Iraqi vocal rich in tahrir ornamentation and shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 32,
+  "maqam": "Saba",
+  "maqam_bucket": "saba",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "سعدون جابر - يمه هنا.mp3",
+  "slice_window_sec": [
+    161.0,
+    193.5
+  ],
+  "notes": "00:00–00:19 is an instrumental prelude (oud/strings/ensemble); 00:20–00:32 is an introductory Iraqi mawwal vocalization ('آه... يا بوي') with no further lyric lines in this clip."
+}

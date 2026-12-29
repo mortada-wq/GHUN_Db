@@ -1,0 +1,34 @@
+{
+  "maqam": "Kurd",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Kurd descends from the Bayati family but with a flatter, more Phrygian-like scale. It carries a deeply introspective, somber, and contemplative character rooted in northern Iraqi musical tradition.",
+  "iqa": "Wahda 4/4",
+  "iqa_description": "A strong 4-beat cycle providing a driving, rhythmic foundation for percussive Iraqi maqam performance.",
+  "instruments": [
+    "Khishba (wooden frame drum)"
+  ],
+  "style": "Iraqi Kurd maqam performance",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Introspective",
+    "Somber",
+    "Contemplative",
+    "Earthy"
+  ],
+  "tempo_feel": "Fast, energetic",
+  "recording_notes": "Recorded in iraqi kurd maqam performance style.",
+  "caption": "Iraqi Maqam Kurd - Khishba Drive. A Kurd maqam performance featuring Khishba. Character: introspective, somber. Recorded in iraqi kurd maqam performance style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "kurd",
+    "introspective",
+    "phrygian-like",
+    "northern-iraqi",
+    "khishba",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: kurd maqam training, khishba timbre recognition, iraqi kurd maqam performance.",
+  "clip_name": "Kurd - Khishba - Introspective - Classical"
+}

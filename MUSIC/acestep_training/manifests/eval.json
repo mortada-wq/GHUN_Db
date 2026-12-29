@@ -1,0 +1,3011 @@
+{
+  "count": 50,
+  "items": [
+    {
+      "track_id": "019",
+      "split": "eval",
+      "audio_path": "audio/eval/019.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/019.wav",
+      "duration_sec": 29,
+      "sample_rate": 48000,
+      "maqam": "Ajam",
+      "maqam_family": "Ajam_family",
+      "diarmaqar_ids": [
+        "maqam_ajam_ushayran"
+      ],
+      "iqa": "Samai Darij",
+      "timesignature": "3",
+      "bpm": null,
+      "form": "Classical",
+      "instruments": [
+        "Khishba"
+      ],
+      "mood": "Intense, Driving, Joyful, Bright, Festive",
+      "caption_concise": "Instrumental Maqam Ajam featuring solo Khishba in Classical form with Samai Darij 3/4 rhythm. Mood: Intense, Driving, Joyful, Bright, Festive.",
+      "caption_theory_enriched": "Instrumental Maqam Ajam featuring solo Khishba in Classical form with Samai Darij 3/4 rhythm. Mood: Intense, Driving, Joyful, Bright, Festive. Authentic Arabic modal intonation, built on lower jins ajam ushayran and upper jins chahargah.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam ajam, classical, samai darij 3/4 rhythm, khishba, intense, driving, joyful",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins ʿajam ʿushayrān on ʿajam ʿushayrān (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          180.44,
+          384.35,
+          496.08,
+          678.49,
+          882.4,
+          1086.31
+        ],
+        "descending_cents_relative": [
+          1086.31,
+          882.4,
+          678.49,
+          496.08,
+          384.35,
+          180.44,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_ajam_ushayran"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_ajam_ushayran.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "023",
+      "split": "eval",
+      "audio_path": "audio/eval/023.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/023.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Ajam",
+      "maqam_family": "Ajam_family",
+      "diarmaqar_ids": [
+        "maqam_ajam_ushayran"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Qanun"
+      ],
+      "mood": "festive, bright",
+      "caption_concise": "Instrumental Maqam Ajam featuring solo Qanun in Taqsim form with free-rhythm Muharrer. Mood: festive, bright.",
+      "caption_theory_enriched": "Instrumental Maqam Ajam featuring solo Qanun in Taqsim form with free-rhythm Muharrer. Mood: festive, bright. Authentic Arabic modal intonation, built on lower jins ajam ushayran and upper jins chahargah.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam ajam, taqsim, free-rhythm muharrer, qanun, festive, bright",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins ʿajam ʿushayrān on ʿajam ʿushayrān (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          180.44,
+          384.35,
+          496.08,
+          678.49,
+          882.4,
+          1086.31
+        ],
+        "descending_cents_relative": [
+          1086.31,
+          882.4,
+          678.49,
+          496.08,
+          384.35,
+          180.44,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_ajam_ushayran"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_ajam_ushayran.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "030",
+      "split": "eval",
+      "audio_path": "audio/eval/030.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/030.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Bayati",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_bayyat"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Tahrir Style Instrumental",
+      "instruments": [
+        "Ney"
+      ],
+      "mood": "exposed, dry",
+      "caption_concise": "Instrumental Maqam Bayati featuring solo Ney in Tahrir Style Instrumental form with free-rhythm Muharrer. Mood: exposed, dry.",
+      "caption_theory_enriched": "Instrumental Maqam Bayati featuring solo Ney in Tahrir Style Instrumental form with free-rhythm Muharrer. Mood: exposed, dry. Authentic microtonal Arabic quarter-tone intonation (segah), built on lower jins bayyat and upper jins chahargah.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam bayati, tahrir style instrumental, free-rhythm muharrer, ney, microtonal quarter-tone, exposed, dry",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (III)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          152.95,
+          294.13,
+          498.04,
+          701.96,
+          815.65,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          701.96,
+          498.04,
+          294.13,
+          152.95,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c)",
+        "matched_diarmaqar_ids": [
+          "maqam_bayyat"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_bayyat.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "033",
+      "split": "eval",
+      "audio_path": "audio/eval/033.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/033.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Bayati",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_bayyat"
+      ],
+      "iqa": "Chalghi",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Pesta",
+      "instruments": [
+        "Oud",
+        "Tabla"
+      ],
+      "mood": "warm, close-mic",
+      "caption_concise": "Instrumental Maqam Bayati featuring Oud, Tabla in Pesta form with classical Chalghi Baghdadi rhythm. Mood: warm, close-mic.",
+      "caption_theory_enriched": "Instrumental Maqam Bayati featuring Oud, Tabla in Pesta form with classical Chalghi Baghdadi rhythm. Mood: warm, close-mic. Authentic microtonal Arabic quarter-tone intonation (segah), built on lower jins bayyat and upper jins chahargah.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam bayati, pesta, classical chalghi baghdadi rhythm, oud, tabla, microtonal quarter-tone, warm, close-mic",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (III)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          152.95,
+          294.13,
+          498.04,
+          701.96,
+          815.65,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          701.96,
+          498.04,
+          294.13,
+          152.95,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c)",
+        "matched_diarmaqar_ids": [
+          "maqam_bayyat"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_bayyat.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "038",
+      "split": "eval",
+      "audio_path": "audio/eval/038.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/038.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Bayati",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_bayyat"
+      ],
+      "iqa": "Wahda",
+      "timesignature": "4",
+      "bpm": null,
+      "form": "Pesta",
+      "instruments": [
+        "Joza",
+        "Santur",
+        "Tabla",
+        "Small Ensemble"
+      ],
+      "mood": "light, short repeated phrases",
+      "caption_concise": "Instrumental Maqam Bayati featuring Joza, Santur, Tabla, Small Ensemble in Pesta form with Wahda 4/4 rhythm. Mood: light, short repeated phrases.",
+      "caption_theory_enriched": "Instrumental Maqam Bayati featuring Joza, Santur, Tabla, Small Ensemble in Pesta form with Wahda 4/4 rhythm. Mood: light, short repeated phrases. Authentic microtonal Arabic quarter-tone intonation (segah), built on lower jins bayyat and upper jins chahargah.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam bayati, pesta, wahda 4/4 rhythm, joza, santur, tabla, microtonal quarter-tone, light, short repeated phrases",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (III)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          152.95,
+          294.13,
+          498.04,
+          701.96,
+          815.65,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          701.96,
+          498.04,
+          294.13,
+          152.95,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c)",
+        "matched_diarmaqar_ids": [
+          "maqam_bayyat"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_bayyat.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "044",
+      "split": "eval",
+      "audio_path": "audio/eval/044.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/044.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Bayati Huwayzawi",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_bayyat"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Ney"
+      ],
+      "mood": "Profound silence, Ancient presence, Natural sacred, Ambient peace, Bittersweet",
+      "caption_concise": "Instrumental Maqam Bayati Huwayzawi featuring solo Ney in Taqsim form with free-rhythm Muharrer. Mood: Profound silence, Ancient presence, Natural sacred, Ambient peace, Bittersweet.",
+      "caption_theory_enriched": "Instrumental Maqam Bayati Huwayzawi featuring solo Ney in Taqsim form with free-rhythm Muharrer. Mood: Profound silence, Ancient presence, Natural sacred, Ambient peace, Bittersweet. Southern Iraqi Bayati-Huwayzawi mode with neutral second.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam bayati huwayzawi, taqsim, free-rhythm muharrer, ney, microtonal quarter-tone, profound silence, ancient presence, natural sacred",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_family_reference",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (III)"
+        ],
+        "ascending_cents_relative": null,
+        "descending_cents_relative": null,
+        "summary": "southern Iraqi Bayati-Huwayzawi mode with neutral second",
+        "matched_diarmaqar_ids": [
+          "maqam_bayyat"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_bayyat.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "050",
+      "split": "eval",
+      "audio_path": "audio/eval/050.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/050.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Bayati Rast",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_bayyat",
+        "maqam_rast"
+      ],
+      "iqa": "Jurjina",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Chalghi",
+      "instruments": [
+        "Joza",
+        "Santur",
+        "Oud",
+        "Riqq",
+        "Takht Ensemble",
+        "Naqqarat"
+      ],
+      "mood": "Classical, Refined, Condensed, Elegant",
+      "caption_concise": "Instrumental Maqam Bayati Rast featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Naqqarat in Chalghi form with Jurjina 10/8 rhythm. Mood: Classical, Refined, Condensed, Elegant.",
+      "caption_theory_enriched": "Instrumental Maqam Bayati Rast featuring Joza, Santur, Oud, Riqq, Takht Ensemble, Naqqarat in Chalghi form with Jurjina 10/8 rhythm. Mood: Classical, Refined, Condensed, Elegant. Modulating progression from maqam bayyat to maqam rast with authentic Arabic microtonal quarter-tone phrasing.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam bayati rast, chalghi, jurjina 10/8 rhythm, joza, santur, oud, microtonal quarter-tone, classical, refined, condensed",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)",
+          "jins rāst on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (III)",
+          "jins rāst al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": null,
+        "descending_cents_relative": null,
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_bayyat",
+          "maqam_rast"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_bayyat.scl",
+          "scala/maqamat_allami_2025/maqam_rast.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "051",
+      "split": "eval",
+      "audio_path": "audio/eval/051.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/051.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Bayati Rast",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_bayyat",
+        "maqam_rast"
+      ],
+      "iqa": "Chobi",
+      "timesignature": "4",
+      "bpm": null,
+      "form": "Festive",
+      "instruments": [
+        "Oud",
+        "Darbuka",
+        "Zurna",
+        "Buzuq",
+        "Takht Ensemble",
+        "Clarinet",
+        "Duff"
+      ],
+      "mood": "Euphoric, Energetic, Driving, Festive, Raw",
+      "caption_concise": "Instrumental Maqam Bayati Rast featuring Oud, Darbuka, Zurna, Buzuq, Takht Ensemble, Clarinet, Duff in Festive form with driving Chobi 4/4 rhythm. Mood: Euphoric, Energetic, Driving, Festive, Raw.",
+      "caption_theory_enriched": "Instrumental Maqam Bayati Rast featuring Oud, Darbuka, Zurna, Buzuq, Takht Ensemble, Clarinet, Duff in Festive form with driving Chobi 4/4 rhythm. Mood: Euphoric, Energetic, Driving, Festive, Raw. Modulating progression from maqam bayyat to maqam rast with authentic Arabic microtonal quarter-tone phrasing.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam bayati rast, festive, driving chobi 4/4 rhythm, oud, darbuka, zurna, microtonal quarter-tone, euphoric, energetic, driving",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)",
+          "jins rāst on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (III)",
+          "jins rāst al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": null,
+        "descending_cents_relative": null,
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_bayyat",
+          "maqam_rast"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_bayyat.scl",
+          "scala/maqamat_allami_2025/maqam_rast.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "057",
+      "split": "eval",
+      "audio_path": "audio/eval/057.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/057.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Dasht",
+      "maqam_family": "Nahawand_family",
+      "diarmaqar_ids": [
+        "maqam_nahawand"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Folk",
+      "instruments": [
+        "Clarinet"
+      ],
+      "mood": "Pastoral, Wistful, Woody, Bittersweet, Rural-meets-modern",
+      "caption_concise": "Instrumental Maqam Dasht featuring solo Clarinet in Folk form with free-rhythm Muharrer. Mood: Pastoral, Wistful, Woody, Bittersweet, Rural-meets-modern.",
+      "caption_theory_enriched": "Instrumental Maqam Dasht featuring solo Clarinet in Folk form with free-rhythm Muharrer. Mood: Pastoral, Wistful, Woody, Bittersweet, Rural-meets-modern. Iraqi pastoral Maqam Dasht in the Nahawand minor branch.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam dasht, folk, free-rhythm muharrer, clarinet, pastoral, wistful, woody",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_family_reference",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins nahāwand on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins nawā athar al-chahārgāh on chahārgāh (IV)"
+        ],
+        "ascending_cents_relative": null,
+        "descending_cents_relative": null,
+        "summary": "Iraqi pastoral Maqam Dasht in the Nahawand minor branch",
+        "matched_diarmaqar_ids": [
+          "maqam_nahawand"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_nahawand.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "059",
+      "split": "eval",
+      "audio_path": "audio/eval/059.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/059.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Dasht",
+      "maqam_family": "Nahawand_family",
+      "diarmaqar_ids": [
+        "maqam_nahawand"
+      ],
+      "iqa": "Wahda",
+      "timesignature": "4",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Santur",
+        "Oud",
+        "Violin",
+        "Georgina",
+        "Percussion"
+      ],
+      "mood": "Pastoral, Wistful, Bittersweet, Spacious, Quietly sorrowful",
+      "caption_concise": "Instrumental Maqam Dasht featuring Santur, Oud, Violin, Georgina, Percussion in Taqsim form with Wahda 4/4 rhythm. Mood: Pastoral, Wistful, Bittersweet, Spacious, Quietly sorrowful.",
+      "caption_theory_enriched": "Instrumental Maqam Dasht featuring Santur, Oud, Violin, Georgina, Percussion in Taqsim form with Wahda 4/4 rhythm. Mood: Pastoral, Wistful, Bittersweet, Spacious, Quietly sorrowful. Iraqi pastoral Maqam Dasht in the Nahawand minor branch.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam dasht, taqsim, wahda 4/4 rhythm, santur, oud, violin, pastoral, wistful, bittersweet",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_family_reference",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins nahāwand on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins nawā athar al-chahārgāh on chahārgāh (IV)"
+        ],
+        "ascending_cents_relative": null,
+        "descending_cents_relative": null,
+        "summary": "Iraqi pastoral Maqam Dasht in the Nahawand minor branch",
+        "matched_diarmaqar_ids": [
+          "maqam_nahawand"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_nahawand.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "060",
+      "split": "eval",
+      "audio_path": "audio/eval/060.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/060.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Hadidi",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_bayyat"
+      ],
+      "iqa": "Georgina",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Folk",
+      "instruments": [
+        "Joza"
+      ],
+      "mood": "Bittersweet, Sorrowful, Folk, Dancing",
+      "caption_concise": "Instrumental Maqam Hadidi featuring solo Joza in Folk form with Jurjina 10/8 rhythm. Mood: Bittersweet, Sorrowful, Folk, Dancing.",
+      "caption_theory_enriched": "Instrumental Maqam Hadidi featuring solo Joza in Folk form with Jurjina 10/8 rhythm. Mood: Bittersweet, Sorrowful, Folk, Dancing. Rare Iraqi Hadidi sub-mode in the Bayati family with microtonal neutral second.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam hadidi, folk, jurjina 10/8 rhythm, joza, microtonal quarter-tone, bittersweet, sorrowful",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_family_reference",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (III)"
+        ],
+        "ascending_cents_relative": null,
+        "descending_cents_relative": null,
+        "summary": "rare Iraqi Hadidi sub-mode in the Bayati family with microtonal neutral second",
+        "matched_diarmaqar_ids": [
+          "maqam_bayyat"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_bayyat.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "063",
+      "split": "eval",
+      "audio_path": "audio/eval/063.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/063.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Hadidi",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_bayyat"
+      ],
+      "iqa": "Georgina",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Folk",
+      "instruments": [
+        "Joza"
+      ],
+      "mood": "Bittersweet, Sorrowful, Folk, Dancing",
+      "caption_concise": "Instrumental Maqam Hadidi featuring solo Joza in Folk form with Jurjina 10/8 rhythm. Mood: Bittersweet, Sorrowful, Folk, Dancing.",
+      "caption_theory_enriched": "Instrumental Maqam Hadidi featuring solo Joza in Folk form with Jurjina 10/8 rhythm. Mood: Bittersweet, Sorrowful, Folk, Dancing. Rare Iraqi Hadidi sub-mode in the Bayati family with microtonal neutral second.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam hadidi, folk, jurjina 10/8 rhythm, joza, microtonal quarter-tone, bittersweet, sorrowful",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_family_reference",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (III)"
+        ],
+        "ascending_cents_relative": null,
+        "descending_cents_relative": null,
+        "summary": "rare Iraqi Hadidi sub-mode in the Bayati family with microtonal neutral second",
+        "matched_diarmaqar_ids": [
+          "maqam_bayyat"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_bayyat.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "074",
+      "split": "eval",
+      "audio_path": "audio/eval/074.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/074.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Hijaz",
+      "maqam_family": "Hijaz_family",
+      "diarmaqar_ids": [
+        "maqam_hijaz"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Ney"
+      ],
+      "mood": "breathy low register, hall reverb",
+      "caption_concise": "Instrumental Maqam Hijaz featuring solo Ney in Taqsim form with free-rhythm Muharrer. Mood: breathy low register, hall reverb.",
+      "caption_theory_enriched": "Instrumental Maqam Hijaz featuring solo Ney in Taqsim form with free-rhythm Muharrer. Mood: breathy low register, hall reverb. Authentic microtonal Arabic quarter-tone intonation (awj), built on lower jins hijaz and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam hijaz, taqsim, free-rhythm muharrer, ney, microtonal quarter-tone, breathy low register, hall reverb",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins ḥijāz on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (IV)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          111.73,
+          386.31,
+          498.04,
+          701.96,
+          854.86,
+          996.09,
+          1200.0,
+          1382.4,
+          1494.13
+        ],
+        "descending_cents_relative": [
+          1494.13,
+          1382.4,
+          1200.0,
+          996.09,
+          815.65,
+          701.96,
+          498.04,
+          386.31,
+          111.73,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_hijaz"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_hijaz.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "076",
+      "split": "eval",
+      "audio_path": "audio/eval/076.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/076.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Hijaz",
+      "maqam_family": "Hijaz_family",
+      "diarmaqar_ids": [
+        "maqam_hijaz"
+      ],
+      "iqa": "Chalghi",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Folk Song Instrumental",
+      "instruments": [
+        "Ney",
+        "Mixed Ensemble"
+      ],
+      "mood": "communal, wide stereo",
+      "caption_concise": "Instrumental Maqam Hijaz featuring Ney, Mixed Ensemble in Folk Song Instrumental form with classical Chalghi Baghdadi rhythm. Mood: communal, wide stereo.",
+      "caption_theory_enriched": "Instrumental Maqam Hijaz featuring Ney, Mixed Ensemble in Folk Song Instrumental form with classical Chalghi Baghdadi rhythm. Mood: communal, wide stereo. Authentic microtonal Arabic quarter-tone intonation (awj), built on lower jins hijaz and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam hijaz, folk song instrumental, classical chalghi baghdadi rhythm, ney, mixed ensemble, microtonal quarter-tone, communal, wide stereo",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins ḥijāz on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (IV)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          111.73,
+          386.31,
+          498.04,
+          701.96,
+          854.86,
+          996.09,
+          1200.0,
+          1382.4,
+          1494.13
+        ],
+        "descending_cents_relative": [
+          1494.13,
+          1382.4,
+          1200.0,
+          996.09,
+          815.65,
+          701.96,
+          498.04,
+          386.31,
+          111.73,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_hijaz"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_hijaz.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "081",
+      "split": "eval",
+      "audio_path": "audio/eval/081.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/081.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Hijaz",
+      "maqam_family": "Hijaz_family",
+      "diarmaqar_ids": [
+        "maqam_hijaz"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Qanun"
+      ],
+      "mood": "tense then resolving, wide stereo",
+      "caption_concise": "Instrumental Maqam Hijaz featuring solo Qanun in Taqsim form with free-rhythm Muharrer. Mood: tense then resolving, wide stereo.",
+      "caption_theory_enriched": "Instrumental Maqam Hijaz featuring solo Qanun in Taqsim form with free-rhythm Muharrer. Mood: tense then resolving, wide stereo. Authentic microtonal Arabic quarter-tone intonation (awj), built on lower jins hijaz and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam hijaz, taqsim, free-rhythm muharrer, qanun, microtonal quarter-tone, tense then resolving, wide stereo",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins ḥijāz on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (IV)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          111.73,
+          386.31,
+          498.04,
+          701.96,
+          854.86,
+          996.09,
+          1200.0,
+          1382.4,
+          1494.13
+        ],
+        "descending_cents_relative": [
+          1494.13,
+          1382.4,
+          1200.0,
+          996.09,
+          815.65,
+          701.96,
+          498.04,
+          386.31,
+          111.73,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_hijaz"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_hijaz.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "082",
+      "split": "eval",
+      "audio_path": "audio/eval/082.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/082.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Hijaz",
+      "maqam_family": "Hijaz_family",
+      "diarmaqar_ids": [
+        "maqam_hijaz"
+      ],
+      "iqa": "Chalghi",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Heja",
+      "instruments": [
+        "Rababa"
+      ],
+      "mood": "austere, mono, no reverb",
+      "caption_concise": "Instrumental Maqam Hijaz featuring solo Rababa in Heja form with classical Chalghi Baghdadi rhythm. Mood: austere, mono, no reverb.",
+      "caption_theory_enriched": "Instrumental Maqam Hijaz featuring solo Rababa in Heja form with classical Chalghi Baghdadi rhythm. Mood: austere, mono, no reverb. Authentic microtonal Arabic quarter-tone intonation (awj), built on lower jins hijaz and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam hijaz, heja, classical chalghi baghdadi rhythm, rababa, microtonal quarter-tone, austere, mono, no reverb",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins ḥijāz on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (IV)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          111.73,
+          386.31,
+          498.04,
+          701.96,
+          854.86,
+          996.09,
+          1200.0,
+          1382.4,
+          1494.13
+        ],
+        "descending_cents_relative": [
+          1494.13,
+          1382.4,
+          1200.0,
+          996.09,
+          815.65,
+          701.96,
+          498.04,
+          386.31,
+          111.73,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_hijaz"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_hijaz.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "086",
+      "split": "eval",
+      "audio_path": "audio/eval/086.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/086.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Hijaz Kar",
+      "maqam_family": "Hijaz_family",
+      "diarmaqar_ids": [
+        "maqam_hijaz_kar"
+      ],
+      "iqa": "Wahda",
+      "timesignature": "4",
+      "bpm": null,
+      "form": "Classical",
+      "instruments": [
+        "Santur",
+        "Oud",
+        "Violin",
+        "Georgina",
+        "Percussion"
+      ],
+      "mood": "Grand, Operatic, Dramatic, Sweeping, Majestic",
+      "caption_concise": "Instrumental Maqam Hijaz Kar featuring Santur, Oud, Violin, Georgina, Percussion in Classical form with Wahda 4/4 rhythm. Mood: Grand, Operatic, Dramatic, Sweeping, Majestic.",
+      "caption_theory_enriched": "Instrumental Maqam Hijaz Kar featuring Santur, Oud, Violin, Georgina, Percussion in Classical form with Wahda 4/4 rhythm. Mood: Grand, Operatic, Dramatic, Sweeping, Majestic. Authentic Arabic modal intonation, built on lower jins hijaz al-rast and upper jins hijaz al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam hijaz kar, classical, wahda 4/4 rhythm, santur, oud, violin, grand, operatic, dramatic",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins ḥijāz al-rāst on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins ḥijāz al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          111.73,
+          386.31,
+          498.04,
+          701.96,
+          815.52,
+          1088.27
+        ],
+        "descending_cents_relative": [
+          1088.27,
+          815.52,
+          701.96,
+          498.04,
+          386.31,
+          111.73,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_hijaz_kar"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_hijaz_kar.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "088",
+      "split": "eval",
+      "audio_path": "audio/eval/088.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/088.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Hijaz Kar",
+      "maqam_family": "Hijaz_family",
+      "diarmaqar_ids": [
+        "maqam_hijaz_kar"
+      ],
+      "iqa": "Wahda",
+      "timesignature": "4",
+      "bpm": null,
+      "form": "Classical",
+      "instruments": [
+        "Qanun",
+        "Joza",
+        "Oud",
+        "Violin"
+      ],
+      "mood": "Dramatic, Conversational, Grand, Tense beauty, Emotional exchange",
+      "caption_concise": "Instrumental Maqam Hijaz Kar featuring Qanun, Joza, Oud, Violin in Classical form with Wahda 4/4 rhythm. Mood: Dramatic, Conversational, Grand, Tense beauty, Emotional exchange.",
+      "caption_theory_enriched": "Instrumental Maqam Hijaz Kar featuring Qanun, Joza, Oud, Violin in Classical form with Wahda 4/4 rhythm. Mood: Dramatic, Conversational, Grand, Tense beauty, Emotional exchange. Authentic Arabic modal intonation, built on lower jins hijaz al-rast and upper jins hijaz al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam hijaz kar, classical, wahda 4/4 rhythm, qanun, joza, oud, dramatic, conversational, grand",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins ḥijāz al-rāst on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins ḥijāz al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          111.73,
+          386.31,
+          498.04,
+          701.96,
+          815.52,
+          1088.27
+        ],
+        "descending_cents_relative": [
+          1088.27,
+          815.52,
+          701.96,
+          498.04,
+          386.31,
+          111.73,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_hijaz_kar"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_hijaz_kar.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "094",
+      "split": "eval",
+      "audio_path": "audio/eval/094.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/094.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Bayati Huwayzawi",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_bayyat"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Qassaba"
+      ],
+      "mood": "Serene, Ancient, Lonely, Meditative, Natural",
+      "caption_concise": "Instrumental Maqam Bayati Huwayzawi featuring solo Qassaba in Taqsim form with free-rhythm Muharrer. Mood: Serene, Ancient, Lonely, Meditative, Natural.",
+      "caption_theory_enriched": "Instrumental Maqam Bayati Huwayzawi featuring solo Qassaba in Taqsim form with free-rhythm Muharrer. Mood: Serene, Ancient, Lonely, Meditative, Natural. Southern Iraqi Bayati-Huwayzawi mode with neutral second.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam bayati huwayzawi, taqsim, free-rhythm muharrer, qassaba, microtonal quarter-tone, serene, ancient, lonely",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_family_reference",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (III)"
+        ],
+        "ascending_cents_relative": null,
+        "descending_cents_relative": null,
+        "summary": "southern Iraqi Bayati-Huwayzawi mode with neutral second",
+        "matched_diarmaqar_ids": [
+          "maqam_bayyat"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_bayyat.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "103",
+      "split": "eval",
+      "audio_path": "audio/eval/103.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/103.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Iraqi traditional",
+      "maqam_family": "Iraqi_Traditional_family",
+      "diarmaqar_ids": [],
+      "iqa": "Hacha",
+      "timesignature": "4",
+      "bpm": null,
+      "form": "Hacha",
+      "instruments": [
+        "Darbuka",
+        "Khishba"
+      ],
+      "mood": "Raw, Urban, Street, Expressive, Authentic",
+      "caption_concise": "Traditional Iraqi instrumental iraqi traditional featuring Darbuka, Khishba in Hacha form with Iraqi Hacha 4/4 rhythm. Mood: Raw, Urban, Street, Expressive, Authentic.",
+      "caption_theory_enriched": "Traditional Iraqi instrumental iraqi traditional featuring Darbuka, Khishba in Hacha form with Iraqi Hacha 4/4 rhythm. Mood: Raw, Urban, Street, Expressive, Authentic. Traditional Iraqi folk rhythmic style.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, iraqi traditional, hacha, iraqi hacha 4/4 rhythm, darbuka, khishba, raw, urban, street",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "iraqi_regional_manual",
+        "has_quarter_tones": null,
+        "summary": "traditional Iraqi folk rhythmic style",
+        "matched_diarmaqar_ids": [],
+        "scala_files": []
+      }
+    },
+    {
+      "track_id": "106",
+      "split": "eval",
+      "audio_path": "audio/eval/106.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/106.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Iraqi traditional",
+      "maqam_family": "Iraqi_Traditional_family",
+      "diarmaqar_ids": [],
+      "iqa": "Chobi",
+      "timesignature": "4",
+      "bpm": null,
+      "form": "Village Wedding",
+      "instruments": [
+        "Tabla",
+        "Darbuka",
+        "Zurna"
+      ],
+      "mood": "Festive, Communal, Loud, Expressive, Authentic",
+      "caption_concise": "Traditional Iraqi instrumental iraqi traditional featuring Tabla, Darbuka, Zurna in Village Wedding form with driving Chobi 4/4 rhythm. Mood: Festive, Communal, Loud, Expressive, Authentic.",
+      "caption_theory_enriched": "Traditional Iraqi instrumental iraqi traditional featuring Tabla, Darbuka, Zurna in Village Wedding form with driving Chobi 4/4 rhythm. Mood: Festive, Communal, Loud, Expressive, Authentic. Traditional Iraqi folk rhythmic style.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, iraqi traditional, village wedding, driving chobi 4/4 rhythm, tabla, darbuka, zurna, festive, communal, loud",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "iraqi_regional_manual",
+        "has_quarter_tones": null,
+        "summary": "traditional Iraqi folk rhythmic style",
+        "matched_diarmaqar_ids": [],
+        "scala_files": []
+      }
+    },
+    {
+      "track_id": "113",
+      "split": "eval",
+      "audio_path": "audio/eval/113.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/113.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Jiharkah",
+      "maqam_family": "Rast_family",
+      "diarmaqar_ids": [
+        "maqam_chahargah"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Oud"
+      ],
+      "mood": "Gentle, Poetic, Lyrical, Tender",
+      "caption_concise": "Instrumental Maqam Jiharkah featuring solo Oud in Taqsim form with free-rhythm Muharrer. Mood: Gentle, Poetic, Lyrical, Tender.",
+      "caption_theory_enriched": "Instrumental Maqam Jiharkah featuring solo Oud in Taqsim form with free-rhythm Muharrer. Mood: Gentle, Poetic, Lyrical, Tender. Authentic microtonal Arabic quarter-tone intonation (buzurk), built on lower jins chahargah and upper jins rast al-kurdan.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam jiharkah, taqsim, free-rhythm muharrer, oud, microtonal quarter-tone, gentle, poetic, lyrical",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "buzurk (E-b4, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins chahārgāh on chahārgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-kurdān on kurdān (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          407.82,
+          521.51,
+          701.96,
+          905.87,
+          1058.82
+        ],
+        "descending_cents_relative": [
+          1017.6,
+          905.87,
+          701.96,
+          521.51,
+          407.82,
+          203.91,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: buzurk (E-b4, -49.0c)",
+        "matched_diarmaqar_ids": [
+          "maqam_chahargah"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_chahargah.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "115",
+      "split": "eval",
+      "audio_path": "audio/eval/115.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/115.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Jiharkah",
+      "maqam_family": "Rast_family",
+      "diarmaqar_ids": [
+        "maqam_chahargah"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Qanun"
+      ],
+      "mood": "Gentle, Poetic, Lyrical, Tender",
+      "caption_concise": "Instrumental Maqam Jiharkah featuring solo Qanun in Taqsim form with free-rhythm Muharrer. Mood: Gentle, Poetic, Lyrical, Tender.",
+      "caption_theory_enriched": "Instrumental Maqam Jiharkah featuring solo Qanun in Taqsim form with free-rhythm Muharrer. Mood: Gentle, Poetic, Lyrical, Tender. Authentic microtonal Arabic quarter-tone intonation (buzurk), built on lower jins chahargah and upper jins rast al-kurdan.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam jiharkah, taqsim, free-rhythm muharrer, qanun, microtonal quarter-tone, gentle, poetic, lyrical",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "buzurk (E-b4, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins chahārgāh on chahārgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-kurdān on kurdān (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          407.82,
+          521.51,
+          701.96,
+          905.87,
+          1058.82
+        ],
+        "descending_cents_relative": [
+          1017.6,
+          905.87,
+          701.96,
+          521.51,
+          407.82,
+          203.91,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: buzurk (E-b4, -49.0c)",
+        "matched_diarmaqar_ids": [
+          "maqam_chahargah"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_chahargah.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "117",
+      "split": "eval",
+      "audio_path": "audio/eval/117.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/117.wav",
+      "duration_sec": 29,
+      "sample_rate": 48000,
+      "maqam": "Kurd",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_kurd"
+      ],
+      "iqa": "Wahda",
+      "timesignature": "4",
+      "bpm": null,
+      "form": "Classical",
+      "instruments": [
+        "Khishba"
+      ],
+      "mood": "Introspective, Somber, Contemplative, Earthy",
+      "caption_concise": "Instrumental Maqam Kurd featuring solo Khishba in Classical form with Wahda 4/4 rhythm. Mood: Introspective, Somber, Contemplative, Earthy.",
+      "caption_theory_enriched": "Instrumental Maqam Kurd featuring solo Khishba in Classical form with Wahda 4/4 rhythm. Mood: Introspective, Somber, Contemplative, Earthy. Authentic Arabic modal intonation, built on lower jins kurd and upper jins nahawand al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam kurd, classical, wahda 4/4 rhythm, khishba, introspective, somber, contemplative",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins kurd on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins nahāwand al-nawā on nawā (IV)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          111.73,
+          294.13,
+          498.04,
+          701.96,
+          815.65,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          701.96,
+          498.04,
+          294.13,
+          111.73,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_kurd"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_kurd.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "120",
+      "split": "eval",
+      "audio_path": "audio/eval/120.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/120.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Kurd",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_kurd"
+      ],
+      "iqa": "Samai Darij",
+      "timesignature": "3",
+      "bpm": null,
+      "form": "Classical",
+      "instruments": [
+        "Qanun",
+        "Oud",
+        "Riqq",
+        "Violin",
+        "Takht Ensemble"
+      ],
+      "mood": "Introspective, Somber, Contemplative, Earthy",
+      "caption_concise": "Instrumental Maqam Kurd featuring Qanun, Oud, Riqq, Violin, Takht Ensemble in Classical form with Samai Darij 3/4 rhythm. Mood: Introspective, Somber, Contemplative, Earthy.",
+      "caption_theory_enriched": "Instrumental Maqam Kurd featuring Qanun, Oud, Riqq, Violin, Takht Ensemble in Classical form with Samai Darij 3/4 rhythm. Mood: Introspective, Somber, Contemplative, Earthy. Authentic Arabic modal intonation, built on lower jins kurd and upper jins nahawand al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam kurd, classical, samai darij 3/4 rhythm, qanun, oud, riqq, introspective, somber, contemplative",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins kurd on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins nahāwand al-nawā on nawā (IV)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          111.73,
+          294.13,
+          498.04,
+          701.96,
+          815.65,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          701.96,
+          498.04,
+          294.13,
+          111.73,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_kurd"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_kurd.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "124",
+      "split": "eval",
+      "audio_path": "audio/eval/124.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/124.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Lami",
+      "maqam_family": "Lami_family",
+      "diarmaqar_ids": [
+        "maqam_lami"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Ney",
+        "Joza",
+        "Oud"
+      ],
+      "mood": "Ancient grief, Sacred sorrow, Dignified pain, Pure, Profound",
+      "caption_concise": "Instrumental Maqam Lami featuring Ney, Joza, Oud in Taqsim form with free-rhythm Muharrer. Mood: Ancient grief, Sacred sorrow, Dignified pain, Pure, Profound.",
+      "caption_theory_enriched": "Instrumental Maqam Lami featuring Ney, Joza, Oud in Taqsim form with free-rhythm Muharrer. Mood: Ancient grief, Sacred sorrow, Dignified pain, Pure, Profound. Authentic Arabic modal intonation, built on lower jins kurd and upper jins hijaz kar kurd al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam lami, taqsim, free-rhythm muharrer, ney, joza, oud, ancient grief, sacred sorrow, dignified pain",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins kurd on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins ḥijāz kār kurd al-nawā on nawā (IV)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          111.73,
+          294.13,
+          498.04,
+          611.61,
+          815.65,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          611.61,
+          498.04,
+          294.13,
+          111.73,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_lami"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_lami.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "131",
+      "split": "eval",
+      "audio_path": "audio/eval/131.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/131.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Lami",
+      "maqam_family": "Lami_family",
+      "diarmaqar_ids": [
+        "maqam_lami"
+      ],
+      "iqa": "Unspecified",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Classical",
+      "instruments": [
+        "Ney",
+        "Santur",
+        "Oud",
+        "Violin",
+        "Takht Ensemble",
+        "Light Percussion"
+      ],
+      "mood": "Golden nostalgia, Sacred beauty, Deep peace, Ancient river, Twilight longing",
+      "caption_concise": "Instrumental Maqam Lami featuring Ney, Santur, Oud, Violin, Takht Ensemble, Light Percussion in Classical form. Mood: Golden nostalgia, Sacred beauty, Deep peace, Ancient river, Twilight longing.",
+      "caption_theory_enriched": "Instrumental Maqam Lami featuring Ney, Santur, Oud, Violin, Takht Ensemble, Light Percussion in Classical form. Mood: Golden nostalgia, Sacred beauty, Deep peace, Ancient river, Twilight longing. Authentic Arabic modal intonation, built on lower jins kurd and upper jins hijaz kar kurd al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam lami, classical, ney, santur, oud, golden nostalgia, sacred beauty, deep peace",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins kurd on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins ḥijāz kār kurd al-nawā on nawā (IV)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          111.73,
+          294.13,
+          498.04,
+          611.61,
+          815.65,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          611.61,
+          498.04,
+          294.13,
+          111.73,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_lami"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_lami.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "136",
+      "split": "eval",
+      "audio_path": "audio/eval/136.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/136.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Nagriz",
+      "maqam_family": "Nawa_Athar_family",
+      "diarmaqar_ids": [
+        "maqam_nikriz"
+      ],
+      "iqa": "Samai Thaqil",
+      "timesignature": "",
+      "bpm": 90,
+      "form": "Chalghi",
+      "instruments": [
+        "Joza",
+        "Santur",
+        "Riqq",
+        "Chalghi Ensemble",
+        "Naqqarat"
+      ],
+      "mood": "Noble, Complex, Intricate, Classical",
+      "caption_concise": "Instrumental Maqam Nagriz featuring Joza, Santur, Riqq, Chalghi Ensemble, Naqqarat in Chalghi form with Samai Thaqil 10/8 cycle. Mood: Noble, Complex, Intricate, Classical.",
+      "caption_theory_enriched": "Instrumental Maqam Nagriz featuring Joza, Santur, Riqq, Chalghi Ensemble, Naqqarat in Chalghi form with Samai Thaqil 10/8 cycle. Mood: Noble, Complex, Intricate, Classical. Authentic Arabic modal intonation, built on lower jins nikriz and upper jins nahawand al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam nagriz, chalghi, samai thaqil 10/8 cycle, joza, santur, riqq, noble, complex, intricate",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins nikrīz on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins nahāwand al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          315.64,
+          590.22,
+          701.96,
+          905.87,
+          1019.56
+        ],
+        "descending_cents_relative": [
+          1019.56,
+          905.87,
+          701.96,
+          590.22,
+          315.64,
+          203.91,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_nikriz"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_nikriz.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "142",
+      "split": "eval",
+      "audio_path": "audio/eval/142.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/142.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Nagriz",
+      "maqam_family": "Nawa_Athar_family",
+      "diarmaqar_ids": [
+        "maqam_nikriz"
+      ],
+      "iqa": "Wahda",
+      "timesignature": "4",
+      "bpm": 105,
+      "form": "Taqsim",
+      "instruments": [
+        "Santur"
+      ],
+      "mood": "Bright, Metallic, Dynamic, Noble",
+      "caption_concise": "Instrumental Maqam Nagriz featuring solo Santur in Taqsim form with Wahda 4/4 rhythm. Mood: Bright, Metallic, Dynamic, Noble.",
+      "caption_theory_enriched": "Instrumental Maqam Nagriz featuring solo Santur in Taqsim form with Wahda 4/4 rhythm. Mood: Bright, Metallic, Dynamic, Noble. Authentic Arabic modal intonation, built on lower jins nikriz and upper jins nahawand al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam nagriz, taqsim, wahda 4/4 rhythm, santur, bright, metallic, dynamic",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins nikrīz on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins nahāwand al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          315.64,
+          590.22,
+          701.96,
+          905.87,
+          1019.56
+        ],
+        "descending_cents_relative": [
+          1019.56,
+          905.87,
+          701.96,
+          590.22,
+          315.64,
+          203.91,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_nikriz"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_nikriz.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "148",
+      "split": "eval",
+      "audio_path": "audio/eval/148.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/148.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Nahawand",
+      "maqam_family": "Nahawand_family",
+      "diarmaqar_ids": [
+        "maqam_nahawand"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Oud"
+      ],
+      "mood": "lyrical, close-mic",
+      "caption_concise": "Instrumental Maqam Nahawand featuring solo Oud in Taqsim form with free-rhythm Muharrer. Mood: lyrical, close-mic.",
+      "caption_theory_enriched": "Instrumental Maqam Nahawand featuring solo Oud in Taqsim form with free-rhythm Muharrer. Mood: lyrical, close-mic. Authentic Arabic modal intonation, built on lower jins nahawand and upper jins nawa athar al-chahargah.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam nahawand, taqsim, free-rhythm muharrer, oud, lyrical, close-mic",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins nahāwand on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins nawā athar al-chahārgāh on chahārgāh (IV)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          315.64,
+          498.04,
+          701.96,
+          815.52,
+          1088.27
+        ],
+        "descending_cents_relative": [
+          1019.56,
+          815.52,
+          701.96,
+          498.04,
+          315.64,
+          203.91,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_nahawand"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_nahawand.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "152",
+      "split": "eval",
+      "audio_path": "audio/eval/152.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/152.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Nahawand",
+      "maqam_family": "Nahawand_family",
+      "diarmaqar_ids": [
+        "maqam_nahawand"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Ney",
+        "Oud",
+        "Riqq",
+        "Orchestral"
+      ],
+      "mood": "Timeless, Ancient romance, Bittersweet, Raw nostalgia, Pre-modern",
+      "caption_concise": "Instrumental Maqam Nahawand featuring Ney, Oud, Riqq, Orchestral in Taqsim form with free-rhythm Muharrer. Mood: Timeless, Ancient romance, Bittersweet, Raw nostalgia, Pre-modern.",
+      "caption_theory_enriched": "Instrumental Maqam Nahawand featuring Ney, Oud, Riqq, Orchestral in Taqsim form with free-rhythm Muharrer. Mood: Timeless, Ancient romance, Bittersweet, Raw nostalgia, Pre-modern. Authentic Arabic modal intonation, built on lower jins nahawand and upper jins nawa athar al-chahargah.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam nahawand, taqsim, free-rhythm muharrer, ney, oud, riqq, timeless, ancient romance, bittersweet",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins nahāwand on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins nawā athar al-chahārgāh on chahārgāh (IV)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          315.64,
+          498.04,
+          701.96,
+          815.52,
+          1088.27
+        ],
+        "descending_cents_relative": [
+          1019.56,
+          815.52,
+          701.96,
+          498.04,
+          315.64,
+          203.91,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_nahawand"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_nahawand.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "159",
+      "split": "eval",
+      "audio_path": "audio/eval/159.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/159.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Nawa Athar",
+      "maqam_family": "Nawa_Athar_family",
+      "diarmaqar_ids": [
+        "maqam_nawa_athar"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Oud"
+      ],
+      "mood": "Mysterious, Haunting, Dark, Otherworldly",
+      "caption_concise": "Instrumental Maqam Nawa Athar featuring solo Oud in Taqsim form with free-rhythm Muharrer. Mood: Mysterious, Haunting, Dark, Otherworldly.",
+      "caption_theory_enriched": "Instrumental Maqam Nawa Athar featuring solo Oud in Taqsim form with free-rhythm Muharrer. Mood: Mysterious, Haunting, Dark, Otherworldly. Authentic Arabic modal intonation, built on lower jins nikriz and upper jins hijaz al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam nawa athar, taqsim, free-rhythm muharrer, oud, mysterious, haunting, dark",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins nikrīz on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins ḥijāz al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          315.64,
+          590.22,
+          701.96,
+          815.52,
+          1088.27
+        ],
+        "descending_cents_relative": [
+          1088.27,
+          815.52,
+          701.96,
+          590.22,
+          315.64,
+          203.91,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_nawa_athar"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_nawa_athar.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "161",
+      "split": "eval",
+      "audio_path": "audio/eval/161.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/161.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Nawa Athar",
+      "maqam_family": "Nawa_Athar_family",
+      "diarmaqar_ids": [
+        "maqam_nawa_athar"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Santur"
+      ],
+      "mood": "Mysterious, Haunting, Dark, Otherworldly",
+      "caption_concise": "Instrumental Maqam Nawa Athar featuring solo Santur in Taqsim form with free-rhythm Muharrer. Mood: Mysterious, Haunting, Dark, Otherworldly.",
+      "caption_theory_enriched": "Instrumental Maqam Nawa Athar featuring solo Santur in Taqsim form with free-rhythm Muharrer. Mood: Mysterious, Haunting, Dark, Otherworldly. Authentic Arabic modal intonation, built on lower jins nikriz and upper jins hijaz al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam nawa athar, taqsim, free-rhythm muharrer, santur, mysterious, haunting, dark",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": false,
+        "quarter_tone_degrees": [],
+        "primary_jins": [
+          "jins nikrīz on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins ḥijāz al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          315.64,
+          590.22,
+          701.96,
+          815.52,
+          1088.27
+        ],
+        "descending_cents_relative": [
+          1088.27,
+          815.52,
+          701.96,
+          590.22,
+          315.64,
+          203.91,
+          0.0
+        ],
+        "summary": "Non-quarter-tone Arabic mode",
+        "matched_diarmaqar_ids": [
+          "maqam_nawa_athar"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_nawa_athar.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "165",
+      "split": "eval",
+      "audio_path": "audio/eval/165.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/165.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Rast",
+      "maqam_family": "Rast_family",
+      "diarmaqar_ids": [
+        "maqam_rast"
+      ],
+      "iqa": "Chobi",
+      "timesignature": "4",
+      "bpm": null,
+      "form": "Chobi",
+      "instruments": [
+        "Tabla",
+        "Mixed Ensemble"
+      ],
+      "mood": "festive, dance feel, large hall",
+      "caption_concise": "Instrumental Maqam Rast featuring Tabla, Mixed Ensemble in Chobi form with driving Chobi 4/4 rhythm. Mood: festive, dance feel, large hall.",
+      "caption_theory_enriched": "Instrumental Maqam Rast featuring Tabla, Mixed Ensemble in Chobi form with driving Chobi 4/4 rhythm. Mood: festive, dance feel, large hall. Authentic microtonal Arabic quarter-tone intonation (segah, awj), built on lower jins rast and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam rast, chobi, driving chobi 4/4 rhythm, tabla, mixed ensemble, microtonal quarter-tone, festive, dance feel, large hall",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins rāst on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          356.86,
+          498.04,
+          701.96,
+          905.87,
+          1058.77
+        ],
+        "descending_cents_relative": [
+          1019.56,
+          905.87,
+          701.96,
+          498.04,
+          356.86,
+          203.91,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_rast"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_rast.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "166",
+      "split": "eval",
+      "audio_path": "audio/eval/166.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/166.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Rast",
+      "maqam_family": "Rast_family",
+      "diarmaqar_ids": [
+        "maqam_rast"
+      ],
+      "iqa": "Jurjina",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Basta",
+      "instruments": [
+        "Joza",
+        "Santur",
+        "Tabla",
+        "Chalghi Ensemble",
+        "Duff"
+      ],
+      "mood": "celebratory, wide stereo",
+      "caption_concise": "Instrumental Maqam Rast featuring Joza, Santur, Tabla, Chalghi Ensemble, Duff in Basta form with Jurjina 10/8 rhythm. Mood: celebratory, wide stereo.",
+      "caption_theory_enriched": "Instrumental Maqam Rast featuring Joza, Santur, Tabla, Chalghi Ensemble, Duff in Basta form with Jurjina 10/8 rhythm. Mood: celebratory, wide stereo. Authentic microtonal Arabic quarter-tone intonation (segah, awj), built on lower jins rast and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam rast, basta, jurjina 10/8 rhythm, joza, santur, tabla, microtonal quarter-tone, celebratory, wide stereo",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins rāst on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          356.86,
+          498.04,
+          701.96,
+          905.87,
+          1058.77
+        ],
+        "descending_cents_relative": [
+          1019.56,
+          905.87,
+          701.96,
+          498.04,
+          356.86,
+          203.91,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_rast"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_rast.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "167",
+      "split": "eval",
+      "audio_path": "audio/eval/167.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/167.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Rast",
+      "maqam_family": "Rast_family",
+      "diarmaqar_ids": [
+        "maqam_rast"
+      ],
+      "iqa": "Chalghi",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Qasida Instrumental",
+      "instruments": [
+        "Qanun",
+        "Joza",
+        "Santur",
+        "Chalghi Ensemble",
+        "Percussion"
+      ],
+      "mood": "declamatory, hall reverb",
+      "caption_concise": "Instrumental Maqam Rast featuring Qanun, Joza, Santur, Chalghi Ensemble, Percussion in Qasida Instrumental form with classical Chalghi Baghdadi rhythm. Mood: declamatory, hall reverb.",
+      "caption_theory_enriched": "Instrumental Maqam Rast featuring Qanun, Joza, Santur, Chalghi Ensemble, Percussion in Qasida Instrumental form with classical Chalghi Baghdadi rhythm. Mood: declamatory, hall reverb. Authentic microtonal Arabic quarter-tone intonation (segah, awj), built on lower jins rast and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam rast, qasida instrumental, classical chalghi baghdadi rhythm, qanun, joza, santur, microtonal quarter-tone, declamatory, hall reverb",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins rāst on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          356.86,
+          498.04,
+          701.96,
+          905.87,
+          1058.77
+        ],
+        "descending_cents_relative": [
+          1019.56,
+          905.87,
+          701.96,
+          498.04,
+          356.86,
+          203.91,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_rast"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_rast.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "171",
+      "split": "eval",
+      "audio_path": "audio/eval/171.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/171.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Rast",
+      "maqam_family": "Rast_family",
+      "diarmaqar_ids": [
+        "maqam_rast"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Joza"
+      ],
+      "mood": "meditative, close-mic, no reverb",
+      "caption_concise": "Instrumental Maqam Rast featuring solo Joza in Taqsim form with free-rhythm Muharrer. Mood: meditative, close-mic, no reverb.",
+      "caption_theory_enriched": "Instrumental Maqam Rast featuring solo Joza in Taqsim form with free-rhythm Muharrer. Mood: meditative, close-mic, no reverb. Authentic microtonal Arabic quarter-tone intonation (segah, awj), built on lower jins rast and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam rast, taqsim, free-rhythm muharrer, joza, microtonal quarter-tone, meditative, close-mic, no reverb",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins rāst on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          356.86,
+          498.04,
+          701.96,
+          905.87,
+          1058.77
+        ],
+        "descending_cents_relative": [
+          1019.56,
+          905.87,
+          701.96,
+          498.04,
+          356.86,
+          203.91,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_rast"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_rast.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "172",
+      "split": "eval",
+      "audio_path": "audio/eval/172.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/172.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Rast",
+      "maqam_family": "Rast_family",
+      "diarmaqar_ids": [
+        "maqam_rast"
+      ],
+      "iqa": "Chalghi",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Qasida Instrumental",
+      "instruments": [
+        "Qanun",
+        "Joza",
+        "Santur"
+      ],
+      "mood": "call and response dialogue, studio hall",
+      "caption_concise": "Instrumental Maqam Rast featuring Qanun, Joza, Santur in Qasida Instrumental form with classical Chalghi Baghdadi rhythm. Mood: call and response dialogue, studio hall.",
+      "caption_theory_enriched": "Instrumental Maqam Rast featuring Qanun, Joza, Santur in Qasida Instrumental form with classical Chalghi Baghdadi rhythm. Mood: call and response dialogue, studio hall. Authentic microtonal Arabic quarter-tone intonation (segah, awj), built on lower jins rast and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam rast, qasida instrumental, classical chalghi baghdadi rhythm, qanun, joza, santur, microtonal quarter-tone, call and response dialogue, studio hall",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins rāst on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          356.86,
+          498.04,
+          701.96,
+          905.87,
+          1058.77
+        ],
+        "descending_cents_relative": [
+          1019.56,
+          905.87,
+          701.96,
+          498.04,
+          356.86,
+          203.91,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_rast"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_rast.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "179",
+      "split": "eval",
+      "audio_path": "audio/eval/179.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/179.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Rast",
+      "maqam_family": "Rast_family",
+      "diarmaqar_ids": [
+        "maqam_rast"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Santur"
+      ],
+      "mood": "bright, dry studio",
+      "caption_concise": "Instrumental Maqam Rast featuring solo Santur in Taqsim form with free-rhythm Muharrer. Mood: bright, dry studio.",
+      "caption_theory_enriched": "Instrumental Maqam Rast featuring solo Santur in Taqsim form with free-rhythm Muharrer. Mood: bright, dry studio. Authentic microtonal Arabic quarter-tone intonation (segah, awj), built on lower jins rast and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam rast, taqsim, free-rhythm muharrer, santur, microtonal quarter-tone, bright, dry studio",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins rāst on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          356.86,
+          498.04,
+          701.96,
+          905.87,
+          1058.77
+        ],
+        "descending_cents_relative": [
+          1019.56,
+          905.87,
+          701.96,
+          498.04,
+          356.86,
+          203.91,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_rast"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_rast.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "180",
+      "split": "eval",
+      "audio_path": "audio/eval/180.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/180.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Rast",
+      "maqam_family": "Rast_family",
+      "diarmaqar_ids": [
+        "maqam_rast"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Santur"
+      ],
+      "mood": "sparse, single close mic, silent room",
+      "caption_concise": "Instrumental Maqam Rast featuring solo Santur in Taqsim form with free-rhythm Muharrer. Mood: sparse, single close mic, silent room.",
+      "caption_theory_enriched": "Instrumental Maqam Rast featuring solo Santur in Taqsim form with free-rhythm Muharrer. Mood: sparse, single close mic, silent room. Authentic microtonal Arabic quarter-tone intonation (segah, awj), built on lower jins rast and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam rast, taqsim, free-rhythm muharrer, santur, microtonal quarter-tone, sparse, single close mic, silent room",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins rāst on rāst (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          203.91,
+          356.86,
+          498.04,
+          701.96,
+          905.87,
+          1058.77
+        ],
+        "descending_cents_relative": [
+          1019.56,
+          905.87,
+          701.96,
+          498.04,
+          356.86,
+          203.91,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_rast"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_rast.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "188",
+      "split": "eval",
+      "audio_path": "audio/eval/188.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/188.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Rifi",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_bayyat"
+      ],
+      "iqa": "Samai Darij",
+      "timesignature": "3",
+      "bpm": null,
+      "form": "Classical",
+      "instruments": [
+        "Mixed Ensemble"
+      ],
+      "mood": "Raw, Earthy, Soulful, Rural",
+      "caption_concise": "Instrumental Maqam Rifi featuring Mixed Ensemble in Classical form with Samai Darij 3/4 rhythm. Mood: Raw, Earthy, Soulful, Rural.",
+      "caption_theory_enriched": "Instrumental Maqam Rifi featuring Mixed Ensemble in Classical form with Samai Darij 3/4 rhythm. Mood: Raw, Earthy, Soulful, Rural. Southern Iraqi rural Rifi modal style with Bayati/Lami microtonal inflection.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam rifi, classical, samai darij 3/4 rhythm, mixed ensemble, microtonal quarter-tone, raw, earthy, soulful",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_family_reference",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (III)"
+        ],
+        "ascending_cents_relative": null,
+        "descending_cents_relative": null,
+        "summary": "southern Iraqi rural Rifi modal style with Bayati/Lami microtonal inflection",
+        "matched_diarmaqar_ids": [
+          "maqam_bayyat"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_bayyat.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "193",
+      "split": "eval",
+      "audio_path": "audio/eval/193.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/193.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Rifi",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_bayyat"
+      ],
+      "iqa": "Jurjina",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Rural Folk",
+      "instruments": [
+        "Qanun",
+        "Ney",
+        "Oud",
+        "Riqq",
+        "Violin",
+        "Takht Ensemble"
+      ],
+      "mood": "Raw, Earthy, Soulful, Rural",
+      "caption_concise": "Instrumental Maqam Rifi featuring Qanun, Ney, Oud, Riqq, Violin, Takht Ensemble in Rural Folk form with Jurjina 10/8 rhythm. Mood: Raw, Earthy, Soulful, Rural.",
+      "caption_theory_enriched": "Instrumental Maqam Rifi featuring Qanun, Ney, Oud, Riqq, Violin, Takht Ensemble in Rural Folk form with Jurjina 10/8 rhythm. Mood: Raw, Earthy, Soulful, Rural. Southern Iraqi rural Rifi modal style with Bayati/Lami microtonal inflection.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam rifi, rural folk, jurjina 10/8 rhythm, qanun, ney, oud, microtonal quarter-tone, raw, earthy, soulful",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_family_reference",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins chahārgāh on chahārgāh (III)"
+        ],
+        "ascending_cents_relative": null,
+        "descending_cents_relative": null,
+        "summary": "southern Iraqi rural Rifi modal style with Bayati/Lami microtonal inflection",
+        "matched_diarmaqar_ids": [
+          "maqam_bayyat"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_bayyat.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "197",
+      "split": "eval",
+      "audio_path": "audio/eval/197.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/197.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Saba",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_saba"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Mawwal Instrumental",
+      "instruments": [
+        "Joza"
+      ],
+      "mood": "anguished, intimate",
+      "caption_concise": "Instrumental Maqam Saba featuring solo Joza in Mawwal Instrumental form with free-rhythm Muharrer. Mood: anguished, intimate.",
+      "caption_theory_enriched": "Instrumental Maqam Saba featuring solo Joza in Mawwal Instrumental form with free-rhythm Muharrer. Mood: anguished, intimate. Authentic microtonal Arabic quarter-tone intonation (segah), built on lower jins saba.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam saba, mawwal instrumental, free-rhythm muharrer, joza, microtonal quarter-tone, anguished, intimate",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins ṣabā on dūgāh (I)"
+        ],
+        "secondary_jins": [],
+        "ascending_cents_relative": [
+          0.0,
+          152.95,
+          294.13,
+          386.31,
+          701.96,
+          815.65,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          701.96,
+          386.31,
+          294.13,
+          152.95,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c)",
+        "matched_diarmaqar_ids": [
+          "maqam_saba"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_saba.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "204",
+      "split": "eval",
+      "audio_path": "audio/eval/204.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/204.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Saba",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_saba"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Tahrir Into Qasida Transition",
+      "instruments": [
+        "Joza",
+        "Santur"
+      ],
+      "mood": "expressive traditional progression",
+      "caption_concise": "Instrumental Maqam Saba featuring Joza, Santur in Tahrir Into Qasida Transition form with free-rhythm Muharrer. Mood: expressive traditional progression.",
+      "caption_theory_enriched": "Instrumental Maqam Saba featuring Joza, Santur in Tahrir Into Qasida Transition form with free-rhythm Muharrer. Mood: expressive traditional progression. Authentic microtonal Arabic quarter-tone intonation (segah), built on lower jins saba.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam saba, tahrir into qasida transition, free-rhythm muharrer, joza, santur, microtonal quarter-tone, expressive traditional progression",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins ṣabā on dūgāh (I)"
+        ],
+        "secondary_jins": [],
+        "ascending_cents_relative": [
+          0.0,
+          152.95,
+          294.13,
+          386.31,
+          701.96,
+          815.65,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          701.96,
+          386.31,
+          294.13,
+          152.95,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c)",
+        "matched_diarmaqar_ids": [
+          "maqam_saba"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_saba.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "205",
+      "split": "eval",
+      "audio_path": "audio/eval/205.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/205.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Saba",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_saba"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Joza",
+        "Santur"
+      ],
+      "mood": "plaintive",
+      "caption_concise": "Instrumental Maqam Saba featuring Joza, Santur in Taqsim form with free-rhythm Muharrer. Mood: plaintive.",
+      "caption_theory_enriched": "Instrumental Maqam Saba featuring Joza, Santur in Taqsim form with free-rhythm Muharrer. Mood: plaintive. Authentic microtonal Arabic quarter-tone intonation (segah), built on lower jins saba.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam saba, taqsim, free-rhythm muharrer, joza, santur, microtonal quarter-tone, plaintive",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins ṣabā on dūgāh (I)"
+        ],
+        "secondary_jins": [],
+        "ascending_cents_relative": [
+          0.0,
+          152.95,
+          294.13,
+          386.31,
+          701.96,
+          815.65,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          701.96,
+          386.31,
+          294.13,
+          152.95,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c)",
+        "matched_diarmaqar_ids": [
+          "maqam_saba"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_saba.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "212",
+      "split": "eval",
+      "audio_path": "audio/eval/212.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/212.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Saba",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_saba"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Oud"
+      ],
+      "mood": "sorrowful, intimate small room",
+      "caption_concise": "Instrumental Maqam Saba featuring solo Oud in Taqsim form with free-rhythm Muharrer. Mood: sorrowful, intimate small room.",
+      "caption_theory_enriched": "Instrumental Maqam Saba featuring solo Oud in Taqsim form with free-rhythm Muharrer. Mood: sorrowful, intimate small room. Authentic microtonal Arabic quarter-tone intonation (segah), built on lower jins saba.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam saba, taqsim, free-rhythm muharrer, oud, microtonal quarter-tone, sorrowful, intimate small room",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)"
+        ],
+        "primary_jins": [
+          "jins ṣabā on dūgāh (I)"
+        ],
+        "secondary_jins": [],
+        "ascending_cents_relative": [
+          0.0,
+          152.95,
+          294.13,
+          386.31,
+          701.96,
+          815.65,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          701.96,
+          386.31,
+          294.13,
+          152.95,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c)",
+        "matched_diarmaqar_ids": [
+          "maqam_saba"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_saba.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "236",
+      "split": "eval",
+      "audio_path": "audio/eval/236.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/236.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Sikah",
+      "maqam_family": "Sikah_family",
+      "diarmaqar_ids": [
+        "maqam_segah"
+      ],
+      "iqa": "Muharrer",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Taqsim",
+      "instruments": [
+        "Ney"
+      ],
+      "mood": "Spiritual, Ethereal, Mystical, Transcendent",
+      "caption_concise": "Instrumental Maqam Sikah featuring solo Ney in Taqsim form with free-rhythm Muharrer. Mood: Spiritual, Ethereal, Mystical, Transcendent.",
+      "caption_theory_enriched": "Instrumental Maqam Sikah featuring solo Ney in Taqsim form with free-rhythm Muharrer. Mood: Spiritual, Ethereal, Mystical, Transcendent. Authentic microtonal Arabic quarter-tone intonation (segah, awj), built on lower jins segah (al-Hilu) and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam sikah, taqsim, free-rhythm muharrer, ney, microtonal quarter-tone, spiritual, ethereal, mystical",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins segāh (al-Ḥilū) on segāh (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (III)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          141.18,
+          345.09,
+          549.0,
+          701.9,
+          843.14,
+          1047.05
+        ],
+        "descending_cents_relative": [
+          1047.05,
+          843.14,
+          662.69,
+          549.0,
+          345.09,
+          141.18,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_segah"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_segah.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "242",
+      "split": "eval",
+      "audio_path": "audio/eval/242.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/242.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Sikah",
+      "maqam_family": "Sikah_family",
+      "diarmaqar_ids": [
+        "maqam_segah"
+      ],
+      "iqa": "Jurjina",
+      "timesignature": "",
+      "bpm": null,
+      "form": "Takht",
+      "instruments": [
+        "Qanun",
+        "Ney",
+        "Oud",
+        "Riqq",
+        "Violin",
+        "Takht Ensemble"
+      ],
+      "mood": "Spiritual, Ethereal, Mystical, Transcendent",
+      "caption_concise": "Instrumental Maqam Sikah featuring Qanun, Ney, Oud, Riqq, Violin, Takht Ensemble in Takht form with Jurjina 10/8 rhythm. Mood: Spiritual, Ethereal, Mystical, Transcendent.",
+      "caption_theory_enriched": "Instrumental Maqam Sikah featuring Qanun, Ney, Oud, Riqq, Violin, Takht Ensemble in Takht form with Jurjina 10/8 rhythm. Mood: Spiritual, Ethereal, Mystical, Transcendent. Authentic microtonal Arabic quarter-tone intonation (segah, awj), built on lower jins segah (al-Hilu) and upper jins rast al-nawa.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam sikah, takht, jurjina 10/8 rhythm, qanun, ney, oud, microtonal quarter-tone, spiritual, ethereal, mystical",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins segāh (al-Ḥilū) on segāh (I)"
+        ],
+        "secondary_jins": [
+          "jins rāst al-nawā on nawā (III)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          141.18,
+          345.09,
+          549.0,
+          701.9,
+          843.14,
+          1047.05
+        ],
+        "descending_cents_relative": [
+          1047.05,
+          843.14,
+          662.69,
+          549.0,
+          345.09,
+          141.18,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_segah"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_segah.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "250",
+      "split": "eval",
+      "audio_path": "audio/eval/250.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/250.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Husayni",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_husayni"
+      ],
+      "iqa": "Wahda",
+      "timesignature": "4",
+      "bpm": null,
+      "form": "Chalghi",
+      "instruments": [
+        "Joza",
+        "Santur",
+        "Riqq",
+        "Chalghi Ensemble"
+      ],
+      "mood": "Dignified, Noble, Warm, Classical",
+      "caption_concise": "Instrumental Maqam Husayni featuring Joza, Santur, Riqq, Chalghi Ensemble in Chalghi form with Wahda 4/4 rhythm. Mood: Dignified, Noble, Warm, Classical.",
+      "caption_theory_enriched": "Instrumental Maqam Husayni featuring Joza, Santur, Riqq, Chalghi Ensemble in Chalghi form with Wahda 4/4 rhythm. Mood: Dignified, Noble, Warm, Classical. Authentic microtonal Arabic quarter-tone intonation (segah, awj), built on lower jins bayyat and upper jins bayyat al-husayni.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam husayni, chalghi, wahda 4/4 rhythm, joza, santur, riqq, microtonal quarter-tone, dignified, noble, warm",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins bayyāt al-ḥusaynī on ḥusaynī (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          152.95,
+          294.13,
+          498.04,
+          701.96,
+          854.86,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          701.96,
+          498.04,
+          294.13,
+          152.95,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_husayni"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_husayni.scl"
+        ]
+      }
+    },
+    {
+      "track_id": "263",
+      "split": "eval",
+      "audio_path": "audio/eval/263.wav",
+      "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/eval/263.wav",
+      "duration_sec": 30,
+      "sample_rate": 48000,
+      "maqam": "Husayni",
+      "maqam_family": "Bayati_family",
+      "diarmaqar_ids": [
+        "maqam_husayni"
+      ],
+      "iqa": "Wahda",
+      "timesignature": "4",
+      "bpm": null,
+      "form": "Classical",
+      "instruments": [
+        "Qanun",
+        "Darbuka"
+      ],
+      "mood": "Steady, Grounded, Balanced, Accessible",
+      "caption_concise": "Instrumental Maqam Husayni featuring Qanun, Darbuka in Classical form with Wahda 4/4 rhythm. Mood: Steady, Grounded, Balanced, Accessible.",
+      "caption_theory_enriched": "Instrumental Maqam Husayni featuring Qanun, Darbuka in Classical form with Wahda 4/4 rhythm. Mood: Steady, Grounded, Balanced, Accessible. Authentic microtonal Arabic quarter-tone intonation (segah, awj), built on lower jins bayyat and upper jins bayyat al-husayni.",
+      "genre": "traditional Arabic music, Middle Eastern instrumental, maqam husayni, classical, wahda 4/4 rhythm, qanun, darbuka, microtonal quarter-tone, steady, grounded, balanced",
+      "lyrics": "[Instrumental]",
+      "microtonal_inflection": {
+        "source": "diarmaqar_allami_2025",
+        "has_quarter_tones": true,
+        "quarter_tone_degrees": [
+          "segāh (E-b3, -49.0c)",
+          "awj (B-b3, -47.1c)"
+        ],
+        "primary_jins": [
+          "jins bayyāt on dūgāh (I)"
+        ],
+        "secondary_jins": [
+          "jins bayyāt al-ḥusaynī on ḥusaynī (V)"
+        ],
+        "ascending_cents_relative": [
+          0.0,
+          152.95,
+          294.13,
+          498.04,
+          701.96,
+          854.86,
+          996.09
+        ],
+        "descending_cents_relative": [
+          996.09,
+          815.65,
+          701.96,
+          498.04,
+          294.13,
+          152.95,
+          0.0
+        ],
+        "summary": "Microtonal quarter-tones: segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+        "matched_diarmaqar_ids": [
+          "maqam_husayni"
+        ],
+        "scala_files": [
+          "scala/maqamat_allami_2025/maqam_husayni.scl"
+        ]
+      }
+    }
+  ]
+}

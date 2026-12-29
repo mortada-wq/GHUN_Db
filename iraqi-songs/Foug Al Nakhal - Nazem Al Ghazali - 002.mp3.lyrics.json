@@ -1,0 +1,1282 @@
+{
+  "schema_version": "iraqi_song_lyrics_alignment_v1",
+  "status": "auto_time_mapped_needs_review",
+  "source_media_file": "Foug Al Nakhal - Nazem Al Ghazali - 002.mp3",
+  "track": {
+    "order": "002",
+    "title_english": "Foug Al Nakhal",
+    "singer_english": "Nazem Al Ghazali",
+    "title_arabic": "",
+    "singer_arabic": "",
+    "language": "Arabic",
+    "dialect": "Iraqi Arabic",
+    "script_policy": "Use pure Arabic script for lyrics; avoid Latin transliteration inside lyric text.",
+    "copyright_note": "Fill only from an authorized transcription/source or your own transcription from the recording."
+  },
+  "global_musical_metadata": {
+    "bpm": null,
+    "rhythm": "",
+    "maqam_or_key": "",
+    "poetic_meter": "",
+    "ticks_per_beat": 480,
+    "time_signature": "4/4"
+  },
+  "sections": [
+    {
+      "section_id": "section_001",
+      "tag": "[Intro]",
+      "start": "00:00.000",
+      "end": "00:09.380",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_002",
+      "tag": "[Vocal]",
+      "start": "00:09.380",
+      "end": "00:10.780",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_001",
+          "start": "00:09.380",
+          "end": "00:10.780",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "00:09.380",
+              "end": "00:10.780",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_003",
+      "tag": "[Untranscribed]",
+      "start": "00:10.780",
+      "end": "00:58.100",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_004",
+      "tag": "[Vocal]",
+      "start": "00:58.100",
+      "end": "01:26.640",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_002",
+          "start": "00:58.100",
+          "end": "00:59.980",
+          "lyrics_arabic": "اشتركوا في القناة",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "اشتركوا",
+              "start": "00:58.100",
+              "end": "00:59.340",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "في",
+              "start": "00:59.340",
+              "end": "00:59.360",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "القناة",
+              "start": "00:59.360",
+              "end": "00:59.980",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_003",
+          "start": "01:00.000",
+          "end": "01:04.400",
+          "lyrics_arabic": "الروح يا بقى بعدك حبيبي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "الروح",
+              "start": "01:00.000",
+              "end": "01:00.960",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:00.960",
+              "end": "01:01.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بقى",
+              "start": "01:01.200",
+              "end": "01:02.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بعدك",
+              "start": "01:02.200",
+              "end": "01:02.720",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حبيبي",
+              "start": "01:02.720",
+              "end": "01:04.400",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_004",
+          "start": "01:06.060",
+          "end": "01:08.860",
+          "lyrics_arabic": "بعدك حبيبي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "بعدك",
+              "start": "01:06.060",
+              "end": "01:07.460",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حبيبي",
+              "start": "01:07.460",
+              "end": "01:08.860",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_005",
+          "start": "01:08.860",
+          "end": "01:15.300",
+          "lyrics_arabic": "وصلك صفة للناس يا بقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وصلك",
+              "start": "01:08.860",
+              "end": "01:11.480",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "صفة",
+              "start": "01:11.480",
+              "end": "01:12.620",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "للناس",
+              "start": "01:12.620",
+              "end": "01:14.480",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:14.480",
+              "end": "01:14.700",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بقى",
+              "start": "01:14.700",
+              "end": "01:15.300",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_006",
+          "start": "01:15.300",
+          "end": "01:17.880",
+          "lyrics_arabic": "هجرك نصيبي",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "هجرك",
+              "start": "01:15.300",
+              "end": "01:16.100",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "نصيبي",
+              "start": "01:16.100",
+              "end": "01:17.880",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_007",
+          "start": "01:18.400",
+          "end": "01:22.200",
+          "lyrics_arabic": "والله معذبني",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "والله",
+              "start": "01:18.400",
+              "end": "01:20.480",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "معذبني",
+              "start": "01:20.480",
+              "end": "01:22.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_008",
+          "start": "01:23.000",
+          "end": "01:26.640",
+          "lyrics_arabic": "وما عنده مرؤى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وما",
+              "start": "01:23.000",
+              "end": "01:24.300",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عنده",
+              "start": "01:24.300",
+              "end": "01:25.620",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مرؤى",
+              "start": "01:25.620",
+              "end": "01:26.640",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_005",
+      "tag": "[Untranscribed]",
+      "start": "01:26.640",
+      "end": "01:37.940",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_006",
+      "tag": "[Vocal]",
+      "start": "01:37.940",
+      "end": "01:39.340",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_009",
+          "start": "01:37.940",
+          "end": "01:39.340",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "01:37.940",
+              "end": "01:39.340",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_007",
+      "tag": "[Untranscribed]",
+      "start": "01:39.340",
+      "end": "01:48.960",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_008",
+      "tag": "[Vocal]",
+      "start": "01:48.960",
+      "end": "02:22.620",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_010",
+          "start": "01:48.960",
+          "end": "01:50.360",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "01:48.960",
+              "end": "01:50.360",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_011",
+          "start": "01:51.900",
+          "end": "01:57.200",
+          "lyrics_arabic": "ضي القمر ما حجوب يا با",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "ضي",
+              "start": "01:51.900",
+              "end": "01:53.300",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "القمر",
+              "start": "01:53.300",
+              "end": "01:54.500",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ما",
+              "start": "01:54.500",
+              "end": "01:55.280",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حجوب",
+              "start": "01:55.280",
+              "end": "01:56.620",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "01:56.620",
+              "end": "01:56.860",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "با",
+              "start": "01:56.860",
+              "end": "01:57.200",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_012",
+          "start": "01:57.200",
+          "end": "02:00.440",
+          "lyrics_arabic": "بس وجهك ينور",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "بس",
+              "start": "01:57.200",
+              "end": "01:57.800",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وجهك",
+              "start": "01:57.800",
+              "end": "01:58.980",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ينور",
+              "start": "01:58.980",
+              "end": "02:00.440",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_013",
+          "start": "02:01.340",
+          "end": "02:04.880",
+          "lyrics_arabic": "بس وجهك ينور",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "بس",
+              "start": "02:01.340",
+              "end": "02:02.480",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وجهك",
+              "start": "02:02.480",
+              "end": "02:03.580",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ينور",
+              "start": "02:03.580",
+              "end": "02:04.880",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_014",
+          "start": "02:04.880",
+          "end": "02:14.760",
+          "lyrics_arabic": "لبئي نسم مثل أكسر يا بلاج ولا حور",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "لبئي",
+              "start": "02:04.880",
+              "end": "02:07.420",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "نسم",
+              "start": "02:07.420",
+              "end": "02:07.820",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "مثل",
+              "start": "02:07.820",
+              "end": "02:08.560",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أكسر",
+              "start": "02:08.560",
+              "end": "02:10.120",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "02:10.120",
+              "end": "02:10.620",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بلاج",
+              "start": "02:10.620",
+              "end": "02:11.480",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ولا",
+              "start": "02:11.480",
+              "end": "02:12.220",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "حور",
+              "start": "02:12.220",
+              "end": "02:14.760",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_015",
+          "start": "02:14.760",
+          "end": "02:22.620",
+          "lyrics_arabic": "والله سابيني بعيون الحلوة",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "والله",
+              "start": "02:14.760",
+              "end": "02:16.280",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "سابيني",
+              "start": "02:16.280",
+              "end": "02:18.680",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بعيون",
+              "start": "02:18.680",
+              "end": "02:21.040",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الحلوة",
+              "start": "02:21.040",
+              "end": "02:22.620",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_009",
+      "tag": "[Untranscribed]",
+      "start": "02:22.620",
+      "end": "02:49.960",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_010",
+      "tag": "[Vocal]",
+      "start": "02:49.960",
+      "end": "03:19.620",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_016",
+          "start": "02:49.960",
+          "end": "02:52.760",
+          "lyrics_arabic": "يسألني البطران",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يسألني",
+              "start": "02:49.960",
+              "end": "02:51.360",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "البطران",
+              "start": "02:51.360",
+              "end": "02:52.760",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_017",
+          "start": "02:52.760",
+          "end": "02:56.840",
+          "lyrics_arabic": "يابا ليش وجهك أصفار",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "يابا",
+              "start": "02:52.760",
+              "end": "02:53.460",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ليش",
+              "start": "02:53.460",
+              "end": "02:54.200",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وجهك",
+              "start": "02:54.200",
+              "end": "02:55.220",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أصفار",
+              "start": "02:55.220",
+              "end": "02:56.840",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_018",
+          "start": "02:57.680",
+          "end": "03:00.640",
+          "lyrics_arabic": "ليش وجهك أصفار",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "ليش",
+              "start": "02:57.680",
+              "end": "02:58.820",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وجهك",
+              "start": "02:58.820",
+              "end": "02:59.860",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أصفار",
+              "start": "02:59.860",
+              "end": "03:00.640",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_019",
+          "start": "03:00.640",
+          "end": "03:11.420",
+          "lyrics_arabic": "كل ما رض ما بي يا با من درد الأسمار",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "كل",
+              "start": "03:00.640",
+              "end": "03:02.980",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ما",
+              "start": "03:02.980",
+              "end": "03:03.340",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "رض",
+              "start": "03:03.340",
+              "end": "03:04.020",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ما",
+              "start": "03:04.020",
+              "end": "03:04.540",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "بي",
+              "start": "03:04.540",
+              "end": "03:05.400",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "يا",
+              "start": "03:05.400",
+              "end": "03:06.640",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "با",
+              "start": "03:06.640",
+              "end": "03:07.020",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "من",
+              "start": "03:07.020",
+              "end": "03:07.440",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "درد",
+              "start": "03:07.440",
+              "end": "03:08.360",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الأسمار",
+              "start": "03:08.360",
+              "end": "03:11.420",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_020",
+          "start": "03:11.420",
+          "end": "03:19.620",
+          "lyrics_arabic": "والله معذبني وما عند أمر وقام",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "والله",
+              "start": "03:11.420",
+              "end": "03:12.540",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "معذبني",
+              "start": "03:12.540",
+              "end": "03:14.260",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وما",
+              "start": "03:14.260",
+              "end": "03:16.280",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عند",
+              "start": "03:16.280",
+              "end": "03:17.220",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أمر",
+              "start": "03:17.220",
+              "end": "03:17.880",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وقام",
+              "start": "03:17.880",
+              "end": "03:19.620",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_011",
+      "tag": "[Untranscribed]",
+      "start": "03:19.620",
+      "end": "03:41.440",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_012",
+      "tag": "[Vocal]",
+      "start": "03:41.440",
+      "end": "03:42.840",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_021",
+          "start": "03:41.440",
+          "end": "03:42.840",
+          "lyrics_arabic": "موسيقى",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "موسيقى",
+              "start": "03:41.440",
+              "end": "03:42.840",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_013",
+      "tag": "[Untranscribed]",
+      "start": "03:42.840",
+      "end": "04:02.260",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    },
+    {
+      "section_id": "section_014",
+      "tag": "[Vocal]",
+      "start": "04:02.260",
+      "end": "04:34.340",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": [
+        {
+          "line_id": "line_022",
+          "start": "04:02.260",
+          "end": "04:16.440",
+          "lyrics_arabic": "وما عند أمره وآه فوقي الناخل فوقي الناخل فوق",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "وما",
+              "start": "04:02.260",
+              "end": "04:03.660",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "عند",
+              "start": "04:03.660",
+              "end": "04:04.560",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "أمره",
+              "start": "04:04.560",
+              "end": "04:05.780",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وآه",
+              "start": "04:05.780",
+              "end": "04:07.320",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "فوقي",
+              "start": "04:07.320",
+              "end": "04:08.780",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الناخل",
+              "start": "04:08.780",
+              "end": "04:09.920",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "فوقي",
+              "start": "04:09.920",
+              "end": "04:12.000",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "الناخل",
+              "start": "04:12.000",
+              "end": "04:14.620",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "فوق",
+              "start": "04:14.620",
+              "end": "04:16.440",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_023",
+          "start": "04:16.440",
+          "end": "04:25.520",
+          "lyrics_arabic": "مدري لا معتوب",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "مدري",
+              "start": "04:16.440",
+              "end": "04:17.860",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "لا",
+              "start": "04:17.860",
+              "end": "04:18.400",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "معتوب",
+              "start": "04:18.400",
+              "end": "04:25.520",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_024",
+          "start": "04:26.060",
+          "end": "04:29.800",
+          "lyrics_arabic": "والله ما ريدك",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "والله",
+              "start": "04:26.060",
+              "end": "04:27.100",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ما",
+              "start": "04:27.100",
+              "end": "04:27.580",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "ريدك",
+              "start": "04:27.580",
+              "end": "04:29.800",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        },
+        {
+          "line_id": "line_025",
+          "start": "04:29.800",
+          "end": "04:34.340",
+          "lyrics_arabic": "بالي نبال وآه",
+          "dialect_normalized_arabic": "",
+          "phonetic_notes": "",
+          "performance": {
+            "vocal_texture": "",
+            "energy": "",
+            "ornaments": []
+          },
+          "words": [
+            {
+              "word": "بالي",
+              "start": "04:29.800",
+              "end": "04:31.640",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "نبال",
+              "start": "04:31.640",
+              "end": "04:32.780",
+              "beat": null,
+              "syllables": []
+            },
+            {
+              "word": "وآه",
+              "start": "04:32.780",
+              "end": "04:34.340",
+              "beat": null,
+              "syllables": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_015",
+      "tag": "[Untranscribed]",
+      "start": "04:34.340",
+      "end": "04:39.069",
+      "metadata": {
+        "bpm": null,
+        "rhythm": "",
+        "maqam_or_key": "",
+        "poetic_meter": "",
+        "performance_directives": []
+      },
+      "lines": []
+    }
+  ],
+  "notes": {
+    "step_1_structural_prosodic_segmentation": "Break the track into explicit sections such as [Intro], [Mawal], [المذهب], [الكوبليه], [Chorus], and [Instrumental]. Add bpm, rhythm, maqam/key, and poetic meter for each section.",
+    "step_2_time_aligned_formatting": "Replace placeholder times with exact MM:SS.ms start/end timestamps at section, line, and word level.",
+    "step_3_phonetic_dialect_normalization": "Keep lyric text in Arabic script. Use Iraqi dialect mappings such as گ or چ only when they match the sung pronunciation.",
+    "step_4_vocal_performance_directives": "Annotate non-lyrical vocal traits such as [Mawal], [Tahrir], [Ad-lib], breath, vocal texture, and energy shifts.",
+    "step_5_grid_validation_daw_export": "After timing is complete, export markers_with_lines.mid or a CSV cue sheet synced to bpm/ticks_per_beat and validate in a DAW.",
+    "audio_alignment": "Offline Whisper draft from the recording. Word and line timings are model estimates; unclear words are flagged, and untranscribed gaps may contain music or missed vocals. Dialect, section labels, full coverage, and beat grid have not been verified."
+  },
+  "daw_export": {
+    "markers_csv_file": "Foug Al Nakhal - Nazem Al Ghazali - 002.mp3.markers.csv",
+    "markers_midi_file": "Foug Al Nakhal - Nazem Al Ghazali - 002.mp3.markers_with_lines.mid",
+    "validation_status": "not_started"
+  }
+}

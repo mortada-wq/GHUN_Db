@@ -1,0 +1,31 @@
+{
+  "caption": "1970s Iraqi Tarab / Basta / Hilli-Euphrates Folk-Pop in Maqam Bayati with microtonal Arabic intonation. Driven by a hacha percussion groove at 95 BPM. Features Large Violin section (Kamanjat), Qanun, Accordion, and Nay. Sung by a heavy, resonant baritone/tenor with distinct husky warmth (baha) and deep chest in gilit baghdadi hilla Iraqi Arabic with tahrir_hilli ornamentation, conveying deep shajan (sorrow/melancholy), haneen (intense longing).",
+  "bpm": 95,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 600,
+  "title_ar": "تناشدني عليك الناس",
+  "artist_ar": "سعدي الحلي",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1970s Iraqi Tarab / Basta / Hilli-Euphrates Folk-Pop in Maqam Bayati with microtonal Arabic intonation. Driven by a hacha percussion groove at 95 BPM. Features Large Violin section (Kamanjat), Qanun, Accordion, and Nay. Sung by a heavy, resonant baritone/tenor with distinct husky warmth (baha) and deep chest in gilit baghdadi hilla Iraqi Arabic with tahrir_hilli ornamentation, conveying deep shajan (sorrow/melancholy), haneen (intense longing).",
+      "lyrics": "[Intro]\n\n[Verse 1 - Strings sustain underlying drones, Deliver with deep chest resonance and Hilli]\nتِناشِدْنِي عَلِيكْ النَّاسْ\nوَاْتْحَيَّرْ شَجَاوِبْهَا\n\n[Pre-Chorus - Violins swell in volume, matching the vocal]\nكُلْ فِتْنَةِ اْلِّي مَا تِنْقَاسْ\nيِالْمِنِّي عَجَايِبْهَا\n\n[Chorus - Full orchestra unison, Full-throated]\nلَفْتَاتِ الْغَزَالِ\nوِعْيُونِ الْفُرَاتِ\nوِشْفَافَكْ الْوَرْدِيَّة\nوَالْفِتْنَةِ اْلِّي مَا تِنْقَاسْ",
+      "vocal_language": "ar",
+      "bpm": 95,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "audio_path": "157.wav",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Nahawand Bayati Rast in Classical form with Wahda rhythm featuring Qanun, Oud, Riqq, Violin, Takht Ensemble. Mood: Urban nostalgia, Layered echoes, Historical depth, City soul, Reverberant beauty. Authentic microtonal Arabic quarter-tone intonation. Urban Baghdad Echoes — music that captures the reverberant layers of Baghdad's urban musical identity. The echoes of 1940s radio stations, 1960s orchestras, and 1970s Golden Age recordings all layer into a complex portrait of a city whose soul was built in music. Modulating maqam progression: maqām nahāwand (مقام نَهاوَند) -> maqām bayyāt (مقام بَيّات) -> maqām rāst (مقام راست). Microtonal quarter-tone inflections on segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "baghdad, urban, echoes, layered, historical, golden-age, nahawand, bayati, rast, city-soul, reverberant, variant-order-preserved, modern-elements, urban-baghdad-sonic-portrait-echoes, baghdad-urban-historical-landscape, iqa-wahda, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-modulation, maqam-nahawand, maqam-bayyat, maqam-rast, instrumental",
+  "lyrics": "[Instrumental]",
+  "keyscale": "Modulating: maqām nahāwand -> maqām bayyāt -> maqām rāst",
+  "duration": 30.0,
+  "maqam": "Nahawand Bayati Rast",
+  "diarmaqar_ids": [
+    "maqam_nahawand",
+    "maqam_bayyat",
+    "maqam_rast"
+  ]
+}

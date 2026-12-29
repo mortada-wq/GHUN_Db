@@ -1,0 +1,1162 @@
+{
+  "maqam": {
+    "id": "38",
+    "idName": "maqam_suzdal",
+    "displayName": "maqām sūzdal",
+    "version": "2026-08-10T22:18:27.254Z",
+    "isBaseForm": true,
+    "formType": "base",
+    "displayNameAr": "مقام سوزدَل"
+  },
+  "family": {
+    "idName": "suzdal",
+    "displayName": "sūzdal",
+    "displayNameAr": "سوزدَل"
+  },
+  "tonic": {
+    "idName": "ushayran",
+    "displayName": "ʿushayrān",
+    "displayNameAr": "عُشَيران"
+  },
+  "stats": {
+    "numberOfTranspositions": 0,
+    "numberOfPitchClasses": 11,
+    "numberOfMaqamModulations": 4,
+    "numberOfAjnasModulations": 8
+  },
+  "characteristics": {
+    "isOctaveRepeating": false,
+    "hasAsymmetricDescending": false,
+    "hasSuyur": true
+  },
+  "availableTranspositions": [],
+  "availableOctaveRenderings": [
+    {
+      "idName": "maqam_suzdal_al_husayni",
+      "displayName": "maqām sūzdal al-ḥusaynī",
+      "displayNameAr": "مقام سوزدَل الحُسَيني",
+      "formType": "octaveRendering",
+      "tonic": {
+        "idName": "husayni",
+        "displayName": "ḥusaynī",
+        "displayNameAr": "حُسَيني"
+      }
+    }
+  ],
+  "comments": {
+    "english": "This maqām's data is compiled from al-Shawwā (1946:27) and al-Ḥilū (1961:99). The two sources agree on the scale in both directions up to a comma-level difference at the fifth degree: nīm būselīk derives from al-Shawwā, while al-Ḥilū's note names give būselīk, a whole tone above dūgāh, his 24-tone gamut having no comma degrees. al-Ḥilū extends the maqām over two full octaves, ʿushayrān to jawāb ḥusaynī, every upper degree mirroring its lower counterpart, and prints the qarār as ʿushayrān al-ḥusaynī (1961:99). In the descent he adds a single approach note: \"in the descent it follows the very method of the ascent, with no difference between them except that it touches the degree qarār al-ḥiṣār before the repose on ʿushayrān al-ḥusaynī, the resting place of the maqām\" (1961:99). On the maqām's character he writes: \"it rests on presenting the jins ḥiṣār on the degree dūgāh, and the jins ḥijāz on the degree ḥusaynī; and the presentation of these two ajnās, that is [ḥijāz on ḥusaynī and ḥiṣār on dūgāh], serves only to distinguish this maqām from its look-alike, maqām shahnāz transposed onto ʿushayrān al-ḥusaynī\" (1961:99; the square brackets are printed in the original).",
+    "arabic": "جُمعت بيانات هذا المقام من الشوا (1946: 27) والحلو (1961: 99). يتفق المصدران على السلّم في الاتجاهين عدا فرق كوما في الدرجة الخامسة: نيم بوسليك مصدرها الشوا، بينما تعطي اسماء الدرجات عند الحلو بوسليك على بعد طنيني كامل فوق الدوكاه، اذ لا يحمل سلّمه ذو الاربعة والعشرين صوتاً درجات الكوما. يمد الحلو المقام على ديوانين كاملين من العشيران الى جواب الحسيني، كل درجة عليا مرآة نظيرتها السفلى، ويطبع القرار باسم عشيران الحسيني (1961: 99). يضيف في الهبوط درجة اقتراب واحدة: «في الهبوط يتبع ذات طريقة الصعود ولا فرق بينهما غير انه يلمس درجة قرار الحصار قبل الاستقرار على عشيران الحسيني مستقر المقام» (1961: 99). عن شخصية المقام يكتب: «تقوم على اظهار جنس الحصار على درجة الدوكاه . وجنس الحجاز على درجة الحسيني . وما اظهار هذين الجنسين أي [ الحجاز على الحسيني ـ والحصار على الدوكاه ] الا لتميز هذا المقام عن شبيهه مقام الشاهناز المصوّر على عشيران الحسيني» (1961: 99؛ الاقواس المربعة مطبوعة في الاصل)."
+  },
+  "sources": [
+    {
+      "sourceId": "alshawwa_1946",
+      "page": "27"
+    },
+    {
+      "sourceId": "alhilu_1961",
+      "page": "99"
+    },
+    {
+      "sourceId": "abbas_1986",
+      "page": "65/83"
+    }
+  ],
+  "pitchData": {
+    "ascending": [
+      {
+        "pitchClassIndex": 18,
+        "octave": 0,
+        "scaleDegree": "I",
+        "noteName": "ushayran",
+        "noteNameDisplay": "ʿushayrān",
+        "noteNameDisplayAr": "عُشَيران",
+        "englishName": "A2",
+        "solfege": "La2",
+        "abjadName": "",
+        "fraction": "27/32",
+        "cents": -294.13499740383776,
+        "decimalRatio": 0.84375,
+        "stringLength": 11851.851851851852,
+        "frequency": 109.99968750000001,
+        "fretDivision": "-1851.852",
+        "midiNoteDecimal": 44.99995081714465,
+        "midiNotePlusCentsDeviation": "45 -0.0",
+        "centsDeviation": -0.0049182855351847165,
+        "ipnReferenceNoteName": "A"
+      },
+      {
+        "pitchClassIndex": 20,
+        "octave": 0,
+        "scaleDegree": "II",
+        "noteName": "ajam_ushayran",
+        "noteNameDisplay": "ʿajam ʿushayrān",
+        "noteNameDisplayAr": "عَجَم عُشَيران",
+        "englishName": "Bb2",
+        "solfege": "Sib2",
+        "abjadName": "",
+        "fraction": "883/980",
+        "cents": -180.4419736249254,
+        "decimalRatio": 0.9010204081632653,
+        "stringLength": 11098.527746319365,
+        "frequency": 117.46603061224491,
+        "fretDivision": "-1098.528",
+        "midiNoteDecimal": 46.136881054933774,
+        "midiNotePlusCentsDeviation": "46 +13.7",
+        "centsDeviation": 13.688105493377188,
+        "ipnReferenceNoteName": "Bb"
+      },
+      {
+        "pitchClassIndex": 2,
+        "octave": 1,
+        "scaleDegree": "III",
+        "noteName": "zirguleh",
+        "noteNameDisplay": "zīrgūleh",
+        "noteNameDisplayAr": "زيركولِه",
+        "englishName": "C#3",
+        "solfege": "Do#3",
+        "abjadName": "",
+        "fraction": "16/15",
+        "cents": 111.73128526977774,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": 9375,
+        "frequency": 139.06133333333332,
+        "fretDivision": "625.000",
+        "midiNoteDecimal": 49.058613643880804,
+        "midiNotePlusCentsDeviation": "49 +5.9",
+        "centsDeviation": 5.861364388080332,
+        "ipnReferenceNoteName": "C#"
+      },
+      {
+        "pitchClassIndex": 4,
+        "octave": 1,
+        "scaleDegree": "IV",
+        "noteName": "dugah",
+        "noteNameDisplay": "dūgāh",
+        "noteNameDisplayAr": "دوكاه",
+        "englishName": "D3",
+        "solfege": "Re3",
+        "abjadName": "",
+        "fraction": "9/8",
+        "cents": 203.91000173077484,
+        "decimalRatio": 1.125,
+        "stringLength": 8888.888888888889,
+        "frequency": 146.66625,
+        "fretDivision": "1111.111",
+        "midiNoteDecimal": 49.98040080849078,
+        "midiNotePlusCentsDeviation": "50 -2.0",
+        "centsDeviation": -1.9599191509220146,
+        "ipnReferenceNoteName": "D"
+      },
+      {
+        "pitchClassIndex": 8,
+        "octave": 1,
+        "scaleDegree": "V",
+        "noteName": "nim_buselik",
+        "noteNameDisplay": "nīm būselīk",
+        "noteNameDisplayAr": "نيم بوسِليك",
+        "englishName": "E-3",
+        "solfege": "Mi-3",
+        "abjadName": "",
+        "fraction": "5/4",
+        "cents": 386.3137138648348,
+        "decimalRatio": 1.25,
+        "stringLength": 8000,
+        "frequency": 162.9625,
+        "fretDivision": "2000.000",
+        "midiNoteDecimal": 51.80443792983138,
+        "midiNotePlusCentsDeviation": "52 -19.6",
+        "centsDeviation": -19.55620701686202,
+        "ipnReferenceNoteName": "E"
+      },
+      {
+        "pitchClassIndex": 10,
+        "octave": 1,
+        "scaleDegree": "VI",
+        "noteName": "chahargah",
+        "noteNameDisplay": "chahārgāh",
+        "noteNameDisplayAr": "جَهاركاه",
+        "englishName": "F3",
+        "solfege": "Fa3",
+        "abjadName": "",
+        "fraction": "4/3",
+        "cents": 498.0449991346125,
+        "decimalRatio": 1.3333333333333333,
+        "stringLength": 7500,
+        "frequency": 173.82666666666665,
+        "fretDivision": "2500.000",
+        "midiNoteDecimal": 52.92175078252916,
+        "midiNotePlusCentsDeviation": "53 -7.8",
+        "centsDeviation": -7.824921747084253,
+        "ipnReferenceNoteName": "F"
+      },
+      {
+        "pitchClassIndex": 16,
+        "octave": 1,
+        "scaleDegree": "VII",
+        "noteName": "hisar",
+        "noteNameDisplay": "ḥiṣār",
+        "noteNameDisplayAr": "حِصار",
+        "englishName": "G#3",
+        "solfege": "Sol#3",
+        "abjadName": "",
+        "fraction": "189/118",
+        "cents": 815.5192498310777,
+        "decimalRatio": 1.6016949152542372,
+        "stringLength": 6243.386243386243,
+        "frequency": 208.8129661016949,
+        "fretDivision": "3756.614",
+        "midiNoteDecimal": 56.09649328949381,
+        "midiNotePlusCentsDeviation": "56 +9.6",
+        "centsDeviation": 9.649328949380577,
+        "ipnReferenceNoteName": "G#"
+      },
+      {
+        "pitchClassIndex": 18,
+        "octave": 1,
+        "scaleDegree": "VIII",
+        "noteName": "husayni",
+        "noteNameDisplay": "ḥusaynī",
+        "noteNameDisplayAr": "حُسَيني",
+        "englishName": "A3",
+        "solfege": "La3",
+        "abjadName": "",
+        "fraction": "27/16",
+        "cents": 905.8650025961623,
+        "decimalRatio": 1.6875,
+        "stringLength": 5925.925925925926,
+        "frequency": 219.99937500000001,
+        "fretDivision": "4074.074",
+        "midiNoteDecimal": 56.99995081714465,
+        "midiNotePlusCentsDeviation": "57 -0.0",
+        "centsDeviation": -0.004918285534800304,
+        "ipnReferenceNoteName": "A"
+      },
+      {
+        "pitchClassIndex": 20,
+        "octave": 1,
+        "scaleDegree": "IX",
+        "noteName": "ajam",
+        "noteNameDisplay": "ʿajam",
+        "noteNameDisplayAr": "عَجَم",
+        "englishName": "Bb3",
+        "solfege": "Sib3",
+        "abjadName": "",
+        "fraction": "883/490",
+        "cents": 1019.5580263750745,
+        "decimalRatio": 1.8020408163265307,
+        "stringLength": 5549.263873159683,
+        "frequency": 234.93206122448981,
+        "fretDivision": "4450.736",
+        "midiNoteDecimal": 58.136881054933774,
+        "midiNotePlusCentsDeviation": "58 +13.7",
+        "centsDeviation": 13.688105493377188,
+        "ipnReferenceNoteName": "Bb"
+      },
+      {
+        "pitchClassIndex": 2,
+        "octave": 2,
+        "scaleDegree": "X",
+        "noteName": "shahnaz",
+        "noteNameDisplay": "shahnāz",
+        "noteNameDisplayAr": "شَهناز",
+        "englishName": "C#4",
+        "solfege": "Do#4",
+        "abjadName": "",
+        "fraction": "32/15",
+        "cents": 1311.7312852697778,
+        "decimalRatio": 2.1333333333333333,
+        "stringLength": 4687.5,
+        "frequency": 278.12266666666665,
+        "fretDivision": "5312.500",
+        "midiNoteDecimal": 61.058613643880804,
+        "midiNotePlusCentsDeviation": "61 +5.9",
+        "centsDeviation": 5.861364388080716,
+        "ipnReferenceNoteName": "C#"
+      },
+      {
+        "pitchClassIndex": 4,
+        "octave": 2,
+        "scaleDegree": "XI",
+        "noteName": "muhayyar",
+        "noteNameDisplay": "muḥayyar",
+        "noteNameDisplayAr": "مُحَيَّر",
+        "englishName": "D4",
+        "solfege": "Re4",
+        "abjadName": "",
+        "fraction": "9/4",
+        "cents": 1403.9100017307749,
+        "decimalRatio": 2.25,
+        "stringLength": 4444.444444444444,
+        "frequency": 293.3325,
+        "fretDivision": "5555.556",
+        "midiNoteDecimal": 61.98040080849078,
+        "midiNotePlusCentsDeviation": "62 -2.0",
+        "centsDeviation": -1.9599191509222071,
+        "ipnReferenceNoteName": "D"
+      }
+    ],
+    "descending": [
+      {
+        "pitchClassIndex": 4,
+        "octave": 2,
+        "scaleDegree": "XI",
+        "noteName": "muhayyar",
+        "noteNameDisplay": "muḥayyar",
+        "noteNameDisplayAr": "مُحَيَّر",
+        "englishName": "D4",
+        "solfege": "Re4",
+        "abjadName": "",
+        "fraction": "9/4",
+        "cents": 1403.9100017307749,
+        "decimalRatio": 2.25,
+        "stringLength": 4444.444444444444,
+        "frequency": 293.3325,
+        "fretDivision": "5555.556",
+        "midiNoteDecimal": 61.98040080849078,
+        "midiNotePlusCentsDeviation": "62 -2.0",
+        "centsDeviation": -1.9599191509222071,
+        "ipnReferenceNoteName": "D"
+      },
+      {
+        "pitchClassIndex": 2,
+        "octave": 2,
+        "scaleDegree": "X",
+        "noteName": "shahnaz",
+        "noteNameDisplay": "shahnāz",
+        "noteNameDisplayAr": "شَهناز",
+        "englishName": "C#4",
+        "solfege": "Do#4",
+        "abjadName": "",
+        "fraction": "32/15",
+        "cents": 1311.7312852697778,
+        "decimalRatio": 2.1333333333333333,
+        "stringLength": 4687.5,
+        "frequency": 278.12266666666665,
+        "fretDivision": "5312.500",
+        "midiNoteDecimal": 61.058613643880804,
+        "midiNotePlusCentsDeviation": "61 +5.9",
+        "centsDeviation": 5.861364388080716,
+        "ipnReferenceNoteName": "C#"
+      },
+      {
+        "pitchClassIndex": 20,
+        "octave": 1,
+        "scaleDegree": "IX",
+        "noteName": "ajam",
+        "noteNameDisplay": "ʿajam",
+        "noteNameDisplayAr": "عَجَم",
+        "englishName": "Bb3",
+        "solfege": "Sib3",
+        "abjadName": "",
+        "fraction": "883/490",
+        "cents": 1019.5580263750745,
+        "decimalRatio": 1.8020408163265307,
+        "stringLength": 5549.263873159683,
+        "frequency": 234.93206122448981,
+        "fretDivision": "4450.736",
+        "midiNoteDecimal": 58.136881054933774,
+        "midiNotePlusCentsDeviation": "58 +13.7",
+        "centsDeviation": 13.688105493377188,
+        "ipnReferenceNoteName": "Bb"
+      },
+      {
+        "pitchClassIndex": 18,
+        "octave": 1,
+        "scaleDegree": "VIII",
+        "noteName": "husayni",
+        "noteNameDisplay": "ḥusaynī",
+        "noteNameDisplayAr": "حُسَيني",
+        "englishName": "A3",
+        "solfege": "La3",
+        "abjadName": "",
+        "fraction": "27/16",
+        "cents": 905.8650025961623,
+        "decimalRatio": 1.6875,
+        "stringLength": 5925.925925925926,
+        "frequency": 219.99937500000001,
+        "fretDivision": "4074.074",
+        "midiNoteDecimal": 56.99995081714465,
+        "midiNotePlusCentsDeviation": "57 -0.0",
+        "centsDeviation": -0.004918285534800304,
+        "ipnReferenceNoteName": "A"
+      },
+      {
+        "pitchClassIndex": 16,
+        "octave": 1,
+        "scaleDegree": "VII",
+        "noteName": "hisar",
+        "noteNameDisplay": "ḥiṣār",
+        "noteNameDisplayAr": "حِصار",
+        "englishName": "G#3",
+        "solfege": "Sol#3",
+        "abjadName": "",
+        "fraction": "189/118",
+        "cents": 815.5192498310777,
+        "decimalRatio": 1.6016949152542372,
+        "stringLength": 6243.386243386243,
+        "frequency": 208.8129661016949,
+        "fretDivision": "3756.614",
+        "midiNoteDecimal": 56.09649328949381,
+        "midiNotePlusCentsDeviation": "56 +9.6",
+        "centsDeviation": 9.649328949380577,
+        "ipnReferenceNoteName": "G#"
+      },
+      {
+        "pitchClassIndex": 10,
+        "octave": 1,
+        "scaleDegree": "VI",
+        "noteName": "chahargah",
+        "noteNameDisplay": "chahārgāh",
+        "noteNameDisplayAr": "جَهاركاه",
+        "englishName": "F3",
+        "solfege": "Fa3",
+        "abjadName": "",
+        "fraction": "4/3",
+        "cents": 498.0449991346125,
+        "decimalRatio": 1.3333333333333333,
+        "stringLength": 7500,
+        "frequency": 173.82666666666665,
+        "fretDivision": "2500.000",
+        "midiNoteDecimal": 52.92175078252916,
+        "midiNotePlusCentsDeviation": "53 -7.8",
+        "centsDeviation": -7.824921747084253,
+        "ipnReferenceNoteName": "F"
+      },
+      {
+        "pitchClassIndex": 8,
+        "octave": 1,
+        "scaleDegree": "V",
+        "noteName": "nim_buselik",
+        "noteNameDisplay": "nīm būselīk",
+        "noteNameDisplayAr": "نيم بوسِليك",
+        "englishName": "E-3",
+        "solfege": "Mi-3",
+        "abjadName": "",
+        "fraction": "5/4",
+        "cents": 386.3137138648348,
+        "decimalRatio": 1.25,
+        "stringLength": 8000,
+        "frequency": 162.9625,
+        "fretDivision": "2000.000",
+        "midiNoteDecimal": 51.80443792983138,
+        "midiNotePlusCentsDeviation": "52 -19.6",
+        "centsDeviation": -19.55620701686202,
+        "ipnReferenceNoteName": "E"
+      },
+      {
+        "pitchClassIndex": 4,
+        "octave": 1,
+        "scaleDegree": "IV",
+        "noteName": "dugah",
+        "noteNameDisplay": "dūgāh",
+        "noteNameDisplayAr": "دوكاه",
+        "englishName": "D3",
+        "solfege": "Re3",
+        "abjadName": "",
+        "fraction": "9/8",
+        "cents": 203.91000173077484,
+        "decimalRatio": 1.125,
+        "stringLength": 8888.888888888889,
+        "frequency": 146.66625,
+        "fretDivision": "1111.111",
+        "midiNoteDecimal": 49.98040080849078,
+        "midiNotePlusCentsDeviation": "50 -2.0",
+        "centsDeviation": -1.9599191509220146,
+        "ipnReferenceNoteName": "D"
+      },
+      {
+        "pitchClassIndex": 2,
+        "octave": 1,
+        "scaleDegree": "III",
+        "noteName": "zirguleh",
+        "noteNameDisplay": "zīrgūleh",
+        "noteNameDisplayAr": "زيركولِه",
+        "englishName": "C#3",
+        "solfege": "Do#3",
+        "abjadName": "",
+        "fraction": "16/15",
+        "cents": 111.73128526977774,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": 9375,
+        "frequency": 139.06133333333332,
+        "fretDivision": "625.000",
+        "midiNoteDecimal": 49.058613643880804,
+        "midiNotePlusCentsDeviation": "49 +5.9",
+        "centsDeviation": 5.861364388080332,
+        "ipnReferenceNoteName": "C#"
+      },
+      {
+        "pitchClassIndex": 20,
+        "octave": 0,
+        "scaleDegree": "II",
+        "noteName": "ajam_ushayran",
+        "noteNameDisplay": "ʿajam ʿushayrān",
+        "noteNameDisplayAr": "عَجَم عُشَيران",
+        "englishName": "Bb2",
+        "solfege": "Sib2",
+        "abjadName": "",
+        "fraction": "883/980",
+        "cents": -180.4419736249254,
+        "decimalRatio": 0.9010204081632653,
+        "stringLength": 11098.527746319365,
+        "frequency": 117.46603061224491,
+        "fretDivision": "-1098.528",
+        "midiNoteDecimal": 46.136881054933774,
+        "midiNotePlusCentsDeviation": "46 +13.7",
+        "centsDeviation": 13.688105493377188,
+        "ipnReferenceNoteName": "Bb"
+      },
+      {
+        "pitchClassIndex": 18,
+        "octave": 0,
+        "scaleDegree": "I",
+        "noteName": "ushayran",
+        "noteNameDisplay": "ʿushayrān",
+        "noteNameDisplayAr": "عُشَيران",
+        "englishName": "A2",
+        "solfege": "La2",
+        "abjadName": "",
+        "fraction": "27/32",
+        "cents": -294.13499740383776,
+        "decimalRatio": 0.84375,
+        "stringLength": 11851.851851851852,
+        "frequency": 109.99968750000001,
+        "fretDivision": "-1851.852",
+        "midiNoteDecimal": 44.99995081714465,
+        "midiNotePlusCentsDeviation": "45 -0.0",
+        "centsDeviation": -0.0049182855351847165,
+        "ipnReferenceNoteName": "A"
+      }
+    ]
+  },
+  "intervals": {
+    "ascending": [
+      {
+        "fraction": "7064/6615",
+        "cents": 113.69302377891236,
+        "decimalRatio": 1.0678760393046107,
+        "stringLength": -753.324105532487,
+        "fretDivision": 753.3240000000001
+      },
+      {
+        "fraction": "3136/2649",
+        "cents": 292.17325889470317,
+        "decimalRatio": 1.183842959607399,
+        "stringLength": -1723.5277463193652,
+        "fretDivision": 1723.528
+      },
+      {
+        "fraction": "135/128",
+        "cents": 92.1787164609971,
+        "decimalRatio": 1.0546875,
+        "stringLength": -486.1111111111113,
+        "fretDivision": 486.1110000000001
+      },
+      {
+        "fraction": "10/9",
+        "cents": 182.40371213406,
+        "decimalRatio": 1.1111111111111112,
+        "stringLength": -888.8888888888887,
+        "fretDivision": 888.8889999999999
+      },
+      {
+        "fraction": "16/15",
+        "cents": 111.73128526977769,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": -500,
+        "fretDivision": 500
+      },
+      {
+        "fraction": "567/472",
+        "cents": 317.47425069646516,
+        "decimalRatio": 1.201271186440678,
+        "stringLength": -1256.6137566137568,
+        "fretDivision": 1256.614
+      },
+      {
+        "fraction": "59/56",
+        "cents": 90.34575276508463,
+        "decimalRatio": 1.0535714285714286,
+        "stringLength": -317.4603174603171,
+        "fretDivision": 317.46000000000004
+      },
+      {
+        "fraction": "7064/6615",
+        "cents": 113.69302377891222,
+        "decimalRatio": 1.0678760393046107,
+        "stringLength": -376.6620527662435,
+        "fretDivision": 376.6619999999998
+      },
+      {
+        "fraction": "3136/2649",
+        "cents": 292.1732588947033,
+        "decimalRatio": 1.183842959607399,
+        "stringLength": -861.7638731596826,
+        "fretDivision": 861.7640000000001
+      },
+      {
+        "fraction": "135/128",
+        "cents": 92.17871646099707,
+        "decimalRatio": 1.0546875,
+        "stringLength": -243.05555555555566,
+        "fretDivision": 243.05599999999959
+      }
+    ],
+    "descending": [
+      {
+        "fraction": "135/128",
+        "cents": 92.17871646099707,
+        "decimalRatio": 1.0546875,
+        "stringLength": -243.05555555555566,
+        "fretDivision": 243.05599999999959
+      },
+      {
+        "fraction": "3136/2649",
+        "cents": 292.1732588947033,
+        "decimalRatio": 1.183842959607399,
+        "stringLength": -861.7638731596826,
+        "fretDivision": 861.7640000000001
+      },
+      {
+        "fraction": "7064/6615",
+        "cents": 113.69302377891222,
+        "decimalRatio": 1.0678760393046107,
+        "stringLength": -376.6620527662435,
+        "fretDivision": 376.6619999999998
+      },
+      {
+        "fraction": "59/56",
+        "cents": 90.34575276508463,
+        "decimalRatio": 1.0535714285714286,
+        "stringLength": -317.4603174603171,
+        "fretDivision": 317.46000000000004
+      },
+      {
+        "fraction": "567/472",
+        "cents": 317.47425069646516,
+        "decimalRatio": 1.201271186440678,
+        "stringLength": -1256.6137566137568,
+        "fretDivision": 1256.614
+      },
+      {
+        "fraction": "16/15",
+        "cents": 111.73128526977769,
+        "decimalRatio": 1.0666666666666667,
+        "stringLength": -500,
+        "fretDivision": 500
+      },
+      {
+        "fraction": "10/9",
+        "cents": 182.40371213406,
+        "decimalRatio": 1.1111111111111112,
+        "stringLength": -888.8888888888887,
+        "fretDivision": 888.8889999999999
+      },
+      {
+        "fraction": "135/128",
+        "cents": 92.1787164609971,
+        "decimalRatio": 1.0546875,
+        "stringLength": -486.1111111111113,
+        "fretDivision": 486.1110000000001
+      },
+      {
+        "fraction": "3136/2649",
+        "cents": 292.17325889470317,
+        "decimalRatio": 1.183842959607399,
+        "stringLength": -1723.5277463193652,
+        "fretDivision": 1723.528
+      },
+      {
+        "fraction": "7064/6615",
+        "cents": 113.69302377891236,
+        "decimalRatio": 1.0678760393046107,
+        "stringLength": -753.324105532487,
+        "fretDivision": 753.3240000000001
+      }
+    ]
+  },
+  "ajnas": {
+    "ascending": {
+      "ushayran": [
+        {
+          "id": "35",
+          "idName": "jins_suzdal",
+          "displayName": "jins sūzdal",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس سوزدَل"
+        },
+        {
+          "id": "23",
+          "idName": "jins_hijaz_kar_al_ushayran",
+          "displayName": "jins ḥijāz kār al-ʿushayrān",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز كار العُشَيران"
+        },
+        {
+          "id": "48",
+          "idName": "jins_shad_araban_al_ushayran",
+          "displayName": "jins shad ʿarabān al-ʿushayrān",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس شَد عَرَبان العُشَيران"
+        }
+      ],
+      "ajam_ushayran": [],
+      "zirguleh": [],
+      "dugah": [
+        {
+          "id": "34",
+          "idName": "jins_hisar",
+          "displayName": "jins ḥiṣār",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس حِصار"
+        }
+      ],
+      "nim_buselik": [],
+      "chahargah": [],
+      "hisar": [],
+      "husayni": [
+        {
+          "id": "35",
+          "idName": "jins_suzdal_al_husayni",
+          "displayName": "jins sūzdal al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس سوزدَل الحُسَيني"
+        },
+        {
+          "id": "23",
+          "idName": "jins_hijaz_kar_al_husayni",
+          "displayName": "jins ḥijāz kār al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز كار الحُسَيني"
+        },
+        {
+          "id": "48",
+          "idName": "jins_shad_araban_al_husayni",
+          "displayName": "jins shad ʿarabān al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس شَد عَرَبان الحُسَيني"
+        }
+      ],
+      "ajam": [],
+      "shahnaz": [],
+      "muhayyar": [
+        {
+          "id": "34",
+          "idName": "jins_hisar_al_muhayyar",
+          "displayName": "jins ḥiṣār al-muḥayyar",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس حِصار المُحَيَّر"
+        }
+      ]
+    },
+    "descending": {
+      "muhayyar": [
+        {
+          "id": "34",
+          "idName": "jins_hisar_al_muhayyar",
+          "displayName": "jins ḥiṣār al-muḥayyar",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس حِصار المُحَيَّر"
+        }
+      ],
+      "shahnaz": [],
+      "ajam": [],
+      "husayni": [
+        {
+          "id": "35",
+          "idName": "jins_suzdal_al_husayni",
+          "displayName": "jins sūzdal al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "octaveRendering",
+          "displayNameAr": "جنس سوزدَل الحُسَيني"
+        },
+        {
+          "id": "23",
+          "idName": "jins_hijaz_kar_al_husayni",
+          "displayName": "jins ḥijāz kār al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز كار الحُسَيني"
+        },
+        {
+          "id": "48",
+          "idName": "jins_shad_araban_al_husayni",
+          "displayName": "jins shad ʿarabān al-ḥusaynī",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس شَد عَرَبان الحُسَيني"
+        }
+      ],
+      "hisar": [],
+      "chahargah": [],
+      "nim_buselik": [],
+      "dugah": [
+        {
+          "id": "34",
+          "idName": "jins_hisar",
+          "displayName": "jins ḥiṣār",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس حِصار"
+        }
+      ],
+      "zirguleh": [],
+      "ajam_ushayran": [],
+      "ushayran": [
+        {
+          "id": "35",
+          "idName": "jins_suzdal",
+          "displayName": "jins sūzdal",
+          "isBaseForm": true,
+          "formType": "base",
+          "displayNameAr": "جنس سوزدَل"
+        },
+        {
+          "id": "23",
+          "idName": "jins_hijaz_kar_al_ushayran",
+          "displayName": "jins ḥijāz kār al-ʿushayrān",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس حِجاز كار العُشَيران"
+        },
+        {
+          "id": "48",
+          "idName": "jins_shad_araban_al_ushayran",
+          "displayName": "jins shad ʿarabān al-ʿushayrān",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس شَد عَرَبان العُشَيران"
+        }
+      ]
+    }
+  },
+  "primaryJins": [
+    {
+      "noteName": "ushayran",
+      "noteNameDisplay": "ʿushayrān",
+      "noteNameDisplayAr": "عُشَيران",
+      "maqamDegree": "I",
+      "jinsStatus": "matched",
+      "jinsId": "35",
+      "jinsIdName": "jins_suzdal",
+      "jinsDisplayName": "jins sūzdal",
+      "jinsIsBaseForm": true,
+      "jinsFormType": "base",
+      "jinsDisplayNameAr": "جنس سوزدَل"
+    }
+  ],
+  "primaryJinsDescending": [
+    {
+      "noteName": "ushayran",
+      "noteNameDisplay": "ʿushayrān",
+      "noteNameDisplayAr": "عُشَيران",
+      "maqamDegree": "I",
+      "jinsStatus": "matched",
+      "jinsId": "35",
+      "jinsIdName": "jins_suzdal",
+      "jinsDisplayName": "jins sūzdal",
+      "jinsIsBaseForm": true,
+      "jinsFormType": "base",
+      "jinsDisplayNameAr": "جنس سوزدَل"
+    }
+  ],
+  "secondaryJins": [
+    {
+      "noteName": "dugah",
+      "noteNameDisplay": "dūgāh",
+      "noteNameDisplayAr": "دوكاه",
+      "maqamDegree": "IV",
+      "jinsStatus": "matched",
+      "jinsId": "34",
+      "jinsIdName": "jins_hisar",
+      "jinsDisplayName": "jins ḥiṣār",
+      "jinsIsBaseForm": true,
+      "jinsFormType": "base",
+      "jinsDisplayNameAr": "جنس حِصار"
+    }
+  ],
+  "secondaryJinsDescending": [
+    {
+      "noteName": "dugah",
+      "noteNameDisplay": "dūgāh",
+      "noteNameDisplayAr": "دوكاه",
+      "maqamDegree": "IV",
+      "jinsStatus": "matched",
+      "jinsId": "34",
+      "jinsIdName": "jins_hisar",
+      "jinsDisplayName": "jins ḥiṣār",
+      "jinsIsBaseForm": true,
+      "jinsFormType": "base",
+      "jinsDisplayNameAr": "جنس حِصار"
+    }
+  ],
+  "tertiaryJins": [
+    {
+      "noteName": "husayni",
+      "noteNameDisplay": "ḥusaynī",
+      "noteNameDisplayAr": "حُسَيني",
+      "maqamDegree": "VIII",
+      "jinsStatus": "matched",
+      "jinsId": "35",
+      "jinsIdName": "jins_suzdal_al_husayni",
+      "jinsDisplayName": "jins sūzdal al-ḥusaynī",
+      "jinsIsBaseForm": false,
+      "jinsFormType": "octaveRendering",
+      "jinsDisplayNameAr": "جنس سوزدَل الحُسَيني"
+    }
+  ],
+  "tertiaryJinsDescending": [
+    {
+      "noteName": "husayni",
+      "noteNameDisplay": "ḥusaynī",
+      "noteNameDisplayAr": "حُسَيني",
+      "maqamDegree": "VIII",
+      "jinsStatus": "matched",
+      "jinsId": "35",
+      "jinsIdName": "jins_suzdal_al_husayni",
+      "jinsDisplayName": "jins sūzdal al-ḥusaynī",
+      "jinsIsBaseForm": false,
+      "jinsFormType": "octaveRendering",
+      "jinsDisplayNameAr": "جنس سوزدَل الحُسَيني"
+    }
+  ],
+  "ghammaz": [
+    {
+      "noteName": "dugah",
+      "noteNameDisplay": "dūgāh",
+      "noteNameDisplayAr": "دوكاه",
+      "maqamDegree": "IV",
+      "intervalFromTonic": {
+        "cents": 498.04499913461257,
+        "fraction": "4/3",
+        "decimalRatio": 1.3333333333333333
+      }
+    }
+  ],
+  "suyur": [
+    {
+      "id": "sayr_alhilu_1961",
+      "creatorEnglish": "al-Ḥilū",
+      "creatorArabic": "الحلو",
+      "sourceId": "alhilu_1961",
+      "page": "99",
+      "commentsEnglish": "Method of procedure: it has been customary for the work in this maqām to begin by presenting the second ʿiqd [ḥiṣār on dūgāh], entering upon it from the degree nawā, with an occasional touch of ḥiṣār, which is the ẓahīr of nawā; then the descent to the first ʿiqd; then the gradual ascent to the fourth if possible. The descent follows the method noted above.",
+      "commentsArabic": "اجراء العمل ـ جرت العادة ان يبدأ العمل في هذا المقام باظهار العقد الثاني [ حصار على الدوكاه ] دخولاً عليه من درجة النوا مع لمس الحصار احياناً الذي هو ظهيراً للنوا . ثم النزول الى العقد الاول . ثم الصعود تدريجياً الى الرابع اذا امكن . والهبوط يتبع الطريقة المدونة اعلاه .",
+      "stops": [
+        {
+          "type": "note",
+          "value": "nawā"
+        },
+        {
+          "type": "jins",
+          "value": "34",
+          "startingNote": "dūgāh"
+        },
+        {
+          "type": "direction",
+          "value": "descending"
+        },
+        {
+          "type": "jins",
+          "value": "12",
+          "startingNote": "ʿushayrān"
+        },
+        {
+          "type": "direction",
+          "value": "ascending"
+        },
+        {
+          "type": "jins",
+          "value": "34",
+          "startingNote": "muḥayyar"
+        },
+        {
+          "type": "direction",
+          "value": "descending"
+        },
+        {
+          "type": "note",
+          "value": "qarār ḥiṣār"
+        },
+        {
+          "type": "note",
+          "value": "ʿushayrān"
+        }
+      ],
+      "version": "2026-07-26T08:03:23.791Z"
+    }
+  ],
+  "modulations": {
+    "maqamat": {
+      "firstDegree": [],
+      "thirdDegree": [
+        {
+          "id": "17",
+          "idName": "maqam_ajam_ushayran_al_zirguleh",
+          "displayName": "maqām ʿajam ʿushayrān al-zīrgūleh",
+          "tonicIdName": "zirguleh",
+          "tonicDisplayName": "zīrgūleh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام عَجَم عُشَيران الزيركولِه",
+          "tonicDisplayNameAr": "زيركولِه"
+        },
+        {
+          "id": "100",
+          "idName": "maqam_tarz_jadid_al_zirguleh",
+          "displayName": "maqām ṭarz jadīd al-zīrgūleh",
+          "tonicIdName": "zirguleh",
+          "tonicDisplayName": "zīrgūleh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام طَرز جَديد الزيركولِه",
+          "tonicDisplayNameAr": "زيركولِه"
+        },
+        {
+          "id": "137",
+          "idName": "maqam_shawq_afza_abbas_al_zirguleh",
+          "displayName": "maqām shawq afzā (ʿAbbās) al-zīrgūleh",
+          "tonicIdName": "zirguleh",
+          "tonicDisplayName": "zīrgūleh",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام شَوق أفزا (عَبّاس) الزيركولِه",
+          "tonicDisplayNameAr": "زيركولِه"
+        }
+      ],
+      "altThirdDegree": [],
+      "fourthDegree": [],
+      "fifthDegree": [
+        {
+          "id": "28",
+          "idName": "maqam_nawa_athar_alsabbagh_abbas_al_nim_buselik",
+          "displayName": "maqām nawā athar (al-Ṣabbāgh/ʿAbbās) al-nīm būselīk",
+          "tonicIdName": "nim_buselik",
+          "tonicDisplayName": "nīm būselīk",
+          "isTransposition": true,
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "مقام نوى أثَر (الصَبّاغ/عَبّاس) النيم بوسِليك",
+          "tonicDisplayNameAr": "نيم بوسِليك"
+        }
+      ],
+      "sixthDegreeAsc": [],
+      "sixthDegreeDesc": [],
+      "sixthDegreeIfNoThird": [],
+      "noteNameNisfBelowThird": ""
+    },
+    "ajnas": {
+      "firstDegree": [],
+      "thirdDegree": [
+        {
+          "id": "5",
+          "idName": "jins_ajam_ushayran_al_zirguleh",
+          "displayName": "jins ʿajam ʿushayrān al-zīrgūleh",
+          "tonicIdName": "zirguleh",
+          "tonicDisplayName": "zīrgūleh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس عَجَم عُشَيران الزيركولِه",
+          "tonicDisplayNameAr": "زيركولِه"
+        },
+        {
+          "id": "14",
+          "idName": "jins_nahawand_alsabbagh_al_zirguleh",
+          "displayName": "jins nahāwand (al-Ṣabbāgh) al-zīrgūleh",
+          "tonicIdName": "zirguleh",
+          "tonicDisplayName": "zīrgūleh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نَهاوَند (الصَبّاغ) الزيركولِه",
+          "tonicDisplayNameAr": "زيركولِه"
+        },
+        {
+          "id": "21",
+          "idName": "jins_buselik_alshawwa_al_zirguleh",
+          "displayName": "jins būselīk (al-Shawwā) al-zīrgūleh",
+          "tonicIdName": "zirguleh",
+          "tonicDisplayName": "zīrgūleh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس بوسِليك (الشوّا) الزيركولِه",
+          "tonicDisplayNameAr": "زيركولِه"
+        },
+        {
+          "id": "22",
+          "idName": "jins_buselik_alhilu_al_zirguleh",
+          "displayName": "jins būselīk (al-Ḥilū) al-zīrgūleh",
+          "tonicIdName": "zirguleh",
+          "tonicDisplayName": "zīrgūleh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس بوسِليك (الحِلو) الزيركولِه",
+          "tonicDisplayNameAr": "زيركولِه"
+        },
+        {
+          "id": "42",
+          "idName": "jins_ajam_sultani_al_zirguleh",
+          "displayName": "jins ʿajam sulṭānī al-zīrgūleh",
+          "tonicIdName": "zirguleh",
+          "tonicDisplayName": "zīrgūleh",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس عَجَم سُلطاني الزيركولِه",
+          "tonicDisplayNameAr": "زيركولِه"
+        }
+      ],
+      "altThirdDegree": [],
+      "fourthDegree": [],
+      "fifthDegree": [
+        {
+          "id": "1",
+          "idName": "jins_nikriz_alsabbagh_al_nim_buselik",
+          "displayName": "jins nikrīz (al-Ṣabbāgh) al-nīm būselīk",
+          "tonicIdName": "nim_buselik",
+          "tonicDisplayName": "nīm būselīk",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس نِكريز (الصَبّاغ) النيم بوسِليك",
+          "tonicDisplayNameAr": "نيم بوسِليك"
+        },
+        {
+          "id": "31",
+          "idName": "jins_chahargah_al_nim_buselik",
+          "displayName": "jins chahārgāh al-nīm būselīk",
+          "tonicIdName": "nim_buselik",
+          "tonicDisplayName": "nīm būselīk",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس جَهاركاه النيم بوسِليك",
+          "tonicDisplayNameAr": "نيم بوسِليك"
+        },
+        {
+          "id": "39",
+          "idName": "jins_qaf_al_nim_buselik",
+          "displayName": "jins qāf al-nīm būselīk",
+          "tonicIdName": "nim_buselik",
+          "tonicDisplayName": "nīm būselīk",
+          "isBaseForm": false,
+          "formType": "transposition",
+          "displayNameAr": "جنس قاف النيم بوسِليك",
+          "tonicDisplayNameAr": "نيم بوسِليك"
+        }
+      ],
+      "sixthDegreeAsc": [],
+      "sixthDegreeDesc": [],
+      "sixthDegreeIfNoThird": [],
+      "noteNameNisfBelowThird": ""
+    }
+  }
+}

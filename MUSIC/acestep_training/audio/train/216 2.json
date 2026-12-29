@@ -1,0 +1,86 @@
+{
+  "track_id": "216",
+  "split": "train",
+  "audio_path": "audio/train/216.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/216.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Saba",
+  "maqam_family": "Bayati_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_saba"
+  ],
+  "iqa": "Muharrer",
+  "form": "Lament",
+  "instruments": [
+    "Santur"
+  ],
+  "lead_instrument": "santur",
+  "mood": "Intense, Heavy, Grief-stricken, Tremolo",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "D maqām ṣabā",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Saba in Lament form with Muharrer rhythm featuring Santur. Mood: Intense, Heavy, Grief-stricken, Tremolo. Authentic microtonal Arabic quarter-tone intonation. Saba Lament: Santur (Fast). Santur solo lamentation in Maqam Saba at 110 BPM — intense, heavy grief with tremolo technique. Part of a three-tempo series (Ney slow / Joza mid / Santur fast). Arabic mode: maqām ṣabā (مقام صَبا), family ṣabā, tonic dūgāh. Primary jins: jins ṣabā on dūgāh (I). Ghammaz: ḥusaynī (V). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Saba in Lament form with Muharrer rhythm featuring Santur. Mood: Intense, Heavy, Grief-stricken, Tremolo. Authentic microtonal Arabic quarter-tone intonation. Saba Lament: Santur (Fast). Santur solo lamentation in Maqam Saba at 110 BPM — intense, heavy grief with tremolo technique. Part of a three-tempo series (Ney slow / Joza mid / Santur fast).",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Saba in Lament form with Muharrer rhythm featuring Santur. Mood: Intense, Heavy, Grief-stricken, Tremolo. Authentic microtonal Arabic quarter-tone intonation. Saba Lament: Santur (Fast). Santur solo lamentation in Maqam Saba at 110 BPM — intense, heavy grief with tremolo technique. Part of a three-tempo series (Ney slow / Joza mid / Santur fast). Arabic mode: maqām ṣabā (مقام صَبا), family ṣabā, tonic dūgāh. Primary jins: jins ṣabā on dūgāh (I). Ghammaz: ḥusaynī (V). Microtonal degrees: segāh (E-b3, -49.0c).",
+  "tags": "saba, santur, lamentation, fast, tremolo, intense, heavy-grief, bayati-branch, iraqi-music, solo-iraqi-maqam-lamentation-intense, iraq-classical-maqam-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-saba, instrumental",
+  "tags_list": [
+    "saba",
+    "santur",
+    "lamentation",
+    "fast",
+    "tremolo",
+    "intense",
+    "heavy-grief",
+    "bayati-branch",
+    "iraqi-music",
+    "solo-iraqi-maqam-lamentation-intense",
+    "iraq-classical-maqam-tradition",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-saba",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)"
+    ],
+    "primary_jins": [
+      "jins ṣabā on dūgāh (I)"
+    ],
+    "secondary_jins": [],
+    "ascending_cents_relative": [
+      0.0,
+      152.95,
+      294.13,
+      386.31,
+      701.96,
+      815.65,
+      996.09
+    ],
+    "descending_cents_relative": [
+      996.09,
+      815.65,
+      701.96,
+      386.31,
+      294.13,
+      152.95,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām ṣabā): neutral/quarter-tone degrees segāh (E-b3, -49.0c)",
+    "matched_diarmaqar_ids": [
+      "maqam_saba"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_saba.scl"
+    ]
+  }
+}

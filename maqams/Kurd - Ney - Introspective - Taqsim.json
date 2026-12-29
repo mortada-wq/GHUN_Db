@@ -1,0 +1,36 @@
+{
+  "maqam": "Kurd",
+  "maqam_family": "Bayati branch",
+  "maqam_description": "Maqam Kurd descends from the Bayati family but with a flatter, more Phrygian-like scale. It carries a deeply introspective, somber, and contemplative character rooted in northern Iraqi musical tradition. On the Ney, Kurd breathes with an ancient, airy quality — the flute's natural overtones amplify its spiritual character.",
+  "iqa": "Mursal (free)",
+  "iqa_description": "Free, unmetered improvisation — the performer shapes the melody without rhythmic constraint, following the emotional arc of the maqam.",
+  "instruments": [
+    "Ney (end-blown flute)"
+  ],
+  "style": "Solo Iraqi maqam improvisation (taqsim)",
+  "region": "Iraq — classical maqam tradition",
+  "mood": [
+    "Introspective",
+    "Somber",
+    "Contemplative",
+    "Earthy"
+  ],
+  "tempo_feel": "Moderate",
+  "recording_notes": "Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption": "Maqam Kurd - Ney Taqsim. A Kurd maqam performance featuring Ney. Character: introspective, somber. Recorded in solo iraqi maqam improvisation (taqsim) style. Ideal for training AI models on authentic Iraqi maqam music.",
+  "tags": [
+    "kurd",
+    "introspective",
+    "phrygian-like",
+    "northern-iraqi",
+    "ney",
+    "taqsim",
+    "improvisation",
+    "iraqi-music",
+    "maqam",
+    "training-data"
+  ],
+  "lyrics": "",
+  "training_notes": "Use this track for: Use for: kurd maqam training, ney timbre recognition, solo iraqi maqam improvisation (taqsim), free-rhythm melodic patterns.",
+  "clip_name": "Kurd - Ney - Introspective - Taqsim"
+}

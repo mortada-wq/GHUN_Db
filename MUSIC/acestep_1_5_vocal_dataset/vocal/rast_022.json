@@ -1,0 +1,21 @@
+{
+  "caption": "1960s-1980s vintage Baghdadi Classical Iraqi Maqam recital in Maqam Rast with authentic Iraqi microtonal intonation. Accompanied by traditional Chalghi Baghdadi ensemble of hammered santur, weeping bowed joza spike-fiddle, Iraqi oud, dumbuk, and riq. Features a commanding classical Iraqi Maqam male tenor-baritone vocal delivering free-rhythm tahrir exposition, soaring meyana high-register climax, and cadential taslim.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 36,
+  "maqam": "Rast",
+  "maqam_bucket": "rast",
+  "register": "fusha_maqam",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "080_Rast - Yusuf Omar - Classical Maqam - مقام الرست يوسف عمر Maqam Rast Yusuf Omar.mp3",
+  "slice_window_sec": [
+    96.0,
+    131.75
+  ],
+  "notes": "Classical Iraqi Maqam Rast tahrir opening by Yusuf Omar with sustained 'Ya', 'Ah', and 'Ya Allah' vocalizations; no poetic verse begins within this 36s excerpt."
+}

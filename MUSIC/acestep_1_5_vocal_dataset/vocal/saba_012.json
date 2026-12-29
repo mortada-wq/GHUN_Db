@@ -1,0 +1,21 @@
+{
+  "caption": "Authentic Iraqi Iraqi Tarab & Reefi vocal recording in Maqam Saba with microtonal Arabic intonation. Features traditional Iraqi acoustic ensemble (oud, qanun, santur, bowed joza, nay, darbuka, and riq) supporting an emotive Iraqi vocal rich in tahrir ornamentation and shajan.",
+  "bpm": null,
+  "keyscale": "",
+  "timesignature": "",
+  "language": "ar",
+  "is_instrumental": false,
+  "duration": 35,
+  "maqam": "Saba",
+  "maqam_bucket": "saba",
+  "register": "iraqi_ammiyya",
+  "tashkeel_validation": "PASS",
+  "harakat_coverage_pct": 100.0,
+  "tashkeel_status": "pending_human_review",
+  "source_audio": "009 - سلمان المنكوب -  ركبانية  أنكبني زماني [WgliPvo3Li8].mp3",
+  "slice_window_sec": [
+    112.5,
+    147.25
+  ],
+  "notes": "Iraqi rural/Rukbaniyya mawwal by Salman Al-Mankoub. Preserves Iraqi 'چ' in چنت and 'گ' in گلب (un-geminated ل)."
+}

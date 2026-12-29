@@ -1,0 +1,31 @@
+{
+  "caption": "1980s Iraqi Tarab / Basta Baghdadiyya in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda w nuss percussion groove at 95 BPM. Features Qanun, traditional Arabic Violins (Kamandjat) playing in unison (mudraj), Nay, Oud, and double bass. Sung by a warm, resonant, slightly nasal baritone with a deep chest foundation in gilit baghdadi Iraqi Arabic with tahrir ornamentation, conveying shajan (deep, melancholic yearning), haneen (nostalgia).",
+  "bpm": 95,
+  "keyscale": "",
+  "timesignature": "4",
+  "language": "ar",
+  "duration": 486,
+  "title_ar": "أعذرك ليش",
+  "artist_ar": "حميد منصور",
+  "lyrics_status": "verified_iraqi_tashkeel",
+  "runpod_payload": {
+    "input": {
+      "prompt": "1980s Iraqi Tarab / Basta Baghdadiyya in Maqam Bayati with microtonal Arabic intonation. Driven by a wahda w nuss percussion groove at 95 BPM. Features Qanun, traditional Arabic Violins (Kamandjat) playing in unison (mudraj), Nay, Oud, and double bass. Sung by a warm, resonant, slightly nasal baritone with a deep chest foundation in gilit baghdadi Iraqi Arabic with tahrir ornamentation, conveying shajan (deep, melancholic yearning), haneen (nostalgia).",
+      "lyrics": "[Intro]\n\n[Verse 1]\nأَعْذُرَكْ لِيشْ وَإِنْتَ الخِنْتْ لِوُعُودْ\nغَلَطْتْ وِيَّايْ وَأَدْرِي الغَلَطْ مَقْصُودْ\n\n[Pre-Chorus - Violins play sharp, rhythmic Lazimat between vocal phrases, Pleading, slightly more nasal]\nشَأَعْذُرَكْ مَرَّة مَرَّتِينْ؟\nشَضَمِّيتْ جَرْحْ جَرْحِينْ؟\n\n[Chorus - Full volume, wide vibrato on]\nأَوِيلِي شْگَدْ چِنِتْ بْهَوَاكْ مَحْسُودْ\nأَعْذُرَكْ لِيشْ وَإِنْتَ الخِنْتْ لِوُعُودْ\n\n[Verse 2 - Nay takes a brief response line, Regretful, storytelling]\nأَنَا ضَحَّيْتْلَكْ كُلْ هَايْ السِّنِينْ\nصَبَرْتْ لْخَاطِرَكْ يَا عُمْرِي صَبْرِينْ\nصَبُرْ بُعْدَكْ عَلَيَّهْ، صَبُرْ وَإِنْتَ الخِفِيَّهْ\nمِشِيتْ وِيَّاكْ وَأَدْرِي الدَّرُبْ مَسْدُودْ",
+      "vocal_language": "ar",
+      "bpm": 95,
+      "keyscale": "",
+      "timesignature": "4",
+      "duration": 150,
+      "thinking": true,
+      "use_cot_caption": false,
+      "use_cot_language": false,
+      "use_cot_metas": false,
+      "lm_temperature": 0.72,
+      "lm_cfg_scale": 2.8,
+      "inference_steps": 8,
+      "audio_format": "mp3",
+      "mp3_bitrate": "192k"
+    }
+  }
+}

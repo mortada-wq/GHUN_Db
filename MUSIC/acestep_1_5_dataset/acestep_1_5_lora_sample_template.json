@@ -1,0 +1,14 @@
+{
+  "_comment": "Example ACE-Step 1.5 LoRA training metadata record. Pair each recorded or microtonally synthesized 48kHz audio clip (using the linked .scl/.kbm tuning file) with its caption & tags.",
+  "audio_path": "audio/maqam_ajam_ajam_murassa_oud_taqsim_001.wav",
+  "caption": "Traditional Arabic instrumental music in maqām ʿajam/ʿajam muraṣṣaʿ (مقام عَجَم/عَجَم مُرَصَّع) from the bayyāt maqam family centered on tonic dūgāh (D3). Primary jins: jins bayyāt on dūgāh (I); secondary jins: jins bayyāt on dūgāh (I) (descending shifts to jins bayyāt on dūgāh (I)). Ghammaz (pivot degree): nawā (IV). Authentic microtonal Arabic intonation with neutral/quarter-tone inflections on segāh (E-b3, -49.0c). Traditional melodic progression (sayr): Begins from ḥusaynī, showing maqām ʿajam repeatedly from ʿajam to chahārgāh ascending and descending; then returns performing bayyāt from nawā to dūgāh; its qarār is dūgāh.",
+  "tags": "Arabic traditional music, Middle Eastern, maqām ʿajam/ʿajam muraṣṣaʿ, bayyāt family, tonic dūgāh (D), microtonal, quarter-tone intonation, asymmetric ascending/descending scale, jins bayyāt",
+  "lyrics": "[Instrumental]",
+  "keyscale": "D maqām ʿajam/ʿajam muraṣṣaʿ",
+  "bpm": 92,
+  "timesignature": "4/4",
+  "duration": 30.0,
+  "maqam_id": "maqam_ajam_ajam_murassa",
+  "scala_scl": "scala/maqamat_allami_2025/maqam_ajam_ajam_murassa.scl",
+  "scala_kbm": "scala/maqamat_allami_2025/maqam_ajam_ajam_murassa.kbm"
+}

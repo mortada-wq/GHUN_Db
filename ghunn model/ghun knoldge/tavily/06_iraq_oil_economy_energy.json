@@ -1,0 +1,312 @@
+{
+  "id": "06",
+  "slug": "06_iraq_oil_economy_energy",
+  "generated_at": "2026-11-19T09:10:47+00:00",
+  "queries": [
+    {
+      "query": "تاريخ النفط في العراق تأميم النفط شركة نفط العراق اقتصاد العراق كتاب pdf archive.org OR hindawi.org",
+      "raw_count": 12,
+      "kept_unique": 12
+    },
+    {
+      "query": "Iraq Petroleum Company Turkish Petroleum oil history Kirkuk Basra free book pdf site:archive.org OR site:qdl.qa",
+      "raw_count": 12,
+      "kept_unique": 12
+    },
+    {
+      "query": "Iraq oil economy development energy report open access book site:worldbank.org OR site:oapen.org OR site:doabooks.org",
+      "raw_count": 12,
+      "kept_unique": 12
+    }
+  ],
+  "results": [
+    {
+      "title": "شركة نفط العراق - ويكيبيديا",
+      "url": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B1%D9%83%D8%A9_%D9%86%D9%81%D8%B7_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "norm_url": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B1%D9%83%D8%A9_%D9%86%D9%81%D8%B7_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "score": 0.7152251,
+      "snippet": "ومع ذلك، لم تكن الظروف الاقتصادية في ذلك الوقت تسمح لعبد الكريم قاسم بتأميم شركة نفط العراق– حيث كانت الدول الغربية قد قاطعت النفط الإيراني عندما قام مصدق بتأميم شركته النفطية، وكان من المتوقع أن تفعل الشيء نفسه في هذه الحالة. (من المحتمل أن يكون التأميم هو الطريق المفضل لعبد الكريم قاسم لو كانت لديه القدرات اللازمة). ",
+      "query_index": 1
+    },
+    {
+      "title": "IRAQ'S OIL SECTOR: PAST, PRESENT AND FUTURE",
+      "url": "http://large.stanford.edu/publications/coal/references/baker/studies/noc/docs/NOC_Iraq_Jaffe.pdf",
+      "norm_url": "http://large.stanford.edu/publications/coal/references/baker/studies/noc/docs/NOC_Iraq_Jaffe.pdf",
+      "score": 0.6949242,
+      "snippet": "to facilitate crude oil export.12 In October 1927, TPC discovered oil in Kirkuk field, and the shareholders of TPC signed a formal agreement the following year giving the Anglo-Persian Oil Company, the Dutch Shell Group, CFP (France), and the Near East Development Corporation each 23.7 percent of the TPC while Gulbenki",
+      "query_index": 2
+    },
+    {
+      "title": "A History of the Modern Middle East: Rulers, Rebels, and Rogues",
+      "url": "https://ia800106.us.archive.org/35/items/BettyS.AndersonAHistoryOfTheModernMiddleEastRulersRebelsAndRoguesStanfordUniversityPress2016/Betty%20S.%20Anderson-A%20History%20of%20the%20Modern%20Middle%20East_%20Rulers%2C%20Rebels%2C%20and%20Rogues-Stanford%20University%20Press%20%282016%29.pdf",
+      "norm_url": "https://ia800106.us.archive.org/35/items/BettyS.AndersonAHistoryOfTheModernMiddleEastRulersRebelsAndRoguesStanfordUniversityPress2016/Betty%20S.%20Anderson-A%20History%20of%20the%20Modern%20Middle%20East_%20Rulers%2C%20Rebels%2C%20and%20Rogues-Stanford%20University%20Press%20%282016%29.pdf",
+      "score": 0.66909647,
+      "snippet": "After World War I, the Turkish Petroleum Company (TPC, founded in 1912) was made up by APOC, Royal Dutch Shell, Compagnie Française des Pétroles, a US-based consortium of Standard Oil of New Jersey and Mobil, and an independent company owned by Armenian businessman Calouste Gulbenkian. In 1925, the new Iraqi parliament",
+      "query_index": 2
+    },
+    {
+      "title": "الوصف: تأميم نفط العراق عام 1972م. والموقف الدولي منه - بحث",
+      "url": "https://search.mandumah.com/Record/1222963/Email",
+      "norm_url": "https://search.mandumah.com/Record/1222963/Email",
+      "score": 0.636805,
+      "snippet": "شكل تأميم النفط في العراق الهدف المركزي بين أهداف وقضايا الشعب الوطنية فيما بعد ثورة يوليو ١٩٥٨م، وتاريخ إنتاج النفط في العراق يبين لنا عددا من المشكلات التي",
+      "query_index": 1
+    },
+    {
+      "title": "Iraq - The Turkish Petroleum Company",
+      "url": "https://countrystudies.us/iraq/53.htm",
+      "norm_url": "https://countrystudies.us/iraq/53.htm",
+      "score": 0.63624007,
+      "snippet": "of the pound. Royalty payments were linked to oil company profits, but this clause became effective only after twenty years. The Iraqi government had the right to tax TPC at the same rate levied on other industrial concerns. TPC was to build a refinery to meet Iraq's domestic needs and a pipeline for the export of crud",
+      "query_index": 2
+    },
+    {
+      "title": "[PDF] REPUBLIC OF IRAQ Oil Revenue Management for Economic ...",
+      "url": "https://documents1.worldbank.org/curated/en/669171643036848080/pdf/Iraq-Oil-revenue-management-for-economic-diversification.pdf",
+      "norm_url": "https://documents1.worldbank.org/curated/en/669171643036848080/pdf/Iraq-Oil-revenue-management-for-economic-diversification.pdf",
+      "score": 0.62852144,
+      "snippet": "investment climate that makes the necessary space for the private sector. iv. To address the myriad links between Iraq’s economic challenges, the report takes a sequential approach to the analysis. Chapter 1 presents an overview of the fiscal aspects of prospective developments in the energy sector, and an outline of m",
+      "query_index": 3
+    },
+    {
+      "title": "موقف الواليات المتحدة األمريكية من قرار تأميم النفط العراقي عام 1972 ...",
+      "url": "https://wameedalfikr.com/wp-content/uploads/2022/04/%D9%85%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9.pdf",
+      "norm_url": "https://wameedalfikr.com/wp-content/uploads/2022/04/%D9%85%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9.pdf",
+      "score": 0.6268098,
+      "snippet": "اق في ادار فين ومساهمة العر العالقة بين الطر ـة الدولـة ـدويل ملئويـ ـي الـ ـر العلمـ ، املؤمتـ1972 ـنة ـم النفـط سـ ـرار تأميـ ـن قـ ـف الكـردي مـ ـز، املوقـ ـد العزيـ ـر عبـ ـاد عمـ ( دلشـ(( .488-489، ص2021 ـول ايلـ15-16 ،ـة ـة الكوفـ ـة اآلداب، جامعـ ـة، كليـ العراقيـ .75( يحيى حمود حسن البو عيل، املصدر السابق، ص(( ",
+      "query_index": 1
+    },
+    {
+      "title": "[PDF] Oil and gas sector in Iraq: reality and solutions",
+      "url": "https://www.bayancenter.org/en/wp-content/uploads/2024/01/u8y7tf1.pdf",
+      "norm_url": "https://bayancenter.org/en/wp-content/uploads/2024/01/u8y7tf1.pdf",
+      "score": 0.6127153,
+      "snippet": "Based on this, this paper will discuss the reality of Iraq’s energy sector after 2003, as well as its attempt to put forward practical solutions for the development and exploitation of Iraq’s oil and gas sector using optimal methods prevailing at the global level. 6 Firstly: The reality of the energy sector in Iraq aft",
+      "query_index": 3
+    },
+    {
+      "title": "[PDF] Iraq Economic Monitor - Documents & Reports - World Bank",
+      "url": "https://documents1.worldbank.org/curated/en/099519206032231410/pdf/IDU0ddb697020d979043cc09f060e614b47d72b8.pdf",
+      "norm_url": "https://documents1.worldbank.org/curated/en/099519206032231410/pdf/IDU0ddb697020d979043cc09f060e614b47d72b8.pdf",
+      "score": 0.5917232,
+      "snippet": "Iraq is pursuing an ambitious plan in upgrading and expanding its energy industry. The Government has announced plans to boost the oil production to 8 mbpd by 2027. To this end, the country has signed a series of investment contracts to develop its energy infrastructure in a wide range of areas including associated gas",
+      "query_index": 3
+    },
+    {
+      "title": "تأميم النفط العراقي عام 1972م.. و نهاية مأساوية لصناع القرار التاريخي ...",
+      "url": "https://www.facebook.com/100064767696965/posts/%D9%85%D9%86%D9%82%D9%88%D9%84-%EF%B8%8F-%D8%A8%D9%82%D9%84%D9%85-%D9%83%D8%B1%D8%B3%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D8%B1%D8%AE-%D9%86%D8%AA%D8%B4%D8%B1%D9%81-%D8%A3%D9%86-%D9%86%D8%B1%D9%88%D9%8A-%D9%84%D9%83%D9%85-%D9%81%D9%8A-%D9%85%D8%AB%D9%84-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%AA%D8%A3%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-/1445425784292998",
+      "norm_url": "https://facebook.com/100064767696965/posts/%D9%85%D9%86%D9%82%D9%88%D9%84-%EF%B8%8F-%D8%A8%D9%82%D9%84%D9%85-%D9%83%D8%B1%D8%B3%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D8%B1%D8%AE-%D9%86%D8%AA%D8%B4%D8%B1%D9%81-%D8%A3%D9%86-%D9%86%D8%B1%D9%88%D9%8A-%D9%84%D9%83%D9%85-%D9%81%D9%8A-%D9%85%D8%AB%D9%84-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%AA%D8%A3%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-/1445425784292998",
+      "score": 0.5884162,
+      "snippet": "⚖️ توطئة: معركة السيادة خلف الستار في مثل هذا اليوم، الأول من يونيو عام 1972م، لم يكن إعلان تأميم النفط العراقي مجرد مرسوم سياسي مفاجئ",
+      "query_index": 1
+    },
+    {
+      "title": "Iraq's Oil Sector Open for Business: The Asia Connection - Middle East Institute",
+      "url": "https://mei.edu/publication/iraqs-oil-sector-open-business-asia-connection",
+      "norm_url": "https://mei.edu/publication/iraqs-oil-sector-open-business-asia-connection",
+      "score": 0.5872924,
+      "snippet": "Iraq today produces about a million barrels of oil more than it did in the immediate aftermath of the US-led invasion in 2003. In October of last year, the International Energy Agency (IEA) predicted that Iraq’s production could double by 2020. Yet, in spite of the impressive recovery and vast potential of the Iraqi oi",
+      "query_index": 3
+    },
+    {
+      "title": "Iraq Petroleum Company - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iraq_Petroleum_Company",
+      "norm_url": "https://en.wikipedia.org/wiki/Iraq_Petroleum_Company",
+      "score": 0.58717394,
+      "snippet": "The Kirkuk production averaged 4 million tons per year until World War II, when restricted shipping in the Mediterranean, Iraqi (Allied) hands on the valve that supplied (Axis) Tripoli, then Axis fingers on the Iraqi valve briefly during May 1941 and the unavailability of refinery capacity in occupied France, forced do",
+      "query_index": 2
+    },
+    {
+      "title": "دور الشركات الأجنبية في رسم سياسة العراق النفطية (1927-1972)",
+      "url": "https://lark.uowasit.edu.iq/index.php/lark/ar/article/view/4920",
+      "norm_url": "https://lark.uowasit.edu.iq/index.php/lark/ar/article/view/4920",
+      "score": 0.556731,
+      "snippet": "1. وجدان كارون فريح التميمي، موقف الولايات المتحدة الأمريكية من قرار تأميم النفط العراقي عام 1972 في ضوء الوثائق الأمريكية، مجلة وميض الفكر",
+      "query_index": 1
+    },
+    {
+      "title": "IRAQ ECONOMIC MONITOR",
+      "url": "https://openknowledge.worldbank.org/server/api/core/bitstreams/37ba5387-c8b4-5cc3-9921-b8cc8d623d34/content",
+      "norm_url": "https://openknowledge.worldbank.org/server/api/core/bitstreams/37ba5387-c8b4-5cc3-9921-b8cc8d623d34/content",
+      "score": 0.5550132,
+      "snippet": "48.5 percent below the corresponding value in the same period in 2019. These developments highlight the extent of the challenges facing government finances and exchange rate reserves. A series of recent investment project agreements in 2020 aim to improve energy infrastructure. Iraq still remains the second largest OPE",
+      "query_index": 3
+    },
+    {
+      "title": "بدايات شركة النفط الوطنية وكيف تم تأميم النفط في العراق بزمن ...",
+      "url": "https://www.youtube.com/watch?v=jRh2nv-GqhM",
+      "norm_url": "https://youtube.com/watch?v=jRh2nv-GqhM",
+      "score": 0.55087924,
+      "snippet": "شهادات خاصة .. ليس على طريقة قال الراوي .. ولا بأسلوب كان يا ما كان .. ولا حكايا غابرة .. هو استنطاق للشهود .. والاحاطة بالحدث من اجل تاريخ",
+      "query_index": 1
+    },
+    {
+      "title": "[PDF] “Iraqi Oil Wealth: Issues of Governance and Development”",
+      "url": "https://resourcegovernance.org/sites/default/files/073105.pdf",
+      "norm_url": "https://resourcegovernance.org/sites/default/files/073105.pdf",
+      "score": 0.5474641,
+      "snippet": "Iraqis have a strong sense of national ownership of their oil. Therefore a strong, independent, commercially viable national oil company may be the best vehicle to lead the development of the sector, and could also act as a locomotive for the rest of the economy. Private enterprise, domestic and foreign companies inclu",
+      "query_index": 3
+    },
+    {
+      "title": "Iraq Country Analysis Brief",
+      "url": "https://www.eia.gov/international/content/analysis/countries_long/Iraq/Iraq_2025.pdf",
+      "norm_url": "https://eia.gov/international/content/analysis/countries_long/Iraq/Iraq_2025.pdf",
+      "score": 0.5428633,
+      "snippet": "million b/d in 2024 and agreed to compensate for any this overproduction.19 If the ITP pipeline to Türkiye resumes operations in 2025, we expect Iraq’s production to rise. • Iraq’s oil ministry plans to lift crude oil production capacity to 7 million b/d by 2029. In addition, it will target several upstream expansion p",
+      "query_index": 3
+    },
+    {
+      "title": "Iraq | EITI",
+      "url": "https://eiti.org/countries/iraq",
+      "norm_url": "https://eiti.org/countries/iraq",
+      "score": 0.54283303,
+      "snippet": "Nonetheless, Iraq’s economy is heavily dependent on oil income, which accounted for 93% of government revenues and 45.6% of the country’s GDP in 2021 and is mainly realised through export sales made through the State Oil Marketing Organization (SOMO). Iraq’s oil sector is therefore central to Iraq’s fiscal position and",
+      "query_index": 3
+    },
+    {
+      "title": "Iraq Economic Monitor : A New Opportunity to Reform - With a Special Focus on Iraq’s Intertwined Development and Climate Realities : An Urgent Call for Action",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099729211162223616",
+      "norm_url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099729211162223616",
+      "score": 0.5245773,
+      "snippet": "See More #### DETAILS Kazemi Najaf Abadi, Majid; Maseeh, Ashwaq Natiq; Alsharkas, Zeina; 2022/11/16 Report 177804 1 Iraq, Middle East, North Africa, Afghanistan, and Pakistan, 2022/11/17 Disclosed Iraq Economic Monitor : A New Opportunity to Reform - With a Special Focus on Iraq’s Intertwined Development and Climate Re",
+      "query_index": 3
+    },
+    {
+      "title": "Iraq - Oil revenue management for economic diversification",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/669171643036848080",
+      "norm_url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/669171643036848080",
+      "score": 0.5228722,
+      "snippet": "#### DETAILS - 2012/06/01 - Country Economic Memorandum - 69852 - 1 - 1 - Iraq, - Middle East, North Africa, Afghanistan, and Pakistan, - 2022/01/24 - Disclosed - Iraq - Oil revenue management for economic diversification - oil sector #### DOWNLOADS #### COMPLETE REPORT Official version of document (may contain signatu",
+      "query_index": 3
+    },
+    {
+      "title": "The Iraqi oil industry: history and overview  - Lancashire Online Knowledge",
+      "url": "https://knowledge.lancashire.ac.uk/id/eprint/45695",
+      "norm_url": "https://knowledge.lancashire.ac.uk/id/eprint/45695",
+      "score": 0.51677835,
+      "snippet": "The first attempt at producing oil in Iraq dates to the nineteenth century, when Germany explored oil in Iraq during the period (1860-1880). A series of dramatic changes have occurred in the Iraqi oil sector, as well as the agricultural sector, because of revolutions, conflicts, wars, instability, and uncertainty. The ",
+      "query_index": 1
+    },
+    {
+      "title": "Publication: Iraq Economic Monitor, Fall 2021",
+      "url": "https://openknowledge.worldbank.org/entities/publication/f7e203f8-2556-55b5-8565-38a3f029e7dd",
+      "norm_url": "https://openknowledge.worldbank.org/entities/publication/f7e203f8-2556-55b5-8565-38a3f029e7dd",
+      "score": 0.50998557,
+      "snippet": "Depressed global energy demand and the OPEC+ production cut led Iraq's oil GDP to contract by 10.4 percent (y/y) in Q2-20. Since then, oil production",
+      "query_index": 3
+    },
+    {
+      "title": "(PDF) دراسة مرجعية للمراحل الأولى لاستكشاف النفط في العراق",
+      "url": "https://www.researchgate.net/publication/344682842_drast_mrjyt_llmrahl_alawly_lastkshaf_alnft_fy_alraq",
+      "norm_url": "https://researchgate.net/publication/344682842_drast_mrjyt_llmrahl_alawly_lastkshaf_alnft_fy_alraq",
+      "score": 0.50939065,
+      "snippet": "PDF | إن معرفة النفط في العراق تعود الى آلاف السنين، إذ ورد ذكره في الكتب المقدسة بـ( النار الازلية). وقد استعمله البابليون في البناء ورصف الجدران.",
+      "query_index": 1
+    },
+    {
+      "title": "IRAQ'S OIL SECTOR: ISSUES AND OPPORTUNITIES",
+      "url": "https://repository.rice.edu/bitstreams/2cc4c91b-428c-4e7b-8b6d-01f1d6298d42/download",
+      "norm_url": "https://repository.rice.edu/bitstreams/2cc4c91b-428c-4e7b-8b6d-01f1d6298d42/download",
+      "score": 0.50600785,
+      "snippet": "by AM Jaffe · 2006 · Cited by 13 — Iraq's production today stands at around 2.0 million barrels a day (b/d) or 2.5% of total world oil supply. In 1979, Iraqi production stood at 4 million b/d,",
+      "query_index": 3
+    },
+    {
+      "title": "(PDF) The British-American Imperial Agenda in Iraq: the Oil and Railway ...",
+      "url": "https://www.researchgate.net/publication/279278070_The_British-American_Imperial_Agenda_in_Iraq_the_Oil_and_Railway_line_from_Kirkuk_to_Haifa_1920-1932",
+      "norm_url": "https://researchgate.net/publication/279278070_The_British-American_Imperial_Agenda_in_Iraq_the_Oil_and_Railway_line_from_Kirkuk_to_Haifa_1920-1932",
+      "score": 0.50376695,
+      "snippet": "Turkish Petroleum Company without concern having Mosul governed by a Sunni Arab elite in Baghdad. Creation of Iraq in line from Kirkuk to the",
+      "query_index": 2
+    },
+    {
+      "title": "the Oil and Railway line from Kirkuk to Haifa, 1920-1932 - PDXScholar",
+      "url": "https://pdxscholar.library.pdx.edu/cgi/viewcontent.cgi?article=1145&context=mcnair",
+      "norm_url": "https://pdxscholar.library.pdx.edu/cgi/viewcontent.cgi?article=1145&context=mcnair",
+      "score": 0.50355905,
+      "snippet": "by M Cohoon · 2015 · Cited by 5 — TPC was the main purveyor of oil after the 1925 Kirkuk-Haifa oil and railway concession, an agreement officially signed between the Iraqi government and TPC in",
+      "query_index": 2
+    },
+    {
+      "title": "Finding Aid: Sources on Oil, Part 2 – Iraq, Oman, Saudi Arabia, and ...",
+      "url": "https://www.qdl.qa/en/finding-aid-sources-oil-part-2-%E2%80%93-iraq-oman-saudi-arabia-and-united-arab-emirates",
+      "norm_url": "https://qdl.qa/en/finding-aid-sources-oil-part-2-%E2%80%93-iraq-oman-saudi-arabia-and-united-arab-emirates",
+      "score": 0.48970178,
+      "snippet": "The first oil concession in Iraq was granted in 1925 to the Turkish Petroleum Company, later renamed the Iraq Petroleum Company (IPC), and oil",
+      "query_index": 2
+    },
+    {
+      "title": "The Iraq-Mediterranean Pipelines and Power in the Middle East, 1925-1973",
+      "url": "https://academiccommons.columbia.edu/doi/10.7916/ftaa-np50/download",
+      "norm_url": "https://academiccommons.columbia.edu/doi/10.7916/ftaa-np50/download",
+      "score": 0.48025015,
+      "snippet": "by NG Pesaran · 2022 · Cited by 2 — The Iraqi government signed the first oil agreement with the IPC (then, Turkish Petroleum Company) in 1925, Iraq Petroleum Company, known from 1912 to 1929 as",
+      "query_index": 2
+    },
+    {
+      "title": "Iraq Petroleum Company Archive",
+      "url": "https://archiveshub.jisc.ac.uk/data/gb1566-ipc",
+      "norm_url": "https://archiveshub.jisc.ac.uk/data/gb1566-ipc",
+      "score": 0.47597066,
+      "snippet": "The Archive is an important source of record for the history of the Iraqi oil industry up to nationalisation. Turkish Petroleum Company Limited in 1912, A",
+      "query_index": 2
+    },
+    {
+      "title": "Kirkuk, 1918-1968: Oil and the Politics of Identity in an Iraqi City",
+      "url": "https://dash.harvard.edu/bitstreams/008d2d37-f515-4309-896e-08f0c937e476/download",
+      "norm_url": "https://dash.harvard.edu/bitstreams/008d2d37-f515-4309-896e-08f0c937e476/download",
+      "score": 0.46441576,
+      "snippet": "by AH Bet-Shlimon · 2012 · Cited by 18 — The centrality of oil in Kirkukis' lives is unsurprising in light of the immense influence of the British-led Iraq Petroleum Company (and, after 1972, its",
+      "query_index": 2
+    },
+    {
+      "title": "Historical Atlas of Islamic World.pdf - Internet Archive",
+      "url": "https://dn800302.us.archive.org/0/items/ISLAMICURDUBOOKS_201608/Historical%20Atlas%20of%20%20Islamic%20World.pdf",
+      "norm_url": "https://dn800302.us.archive.org/0/items/ISLAMICURDUBOOKS_201608/Historical%20Atlas%20of%20%20Islamic%20World.pdf",
+      "score": 0.45286858,
+      "snippet": "had devel-oped among Ottoman army officers and urban notables. When Britain, which had captured Baghdad in 1917 and installed a military gov-ernment based in Basra, was awarded a man-date for Iraq at the San Remo Conference in 1920, it faced a series of revolts by Ottoman officials, landowners, tribal chiefs, Sunni and",
+      "query_index": 2
+    },
+    {
+      "title": "Iraq Petroleum Co. Archive: A Source for the Study of the Contemporary ...",
+      "url": "https://www.researchgate.net/publication/367166465_Iraq_Petroleum_Co_Archive_A_Source_for_the_Study_of_the_Contemporary_Economic_Social_Cultural_history_of_Kirkuk",
+      "norm_url": "https://researchgate.net/publication/367166465_Iraq_Petroleum_Co_Archive_A_Source_for_the_Study_of_the_Contemporary_Economic_Social_Cultural_history_of_Kirkuk",
+      "score": 0.4523545,
+      "snippet": "ArticlePDF Available Iraq Petroleum Co. Archive: A Source for the Study of the Contemporary Economic, Social, Cultural history of Kirkuk",
+      "query_index": 2
+    },
+    {
+      "title": "2. The historical evolution of the Iraqi oil sector: a brief overview",
+      "url": "http://www.jstor.org/stable/resrep31015.7",
+      "norm_url": "http://jstor.org/stable/resrep31015.7",
+      "score": 0.4493322,
+      "snippet": "Oct 4, 2018 — Two super-giant fields have dominated Iraq's historical production : Kirkuk (since the 1920s) and Rumaila (which began operations in the 1950s).",
+      "query_index": 1
+    },
+    {
+      "title": "كيف غير اكتشاف النفط تاريخ العراق؟ وما الدور الذي لعبته بريطانيا؟",
+      "url": "https://www.facebook.com/UtvIraq/posts/%D9%83%D9%8A%D9%81-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D9%85%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D9%84%D8%B9%D8%A8%D8%AA%D9%87-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7/1501615865449308",
+      "norm_url": "https://facebook.com/UtvIraq/posts/%D9%83%D9%8A%D9%81-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D9%85%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D9%84%D8%B9%D8%A8%D8%AA%D9%87-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7/1501615865449308",
+      "score": 0.43032688,
+      "snippet": "Video Transcript: قطار الباءات الثلاثة برلين بغداد البصرة. كان بدأت الاشارات الاولى اكتشاف النفط. فكانت المانيا وضعت نصب عنها على نفط العراق.",
+      "query_index": 1
+    },
+    {
+      "title": "معاينة عرض كتاب ثلاثية النفط العراقي",
+      "url": "https://jcopolicy.uobaghdad.edu.iq/index.php/jcopolicy/article/view/335/273/536",
+      "norm_url": "https://jcopolicy.uobaghdad.edu.iq/index.php/jcopolicy/article/view/335/273/536",
+      "score": 0.40804085,
+      "snippet": "كتاب ثلاثية النفط العراقي العودة إلى. Open Print Download Current ・ يتمثل بالزراعة والصناعة والعقول البشرية.من ・ ســنة 1946ومــا قامــت",
+      "query_index": 1
+    },
+    {
+      "title": "Iraq's Oil Industry: Past, Present, and Future - Academia.edu",
+      "url": "https://www.academia.edu/100240129/Iraqs_Oil_Industry_Past_Present_and_Future",
+      "norm_url": "https://academia.edu/100240129/Iraqs_Oil_Industry_Past_Present_and_Future",
+      "score": 0.38479656,
+      "snippet": "Iraq's oil industry has played a critical role in the country's economy for many decades. However, the industry has also faced significant challenges,",
+      "query_index": 1
+    }
+  ]
+}

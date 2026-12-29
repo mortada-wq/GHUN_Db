@@ -1,0 +1,89 @@
+{
+  "track_id": "175",
+  "split": "train",
+  "audio_path": "audio/train/175.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/175.wav",
+  "duration_sec": 28.605333,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Rast",
+  "maqam_family": "Rast_family",
+  "diarmaqar_match_type": "exact_single",
+  "diarmaqar_ids": [
+    "maqam_rast"
+  ],
+  "iqa": "Muharrer",
+  "form": "Taqsim",
+  "instruments": [
+    "Oud"
+  ],
+  "lead_instrument": "oud",
+  "mood": "Warm, Dignified, Balanced, Noble",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "C maqām rāst",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Rast in Taqsim form with Muharrer rhythm featuring Oud. Mood: Warm, Dignified, Balanced, Noble. Authentic microtonal Arabic quarter-tone intonation. Maqam Rast - Oud Taqsim Variation. A Rast maqam performance featuring Oud. Character: warm, dignified. Recorded in solo iraqi maqam improvisation (taqsim) style. Arabic mode: maqām rāst (مقام راست), family rāst, tonic rāst. Primary jins: jins rāst on rāst (I); secondary jins: jins rāst al-nawā on nawā (V). Ghammaz: nawā (V). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Rast in Taqsim form with Muharrer rhythm featuring Oud. Mood: Warm, Dignified, Balanced, Noble. Authentic microtonal Arabic quarter-tone intonation. Maqam Rast - Oud Taqsim Variation. A Rast maqam performance featuring Oud. Character: warm, dignified. Recorded in solo iraqi maqam improvisation (taqsim) style.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Rast in Taqsim form with Muharrer rhythm featuring Oud. Mood: Warm, Dignified, Balanced, Noble. Authentic microtonal Arabic quarter-tone intonation. Maqam Rast - Oud Taqsim Variation. A Rast maqam performance featuring Oud. Character: warm, dignified. Recorded in solo iraqi maqam improvisation (taqsim) style. Arabic mode: maqām rāst (مقام راست), family rāst, tonic rāst. Primary jins: jins rāst on rāst (I); secondary jins: jins rāst al-nawā on nawā (V). Ghammaz: nawā (V). Microtonal degrees: segāh (E-b3, -49.0c), awj (B-b3, -47.1c).",
+  "tags": "rast, foundational, warm, classical, oud, taqsim, improvisation, iraqi-music, maqam, solo-iraqi-maqam-improvisation-taqsim, iraq-classical-maqam-tradition, iqa-muharrer, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-rast, instrumental",
+  "tags_list": [
+    "rast",
+    "foundational",
+    "warm",
+    "classical",
+    "oud",
+    "taqsim",
+    "improvisation",
+    "iraqi-music",
+    "maqam",
+    "solo-iraqi-maqam-improvisation-taqsim",
+    "iraq-classical-maqam-tradition",
+    "iqa-muharrer",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-rast",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_allami_2025",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)",
+      "awj (B-b3, -47.1c)"
+    ],
+    "primary_jins": [
+      "jins rāst on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins rāst al-nawā on nawā (V)"
+    ],
+    "ascending_cents_relative": [
+      0.0,
+      203.91,
+      356.86,
+      498.04,
+      701.96,
+      905.87,
+      1058.77
+    ],
+    "descending_cents_relative": [
+      1019.56,
+      905.87,
+      701.96,
+      498.04,
+      356.86,
+      203.91,
+      0.0
+    ],
+    "summary": "Microtonal Arabic intonation (maqām rāst): neutral/quarter-tone degrees segāh (E-b3, -49.0c), awj (B-b3, -47.1c)",
+    "matched_diarmaqar_ids": [
+      "maqam_rast"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_rast.scl"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "track_id": "135",
+  "split": "train",
+  "audio_path": "audio/train/135.wav",
+  "source_wav_abs": "/Users/mortadagzar/Documents/allsahib/maqamat/ maqams-instrumental/audio_normalized/train/135.wav",
+  "duration_sec": 30.0,
+  "sample_rate": 48000,
+  "loudness_lufs": -16.0,
+  "maqam": "Mahawi",
+  "maqam_family": "Rast_family",
+  "diarmaqar_match_type": "regional_family_ref",
+  "diarmaqar_ids": [
+    "maqam_rast"
+  ],
+  "iqa": "Georgina",
+  "form": "Chalghi",
+  "instruments": [
+    "Joza",
+    "Santur",
+    "Riqq",
+    "Chalghi Ensemble",
+    "Naqqarat"
+  ],
+  "lead_instrument": "other",
+  "mood": "Lively, Festive, Rustic, Communal",
+  "vocal": false,
+  "vocal_like_instrumental": false,
+  "keyscale": "Iraqi Maqam Mahawi",
+  "lyrics": "[Instrumental]",
+  "caption": "Traditional Iraqi instrumental performance in Maqam Mahawi in Chalghi form with Georgina rhythm featuring Joza, Santur, Riqq, Chalghi Ensemble, Naqqarat. Mood: Lively, Festive, Rustic, Communal. Authentic microtonal Arabic quarter-tone intonation. Mahawi - Chalghi Ensemble - Lively - Chalghi. Full Chalghi Baghdadi ensemble (Santur, Joza, Riqq, Naqqarat) in the rare Maqam Mahawi with Georgina 10/8. Lively village dance energy. Rare Iraqi Maqam Mahawi in the Rast family with neutral third inflection. Region: Iraq — rural village tradition.",
+  "caption_concise": "Traditional Iraqi instrumental performance in Maqam Mahawi in Chalghi form with Georgina rhythm featuring Joza, Santur, Riqq, Chalghi Ensemble, Naqqarat. Mood: Lively, Festive, Rustic, Communal. Authentic microtonal Arabic quarter-tone intonation. Mahawi - Chalghi Ensemble - Lively - Chalghi. Full Chalghi Baghdadi ensemble (Santur, Joza, Riqq, Naqqarat) in the rare Maqam Mahawi with Georgina 10/8. Lively village dance energy.",
+  "caption_theory_enriched": "Traditional Iraqi instrumental performance in Maqam Mahawi in Chalghi form with Georgina rhythm featuring Joza, Santur, Riqq, Chalghi Ensemble, Naqqarat. Mood: Lively, Festive, Rustic, Communal. Authentic microtonal Arabic quarter-tone intonation. Mahawi - Chalghi Ensemble - Lively - Chalghi. Full Chalghi Baghdadi ensemble (Santur, Joza, Riqq, Naqqarat) in the rare Maqam Mahawi with Georgina 10/8. Lively village dance energy. Rare Iraqi Maqam Mahawi in the Rast family with neutral third inflection. Region: Iraq — rural village tradition.",
+  "tags": "mahawi, chalghi, ensemble, santur, joza, riqq, naqqarat, georgina, 10-8, village-dance, folk, rare-maqam, iraqi-music, full-chalghi-baghdadi-ensemble-village-dance, iraq-rural-village-tradition, iqa-georgina, iraqi-maqam, arabic-traditional, microtonal, quarter-tone, maqam-rast, instrumental",
+  "tags_list": [
+    "mahawi",
+    "chalghi",
+    "ensemble",
+    "santur",
+    "joza",
+    "riqq",
+    "naqqarat",
+    "georgina",
+    "10-8",
+    "village-dance",
+    "folk",
+    "rare-maqam",
+    "iraqi-music",
+    "full-chalghi-baghdadi-ensemble-village-dance",
+    "iraq-rural-village-tradition",
+    "iqa-georgina",
+    "iraqi-maqam",
+    "arabic-traditional",
+    "microtonal",
+    "quarter-tone",
+    "maqam-rast",
+    "instrumental"
+  ],
+  "microtonal_inflection": {
+    "source": "diarmaqar_family_reference",
+    "has_quarter_tones": true,
+    "quarter_tone_degrees": [
+      "segāh (E-b3, -49.0c)",
+      "awj (B-b3, -47.1c)"
+    ],
+    "primary_jins": [
+      "jins rāst on rāst (I)"
+    ],
+    "secondary_jins": [
+      "jins rāst al-nawā on nawā (V)"
+    ],
+    "ascending_cents_relative": null,
+    "descending_cents_relative": null,
+    "summary": "Rare Iraqi Maqam Mahawi in the Rast family with neutral third inflection (reference family: maqām rāst)",
+    "matched_diarmaqar_ids": [
+      "maqam_rast"
+    ],
+    "scala_files": [
+      "scala/maqamat_allami_2025/maqam_rast.scl"
+    ]
+  }
+}
