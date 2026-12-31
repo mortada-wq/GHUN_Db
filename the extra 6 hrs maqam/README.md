@@ -1,6 +1,6 @@
 # The Extra 6 Hrs Maqam
 
-40 Iraqi maqam and traditional instrumental prompts, one file each.
+80 Iraqi maqam and traditional instrumental prompts, one file each.
 The 10 prompts they were styled after are in `original 10/`.
 
 ## Solo Instrumental Taqasim (Intimate & Contemplative)
@@ -57,3 +57,55 @@ The 10 prompts they were styled after are in `original 10/`.
 - 38. Deep Reflective Joza & Santur Drone — Maqam Dasht
 - 39. Virtuosic Solo Oud — Maqam Hijaz Kar (Rhythmic Taqsim)
 - 40. Grand Iraqi Maqam Finale — Ensemble in Maqam Rast
+
+## Iraqi Rifi
+
+- 41. Iraqi Rifi Ensemble — Maqam Juburi (Hacha 4/4)
+- 42. Southern Iraqi Rifi — Maqam Huwaizawi (Hiiwah 6/8)
+- 43. Marshland Rifi Duet — Maqam Hileilawi ('Aliilaawii 10/8)
+- 44. Iraqi Rifi — Maqam Mahmudi (Jubii / Chobi 8/8)
+- 45. Bedouin-Iraqi Rifi — Maqam Mugabal (Dahwah 4/4)
+- 46. Southern Iraqi Rifi — Maqam Sharqi Dukah (Khashaba)
+- 47. Iraqi Rifi — Maqam Bheirzawi (Makhlas 2/4)
+- 48. Iraqi Rifi — Maqam Nari (Fallahi 2/4)
+- 49. Iraqi Rifi — Maqam Hadidi (Hacha 4/4)
+- 50. Iraqi Rifi — Maqam Maschin (Chobi 8/8)
+
+## Modern Iraqi Shababi (Youthful, Punchy & Upbeat Folk-Pop Acoustics)
+
+- 51. Iraqi Shababi — Maqam Kurd (Fast Hacha 4/4)
+- 52. Iraqi Shababi — Maqam Nahawand (Wahda w-Nuss 4/4)
+- 53. Iraqi Shababi — Maqam Hijaz (Fast Chobi / Jubii 8/8)
+- 54. Iraqi Shababi — Maqam Bayat (Nawari 4/4)
+- 55. Iraqi Shababi — Maqam Ajam (Sa'idi 4/4)
+- 56. Iraqi Shababi — Maqam Rast (Rumba / Khashaba Fusion)
+- 57. Iraqi Shababi — Maqam Hijaz Kar Kurd (Malfuf 2/4)
+- 58. Iraqi Shababi — Maqam Saba Zamzam (Fast Baladi 4/4)
+- 59. Iraqi Shababi — Maqam Nawa (Karachi 2/4)
+- 60. Iraqi Shababi — Maqam Segah (Modern Jurjina 10/8)
+
+## Rare Iraqi Maqamat — Classical Baghdadi & Odd-Meter Iqa'at
+
+- 61. Classical Baghdadi — Maqam Hijaz Diwan (Sama'i Thaqil 10/8)
+- 62. Rare Iraqi Maqam — Maqam 'Araybun 'Ajam (Dawr Hindi 7/8)
+- 63. Rare Iraqi Maqam — Maqam 'Araybun 'Arab (Aqsaq 9/8)
+- 64. Rare Iraqi Maqam — Maqam Hijaz Gharib (Nawakht 7/4)
+- 65. Rare Iraqi Maqam — Maqam Hijaz Shaytani (Awis 11/8)
+- 66. Rare Iraqi Maqam — Maqam Hijaz Atchugh (Yuruk Semai 6/8)
+- 67. Rare Iraqi Maqam — Maqam Hamayun (Sama'i Darij 3/4)
+- 68. Rare Iraqi Maqam — Maqam Khalwati (Masmudi Kabir 8/4)
+- 69. Rare Iraqi Maqam — Maqam Haftgah (Mudawwar Shami 10/4)
+- 70. Rare Iraqi Maqam — Maqam Madmi (Sudasi 6/4)
+
+## Lost-Lineage, Derivative & Rare Family Iraqi Maqamat
+
+- 71. Rare Derivative — Maqam Awj (Free Rhythm to Jurjina 10/8)
+- 72. Rare Derivative — Maqam Awshar (Hiiwah 6/8)
+- 73. Rare Derivative — Maqam Jammal (Aqsaq 9/8)
+- 74. Rare Derivative — Maqam Tiflis (Dawr Hindi 7/8)
+- 75. Rare Derivative — Maqam Balaban (Solo Santur & Daf)
+- 76. Rare Derivative — Maqam Rahat al-Arwah / Arwah (Wahda Kabira 8/4)
+- 77. Rare Derivative — Maqam Khanabat (Sama'i Thaqil 10/8)
+- 78. Rare Derivative — Maqam Gulguli (Free Rhythm Solo Oud)
+- 79. Rare Derivative — Maqam Bajilan (Hacha 4/4)
+- 80. Rare Derivative — Maqam 'Iraq (Mukhammas 16/4)
